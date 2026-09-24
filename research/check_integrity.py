@@ -37,7 +37,7 @@ def main():
         for name,digest in record.get("output_sha256",{}).items():
             if not (path/name).is_file() or sha256(path/name)!=digest:
                 errors.append({"run_id":run_id,"error":"output identity mismatch: "+name})
-        if record["status"]=="completed" and (path/"predictions.json").is_file():
+        if record["status"] in {"completed","paused_by_user"} and (path/"predictions.json").is_file():
             predictions=json.loads((path/"predictions.json").read_text(encoding="utf-8"))
             if isinstance(predictions,dict):
                 count,child_errors=verify_child_artifacts(path,predictions)

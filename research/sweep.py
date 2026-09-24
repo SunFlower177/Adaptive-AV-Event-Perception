@@ -67,7 +67,10 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--spec",type=Path,required=True)
     parser.add_argument("--limit",type=int,help="Integration smoke only; never selects final parameters")
+    parser.add_argument("--resume-from",help="Reuse verified completed cells from a checkpointed paused run")
+    parser.add_argument("--check-resume-only",action="store_true",help="Read-only validation; no experiment or encoder inference")
     args=parser.parse_args()
+    if args.check_resume_only and not args.resume_from:raise ValueError("Resume validation requires a parent")
     spec=json.loads(args.spec.read_text(encoding="utf-8"))
     ids=json.loads((ROOT/spec["population"]).read_text(encoding="utf-8"))
     available,_=population_for("LLP","development")
@@ -90,11 +93,31 @@ def main():
                 "selected_population_size":len(population),
                 "selection_status":"exploratory clean engineering screen" if spec["condition_scope"]=="clean" else
                                    "development-only candidate ranking; freeze explicitly after review"}
-    configure();lock=checkpoint_lock();labels=labels_for("LLP")
+    lock=checkpoint_lock();labels=labels_for("LLP");resume=None
+    if args.resume_from:
+        from research.sweep_resume import prepare_resume
+        resume=prepare_resume(args.resume_from,config,population,lock)
+        config["resume"]={key:resume[key] for key in ("parent_run","parent_run_sha256","recovery_index_sha256")}
+        config["resume"]["reused_cells"]=sorted(resume["completed_cells"])
+    if args.check_resume_only:
+        print(json.dumps({"resume_valid":True,"completed_cells":len(resume["completed_cells"]),
+                          "remaining_cells":len(cells)-len(resume["completed_cells"]),
+                          "verified_features":len(resume["feature_records"]),"encoder_inference":False}),flush=True)
+        return
+    configure()
     run_id="sweep-static-"+spec["condition_scope"]+"-"+dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%f")
     with RunRecord(run_id,config,population=population,checkpoints=lock,seed=42,kind="validation_sweep") as run:
         all_metrics=[];artifact_index=[];feature_records=[];reference=None
+        if resume is not None:
+            from research.sweep_resume import copy_completed
+            copy_completed(resume,run.path)
+            all_metrics=list(resume["progress"]["cell_metrics"])
+            artifact_index=list(resume["progress"]["trial_artifacts"])
+            feature_records=list(resume["feature_records"])
+            write_json(run.path/"progress.json",resume["progress"])
+            write_json(run.path/"feature_records.json",feature_records)
         for cell in cells:
+            if resume is not None and cell["cell_id"] in resume["completed_cells"]:continue
             corruption=cell["corruption"];condition=corruption["name"]
             extractor=FrozenFeatures(labels,lock,base["audio_window_seconds"]) if condition=="clean" else \
                 CorruptedFeatures(labels,lock,base["audio_window_seconds"],corruption)
@@ -145,13 +168,14 @@ def main():
                     "metrics_sha256":sha256(directory/"metrics.json"),
                     "predictions_path":(directory/"predictions.json").relative_to(run.path).as_posix(),
                     "predictions_sha256":sha256(directory/"predictions.json"),"status":"completed"})
+            write_json(run.path/"feature_records.json",feature_records)
             write_json(run.path/"progress.json",{"completed_cells":len(artifact_index)//len(trials),
                 "trial_artifacts":artifact_index,"cell_metrics":all_metrics})
         ranking=aggregate_selection(all_metrics,cells)
         run.finish(metrics={"cell_metrics":all_metrics,"ranking":ranking,
             "selection_interpretation":config["selection_status"],"n_clips":len(population)},
             predictions={"trial_artifacts":artifact_index},
-            diagnostics={"feature_records":feature_records,"feature_spec":reference.spec,
+            diagnostics={"feature_records":feature_records,"feature_spec":FrozenFeatures(labels,lock,base["audio_window_seconds"]).spec,
                 "interval_cache":"Exact per-row interval encodings shared across trials",
                 "not_full_benchmark":True,"no_confirmation_or_test_data_used":True})
         print(json.dumps({"run_id":run_id,"status":"completed","clips":len(population),
