@@ -10,10 +10,10 @@ rules. The project does not count baseline corrections as research contributions
 
 | Due | Required outcome | Completion evidence | Current status |
 | --- | --- | --- | --- |
-| 30 Sep | Versioned source, isolated environment, dataset manifest, smoke tests, 100-clip pilot | Commit, environment lock, manifests, test/pilot logs and measured compute estimate | Original source committed; remaining work in progress |
-| 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | Pending |
+| 30 Sep | Versioned source, isolated environment, dataset manifest, smoke tests, 100-clip pilot | Commit, environment lock, manifests, test/pilot logs and measured compute estimate | Versioned source/environment/manifests and smokes complete; 100-clip AVE hardware pilot complete; LLP acquisition ongoing |
+| 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | A1?A3 implemented and smoke-tested; validation selection pending |
 | 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | Pending |
-| 21 Oct | Strict A4/A5, suffix invariance, streaming and AVE transfer | Raw-observation causality tests, latency/memory logs, transfer results | Pending |
+| 21 Oct | Strict A4/A5, suffix invariance, streaming and AVE transfer | Raw-observation causality tests, latency/memory logs, transfer results | Raw A4/A5 suffix checks pass; transfer quality and continuous streams pending |
 | 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | Pending |
 | 31 Oct | Frozen reproducible repository, final report, thesis sections, figures/tables | Requirement-by-requirement completion audit and rerun commands | Pending |
 

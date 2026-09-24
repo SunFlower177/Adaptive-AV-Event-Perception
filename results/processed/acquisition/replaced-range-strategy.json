@@ -1,0 +1,30 @@
+{
+  "failed_batches_and_receipts_preserved": true,
+  "in_progress_ids": [
+    "5PRDmll4w5g_60_70"
+  ],
+  "processes": [
+    {
+      "name": "python.exe",
+      "pid": 15016
+    },
+    {
+      "name": "python.exe",
+      "pid": 8196
+    },
+    {
+      "name": "ffmpeg.exe",
+      "pid": 3924
+    },
+    {
+      "name": "python.exe",
+      "pid": 1640
+    },
+    {
+      "name": "python.exe",
+      "pid": 14596
+    }
+  ],
+  "reason": "Remote video range HTTP 400 diagnosed; bounded full-source/local-cut diagnostic succeeded on the same failed public clip",
+  "utc": "2026-09-24T13:14:11.379516+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "config": {
+    "clip_id": [
+      "435H0Ai36E4_40_50"
+    ],
+    "download_mode": "full",
+    "limit": 1,
+    "offset": 0,
+    "overwrite": true,
+    "split": "development"
+  },
+  "results": [
+    {
+      "clip_id": "435H0Ai36E4_40_50",
+      "error": null,
+      "status": "completed"
+    }
+  ]
+}

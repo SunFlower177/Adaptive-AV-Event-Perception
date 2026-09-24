@@ -1,0 +1,41 @@
+{
+  "assets": [
+    {
+      "archive_sha256": "7570c952f621990d0d71b8398107d9a78066254f883a5569abec9c233ffda358",
+      "environment": "OOFFICE",
+      "member": "OOFFICE/ch01.wav",
+      "path": "datasets/DEMAND/OOFFICE-channel01.wav",
+      "publisher_md5": "7b61cc2d182d5a654cb9c3101ddd4041",
+      "sha256": "a831879b26e15732ed511a8d3bf72e23aa1689383aac6c5ba76bcaaa528bc2f2",
+      "source": "https://zenodo.org/records/1227121/files/OOFFICE_16k.zip?download=1"
+    },
+    {
+      "archive_sha256": "b7ef25d2af0d9ff0b8b1e359aba3f928f59b966b87009c2aed53df93e57856e3",
+      "environment": "NFIELD",
+      "member": "NFIELD/ch01.wav",
+      "path": "datasets/DEMAND/NFIELD-channel01.wav",
+      "publisher_md5": "a740046c6f4e174e16f5d568aaec5024",
+      "sha256": "41f810127d37749c1d5a7183890303519f2fca7c0d71760a4c34752d71daa561",
+      "source": "https://zenodo.org/records/1227121/files/NFIELD_16k.zip?download=1"
+    },
+    {
+      "archive_sha256": "98e3a3f05a7234ea07619d965bafeea68a100bbce5c9269b7487393e3b559660",
+      "environment": "NRIVER",
+      "member": "NRIVER/ch01.wav",
+      "path": "datasets/DEMAND/NRIVER-channel01.wav",
+      "publisher_md5": "54264db61d3fe073fb81f2e40e0d19b5",
+      "sha256": "5ebb169c264b60337b0d8366aee9ad93adab3689049f236108282a652f40bd6d",
+      "source": "https://zenodo.org/records/1227121/files/NRIVER_16k.zip?download=1"
+    }
+  ],
+  "authors": [
+    "Joachim Thiemann",
+    "Nobutaka Ito",
+    "Emmanuel Vincent"
+  ],
+  "dataset": "DEMAND",
+  "doi": "10.5281/zenodo.1227121",
+  "license_as_stated_in_dataset_description": "CC BY-SA 3.0 Unported",
+  "license_source": "https://zenodo.org/records/1227121",
+  "use": "local nuisance-noise experiments; no raw media redistribution"
+}

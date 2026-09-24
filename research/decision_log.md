@@ -57,3 +57,42 @@ new invocations use v2. Failed receipts are retained before any retry.
 
 Subprocess timeouts now terminate only their own descendant processes, covering
 Windows virtual-environment launchers and FFmpeg children.
+
+
+## Matched methods, causality and hardware pilot (24 September)
+
+Implemented A0-segment and independent A1/A2/A3, plus A4/A5 and a push-only
+raw-observation interface. Main defaults are unchanged. All six arms completed
+the frozen two-clip smoke population; no quality improvement is claimed.
+Real CLIP/CLAP suffix tests passed at cutoffs two and four seconds for both
+causal arms. Native audio buffering and online model state are bounded;
+transport/codec delay remains outside this test.
+
+A 100-distinct-clip AVE runtime pilot completed with fresh features for every
+clip. It computed no accuracy and is not a transfer-selection experiment.
+The generated engineering summary provides measured throughput/memory and a
+qualified feature-only projection. LLP runtime should still be confirmed
+once enough development media are available.
+
+The full-vocabulary matched baseline emitted extra visual classes in the smoke
+clips. Candidate-relative normalization was tested as a separate engineering
+diagnostic and recovered only part of the historical difference. Do not tune
+the proposed gate on these examples. Establish a credible tuned control and
+separate normalization, timing and decoding effects first.
+
+The static alpha/threshold grid is now declared in experiments.md before any
+grid search. The accepted 27-combination innovation grid is retained.
+A 32-sequence synthetic propagation block completed with history and score-burst
+interventions. This is mechanism evidence only; real corruption pairs remain
+mandatory. Tables and figures are generated from stored outputs.
+
+The old acquisition batch was authoritatively stalled by an orphan FFmpeg
+process. Its interruption is recorded. The resumed downloader uses project-local
+Python 3.13, yt-dlp 2026.8.19/EJS and SHA-verified Deno 2.9.7; the ML environment
+is unchanged. Successful receipts are immutable and failed attempts are archived.
+Some sources remain private, incomplete or technically inaccessible.
+
+Selected public DEMAND environmental recordings are being acquired within a
+375 MiB upper download bound. Preserve author attribution and the dataset
+description's CC BY-SA 3.0 notice. Their evaluation is clean-source event
+recovery under nuisance noise, not exhaustive labeling of a mixed recording.

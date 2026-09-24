@@ -8,23 +8,23 @@
     },
     "diff": {
       "returncode": 0,
-      "stderr": "warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it",
-      "stdout": "diff --git a/.gitignore b/.gitignore\nindex 76d295f..5dfab2e 100644\n--- a/.gitignore\n+++ b/.gitignore\n@@ -10,8 +10,18 @@ cropped_files/\n __pycache__\n .vscode/\n *.wav\n-*.sh\n *.out\n-*.txt\n sample_audio_chunks/\n-cropped_files/\n\\ No newline at end of file\n+cropped_files/\n+/.bootstrap/\n+/.venv/\n+/.tools/\n+/.cache/\n+/datasets/\n+/checkpoints/\n+/results/raw/\n+/results/logs/\n+/.pytest_cache/\n+*.pyc\n+*.npz\n+*.npy"
+      "stderr": "",
+      "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex 4aa0b3e..988962d 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -3,3 +3,5 @@\n {\"finished_utc\": \"2026-09-24T12:06:33.530886+00:00\", \"kind\": \"engineering_smoke\", \"path\": \"raw/smoke-model-20260924T120620549059\", \"run_id\": \"smoke-model-20260924T120620549059\", \"run_sha256\": \"76c9a5de53b4976851ba8b8b2568b30442497ab63678521d2c662022b82c88f6\", \"runtime_seconds\": 11.354532099998323, \"started_utc\": \"2026-09-24T12:06:22.176517+00:00\", \"status\": \"failed\"}\n {\"finished_utc\": \"2026-09-24T12:09:40.249903+00:00\", \"kind\": \"engineering_smoke\", \"path\": \"raw/smoke-model-20260924T120915929725\", \"run_id\": \"smoke-model-20260924T120915929725\", \"run_sha256\": \"451dc30779648e50edc4403a0e8ec2ba1b1b6aee747dba5939c7fca34f959569\", \"runtime_seconds\": 22.688091299998632, \"started_utc\": \"2026-09-24T12:09:17.561557+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-24T12:14:19.740656+00:00\", \"kind\": \"baseline_smoke\", \"path\": \"raw/a0-release-smoke-20260924T121354641263\", \"run_id\": \"a0-release-smoke-20260924T121354641263\", \"run_sha256\": \"f05ff6d5004a0f23b40225b1d63f0d8a84992561b9317cf98da6d193df5b7e6e\", \"runtime_seconds\": 25.09922430000006, \"started_utc\": \"2026-09-24T12:13:54.641263+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-24T12:33:43.682131+00:00\", \"kind\": \"baseline_smoke\", \"path\": \"raw/a0-fixed-smoke-20260924T123322319258\", \"run_id\": \"a0-fixed-smoke-20260924T123322319258\", \"run_sha256\": \"b41fafdef13f3fe675d159ddfe756b57457321f4e495282b7629c9c639b98c4f\", \"runtime_seconds\": 21.358008000002883, \"started_utc\": \"2026-09-24T12:33:22.352772+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-24T12:37:40.367635+00:00\", \"kind\": \"matched_smoke\", \"path\": \"raw/a0-segment-smoke-20260924T123727605984\", \"run_id\": \"a0-segment-smoke-20260924T123727605984\", \"run_sha256\": \"9f1340ea9a62d3da7f506cd70a345ba2dd0890a4d602356223713393ed82360d\", \"runtime_seconds\": 12.75684960000217, \"started_utc\": \"2026-09-24T12:37:27.642501+00:00\", \"status\": \"completed\"}"
     },
     "revision": {
       "returncode": 0,
       "stderr": "",
-      "stdout": "f05b9f62c80e813b032e5506d6b9eed47f1f9830"
+      "stdout": "72a67b05486ee930fe6872ba2afca16a4d3b7645"
     },
     "status": {
       "returncode": 0,
       "stderr": "",
-      "stdout": "M .gitignore\n?? configs/\n?? research/\n?? scripts/\n?? tests/"
+      "stdout": "M results/manifest.jsonl\n?? configs/a0_segment.yaml\n?? configs/a1.yaml\n?? configs/a2.yaml\n?? configs/a3.yaml\n?? research/engine.py\n?? research/features.py\n?? research/run_segment.py\n?? research/temporal.py\n?? results/processed/acquisition/ave-test.json\n?? tests/test_engine.py\n?? tests/test_temporal.py"
     }
   },
   "hardware": {
     "cpu_logical": 16,
-    "disk_free_bytes": 927855792128,
+    "disk_free_bytes": 918439833600,
     "gpu": {
       "returncode": 0,
       "stderr": "",
@@ -440,5 +440,5 @@
   ],
   "platform": "Windows-10-10.0.26200-SP0",
   "python": "3.10.18 (main, Sep 18 2025, 19:42:01) [MSC v.1944 64 bit (AMD64)]",
-  "utc": "2026-09-24T12:00:32.728334+00:00"
+  "utc": "2026-09-24T12:38:44.101904+00:00"
 }

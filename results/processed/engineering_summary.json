@@ -1,0 +1,33 @@
+{
+  "completed_runs": 16,
+  "failed_runs": 1,
+  "feature_only_projection": {
+    "LLP_1849_clips_seconds": 525.5672928261652,
+    "LLP_1849_times_37_feature_conditions_hours": 5.401663842935586,
+    "assumption": "AVE clip throughput extrapolated to LLP; warm single GPU; one seed-independent clean plus 12 stochastic conditions times 3",
+    "excluded": "offline candidate interval refinement, downloads, corrupted input preparation, table generation",
+    "not_full_matrix_budget": true
+  },
+  "runtime_pilot": {
+    "fresh_clip_mean_seconds": 0.28424407400008933,
+    "fresh_clip_median_seconds": 0.24591235000116285,
+    "fresh_encoder_clips": 100,
+    "latency_excludes": "live transport, camera/codec buffering; offline candidate refinement",
+    "max_sampled_rss_bytes": 2520985600,
+    "model_load_seconds": 7.608809199999087,
+    "peak_gpu_allocated_bytes": 1076575232,
+    "peak_gpu_reserved_bytes": 1224736768,
+    "quality_metrics_computed": false,
+    "run_id": "runtime-pilot-ave-20260924T125643866263",
+    "unique_clips": 100,
+    "warm_clip_mean_seconds": 0.27454308888895823,
+    "warm_segment_p50_seconds": 0.01734194999517058,
+    "warm_segment_p95_seconds": 0.028768379996108703
+  },
+  "scope": "engineering evidence; smoke and synthetic results are not benchmark conclusions",
+  "synthetic_propagation": {
+    "comparisons_csv": "results/tables/synthetic_propagation_comparisons.csv",
+    "limitation": "binary-history immunity is structural; real corrupted-sequence study remains required",
+    "run_id": "propagation-synthetic-20260924T125832617089"
+  }
+}
