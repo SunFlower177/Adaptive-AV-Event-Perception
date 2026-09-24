@@ -1,0 +1,8 @@
+{
+  "completed_feature_caches_sha256": "25e55186c95d186397bad5469e47799642f48d9b23495a02af0ee8e286d640e5",
+  "generated_utc": "2026-09-24T15:04:01.673786+00:00",
+  "n_completed_feature_caches": 830,
+  "parent_run": "sweep-static-robust-20260924T141444984283",
+  "parent_run_sha256": "59e08228e6ca7ad3501713e124bf3e99cdeb867fe837cb1bef5721be09c228d5",
+  "scope": "Read-only cache reconstruction after user pause; no encoder inference or new experiment"
+}

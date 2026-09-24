@@ -1,0 +1,7 @@
+{
+  "bytes": 214858162,
+  "flushed_files": 1726,
+  "inventory_sha256": "22c0c0e2eeacfa0a8e65c45454baafdaa5fe572fff67b9d6038230925d4bb44c",
+  "method": "Closed producer processes; opened existing files without changing bytes and issued os.fsync; captured SHA256",
+  "research_workers_active": []
+}

@@ -163,3 +163,28 @@ clean/noise/blur/recovery profiles. An explicitly privileged reset-at-splice
 control resets candidate/threshold state but retains continuous audio context.
 Bootstrap stream groups, averaging order/realization replicates within groups.
 Do not interpret artificial cuts as natural long-video generalization.
+
+## User-requested safe pause (24 September UTC / 25 September JST)
+
+Research-code commit: 57f8720a869e38262359f5a5260ac65aff619314; final snapshot tag:
+phase-checkpoint-2026-09-24. See PHASE_CHECKPOINT_2026-09-24.md for the handoff
+and exact resume command. No experiment/acquisition worker is active.
+
+The follow-up queue stopped with zero stages started. Robustness is paused at
+5/28 cells: 270 trial-cell results, 540 hashed output files and 830 catalogued
+feature caches preserved. The partial sixth cell is not complete. Resumption
+reuses completed cells in a new run and continues the remaining 23.
+Read-only preflight passed without encoder inference. Unsaved original
+per-clip profiling is explicitly unavailable.
+
+Usable media: LLP development 166, confirmation 340, test 150 (656 unique total);
+AVE test 402. Test acquisition stopped after 204 recorded attempts: 150 successes,
+54 failures, 996 pending/interrupted. Test population is not yet frozen.
+
+59 tests pass; integrity covers 70 terminal records and 900 child files without
+errors; all 101 installed packages pass consistency checks. Original AV2A
+implementation is unchanged; .gitignore alone was extended for research outputs.
+No robust settings or efficacy conclusions are frozen. No new experiment may
+start without an explicit user resume. Tomorrow's conditional priorities are
+baseline robustness completion, control freeze, pending acquisition, then
+declared component evaluation.

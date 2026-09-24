@@ -1,5 +1,5 @@
 {
-  "checked_child_files": 360,
+  "checked_child_files": 900,
   "errors": [],
   "legacy_limit": "Terminal record and available source archive checked; old output contents lack recorded hashes",
   "legacy_runs_without_output_hashes": [
@@ -70,12 +70,6 @@
     "sweep-static-clean-20260924T140210094570",
     "sweep-static-clean-20260924T140255421225"
   ],
-  "terminal_records": 69,
-  "unmanifested_runs": [
-    {
-      "process_alive_and_workspace": true,
-      "run_id": "sweep-static-robust-20260924T141444984283",
-      "status": "running"
-    }
-  ]
+  "terminal_records": 70,
+  "unmanifested_runs": []
 }

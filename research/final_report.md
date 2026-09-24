@@ -4,7 +4,7 @@ Updated 24 September 2026. This is an execution checkpoint, not a completed thes
 
 The original implementation remains unchanged on upstream-snapshot. Research
 changes are isolated on research/reliability-causal-av2a, with a pinned local
-CLIP+CLAP environment. The current regression suite contains 57 passing tests.
+CLIP+CLAP environment. The current regression suite contains 59 passing tests.
 
 Completed evidence:
 
@@ -24,13 +24,13 @@ Completed evidence:
   IDs, all 25 weak-label categories represented. The missing 34 are disclosed.
   All 402 canonical AVE test clips are acquired. LLP confirmation is frozen at
   340 of 449 predetermined IDs, with all categories represented; test acquisition
-  is running with bounded workers.
+  is paused at 150 verified clips.
 
 The main engineering finding is a large default-parameter difference between
 full-vocabulary and candidate-relative normalization. A diagnostic pooling-order
 mistake was corrected and its old artifacts retained. A fair control search gives
 both protocols the same predeclared 27 scalar settings. The full development
-clean screen is complete; the family-balanced robustness search is running.
+clean screen is complete; the family-balanced robustness search is paused with 5/28 cells preserved.
 After the equal clean-only grid, the best normalization protocols have nearly
 identical scores and select the same scalar setting. This remains development
 selection evidence, not a confirmed method gain. No setting has been selected
@@ -45,14 +45,14 @@ A1, A2, A3 and A5 performance hypotheses remain UNRESOLVED. Prefix invariance
 has passed the implemented checks; continuous-stream quality, deployment timing,
 held-out robustness, AVE transfer, required ablations and LanguageBind
 task confirmation are still pending. LanguageBind checkpoint loading and finite
-CPU inference passed; GPU compatibility is queued after the primary sweep.
+CPU inference passed; GPU compatibility has not run; the queue stopped for the user pause.
 Novelty remains provisional.
 
 The nine-setting A4 clean development screen also completed on all 166 clips.
 Causal robustness selection remains pending; no scalar settings are frozen yet.
 Continuous raw 100-second replay is implemented and has unit tests across splice
-boundaries; real-encoder integration runs are queued behind the baseline sweep.
-A follow-up queue runs sequentially and stops on failed or missing artifacts.
+boundaries; real-encoder integration runs have not started; the queue is stopped.
+The follow-up queue stopped before any stage started.
 
 Strict-event/per-class/duration diagnostics and reproducibly selected failure
 plots were generated from the earlier 100-clip baseline pilot. They are
@@ -72,3 +72,5 @@ tests or feature-only timing projections as held-out benchmark results.
 The final report must verify every definition-of-done item in goal_objective.md,
 retain negative findings, distinguish engineering corrections from contributions,
 and state exactly which empirical hypotheses the completed experiments support.
+
+Execution is paused at the user's request. See PHASE_CHECKPOINT_2026-09-24.md.

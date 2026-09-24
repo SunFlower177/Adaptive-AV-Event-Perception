@@ -1,0 +1,84 @@
+{
+  "before_pause_sha256": "58ea2d3ad6f3518aebbe5a5843b601064f06da00df684b455340faea3a2b7bb8",
+  "finished_utc": "2026-09-24T15:00:09.723367+00:00",
+  "pause_reason": "Explicit user request: no next major experiment block; waiting worker stopped before any stage began",
+  "process_id": 22804,
+  "spec": {
+    "max_wait_hours": 12,
+    "policy": "Sequential only after prerequisite completed. These are reports, declared causal selection, and integration smokes; no automatic scientific parameter freeze or test quality evaluation.",
+    "stages": [
+      {
+        "args": [
+          "--run-id",
+          "sweep-static-robust-20260924T141444984283"
+        ],
+        "expectation": "command_success",
+        "module": "research.report_sweep"
+      },
+      {
+        "args": [
+          "--spec",
+          "configs/search_causal_robust.json",
+          "--parent-run",
+          "sweep-static-robust-20260924T141444984283"
+        ],
+        "expectation": "completed_run",
+        "module": "research.causal_sweep"
+      },
+      {
+        "args": [
+          "--streams",
+          "configs/streams_llp_development.json",
+          "--limit-streams",
+          "1",
+          "--profile",
+          "clean",
+          "--purpose",
+          "smoke"
+        ],
+        "expectation": "completed_run",
+        "module": "research.run_continuous"
+      },
+      {
+        "args": [
+          "--streams",
+          "configs/streams_llp_development.json",
+          "--limit-streams",
+          "1",
+          "--profile",
+          "staged_noise_blur",
+          "--purpose",
+          "smoke"
+        ],
+        "expectation": "completed_run",
+        "module": "research.run_continuous"
+      },
+      {
+        "args": [
+          "--device",
+          "cuda"
+        ],
+        "expectation": "completed_run",
+        "module": "research.languagebind_smoke"
+      },
+      {
+        "args": [
+          "--sweep-run",
+          "sweep-static-robust-20260924T141444984283"
+        ],
+        "expectation": "command_success",
+        "module": "research.reliability_audit"
+      },
+      {
+        "args": [],
+        "expectation": "command_success",
+        "module": "research.check_integrity"
+      }
+    ],
+    "wait_for_run": "sweep-static-robust-20260924T141444984283"
+  },
+  "spec_sha256": "faae1dd278d5ee226e527c4f9a5f1ebbf529519a0d29952a89c157d08cdabcd0",
+  "stages": [],
+  "started_utc": "2026-09-24T14:51:49.664545+00:00",
+  "status": "paused_by_user"
+}

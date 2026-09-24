@@ -1,0 +1,18 @@
+{
+  "completion": {
+    "completed_cell_ids": [
+      "clean-seed13",
+      "noise_0db-seed13",
+      "noise_10db-seed13",
+      "noise_10db-seed37",
+      "noise_10db-seed73"
+    ],
+    "completed_cells": 5,
+    "completed_trial_cells": 270,
+    "expected_cells": 28
+  },
+  "run_id": "sweep-static-robust-20260924T141444984283",
+  "status": "paused_by_user",
+  "terminal_record_sha256": "59e08228e6ca7ad3501713e124bf3e99cdeb867fe837cb1bef5721be09c228d5",
+  "verified_child_files": 540
+}

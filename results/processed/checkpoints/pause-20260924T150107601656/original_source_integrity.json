@@ -1,0 +1,9 @@
+{
+  "changed_original_files": [
+    ".gitignore"
+  ],
+  "explanation": ".gitignore intentionally extends exclusions for research environments, checkpoints, datasets and generated caches; implementation is preserved",
+  "original_snapshot": "f05b9f62c80e813b032e5506d6b9eed47f1f9830",
+  "original_tracked_files": 247,
+  "research_code_commit": "57f8720a869e38262359f5a5260ac65aff619314"
+}

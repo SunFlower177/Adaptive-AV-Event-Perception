@@ -1,0 +1,9 @@
+{
+  "completed_media": 150,
+  "incomplete_final_files": [],
+  "journal": "results/processed/acquisition/llp-batch-20260924T144407541958.json",
+  "journal_sha256": "1fe040e7ca67daddac42a2324253cec940fe9bae2431b7d3c631f929b558fb72",
+  "pending": 996,
+  "recorded_attempts": 204,
+  "recovered_from_receipts": []
+}

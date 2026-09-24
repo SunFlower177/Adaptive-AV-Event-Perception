@@ -1,0 +1,450 @@
+{
+  "executable": "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+  "git": {
+    "branch": {
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "research/reliability-causal-av2a"
+    },
+    "diff": {
+      "returncode": 0,
+      "stderr": "warning: in the working copy of 'research/check_integrity.py', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'research/sweep.py', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'results/processed/artifact_integrity.json', CRLF will be replaced by LF the next time Git touches it",
+      "stdout": "diff --git a/research/check_integrity.py b/research/check_integrity.py\nindex 8ecf1da..06d478e 100644\n--- a/research/check_integrity.py\n+++ b/research/check_integrity.py\n@@ -37,7 +37,7 @@ def main():\n         for name,digest in record.get(\"output_sha256\",{}).items():\n             if not (path/name).is_file() or sha256(path/name)!=digest:\n                 errors.append({\"run_id\":run_id,\"error\":\"output identity mismatch: \"+name})\n-        if record[\"status\"]==\"completed\" and (path/\"predictions.json\").is_file():\n+        if record[\"status\"] in {\"completed\",\"paused_by_user\"} and (path/\"predictions.json\").is_file():\n             predictions=json.loads((path/\"predictions.json\").read_text(encoding=\"utf-8\"))\n             if isinstance(predictions,dict):\n                 count,child_errors=verify_child_artifacts(path,predictions)\ndiff --git a/research/sweep.py b/research/sweep.py\nindex 73912d4..2294731 100644\n--- a/research/sweep.py\n+++ b/research/sweep.py\n@@ -67,7 +67,10 @@ def main():\n     parser=argparse.ArgumentParser()\n     parser.add_argument(\"--spec\",type=Path,required=True)\n     parser.add_argument(\"--limit\",type=int,help=\"Integration smoke only; never selects final parameters\")\n+    parser.add_argument(\"--resume-from\",help=\"Reuse verified completed cells from a checkpointed paused run\")\n+    parser.add_argument(\"--check-resume-only\",action=\"store_true\",help=\"Read-only validation; no experiment or encoder inference\")\n     args=parser.parse_args()\n+    if args.check_resume_only and not args.resume_from:raise ValueError(\"Resume validation requires a parent\")\n     spec=json.loads(args.spec.read_text(encoding=\"utf-8\"))\n     ids=json.loads((ROOT/spec[\"population\"]).read_text(encoding=\"utf-8\"))\n     available,_=population_for(\"LLP\",\"development\")\n@@ -90,11 +93,31 @@ def main():\n                 \"selected_population_size\":len(population),\n                 \"selection_status\":\"exploratory clean engineering screen\" if spec[\"condition_scope\"]==\"clean\" else\n                                    \"development-only candidate ranking; freeze explicitly after review\"}\n-    configure();lock=checkpoint_lock();labels=labels_for(\"LLP\")\n+    lock=checkpoint_lock();labels=labels_for(\"LLP\");resume=None\n+    if args.resume_from:\n+        from research.sweep_resume import prepare_resume\n+        resume=prepare_resume(args.resume_from,config,population,lock)\n+        config[\"resume\"]={key:resume[key] for key in (\"parent_run\",\"parent_run_sha256\",\"recovery_index_sha256\")}\n+        config[\"resume\"][\"reused_cells\"]=sorted(resume[\"completed_cells\"])\n+    if args.check_resume_only:\n+        print(json.dumps({\"resume_valid\":True,\"completed_cells\":len(resume[\"completed_cells\"]),\n+                          \"remaining_cells\":len(cells)-len(resume[\"completed_cells\"]),\n+                          \"verified_features\":len(resume[\"feature_records\"]),\"encoder_inference\":False}),flush=True)\n+        return\n+    configure()\n     run_id=\"sweep-static-\"+spec[\"condition_scope\"]+\"-\"+dt.datetime.now(dt.timezone.utc).strftime(\"%Y%m%dT%H%M%S%f\")\n     with RunRecord(run_id,config,population=population,checkpoints=lock,seed=42,kind=\"validation_sweep\") as run:\n         all_metrics=[];artifact_index=[];feature_records=[];reference=None\n+        if resume is not None:\n+            from research.sweep_resume import copy_completed\n+            copy_completed(resume,run.path)\n+            all_metrics=list(resume[\"progress\"][\"cell_metrics\"])\n+            artifact_index=list(resume[\"progress\"][\"trial_artifacts\"])\n+            feature_records=list(resume[\"feature_records\"])\n+            write_json(run.path/\"progress.json\",resume[\"progress\"])\n+            write_json(run.path/\"feature_records.json\",feature_records)\n         for cell in cells:\n+            if resume is not None and cell[\"cell_id\"] in resume[\"completed_cells\"]:continue\n             corruption=cell[\"corruption\"];condition=corruption[\"name\"]\n             extractor=FrozenFeatures(labels,lock,base[\"audio_window_seconds\"]) if condition==\"clean\" else \\\n                 CorruptedFeatures(labels,lock,base[\"audio_window_seconds\"],corruption)\n@@ -145,13 +168,14 @@ def main():\n                     \"metrics_sha256\":sha256(directory/\"metrics.json\"),\n                     \"predictions_path\":(directory/\"predictions.json\").relative_to(run.path).as_posix(),\n                     \"predictions_sha256\":sha256(directory/\"predictions.json\"),\"status\":\"completed\"})\n+            write_json(run.path/\"feature_records.json\",feature_records)\n             write_json(run.path/\"progress.json\",{\"completed_cells\":len(artifact_index)//len(trials),\n                 \"trial_artifacts\":artifact_index,\"cell_metrics\":all_metrics})\n         ranking=aggregate_selection(all_metrics,cells)\n         run.finish(metrics={\"cell_metrics\":all_metrics,\"ranking\":ranking,\n             \"selection_interpretation\":config[\"selection_status\"],\"n_clips\":len(population)},\n             predictions={\"trial_artifacts\":artifact_index},\n-            diagnostics={\"feature_records\":feature_records,\"feature_spec\":reference.spec,\n+            diagnostics={\"feature_records\":feature_records,\"feature_spec\":FrozenFeatures(labels,lock,base[\"audio_window_seconds\"]).spec,\n                 \"interval_cache\":\"Exact per-row interval encodings shared across trials\",\n                 \"not_full_benchmark\":True,\"no_confirmation_or_test_data_used\":True})\n         print(json.dumps({\"run_id\":run_id,\"status\":\"completed\",\"clips\":len(population),\ndiff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex 81f19f3..250e50e 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -67,3 +67,4 @@\n {\"finished_utc\": \"2026-09-24T14:33:41.674743+00:00\", \"kind\": \"backbone_smoke\", \"path\": \"raw/languagebind-cpu-smoke-20260924T143318869209\", \"run_id\": \"languagebind-cpu-smoke-20260924T143318869209\", \"run_sha256\": \"a375961d745c6ddd844f61dec1bcbbc9a47c38aef428f00fe98fb2c12f18dcc1\", \"runtime_seconds\": 22.806034200002614, \"started_utc\": \"2026-09-24T14:33:18.955554+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-24T14:48:05.324060+00:00\", \"kind\": \"causal_validation_sweep\", \"path\": \"raw/sweep-causal-clean-20260924T144804204067\", \"run_id\": \"sweep-causal-clean-20260924T144804204067\", \"run_sha256\": \"dedbc17611e435d168d459b96fb847835d579aa069a28827c9eac521c04ec459\", \"runtime_seconds\": 1.1195280000029015, \"started_utc\": \"2026-09-24T14:48:04.337694+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-24T14:48:41.101910+00:00\", \"kind\": \"causal_validation_sweep\", \"path\": \"raw/sweep-causal-clean-20260924T144830074686\", \"run_id\": \"sweep-causal-clean-20260924T144830074686\", \"run_sha256\": \"a067ef7f266804927372474111b04fe9712ab083f45c6e7043eea9bdac3fae5b\", \"runtime_seconds\": 11.02792380000028, \"started_utc\": \"2026-09-24T14:48:30.140985+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-24T15:02:07.992526+00:00\", \"kind\": \"validation_sweep\", \"path\": \"raw/sweep-static-robust-20260924T141444984283\", \"run_id\": \"sweep-static-robust-20260924T141444984283\", \"run_sha256\": \"59e08228e6ca7ad3501713e124bf3e99cdeb867fe837cb1bef5721be09c228d5\", \"runtime_seconds\": null, \"started_utc\": \"2026-09-24T14:14:45.042692+00:00\", \"status\": \"paused_by_user\"}\ndiff --git a/results/processed/artifact_integrity.json b/results/processed/artifact_integrity.json\nindex 4639e3e..863963a 100644\n--- a/results/processed/artifact_integrity.json\n+++ b/results/processed/artifact_integrity.json\n@@ -1,5 +1,5 @@\n {\n-  \"checked_child_files\": 360,\n+  \"checked_child_files\": 900,\n   \"errors\": [],\n   \"legacy_limit\": \"Terminal record and available source archive checked; old output contents lack recorded hashes\",\n   \"legacy_runs_without_output_hashes\": [\n@@ -70,12 +70,6 @@\n     \"sweep-static-clean-20260924T140210094570\",\n     \"sweep-static-clean-20260924T140255421225\"\n   ],\n-  \"terminal_records\": 69,\n-  \"unmanifested_runs\": [\n-    {\n-      \"process_alive_and_workspace\": true,\n-      \"run_id\": \"sweep-static-robust-20260924T141444984283\",\n-      \"status\": \"running\"\n-    }\n-  ]\n+  \"terminal_records\": 70,\n+  \"unmanifested_runs\": []\n }"
+    },
+    "revision": {
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "cc560c011c1405a20b8cc927aaf326770ed12eb7"
+    },
+    "status": {
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "M research/check_integrity.py\n M research/sweep.py\n M results/manifest.jsonl\n M results/processed/artifact_integrity.json\n?? research/sweep_resume.py\n?? results/processed/acquisition/llp-batch-20260924T144407541958.json\n?? results/processed/checkpoints/\n?? results/processed/queues/\n?? tests/test_sweep_resume.py"
+    }
+  },
+  "hardware": {
+    "cpu_logical": 16,
+    "disk_free_bytes": 901688262656,
+    "gpu": {
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "NVIDIA GeForce RTX 5070 Ti, 616.92, 16303 MiB"
+    },
+    "ram_bytes": 66095271936
+  },
+  "packages": [
+    {
+      "name": "accelerate",
+      "version": "0.33.0"
+    },
+    {
+      "name": "audioread",
+      "version": "3.1.0"
+    },
+    {
+      "name": "av",
+      "version": "12.3.0"
+    },
+    {
+      "name": "beautifulsoup4",
+      "version": "4.15.0"
+    },
+    {
+      "name": "braceexpand",
+      "version": "0.1.7"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.7.22"
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.1"
+    },
+    {
+      "name": "click",
+      "version": "8.5.0"
+    },
+    {
+      "name": "clip",
+      "version": "1.0"
+    },
+    {
+      "name": "cloudpickle",
+      "version": "3.1.2"
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6"
+    },
+    {
+      "name": "contourpy",
+      "version": "1.3.2"
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1"
+    },
+    {
+      "name": "decorator",
+      "version": "5.3.1"
+    },
+    {
+      "name": "decord",
+      "version": "0.6.0"
+    },
+    {
+      "name": "docker-pycreds",
+      "version": "0.4.0"
+    },
+    {
+      "name": "einops",
+      "version": "0.8.0"
+    },
+    {
+      "name": "exceptiongroup",
+      "version": "1.3.1"
+    },
+    {
+      "name": "filelock",
+      "version": "3.32.3"
+    },
+    {
+      "name": "fonttools",
+      "version": "4.65.0"
+    },
+    {
+      "name": "fsspec",
+      "version": "2024.6.1"
+    },
+    {
+      "name": "ftfy",
+      "version": "6.2.3"
+    },
+    {
+      "name": "fvcore",
+      "version": "0.1.5.post20221221"
+    },
+    {
+      "name": "gdown",
+      "version": "5.2.0"
+    },
+    {
+      "name": "gitdb",
+      "version": "4.0.12"
+    },
+    {
+      "name": "GitPython",
+      "version": "3.1.62"
+    },
+    {
+      "name": "h5py",
+      "version": "3.11.0"
+    },
+    {
+      "name": "huggingface-hub",
+      "version": "0.24.6"
+    },
+    {
+      "name": "idna",
+      "version": "3.20"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.0"
+    },
+    {
+      "name": "iopath",
+      "version": "0.1.10"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6"
+    },
+    {
+      "name": "joblib",
+      "version": "1.6.0"
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1"
+    },
+    {
+      "name": "laion_clap",
+      "version": "1.1.6"
+    },
+    {
+      "name": "lazy-loader",
+      "version": "0.6"
+    },
+    {
+      "name": "librosa",
+      "version": "0.10.2.post1"
+    },
+    {
+      "name": "llvmlite",
+      "version": "0.43.0"
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.3"
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.9.2"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0"
+    },
+    {
+      "name": "msgpack",
+      "version": "1.2.2"
+    },
+    {
+      "name": "networkx",
+      "version": "3.4.2"
+    },
+    {
+      "name": "numba",
+      "version": "0.60.0"
+    },
+    {
+      "name": "numpy",
+      "version": "1.23.5"
+    },
+    {
+      "name": "opencv-python-headless",
+      "version": "4.10.0.84"
+    },
+    {
+      "name": "packaging",
+      "version": "26.3"
+    },
+    {
+      "name": "pandas",
+      "version": "2.2.2"
+    },
+    {
+      "name": "parameterized",
+      "version": "0.9.0"
+    },
+    {
+      "name": "peft",
+      "version": "0.12.0"
+    },
+    {
+      "name": "pillow",
+      "version": "10.4.0"
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.11.12"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.6.0"
+    },
+    {
+      "name": "pooch",
+      "version": "1.9.0"
+    },
+    {
+      "name": "portalocker",
+      "version": "4.4.0"
+    },
+    {
+      "name": "progressbar",
+      "version": "2.5"
+    },
+    {
+      "name": "protobuf",
+      "version": "5.29.6"
+    },
+    {
+      "name": "psutil",
+      "version": "6.0.0"
+    },
+    {
+      "name": "pycparser",
+      "version": "3.0"
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3"
+    },
+    {
+      "name": "PySocks",
+      "version": "1.7.1"
+    },
+    {
+      "name": "pytest",
+      "version": "8.3.5"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0"
+    },
+    {
+      "name": "pytorchvideo",
+      "version": "0.1.5"
+    },
+    {
+      "name": "pytz",
+      "version": "2026.4"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.2"
+    },
+    {
+      "name": "regex",
+      "version": "2026.9.10"
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2"
+    },
+    {
+      "name": "safetensors",
+      "version": "0.8.0"
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.5.1"
+    },
+    {
+      "name": "scipy",
+      "version": "1.14.1"
+    },
+    {
+      "name": "sentry-sdk",
+      "version": "2.70.0"
+    },
+    {
+      "name": "setproctitle",
+      "version": "1.3.7"
+    },
+    {
+      "name": "setuptools",
+      "version": "84.0.0"
+    },
+    {
+      "name": "six",
+      "version": "1.17.0"
+    },
+    {
+      "name": "smmap",
+      "version": "5.0.3"
+    },
+    {
+      "name": "soundfile",
+      "version": "0.12.1"
+    },
+    {
+      "name": "soupsieve",
+      "version": "2.10"
+    },
+    {
+      "name": "soxr",
+      "version": "1.1.0"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0"
+    },
+    {
+      "name": "tabulate",
+      "version": "0.10.0"
+    },
+    {
+      "name": "termcolor",
+      "version": "3.3.0"
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.7.0"
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.13.3"
+    },
+    {
+      "name": "tomli",
+      "version": "2.4.1"
+    },
+    {
+      "name": "torch",
+      "version": "2.7.1+cu128"
+    },
+    {
+      "name": "torchaudio",
+      "version": "2.7.1+cu128"
+    },
+    {
+      "name": "torchlibrosa",
+      "version": "0.1.0"
+    },
+    {
+      "name": "torchvision",
+      "version": "0.22.1+cu128"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.66.5"
+    },
+    {
+      "name": "transformers",
+      "version": "4.31.0"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.4"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0"
+    },
+    {
+      "name": "wandb",
+      "version": "0.17.8"
+    },
+    {
+      "name": "wcwidth",
+      "version": "0.2.14"
+    },
+    {
+      "name": "webdataset",
+      "version": "0.2.100"
+    },
+    {
+      "name": "wget",
+      "version": "3.2"
+    },
+    {
+      "name": "yacs",
+      "version": "0.1.8"
+    },
+    {
+      "name": "yt-dlp",
+      "version": "2026.8.19"
+    }
+  ],
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.10.18 (main, Sep 18 2025, 19:42:01) [MSC v.1944 64 bit (AMD64)]",
+  "thread_environment": {
+    "MKL_NUM_THREADS": null,
+    "NUMEXPR_NUM_THREADS": null,
+    "OMP_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null
+  },
+  "utc": "2026-09-24T15:07:44.119591+00:00"
+}
