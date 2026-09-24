@@ -96,3 +96,72 @@ Selected public DEMAND environmental recordings are being acquired within a
 375 MiB upper download bound. Preserve author attribution and the dataset
 description's CC BY-SA 3.0 notice. Their evaluation is clean-source event
 recovery under nuisance noise, not exhaustive labeling of a mixed recording.
+
+## Completed development population and baseline diagnostic correction (24 September)
+
+Development acquisition is complete: 166/200 preselected clips, all 25 weak-label
+categories represented. Membership is frozen in configs/llp_development_available.json.
+The remaining 34 clips retain explicit failure reasons; availability is not
+evidence of representative sampling. Confirmation acquisition uses two bounded
+workers and deletes only verified downloader-generated temporary sources.
+
+The 100-clip historical pilot and matched normalization comparisons are retained.
+A0-fixed is derived from the recorded historical audio predictions, preserving
+the same visual/combined outputs. This changes both audio and aggregate metrics
+and is not counted as method improvement.
+
+A flaw in the candidate-relative engineering diagnostic was found: it applied
+inverse-logit renormalization to averaged visual scores in interval verification.
+The release normalizes each frame before pooling; the operations do not commute.
+New interval caches retain per-frame scores, and a regression test checks the
+correct order. Old runs remain immutable. Inverse-logit recovery still has finite
+precision differences and is not claimed to be bitwise release reproduction.
+
+Before scalar search, the 27-point alpha/stage-1/stage-2 grid is now applied
+identically to full-vocabulary and candidate-relative normalization (54 total
+engineering trials, not 54 settings for the proposed method). Clean search is an
+engineering screen; final shared settings require the declared robust criterion.
+The eight families are clean, noise, audio dropout, audio failure (known absence
+and delivered silence), blur, occlusion, visual dropout, and shift. Average seeds
+within severity, then severities within family, then families equally.
+Seven stochastic conditions use three seeds and seven deterministic conditions
+one: 28 distinct cells. No test/confirmation metrics guide normalization choice.
+Keep a stronger candidate-relative control even if the full-vocabulary protocol
+is retained for stable streaming coordinates.
+
+## Real mechanism evidence and its limits (24 September)
+
+The 100-clip raw-burst diagnostic completed, with 1,476 paired effect records.
+It holds clean candidate categories fixed for attribution; this is an explicit
+oracle diagnostic, not deployable candidate discovery. The bounded state has
+smaller post-burst displacement but lower clean candidate-conditional recall
+than the original recurrence. Report both. A task-level robustness benefit
+remains unresolved. Structural immunity to binary-history injection is not a
+standalone empirical contribution.
+
+A launcher failure occurred when PowerShell treated a dependency warning on
+stderr as a terminating NativeCommandError. The interrupted run, console log and
+reconciliation record are preserved; retry completed. Model runs use nonterminating
+stderr handling and success is determined from terminal run artifacts, not the
+PowerShell exit status alone. No failed experiment is relabeled as successful.
+
+## Equal-budget clean screen completed (24 September)
+
+The full 166-clip, 54-trial clean screen completed as
+sweep-static-clean-20260924T140255421225. Its generated ranking and paired
+normalization comparison are in results/processed/selection/. Both protocols
+choose the same grid point, and their selected clean scores are nearly equal.
+Thus the earlier default-parameter gap is not evidence that full-vocabulary
+normalization is intrinsically unsuitable. Continue the equal-budget robustness
+screen before freezing settings. Both threshold optima lie at grid boundaries;
+do not enlarge the declared search space.
+
+Single-thread small-matrix computation is now process-local and recorded.
+All 54 smoke-trial prediction hashes and metrics matched the earlier invocation.
+The timing change combines thread settings and warm interval caches, so it is
+not reported as an isolated thread-speedup measurement.
+
+The experiment-integrity audit checked 66 terminal records and available source
+archives without errors. Earlier records lack recorded hashes for their output
+files; this limitation is explicit. New runs additionally hash metrics,
+predictions, diagnostics, configs, populations and per-run console logs.

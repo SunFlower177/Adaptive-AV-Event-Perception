@@ -49,3 +49,13 @@ def test_future_and_mistimestamped_raw_input_rejected():
     with pytest.raises(ValueError):stream.push(**x)
     x=observation(1);x["observed_visual_time"]=.75
     with pytest.raises(ValueError):stream.push(**x)
+
+
+def test_partial_final_chunk_respects_nominal_window_start():
+    stream=CausalFeatureStream(FakeEncoder(),32000)
+    for t in range(1,4):stream.push(**observation(t))
+    x=observation(4,chunk=np.full(24000,4,dtype=np.float32))
+    x["observed_audio_end"]=3.75
+    stream.push(**x)
+    assert len(stream.audio)==56000
+    np.testing.assert_array_equal(stream.audio,np.r_[np.full(32000,3),np.full(24000,4)])

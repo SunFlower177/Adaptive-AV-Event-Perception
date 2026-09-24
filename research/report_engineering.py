@@ -16,7 +16,12 @@ def main():
         path=ROOT/"results"/entry["path"]
         record=json.loads((path/"run.json").read_text())
         row={k:entry[k] for k in ("run_id","kind","status","runtime_seconds")}
-        row.update(variant=record["config"].get("variant",""),clips=len(record["dataset_population"]))
+        config=record["config"]
+        row.update(variant=config.get("variant",""),clips=len(record["dataset_population"]),
+                   dataset=config.get("dataset",""),split=config.get("split",""),purpose=config.get("purpose",""),
+                   condition=config.get("corruption",{}).get("name","clean"),
+                   realization_seed=config.get("corruption",{}).get("realization_seed",""),
+                   coverage=config.get("coverage_fraction",""))
         if entry["status"]=="completed":
             metrics=json.loads((path/"metrics.json").read_text())
             row.update(metrics.get("aggregate",{}))
@@ -37,7 +42,7 @@ def main():
         summary["feature_only_projection"]={
             "LLP_1849_clips_seconds":seconds*1849,
             "LLP_1849_times_37_feature_conditions_hours":seconds*1849*37/3600,
-            "assumption":"AVE clip throughput extrapolated to LLP; warm single GPU; one seed-independent clean plus 12 stochastic conditions times 3",
+            "assumption":f"{record['config'].get('dataset','unknown')} clip throughput projected over 37 hypothetical feature conditions; actual deterministic/stochastic matrix differs",
             "excluded":"offline candidate interval refinement, downloads, corrupted input preparation, table generation",
             "not_full_matrix_budget":True}
         diagnostics=json.loads((path/"diagnostics.json").read_text())
@@ -45,7 +50,7 @@ def main():
         fig,ax=plt.subplots(figsize=(7,4))
         ax.hist(samples,bins=20,color="#315e9f",edgecolor="white")
         ax.set(xlabel="Seconds per 10-second clip (fresh extraction)",ylabel="Clip count",
-               title="AVE hardware pilot: 100 distinct clips")
+               title=f"{record['config'].get('dataset','unknown')} hardware pilot: {metrics['unique_clips']} distinct clips")
         fig.tight_layout()
         fig.savefig(figures/"runtime_pilot.png",dpi=170);fig.savefig(figures/"runtime_pilot.pdf")
         plt.close(fig)

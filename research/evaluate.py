@@ -54,7 +54,7 @@ def llp_clip_metrics(predicted, truth):
     event = event_level(*predicted, *truth)
     return calculate_llp_final(*[[value] for value in (*seg, *event)])
 
-def evaluate_llp(predictions, population, labels):
+def evaluate_llp(predictions, population, labels, *, truth_transform=None):
     by_head = {}
     for head in ("audio", "video", "combined"):
         rows = predictions[head]
@@ -68,6 +68,8 @@ def evaluate_llp(predictions, population, labels):
         source = row["source_id"]
         predicted = tuple(events_to_array(by_head[h][source], labels) for h in ("audio", "video", "combined"))
         truth = llp_ground_truth(row["clip_id"], labels)
+        if truth_transform is not None:
+            truth = truth_transform(truth)
         per_clip.append({"clip_id": row["clip_id"], "source_id": source, "metrics": llp_clip_metrics(predicted, truth)})
     if not per_clip:
         raise ValueError("Cannot evaluate an empty population")

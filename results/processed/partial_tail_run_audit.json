@@ -1,0 +1,5 @@
+{
+  "affected_runs": [],
+  "older_runs_preserved": true,
+  "scope": "Completed causal clip runs before the timestamp-based retention fix"
+}

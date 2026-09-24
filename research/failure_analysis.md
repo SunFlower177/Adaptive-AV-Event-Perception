@@ -45,3 +45,24 @@ verification, by class and event duration. Plot alpha against modality-specific
 errors without using ground truth to drive inference. Compare original and
 counterfactual clean histories on raw-corruption pairs. Quantify missing-video
 class bias, partial-tail sensitivity, availability flags and event-decoder effects.
+
+## Larger pilot and real-burst diagnostics (24 September)
+
+The 100-clip development comparison confirms that normalization sensitivity
+extends beyond the first two examples. The corrected candidate-relative
+diagnostic normalizes each frame before pooling during verification. The earlier
+diagnostic had inverted a pooled sigmoid score; its archived results remain
+available but should not be interpreted as the corrected control.
+
+The 100-clip real-burst diagnostic holds candidates fixed using clean full-video
+features. Original and safeguarded recurrences show persistent displacement after
+the encoder score sequence returns to its clean value. The bounded state has
+smaller effects but also lower clean candidate-conditional recall. Five clean
+suffix bins cannot resolve long recovery times; report right censoring. A2's
+task-level benefit remains unproven.
+
+A PowerShell warning terminated the first real-burst launch under a terminating
+error preference. Its failed run and interruption reconciliation are retained.
+The successful retry is a separate run. A later shell nonzero status caused by
+nonterminating stderr warnings is distinguished from Python run completion using
+run.json and artifact validation.

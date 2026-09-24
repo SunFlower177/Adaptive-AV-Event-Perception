@@ -120,3 +120,19 @@ and safeguarded controls; boundedness alone is insufficient.
 Prefer A3 only if its benefit over the best component warrants extra complexity.
 A4/A5 require raw future-suffix invariance, bounded online memory, honest
 end-to-end latency and performance under transitions without oracle resets.
+
+## Normalization control screen, declared before search
+
+Apply the same existing 27-point static alpha/stage-1/stage-2 grid independently
+to full-vocabulary and candidate-relative score normalization. This is a baseline
+engineering comparison, with 54 total trials and no expansion of scalar ranges.
+Use configs/search_static_clean.json for the exploratory clean screen and
+configs/search_static_robust.json for the 28-cell family-balanced development
+criterion. The latter averages seeds within severity, severities within family,
+then the eight families equally. Confirmation and test remain untouched.
+
+Every sweep stores resolved configs, the fixed population, per-cell/per-trial
+predictions and metrics with hashes, cache provenance, console logs and terminal
+status. A partial sweep cannot produce a final ranking. Search integration smokes
+are labeled separately. Freeze any selected configuration in a distinct recorded
+step; do not silently overwrite historical defaults.

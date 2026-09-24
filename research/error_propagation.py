@@ -14,7 +14,7 @@ def make_state(rule,classes):
     if rule=="bounded":return BoundedThreshold(classes)
     raise ValueError(rule)
 
-def simulate(scores,rule,*,injection=None,clean_states=None,similarity=.95):
+def simulate(scores,rule,*,injection=None,clean_states=None,similarity=.95,gates=None):
     state=make_state(rule,scores.shape[1])
     predictions=[];thresholds=[];snapshots=[]
     for t,p in enumerate(scores):
@@ -25,7 +25,8 @@ def simulate(scores,rule,*,injection=None,clean_states=None,similarity=.95):
             state.counts=history.counts.copy()
             state.confusion_sum=history.confusion_sum.copy()
             state.n=history.n
-        y,tau=state.step(p,temporal_similarity=similarity,gate=decisiveness(p))
+        current_similarity=similarity if np.isscalar(similarity) else similarity[t]
+        y,tau=state.step(p,temporal_similarity=current_similarity,gate=decisiveness(p) if gates is None else gates[t])
         if injection and t==injection["time"] and rule!="oracle_clean_history":
             c,value=injection["category"],injection["value"]
             forced=y.copy();forced[c]=value

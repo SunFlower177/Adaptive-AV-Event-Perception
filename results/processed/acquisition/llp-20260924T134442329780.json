@@ -1,0 +1,1012 @@
+{
+  "config": {
+    "clip_id": null,
+    "download_mode": "full",
+    "limit": 200,
+    "offset": 0,
+    "overwrite": true,
+    "split": "development"
+  },
+  "results": [
+    {
+      "clip_id": "-0bNnlJmBM0_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "-14BFlDzjS4_6_16",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "-3G-bs5JaW8_100_110",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "-7yHd8yVL7o_10_20",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "06xprMsre2M_80_90",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0dVXlandefw_4_14",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0eAGbJEQhJ8_0_10",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0gmLAVhaTKE_5_15",
+      "error": "Media does not cover all bin midpoints: end=9.466667",
+      "status": "failed"
+    },
+    {
+      "clip_id": "0hE-lduyMng_150_160",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0ioAyzjtiZI_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0qx_L11zBAY_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0sqE1PT9w4E_0_10",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0zAFUHzL5kU_23_33",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "14ekd4nkpwc_28_38",
+      "error": "Media does not cover all bin midpoints: end=8.9",
+      "status": "failed"
+    },
+    {
+      "clip_id": "14xiJ2TAfI0_430_440",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 14xiJ2TAfI0: Downloading webpage\n[youtube] 14xiJ2TAfI0: Downloading visionos player API JSON\n[youtube] 14xiJ2TAfI0: Downloading m3u8 information\n[info] 14xiJ2TAfI0: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "18eo1PeY1KM_0_10",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1NAoH6dROvo_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1uy12CfHhDk_170_180",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "22CHirhbaOg_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 22CHirhbaOg: Downloading webpage\n[youtube] 22CHirhbaOg: Downloading visionos player API JSON\n\nERROR: [youtube] 22CHirhbaOg: Private video\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "2Lg4zowpNxE_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2QB4g9ZeJmw_60_70",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2UjAPgJudZU_100_110",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2i82jVZy1pk_100_110",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2jzZGsHGIGg_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2macpFUgV7g_70_80",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 2macpFUgV7g: Downloading webpage\n[youtube] 2macpFUgV7g: Downloading visionos player API JSON\n\nWARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] 2macpFUgV7g: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "2vxm0s-RdOY_260_270",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3-BAZ9IRM1s_530_540",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3-Zuj5gO60g_5_15",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "33SlPXN3NPk_0_10",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3IVP5Gna8sI_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3WETCdylMfY_300_310",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3xgysBvOy6s_280_290",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "4-b0IdcVTqw_20_30",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "435H0Ai36E4_40_50",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "43JvH6ly2rc_240_250",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "48iqWuaAkSU_140_150",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 48iqWuaAkSU: Downloading webpage\n[youtube] 48iqWuaAkSU: Downloading visionos player API JSON\n\nERROR: [youtube] 48iqWuaAkSU: This video is unavailable\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "4R29rXTkzOU_90_100",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "4bSKwakkWIE_0_10",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "4ejLeuJcmoQ_25_35",
+      "error": "Media does not cover all bin midpoints: end=9.466667",
+      "status": "failed"
+    },
+    {
+      "clip_id": "4nsff2073p4_80_90",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "4sXCFq_FrPo_100_110",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "4zPHNzZiZlU_280_290",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "5PRDmll4w5g_60_70",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "5TpfTyEWr3k_70_80",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "5XPkYYaXgLc_230_240",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "5er9MoTAogc_10_20",
+      "error": "Media does not cover all bin midpoints: end=9.333333",
+      "status": "failed"
+    },
+    {
+      "clip_id": "6Kj5byQcQ10_40_50",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 6Kj5byQcQ10: Downloading webpage\n[youtube] 6Kj5byQcQ10: Downloading visionos player API JSON\n[youtube] 6Kj5byQcQ10: Downloading m3u8 information\n[info] 6Kj5byQcQ10: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "6TRJu1kHIJY_10_20",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6TX5z51nhvQ_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6fgxUTmkGmA_90_100",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6m9RSmLeC6M_40_50",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 6m9RSmLeC6M: Downloading webpage\n[youtube] 6m9RSmLeC6M: Downloading visionos player API JSON\n\nERROR: [youtube] 6m9RSmLeC6M: Private video\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "6puZFsJvC64_70_80",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6pw5sDsjCio_100_110",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "72xG8v65vOU_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7Iwu2gczI1g_540_550",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 7Iwu2gczI1g: Downloading webpage\n[youtube] 7Iwu2gczI1g: Downloading visionos player API JSON\n\nERROR: [youtube] 7Iwu2gczI1g: This video is unavailable\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "7MXZvu6cjuU_90_100",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7OhK3f4X1VQ_7_17",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7YChvLYpyUk_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7bPt8dhIAiU_120_130",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7g3idUTE1KM_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7yeWLEus7OI_80_90",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7zAZVwxH9PM_550_560",
+      "error": "Expected one ranged media file, got []",
+      "status": "failed"
+    },
+    {
+      "clip_id": "84vFdTtO2Vk_10_20",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8H9V40ek4q8_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8OHjU9PCt7Y_0_10",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8WLIDa9U9Ug_340_350",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8aDEqlAiLoo_140_150",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8h3tlcPyqwc_40_50",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 8h3tlcPyqwc: Downloading webpage\n[youtube] 8h3tlcPyqwc: Downloading visionos player API JSON\n\nERROR: [youtube] 8h3tlcPyqwc: This video is unavailable\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "8hcEJYEwAME_0_10",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 8hcEJYEwAME: Downloading webpage\n[youtube] 8hcEJYEwAME: Downloading visionos player API JSON\n[youtube] 8hcEJYEwAME: Downloading m3u8 information\n[info] 8hcEJYEwAME: Downloading 1 format(s): 605+140\n[hlsnative] Downloading m3u8 manifest\n[hlsnative] Total fragments: 16\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\8hcEJYEwAME_0_10\\source.f605.mp4\n[download] Download completed\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "8nfl_0VXMZs_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8sfcMZ8A3OQ_180_190",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 8sfcMZ8A3OQ: Downloading webpage\n[youtube] 8sfcMZ8A3OQ: Downloading visionos player API JSON\n[youtube] 8sfcMZ8A3OQ: Downloading m3u8 information\n[info] 8sfcMZ8A3OQ: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "8x96WxsrPxE_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 8x96WxsrPxE: Downloading webpage\n[youtube] 8x96WxsrPxE: Downloading initial data API JSON\n[youtube] 8x96WxsrPxE: Downloading visionos player API JSON\n[youtube] 8x96WxsrPxE: Downloading m3u8 information\n[info] 8x96WxsrPxE: Downloading 1 format(s): 136+140\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\8x96WxsrPxE_30_40\\source.f136.mp4\n\nWARNING: [youtube] unable to extract yt initial data; please report this issue on  <URL> , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U\nWARNING: [youtube] Incomplete data received in embedded initial data; re-fetching using API.\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "9-grzj23Bos_0_10",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9D5aLKo92Sw_160_170",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 9D5aLKo92Sw: Downloading webpage\n[youtube] 9D5aLKo92Sw: Downloading initial data API JSON\n[youtube] 9D5aLKo92Sw: Downloading visionos player API JSON\n\nWARNING: [youtube] unable to extract yt initial data; please report this issue on  <URL> , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U\nWARNING: [youtube] Incomplete data received in embedded initial data; re-fetching using API.\nERROR: [youtube] 9D5aLKo92Sw: This video has been removed for violating YouTube's Terms of Service\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "9NolcbOJZQo_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9WzF78LNQYQ_180_190",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9_Pe-wbbehQ_10_20",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 9_Pe-wbbehQ: Downloading webpage\n[youtube] 9_Pe-wbbehQ: Downloading visionos player API JSON\n\nERROR: [youtube] 9_Pe-wbbehQ: Private video\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "9cwBZS6IoQE_29_39",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9qeBzzC27PE_300_310",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "A-PigXQWChs_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "A2VKrhHv3R8_200_210",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "A2k8DsBeCvc_40_50",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AAcHfp8Ls9c_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] AAcHfp8Ls9c: Downloading webpage\n[youtube] AAcHfp8Ls9c: Downloading visionos player API JSON\n\nERROR: [youtube] AAcHfp8Ls9c: Private video\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "AEmpI-ntHpc_320_330",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AGdT1gXPouk_200_210",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AIN9E2dwVtg_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AK9paigQCcA_70_80",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AO15xf8M-N0_20_30",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "ATecKAA7Ydc_130_140",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Ae6pZjdGfRY_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AfBK1v5Llss_8_18",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "An2wy6lxaVQ_290_300",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "ArVDnCbQ6mU_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AuM1rU__KQA_360_370",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AuxLUHyzMoQ_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "B4FiW4xiK0Q_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "B6qzrmrFOms_100_110",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BHLdOTsouJw_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BTrSKQ9EI4o_0_10",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "B_xS6aJj_Jc_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BaUfQOf2U6w_110_120",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BbDf0ZKc4zA_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BbiDC4kHcpY_0_10",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BzwjKmH0J-o_130_140",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "C1Gy-TCPU1k_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CFODHCyurtc_140_150",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CJ81qB9p4UM_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CSuoHEFbWVs_100_110",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Cg6Rryw1zls_140_150",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CghIWk1nhts_70_80",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] CghIWk1nhts: Downloading webpage\n[youtube] CghIWk1nhts: Downloading visionos player API JSON\n\nERROR: [youtube] CghIWk1nhts: Private video\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "CmzO2WG_rK4_10_20",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DD0iSzxHJ_Q_0_10",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DEJPptjl7KA_23_33",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] DEJPptjl7KA: Downloading webpage\n[youtube] DEJPptjl7KA: Downloading visionos player API JSON\n\nERROR: [youtube] DEJPptjl7KA: This video is unavailable\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "DG2eXe5Xrp0_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DR8HpVUhdbA_11_21",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DSwEi6cwPjM_170_180",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DWV1qTrO7Bs_180_190",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DZb5LThmhQw_30_40",
+      "error": "Expected one ranged media file, got []",
+      "status": "failed"
+    },
+    {
+      "clip_id": "DgElEEFPRaE_570_580",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Dk4YYDzk6v4_140_150",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Dk9Db7pUggU_120_130",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Dr4GrylmP9M_390_400",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DsBUJquZ6po_0_10",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DvgyFP7jxh4_70_80",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DwUr_EwHswo_40_50",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "E4ZkcNYUHfg_210_220",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EI9OD8CKoYY_20_30",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EMsdkma5MU8_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EWA0puztuCE_50_60",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EuWGmg8MBxw_160_170",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "F-TRR1Qgo9g_90_100",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "F9kNX3zLB04_6_16",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] F9kNX3zLB04: Downloading webpage\n[youtube] F9kNX3zLB04: Downloading visionos player API JSON\n\nERROR: [youtube] F9kNX3zLB04: This video has been removed for violating YouTube's Terms of Service\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "FE0C4xy3YRo_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FGnW2s4nrYU_60_70",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FHgIDw8rGtA_150_160",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FbJMtOawkAo_20_30",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FcRPORGNLdA_200_210",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] FcRPORGNLdA: Downloading webpage\n[youtube] FcRPORGNLdA: Downloading visionos player API JSON\n\nERROR: [youtube] FcRPORGNLdA: Private video\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "Fg765IwFFms_50_60",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GG5XSsexHGk_370_380",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GJHdLtKI37w_10_20",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GKZvKWwrDcE_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GOtmAPjCWRA_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GgiYd4ZgsQA_50_60",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GkjMWXHp0Ek_150_160",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GlBya1JAQCE_0_10",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Gtyp2DtLehs_10_20",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GxBAyAeGJFk_40_50",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "H0EAcUmwbMs_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] H0EAcUmwbMs: Downloading webpage\n[youtube] H0EAcUmwbMs: Downloading visionos player API JSON\n\nERROR: [youtube] H0EAcUmwbMs: Private video\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "H_rWLZ4DNQU_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] H_rWLZ4DNQU: Downloading webpage\n[youtube] H_rWLZ4DNQU: Downloading visionos player API JSON\n\nERROR: [youtube] H_rWLZ4DNQU: This video is unavailable\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "Hky1DDrf23A_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "HlFvWY0asH4_40_50",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Hn5l7jGoTuc_100_110",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "I--0mnbN4JI_10_20",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "I3nMKP3u2Wc_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "IAq7bVGH_zg_90_100",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] IAq7bVGH_zg: Downloading webpage\n[youtube] IAq7bVGH_zg: Downloading visionos player API JSON\n\nERROR: [youtube] IAq7bVGH_zg: Private video\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "ICNjHa1pF0g_80_90",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] ICNjHa1pF0g: Downloading webpage\n[youtube] ICNjHa1pF0g: Downloading visionos player API JSON\n\nERROR: [youtube] ICNjHa1pF0g: Private video\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "ID7NdijmMvE_90_100",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "ITP2x6GZGOw_180_190",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "IUuUEvOBMIs_140_150",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "It4a2G-gbPQ_40_50",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "IvxMdjfSvQQ_12_22",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "J3MimBwsn_g_5_15",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "JCVDz4BeWTg_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "J_uk2QJ9T_M_190_200",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] J_uk2QJ9T_M: Downloading webpage\n[youtube] J_uk2QJ9T_M: Downloading visionos player API JSON\n\nERROR: [youtube] J_uk2QJ9T_M: This video is unavailable\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "Jcn4AhTKLuk_120_130",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Ju4o24LHKl0_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "K-_lKMeitkU_200_210",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KFNee9YkgVI_17_27",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KMEisCK2xjQ_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KV4CpfKk7FY_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KZhSh9lwAoI_20_30",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Kw-PLfbmjvQ_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "L2zidDxyBjw_220_230",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LDXGQBKnIkU_14_24",
+      "error": "Media does not cover all bin midpoints: end=9.476",
+      "status": "failed"
+    },
+    {
+      "clip_id": "LE3ux-hbUEg_160_170",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LFW5265aG4w_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LfJH5_vbZuk_170_180",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Lke5mGYGlNE_20_30",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "M2UMpS30jRA_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] M2UMpS30jRA: Downloading webpage\n[youtube] M2UMpS30jRA: Downloading visionos player API JSON\n\nERROR: [youtube] M2UMpS30jRA: This video is unavailable\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "MT0Bxc0nkLc_120_130",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "MZVInVyY90o_20_30",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Mj3zLi9jRjI_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Mo-Z_28McaI_90_100",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Mte4VJKUkWQ_240_250",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "N8o5qLz5974_10_20",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] N8o5qLz5974: Downloading webpage\n[youtube] N8o5qLz5974: Downloading visionos player API JSON\n\nERROR: [youtube] N8o5qLz5974: Private video\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "NDcJ3G22W0w_60_70",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NZVSQRzo48o_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Nh3YTYgtEJs_180_190",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Njs1QZwQ5jM_21_31",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NmpQX6IohMY_140_150",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Nox8PbNaydY_60_70",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "O0tHJP8wnRc_70_80",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "OAzPNdL-wQI_480_490",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "OFtExNYmSfM_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "OJjDafCVsP4_70_80",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "OOw5CoIgV00_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "OTattrwc_Qc_300_310",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "OgMQvYOyH4s_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "OoPVYyMhuHQ_80_90",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] OoPVYyMhuHQ: Downloading webpage\n[youtube] OoPVYyMhuHQ: Downloading visionos player API JSON\n\nERROR: [youtube] OoPVYyMhuHQ: Private video\n",
+      "status": "failed"
+    },
+    {
+      "clip_id": "P6xxuZnRHXM_150_160",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] P6xxuZnRHXM: Downloading webpage\n[youtube] P6xxuZnRHXM: Downloading visionos player API JSON\n\nERROR: [youtube] P6xxuZnRHXM: Private video\n",
+      "status": "failed"
+    }
+  ]
+}

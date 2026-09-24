@@ -68,3 +68,19 @@ def test_candidate_normalization_counterfactual_preserves_affine_score_math():
     selected=raw[mask]
     expected=1/(1+np.exp(-(selected-selected.mean())/selected.std(ddof=1)))
     np.testing.assert_allclose(candidate_renormalize(p,mask)[mask],expected,atol=1e-12)
+
+def test_unimodal_combined_control_is_independent_of_other_scores_and_features():
+    features=fixture()
+    features["global_audio_scores"]=features["audio_scores"].mean(axis=0)
+    features["global_visual_scores"]=features["visual_scores"].mean(axis=0)
+    for modality,other in [("audio","visual"),("visual","audio")]:
+        setting=config("control_"+("audio_only" if modality=="audio" else "visual_only"),modality,"original")
+        setting["candidate_filter"]="full_video"
+        reference,details=predict_offline(features,list("abcde"),setting)
+        changed={key:np.copy(value) for key,value in features.items()}
+        changed[other+"_scores"]=1-changed[other+"_scores"]
+        changed["global_"+other+"_scores"]=1-changed["global_"+other+"_scores"]
+        changed[other+"_features"]=-changed[other+"_features"]
+        perturbed,other_details=predict_offline(changed,list("abcde"),setting)
+        assert reference["combined"]==perturbed["combined"]
+        np.testing.assert_array_equal(details["thresholds"]["combined"],other_details["thresholds"]["combined"])

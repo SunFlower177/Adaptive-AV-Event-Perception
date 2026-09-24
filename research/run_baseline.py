@@ -43,6 +43,7 @@ def main():
     parser.add_argument("--config", type=Path, required=True)
     parser.add_argument("--run-id")
     parser.add_argument("--limit", type=int)
+    parser.add_argument("--population",type=Path,help="Frozen JSON clip ID list within the selected split")
     parser.add_argument("--purpose", choices=["smoke", "pilot", "evaluation"], default="smoke")
     args = parser.parse_args()
     config = yaml.safe_load(args.config.read_text(encoding="utf-8"))
@@ -51,13 +52,23 @@ def main():
     if args.limit is not None and args.limit <= 0:
         raise ValueError("limit must be positive")
     population, missing = available_population(config["split"])
+    expected_count=len(population)+len(missing)
+    if args.population:
+        ids=json.loads(args.population.read_text(encoding="utf-8"))
+        by_id={r["clip_id"]:r for r in population}
+        if len(ids)!=len(set(ids)) or not set(ids)<=set(by_id):
+            raise ValueError("Frozen historical population invalid or unavailable")
+        population=[by_id[key] for key in ids]
     if args.limit is not None:
         if len(population) < args.limit:
             raise RuntimeError(f"Requested {args.limit} valid clips, only {len(population)} available")
         population = population[:args.limit]
     if not population:
         raise RuntimeError("No verified benchmark media available")
-    config |= {"purpose": args.purpose, "limit": args.limit, "expected_missing_ids": missing}
+    config |= {"purpose": args.purpose, "limit": args.limit, "expected_missing_ids": missing,
+               "expected_population_size":expected_count,"selected_population_size":len(population),
+               "coverage_fraction":len(population)/expected_count,
+               "frozen_population_file":str(args.population) if args.population else None}
     configure()
     lock = checkpoint_lock()
     run_id = args.run_id or config["variant"].lower() + "-" + args.purpose + "-" + dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%f")
@@ -105,7 +116,7 @@ def main():
                        "cuda_peak_bytes": torch.cuda.max_memory_allocated(),
                        "mean_compute_seconds": float(np.mean([r["compute_seconds"] for r in times])),
                        "mean_end_to_end_seconds": float(np.mean([r["end_to_end_seconds"] for r in times])),
-                       "synthetic": False, "not_full_benchmark": args.purpose != "evaluation" or bool(args.limit)}
+                       "synthetic": False, "not_full_benchmark": args.purpose != "evaluation" or len(population) != expected_count}
         run.finish(metrics=metrics, predictions=predictions, diagnostics=diagnostics)
         print(json.dumps({"run_id":run_id,"status":"completed","clips":len(population),
                           "metrics":metrics["aggregate"], "purpose":args.purpose}), flush=True)

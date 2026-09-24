@@ -131,6 +131,9 @@ class FrozenFeatures:
             metadata=json.loads(str(saved["metadata"]))
         return arrays,metadata
 
+    def open_source(self,row):
+        return MediaSource(ROOT/row["video"],ROOT/row["audio"])
+
     def segments(self,row,*,causal=False):
         if causal:
             return self.causal_segments(row)
@@ -139,7 +142,7 @@ class FrozenFeatures:
             arrays,metadata=self.load(path)
             return arrays,metadata|{"cache_hit":True,"cache_path":str(path.relative_to(ROOT))}
         configure()
-        source=MediaSource(ROOT/row["video"],ROOT/row["audio"])
+        source=self.open_source(row)
         started=time.perf_counter()
         arrays={key:[] for key in ("audio_scores","visual_scores","audio_features","visual_features",
                                   "observed_audio_end","observed_visual_time","segment_runtime_seconds")}
@@ -163,6 +166,7 @@ class FrozenFeatures:
             arrays={key:np.asarray(value) for key,value in arrays.items()}
             arrays["global_audio_scores"]=global_out["audio_scores"][0]
             arrays["global_visual_scores"]=global_out["visual_scores"].mean(axis=0)
+            arrays["global_visual_frame_scores"]=global_out["visual_scores"].copy()
             arrays["emission_times"]=np.arange(1,len(arrays["audio_scores"])+1,dtype=float)
         finally:
             source.close()
@@ -178,13 +182,14 @@ class FrozenFeatures:
             arrays,metadata=self.load(path)
             return arrays,metadata|{"cache_hit":True}
         configure()
-        source=MediaSource(ROOT/row["video"],ROOT/row["audio"])
+        source=self.open_source(row)
         started=time.perf_counter()
         try:
             waveform,audio_end=source.audio_window(start,end)
             frames,frame_times=source.interval_frames(start,end,8)
             out=self.encode(waveform,frames)
-            arrays={"audio_scores":out["audio_scores"][0],"visual_scores":out["visual_scores"].mean(axis=0)}
+            arrays={"audio_scores":out["audio_scores"][0],"visual_scores":out["visual_scores"].mean(axis=0),
+                    "visual_frame_scores":out["visual_scores"].copy()}
         finally:
             source.close()
         metadata={"runtime_seconds":time.perf_counter()-started,"start":start,"end":end,
@@ -199,7 +204,7 @@ class FrozenFeatures:
         if path.exists():
             arrays,metadata=self.load(path)
             return arrays,metadata|{"cache_hit":True,"cache_path":str(path.relative_to(ROOT))}
-        source=MediaSource(ROOT/row["video"],ROOT/row["audio"])
+        source=self.open_source(row)
         stream=CausalFeatureStream(self,source.sample_rate)
         arrays={key:[] for key in ("audio_scores","visual_scores","audio_features","visual_features",
                                   "observed_audio_end","observed_visual_time","segment_runtime_seconds",

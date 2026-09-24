@@ -8,9 +8,15 @@ from research.temporal import (OriginalThreshold, StaticThreshold, BoundedThresh
 ARMS = {
     "A0-segment": ("fixed","original"), "A1": ("reliability","original"),
     "A2": ("fixed","bounded"), "A3": ("reliability","bounded"),
+    "control_static_fusion":("fixed","original"),"control_static_threshold":("fixed","static"),
+    "control_audio_only":("audio","original"),"control_visual_only":("visual","original"),
+    "control_hard_selection":("hard","original"),"control_safeguarded_bbse":("fixed","safeguarded_bbse"),
+    "engineering_candidate_normalization":("fixed","original"),
 }
 
 def validate_config(config):
+    if config["variant"] not in ARMS:
+        raise ValueError("Unknown offline arm")
     if config["variant"] in ARMS:
         expected=ARMS[config["variant"]]
         if (config["fusion_rule"],config["threshold_rule"]) != expected:
@@ -28,7 +34,8 @@ def make_threshold(config,classes,head):
     rule=config["threshold_rule"]
     kwargs={"classes":classes,"tau0":config["threshold_stage1"]}
     if rule=="original":
-        return OriginalThreshold(**kwargs,gamma=config["gamma"],use_cosine=head!="audio")
+        return OriginalThreshold(**kwargs,gamma=config["gamma"],
+            use_cosine=head!="audio" and not (head=="combined" and config["fusion_rule"]=="audio"))
     if rule=="static":
         return StaticThreshold(**kwargs)
     if rule=="bounded":
@@ -54,6 +61,8 @@ def candidate_renormalize(scores,eligible):
     return result
 
 def verify_events(events,head,labels,eligible,config,refine):
+    if head=="combined" and config["fusion_rule"] in {"audio","visual"}:
+        head="audio" if config["fusion_rule"]=="audio" else "video"
     # Preserve the release's single-candidate shortcut and all-rejected fallback.
     if len(events)<=1:
         return events,[]
@@ -62,7 +71,11 @@ def verify_events(events,head,labels,eligible,config,refine):
     for event in events:
         score,meta=refine(event["start"],event["end"])
         if config.get("score_scope","full_vocabulary")=="candidate_subset":
-            score={key:candidate_renormalize(value,eligible) for key,value in score.items()}
+            if "visual_frame_scores" not in score:
+                raise ValueError("Candidate-relative verification requires per-frame scores before pooling")
+            score={"audio_scores":candidate_renormalize(score["audio_scores"],eligible),
+                   "visual_scores":np.mean([candidate_renormalize(frame,eligible)
+                                           for frame in score["visual_frame_scores"]],axis=0)}
         if head=="audio":
             p=score["audio_scores"]
         elif head=="video":
@@ -91,9 +104,14 @@ def predict_offline(features,labels,config,*,refine=None):
     if a.shape!=v.shape or a.ndim!=2 or a.shape[1]!=len(labels):
         raise ValueError("Mismatched segment score shapes")
     T,C=a.shape
+    available_a=features.get("audio_available",np.ones(T,dtype=bool))
+    available_v=features.get("visual_available",np.ones(T,dtype=bool))
     if config["candidate_filter"]=="full_video":
         ga,gv=features["global_audio_scores"],features["global_visual_scores"]
-        global_scores={"audio":ga,"video":gv,"combined":config["alpha"]*ga+(1-config["alpha"])*gv}
+        global_av=fusion(ga,gv,mode=config["fusion_rule"] if config["fusion_rule"] in {"audio","visual"} else "fixed",
+                         alpha0=config["alpha"],available=(bool(available_a.any()),bool(available_v.any())))[0]
+        global_scores={"audio":ga if available_a.any() else np.zeros(C),
+                       "video":gv if available_v.any() else np.zeros(C),"combined":global_av}
         eligible={head:np.asarray(p)>config["filter_threshold"] for head,p in global_scores.items()}
     else:
         eligible={head:np.ones(C,dtype=bool) for head in ("audio","video","combined")}
@@ -119,7 +137,9 @@ def predict_offline(features,labels,config,*,refine=None):
               "combined":np.minimum(ua,uv)*(1-bernoulli_disagreement(a[t],v[t]))*
                          (available_a[t] and available_v[t])}
         scores={"audio":a[t],"video":v[t],"combined":av}
-        available={"audio":available_a[t],"video":available_v[t],"combined":available_a[t] or available_v[t]}
+        available={"audio":available_a[t],"video":available_v[t],
+                   "combined":available_a[t] if config["fusion_rule"]=="audio" else
+                              available_v[t] if config["fusion_rule"]=="visual" else available_a[t] or available_v[t]}
         for head,mask in eligible.items():
             if not mask.any():
                 continue
@@ -134,6 +154,11 @@ def predict_offline(features,labels,config,*,refine=None):
             else:
                 p=scores[head][mask] if available[head] else np.zeros(int(mask.sum()))
             k={"audio":ka,"video":kv,"combined":kav}[head] if config["threshold_rule"]=="bounded" else (1.0 if head=="audio" else kv)
+            if head=="combined" and config["fusion_rule"]=="audio":
+                k=ka if config["threshold_rule"]=="bounded" else 1.0
+                gate[head]=gate["audio"]
+            elif head=="combined" and config["fusion_rule"]=="visual":
+                k=kv;gate[head]=gate["video"]
             prediction,tau=states[head].step(p,temporal_similarity=k,gate=gate[head][mask])
             decisions[head][t,mask]=prediction if available[head] else False
             thresholds[head][t,mask]=tau

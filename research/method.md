@@ -119,3 +119,24 @@ would create an oracle method. Unbounded threshold accumulation retains the
 suspected failure mechanism. A large reset/forgetting/gating ensemble would
 make attribution difficult. Category-specific fusion, additional uncertainty
 proxies and reset heuristics remain ablations only if the minimal method works.
+
+## Bounded-state property and recovery limits
+
+For fixed-anchor evidence e_t in [-1,1], update gate g_t in [0,1], and temporal
+similarity k_t in [0,1], m_t=(1-eta) k_t m_(t-1)+eta g_t e_t.
+Starting at zero and with eta in [0,1], induction gives |m_t|<=1 because
+(1-eta)k_t+eta<=1. The threshold clip is nonexpansive, so displacement from
+the unbounded fixed anchor is at most Delta before the outer safety clip
+(and at most Delta after clipping when the anchor lies within its bounds).
+
+For two trajectories whose future scores, gates and temporal similarities are
+identical from time s onward, their state difference satisfies
+|d_(s+h)| <= (1-eta)^(h+1)|d_(s-1)|. Threshold differences inherit this
+contraction up to Delta and the next similarity factor. This requires shared
+subsequent inputs and candidate coordinates; changed normalization or continuing
+corruption invalidates that premise. At eta=0 there is no strict contraction.
+
+These elementary boundedness/contraction facts are properties of exponential
+forgetting, not novelty claims or guarantees of improved prediction accuracy.
+An invariant detector can be inaccurate. The real-burst study therefore reports
+clean conditional recall, post-burst FP/FN changes and censored recovery together.

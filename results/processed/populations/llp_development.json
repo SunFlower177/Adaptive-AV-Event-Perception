@@ -1,0 +1,341 @@
+{
+  "absent_classes": [],
+  "available": 166,
+  "expected": 200,
+  "label_counts": {
+    "Accordion": 5,
+    "Acoustic_guitar": 14,
+    "Baby_cry_infant_cry": 3,
+    "Baby_laughter": 6,
+    "Banjo": 7,
+    "Basketball_bounce": 11,
+    "Blender": 7,
+    "Car": 13,
+    "Cat": 7,
+    "Cello": 9,
+    "Chainsaw": 2,
+    "Cheering": 13,
+    "Chicken_rooster": 7,
+    "Clapping": 13,
+    "Dog": 15,
+    "Fire_alarm": 2,
+    "Frying_(food)": 4,
+    "Helicopter": 10,
+    "Lawn_mower": 3,
+    "Motorcycle": 4,
+    "Singing": 28,
+    "Speech": 95,
+    "Telephone_bell_ringing": 3,
+    "Vacuum_cleaner": 9,
+    "Violin_fiddle": 17
+  },
+  "missing": [
+    {
+      "clip_id": "0gmLAVhaTKE_5_15",
+      "reason": "Media does not cover all bin midpoints: end=9.466667"
+    },
+    {
+      "clip_id": "14ekd4nkpwc_28_38",
+      "reason": "Media does not cover all bin midpoints: end=8.9"
+    },
+    {
+      "clip_id": "14xiJ2TAfI0_430_440",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 14xiJ2TAfI0: Downloading webpage\n[youtube] 14xiJ2TAfI0: Downloading visionos player API JSON\n[youtube] 14xiJ2TAfI0: Downloading m3u8 information\n[info] 14xiJ2TAfI0: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "22CHirhbaOg_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 22CHirhbaOg: Downloading webpage\n[youtube] 22CHirhbaOg: Downloading visionos player API JSON\n\nERROR: [youtube] 22CHirhbaOg: Private video\n"
+    },
+    {
+      "clip_id": "2macpFUgV7g_70_80",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 2macpFUgV7g: Downloading webpage\n[youtube] 2macpFUgV7g: Downloading visionos player API JSON\n\nWARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] 2macpFUgV7g: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n"
+    },
+    {
+      "clip_id": "48iqWuaAkSU_140_150",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 48iqWuaAkSU: Downloading webpage\n[youtube] 48iqWuaAkSU: Downloading visionos player API JSON\n\nERROR: [youtube] 48iqWuaAkSU: This video is unavailable\n"
+    },
+    {
+      "clip_id": "4ejLeuJcmoQ_25_35",
+      "reason": "Media does not cover all bin midpoints: end=9.466667"
+    },
+    {
+      "clip_id": "5er9MoTAogc_10_20",
+      "reason": "Media does not cover all bin midpoints: end=9.333333"
+    },
+    {
+      "clip_id": "6Kj5byQcQ10_40_50",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 6Kj5byQcQ10: Downloading webpage\n[youtube] 6Kj5byQcQ10: Downloading visionos player API JSON\n[youtube] 6Kj5byQcQ10: Downloading m3u8 information\n[info] 6Kj5byQcQ10: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "6m9RSmLeC6M_40_50",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 6m9RSmLeC6M: Downloading webpage\n[youtube] 6m9RSmLeC6M: Downloading visionos player API JSON\n\nERROR: [youtube] 6m9RSmLeC6M: Private video\n"
+    },
+    {
+      "clip_id": "7Iwu2gczI1g_540_550",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 7Iwu2gczI1g: Downloading webpage\n[youtube] 7Iwu2gczI1g: Downloading visionos player API JSON\n\nERROR: [youtube] 7Iwu2gczI1g: This video is unavailable\n"
+    },
+    {
+      "clip_id": "7zAZVwxH9PM_550_560",
+      "reason": "Expected one ranged media file, got []"
+    },
+    {
+      "clip_id": "8h3tlcPyqwc_40_50",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 8h3tlcPyqwc: Downloading webpage\n[youtube] 8h3tlcPyqwc: Downloading visionos player API JSON\n\nERROR: [youtube] 8h3tlcPyqwc: This video is unavailable\n"
+    },
+    {
+      "clip_id": "8hcEJYEwAME_0_10",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 8hcEJYEwAME: Downloading webpage\n[youtube] 8hcEJYEwAME: Downloading visionos player API JSON\n[youtube] 8hcEJYEwAME: Downloading m3u8 information\n[info] 8hcEJYEwAME: Downloading 1 format(s): 605+140\n[hlsnative] Downloading m3u8 manifest\n[hlsnative] Total fragments: 16\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\8hcEJYEwAME_0_10\\source.f605.mp4\n[download] Download completed\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "8sfcMZ8A3OQ_180_190",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 8sfcMZ8A3OQ: Downloading webpage\n[youtube] 8sfcMZ8A3OQ: Downloading visionos player API JSON\n[youtube] 8sfcMZ8A3OQ: Downloading m3u8 information\n[info] 8sfcMZ8A3OQ: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "8x96WxsrPxE_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 8x96WxsrPxE: Downloading webpage\n[youtube] 8x96WxsrPxE: Downloading initial data API JSON\n[youtube] 8x96WxsrPxE: Downloading visionos player API JSON\n[youtube] 8x96WxsrPxE: Downloading m3u8 information\n[info] 8x96WxsrPxE: Downloading 1 format(s): 136+140\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\8x96WxsrPxE_30_40\\source.f136.mp4\n\nWARNING: [youtube] unable to extract yt initial data; please report this issue on  <URL> , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U\nWARNING: [youtube] Incomplete data received in embedded initial data; re-fetching using API.\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "9D5aLKo92Sw_160_170",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 9D5aLKo92Sw: Downloading webpage\n[youtube] 9D5aLKo92Sw: Downloading initial data API JSON\n[youtube] 9D5aLKo92Sw: Downloading visionos player API JSON\n\nWARNING: [youtube] unable to extract yt initial data; please report this issue on  <URL> , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U\nWARNING: [youtube] Incomplete data received in embedded initial data; re-fetching using API.\nERROR: [youtube] 9D5aLKo92Sw: This video has been removed for violating YouTube's Terms of Service\n"
+    },
+    {
+      "clip_id": "9_Pe-wbbehQ_10_20",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 9_Pe-wbbehQ: Downloading webpage\n[youtube] 9_Pe-wbbehQ: Downloading visionos player API JSON\n\nERROR: [youtube] 9_Pe-wbbehQ: Private video\n"
+    },
+    {
+      "clip_id": "AAcHfp8Ls9c_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] AAcHfp8Ls9c: Downloading webpage\n[youtube] AAcHfp8Ls9c: Downloading visionos player API JSON\n\nERROR: [youtube] AAcHfp8Ls9c: Private video\n"
+    },
+    {
+      "clip_id": "CghIWk1nhts_70_80",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] CghIWk1nhts: Downloading webpage\n[youtube] CghIWk1nhts: Downloading visionos player API JSON\n\nERROR: [youtube] CghIWk1nhts: Private video\n"
+    },
+    {
+      "clip_id": "DEJPptjl7KA_23_33",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] DEJPptjl7KA: Downloading webpage\n[youtube] DEJPptjl7KA: Downloading visionos player API JSON\n\nERROR: [youtube] DEJPptjl7KA: This video is unavailable\n"
+    },
+    {
+      "clip_id": "DZb5LThmhQw_30_40",
+      "reason": "Expected one ranged media file, got []"
+    },
+    {
+      "clip_id": "F9kNX3zLB04_6_16",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] F9kNX3zLB04: Downloading webpage\n[youtube] F9kNX3zLB04: Downloading visionos player API JSON\n\nERROR: [youtube] F9kNX3zLB04: This video has been removed for violating YouTube's Terms of Service\n"
+    },
+    {
+      "clip_id": "FcRPORGNLdA_200_210",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] FcRPORGNLdA: Downloading webpage\n[youtube] FcRPORGNLdA: Downloading visionos player API JSON\n\nERROR: [youtube] FcRPORGNLdA: Private video\n"
+    },
+    {
+      "clip_id": "H0EAcUmwbMs_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] H0EAcUmwbMs: Downloading webpage\n[youtube] H0EAcUmwbMs: Downloading visionos player API JSON\n\nERROR: [youtube] H0EAcUmwbMs: Private video\n"
+    },
+    {
+      "clip_id": "H_rWLZ4DNQU_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] H_rWLZ4DNQU: Downloading webpage\n[youtube] H_rWLZ4DNQU: Downloading visionos player API JSON\n\nERROR: [youtube] H_rWLZ4DNQU: This video is unavailable\n"
+    },
+    {
+      "clip_id": "IAq7bVGH_zg_90_100",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] IAq7bVGH_zg: Downloading webpage\n[youtube] IAq7bVGH_zg: Downloading visionos player API JSON\n\nERROR: [youtube] IAq7bVGH_zg: Private video\n"
+    },
+    {
+      "clip_id": "ICNjHa1pF0g_80_90",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] ICNjHa1pF0g: Downloading webpage\n[youtube] ICNjHa1pF0g: Downloading visionos player API JSON\n\nERROR: [youtube] ICNjHa1pF0g: Private video\n"
+    },
+    {
+      "clip_id": "J_uk2QJ9T_M_190_200",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] J_uk2QJ9T_M: Downloading webpage\n[youtube] J_uk2QJ9T_M: Downloading visionos player API JSON\n\nERROR: [youtube] J_uk2QJ9T_M: This video is unavailable\n"
+    },
+    {
+      "clip_id": "LDXGQBKnIkU_14_24",
+      "reason": "Media does not cover all bin midpoints: end=9.476"
+    },
+    {
+      "clip_id": "M2UMpS30jRA_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] M2UMpS30jRA: Downloading webpage\n[youtube] M2UMpS30jRA: Downloading visionos player API JSON\n\nERROR: [youtube] M2UMpS30jRA: This video is unavailable\n"
+    },
+    {
+      "clip_id": "N8o5qLz5974_10_20",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] N8o5qLz5974: Downloading webpage\n[youtube] N8o5qLz5974: Downloading visionos player API JSON\n\nERROR: [youtube] N8o5qLz5974: Private video\n"
+    },
+    {
+      "clip_id": "OoPVYyMhuHQ_80_90",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] OoPVYyMhuHQ: Downloading webpage\n[youtube] OoPVYyMhuHQ: Downloading visionos player API JSON\n\nERROR: [youtube] OoPVYyMhuHQ: Private video\n"
+    },
+    {
+      "clip_id": "P6xxuZnRHXM_150_160",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] P6xxuZnRHXM: Downloading webpage\n[youtube] P6xxuZnRHXM: Downloading visionos player API JSON\n\nERROR: [youtube] P6xxuZnRHXM: Private video\n"
+    }
+  ],
+  "population_file": "configs/llp_development_available.json",
+  "population_sha256": "d683e8a7c04aab30702b9a0a4170adac6a04c845ef633e9f3582444ce26949d5",
+  "receipts": {
+    "-0bNnlJmBM0_30_40": "d70198c7cf158e60f24019af43e19feb5935ad6a534ee2f11f418b581cca4603",
+    "-14BFlDzjS4_6_16": "25a990276db730d8ba8e98c8f1ce06d62844ec6a27efda9c76b1b03de5376f6a",
+    "-3G-bs5JaW8_100_110": "96e41525b29ed3605806372d812aa3e8f3058f9ce9079399194bab86a2b4680b",
+    "-7yHd8yVL7o_10_20": "86759ad4071303a9a225dadb599b8c294a224f38fd38659f6fe9cda4178afd2f",
+    "06xprMsre2M_80_90": "72702894ab5cd388a000e431f0450aaddc7ffb66c251fd047f18e02072aa07a2",
+    "0dVXlandefw_4_14": "60869fa4f65b2106f5406933f60bc3d18c08aa8b214c187925699e89a6753406",
+    "0eAGbJEQhJ8_0_10": "46b6a6b9abd0bcb1e5c416cb545af1b96b372c720690de459a9c793215efa100",
+    "0hE-lduyMng_150_160": "7de3fb660468b77b39330633c389db66edd6de64aa38446990497fbec83a1e50",
+    "0ioAyzjtiZI_30_40": "7895e5bfe489d179ecb1f5d2c67377339c4addfb2f5487fa2f91501efbc1c000",
+    "0qx_L11zBAY_30_40": "c6acdef59c1a204ddb80e60bc28980b437f150ac039a20db68f299bc3bb8c15c",
+    "0sqE1PT9w4E_0_10": "a38ee351e67356ece6236a01fe7a2844114fc987baad716ed4c283922a0d579d",
+    "0zAFUHzL5kU_23_33": "896e644d7050a2eda445e964b7381063c90bb4e47ac9109415a312dffd82f449",
+    "18eo1PeY1KM_0_10": "8735d2703dfb8db54e6d20af21111658335388c7b9f782d2c057b689d74f4aa6",
+    "1NAoH6dROvo_30_40": "949bb0d459565223d904e0833796deb31e41d6f0325e38b7c578444e47bb13af",
+    "1uy12CfHhDk_170_180": "d3ebe59da25836e4b269958ee5268aa5c220049436be2de7f32761a825058304",
+    "2Lg4zowpNxE_30_40": "56461f7baa199c70412ea878d4c591ca402b4a5f6855e3b89af8f9674bbe8af7",
+    "2QB4g9ZeJmw_60_70": "fd3be86457583b5e008fb1a5a05b3014a83e2dc77c68bb2cf71969035380fc59",
+    "2UjAPgJudZU_100_110": "90fb4ca2d7b983c07563a9edf3c17affccd6ceb437fdc314fd274dfedfce8c62",
+    "2i82jVZy1pk_100_110": "e3fad2cf7def09b3690f19bdde7656c0ca638c260cfe2aedf96fb0edeae6f57f",
+    "2jzZGsHGIGg_30_40": "ffa85d5907d0e28d22b6b568f7b6e8f0e2b5132ea036f1399fa0ccf7232cb4df",
+    "2vxm0s-RdOY_260_270": "35b8d7daf738cbf752f51e434a024b7a165b3be3b536f049503ad77e7804a243",
+    "3-BAZ9IRM1s_530_540": "2cb6f044ecff0399abe326568af35842f090205b9e4567af4d460376d2e7b2a7",
+    "3-Zuj5gO60g_5_15": "c57379217759cf255914dc84f8b873e3f2d673e7b1735fc4a6292671200963f9",
+    "33SlPXN3NPk_0_10": "82d5063f2a76e03cd7eed307532a08604d944c9b8025bd2485f647e879a37aae",
+    "3IVP5Gna8sI_30_40": "ef79942555185db7d6ae157973488da161ba823cba5ffc255f9e39a70abdfc4d",
+    "3WETCdylMfY_300_310": "5fa8c01a3fbaee1ce7db5b078a93379159e296d615a5113c88ce492ecfff4b3e",
+    "3xgysBvOy6s_280_290": "15128e6bd4b73da52cc98ccaed39a00829e1884716b6de31fd72907fe24386a7",
+    "4-b0IdcVTqw_20_30": "a12d0aa5587ba5fa498dd4c113b457c1b5165758723ebfd7c4b1ab37578baead",
+    "435H0Ai36E4_40_50": "f6092a94b665e6566e8c7b84091f1e02d5ff6ce71b7f9e0b543a6f8f9c8b84f4",
+    "43JvH6ly2rc_240_250": "a5d4680f61a635ec37706012e19cc94f6e9d383aa0fe3ee4a71cc7080e57a67e",
+    "4R29rXTkzOU_90_100": "e9f41a9d040af06592f51722e491f137593c5b5b39c117c24f94b6be7a8b2f84",
+    "4bSKwakkWIE_0_10": "70bd58cfb7120ea5136dc8fa8706d7d80ef5f9a838535c95a582caac95fd50b4",
+    "4nsff2073p4_80_90": "6c45c830cd5cc09f979537855acc092119bc6b47329de3805a50dad85d1103a3",
+    "4sXCFq_FrPo_100_110": "8adc0669973579e7657904829dd71bb75f83f4882b76ffe99ca1b3ea9999e309",
+    "4zPHNzZiZlU_280_290": "2eaf1b7ddb82c3533223af80400bb8c8d73355c6c48e416c499f1c122c8532a0",
+    "5PRDmll4w5g_60_70": "d3a2cfad4540256746883b0fed9305799f9f847eb5171b7221b730b14bda7e36",
+    "5TpfTyEWr3k_70_80": "354d7796e976a3fca2eaeef536c88d3725d8c24d3b02b1343592565166faade0",
+    "5XPkYYaXgLc_230_240": "591199577ac72a2d26c9fe4081e70cfbeff939a48a77bf9ee2bbb690cc2318ed",
+    "6TRJu1kHIJY_10_20": "3b422e0edb561d9e1bc7132f935ea02e060fdbd4675f4af76d208c65dd1b028e",
+    "6TX5z51nhvQ_30_40": "e46b3cb3c5ec74d1b27ed3d8a94bf2cc98893531922d2db0a468b6c22df8421e",
+    "6fgxUTmkGmA_90_100": "aaac7742ee101a3e4c3cf0cf5d431fdfe9eee90e30c0f325dce71bbd888062bf",
+    "6puZFsJvC64_70_80": "b22e4824e5223088ebb22cf213a63b67edf647561df7b594da8ae6b05be82f04",
+    "6pw5sDsjCio_100_110": "191a5ae45ce837e82d53873b226b0e9987b76d7c7efa1d3350bb8a6dd7f680de",
+    "72xG8v65vOU_30_40": "8292c7460135bf9f2514e99ee554217d656256aba07835d1f8195df092884c0e",
+    "7MXZvu6cjuU_90_100": "d89414a18b35a79e310941938436ec0a73fb012799f2c4edf131ec51d9c2a3a5",
+    "7OhK3f4X1VQ_7_17": "ebeeb477ae95187e8bb3fc00b4cd254f6f4a179418523d923de8381c5781152e",
+    "7YChvLYpyUk_30_40": "310fe99299053388ff04bcaee514e439712d26e6cfc6e249f6e4bf7d3c07111e",
+    "7bPt8dhIAiU_120_130": "ad680673bba86961d690893829b52c52188420b4977555134a1b8c0ac1c02888",
+    "7g3idUTE1KM_30_40": "fb85b35b482596695969ab8709585c5c0c307b7e89e4eb2dd7306704b205f9ff",
+    "7yeWLEus7OI_80_90": "ce66a0ffd85e2e3fafd26c510b981e875455ec0d6a7b4203b68b2318514ea30c",
+    "84vFdTtO2Vk_10_20": "4be9494a570123a8078a23dcbcea996bceabf8d83660a847f2b1c65aaa49d5fe",
+    "8H9V40ek4q8_30_40": "dcc8c9d58d32139216a82ceb0d8b83e9976848f9c4ef9e93eb019db275641f1d",
+    "8OHjU9PCt7Y_0_10": "5ac78274aa1f46bc8b9d0931567d1c2532ecbedd464f7eb674c454b9a49f217f",
+    "8WLIDa9U9Ug_340_350": "4dc04594bdbcf1b6a6b6c06af2061a6c3a2cde186bb3faa081cc9405075fa2e5",
+    "8aDEqlAiLoo_140_150": "dc2d83c1b6afbbd52e163ce52357e307c91449741da9f0c418548a19a51646fb",
+    "8nfl_0VXMZs_30_40": "964f6d6806a62c6d2d8b169d88f8a9085a0e4ebd500597d419283849c00553dc",
+    "9-grzj23Bos_0_10": "e7eadeb07ce4659d70946bd93397bede034dca0b66cb55fde99d38cee4ff430f",
+    "9NolcbOJZQo_30_40": "7194226ff64d0ab2a2aabb50877efc6e4ff1e949366b25c9322661b2c9a7a808",
+    "9WzF78LNQYQ_180_190": "76bfcf067894544b33ae7a63375d9d84815e3fb195dcb9995a175fadf4d966ef",
+    "9cwBZS6IoQE_29_39": "8bd041f6f17988d244c1ce32a6be99a011e38e2c2df389b823578e2f0255d903",
+    "9qeBzzC27PE_300_310": "1915f85ac794732939418c1a8a6493e43a1094fcda3c8c953b63d71a154554d1",
+    "A-PigXQWChs_30_40": "8e432d4694469d958f7dd26f7a8b2488d3cfdb453e5e5f06767e4e4c3f7eb79f",
+    "A2VKrhHv3R8_200_210": "fc1470d2c322798bd895648adb3ea5250827e258655e4db3e237fb9fa9742aff",
+    "A2k8DsBeCvc_40_50": "4804be0097f9e83c995cc669fb8365eefc5b55fae26f539acd9c4c1ab9d7f9f0",
+    "AEmpI-ntHpc_320_330": "f0da7c2153fe80cb6fd42307390e4f98315fff2e006f3eefc680ce2400b8d388",
+    "AGdT1gXPouk_200_210": "69befb2d1d8fc3831faad346a058dcde68662e8049693a50f7cf19e095c3060b",
+    "AIN9E2dwVtg_30_40": "189a4a10a4d639ee75f567ce6448153efe340386b3600bf356e6b04cf8cbd187",
+    "AK9paigQCcA_70_80": "d5e31c56b192a23c2d6eea9398752eec9e7ac3a627f52505e1d598836b3d958e",
+    "AO15xf8M-N0_20_30": "328fa4edaaa267276e077cd415684a1aa5dbc0cc76cc940a9bb16f051919f19d",
+    "ATecKAA7Ydc_130_140": "76e06bceb550ae7db7a5a5a874724f9df82cd1e33e148dca05ecdb71d616cd92",
+    "Ae6pZjdGfRY_30_40": "6b7779a95cf218e3f6439c36182a85b6904c7ac48de94f4cc144dc68d0d15f11",
+    "AfBK1v5Llss_8_18": "15261a80aa7b7f67686c7aae9dba9ebfcb8c4c3a3b39d833554a31f49bb95b42",
+    "An2wy6lxaVQ_290_300": "6d88eeeca878243d0690263fc20f7188db72603be4fe2982319090b2107ace06",
+    "ArVDnCbQ6mU_30_40": "593777aab68bda5252b5b96ba3ce649cd63001a58c684822ad9685f60573a1a1",
+    "AuM1rU__KQA_360_370": "89bd5085f9344cb3e8d00d865114f70cd9edc8014a4360324f3e7bc30381a267",
+    "AuxLUHyzMoQ_30_40": "ef44c17c27df2ed181255349f57f0f60b4cb34344b78cbbca8ec30ee5dd5afe2",
+    "B4FiW4xiK0Q_30_40": "144e4c73c0a2a2ea0e88cc4a695a13b290a35f0c3c41f9359866a154910d2376",
+    "B6qzrmrFOms_100_110": "c5fae47f679d55485e48f366c7fc6566a66084520c9c45f6cc456050d34bcd3d",
+    "BHLdOTsouJw_30_40": "0d54b78bbdb0fd558fd64bd946ae1d852a728b131dca459e4d37a4f770364d43",
+    "BTrSKQ9EI4o_0_10": "c679fa071ab5b0f67ed6cee964460becd957e5416b12f3b85c9f6a2467ce3604",
+    "B_xS6aJj_Jc_30_40": "bd8531d01490a9ae151159164155d50cb1f1cf5e582d1801e0e417cf615ff463",
+    "BaUfQOf2U6w_110_120": "eef6d629b584444d3d6222358680a6db367fabe7a40a6ca89d1ab26b575d1e2a",
+    "BbDf0ZKc4zA_30_40": "470020fcac5a6141e16d2b89fec0e4c8970586869e19cd766aa786f6d9332510",
+    "BbiDC4kHcpY_0_10": "77f8594c9580ebd266548b24aca34e2bb41691ade569386fb1aed21395b1e737",
+    "BzwjKmH0J-o_130_140": "8cad2f53ff2bbc7955849e23cfb98d705bba29d5aa92f5f975061dd32b1974c3",
+    "C1Gy-TCPU1k_30_40": "d0fbcf3231fd75386da20663b8883f8e1c39335cc22a72b624e427d782f164d7",
+    "CFODHCyurtc_140_150": "1492ac020ae721cfe15f9be2c311de030e5bee26ce7a355c041f7041eb474da4",
+    "CJ81qB9p4UM_30_40": "7b7f2db330430eefe844c75f38d05e3b668829a3cafbde308bf0ae63e34e45ea",
+    "CSuoHEFbWVs_100_110": "6327dec18914761f781b64fe39e41f91021bf2bc3eeaa2bb21a1c0f97e7c4dbe",
+    "Cg6Rryw1zls_140_150": "cec15390e5899d8f1b30df0a5e6546b8d073d2eff2c81e481bba6db4c8feb663",
+    "CmzO2WG_rK4_10_20": "89532b6758bca67b78a4a44decfe730306f25f13d8a060d5572e8d64d260e35c",
+    "DD0iSzxHJ_Q_0_10": "e76d2775cc99d30843eea94a3d9d9e550f9d28abac3c9891d25959a1b247a8e3",
+    "DG2eXe5Xrp0_30_40": "ab837fda019928c7572e58a62065f29665d7c96a89f5b55f1e4f4892394cbc18",
+    "DR8HpVUhdbA_11_21": "8ea13480efbf34e4013819e49db5538825a6939bb7d13a141e8e517d789fe108",
+    "DSwEi6cwPjM_170_180": "e574a1e16dfabaca046a556d34ef163f3cbd72e04fe22e313a5987fa57d32685",
+    "DWV1qTrO7Bs_180_190": "456e29f93e7bfcd4f245f1b0ba5f1c0664c595042e52730f56c4c0b419df1d81",
+    "DgElEEFPRaE_570_580": "2236764ad856a913ef7d2b312887b3be5b9e36a8a577f5b64de58f4ce9bd48db",
+    "Dk4YYDzk6v4_140_150": "054799bde90204f44559fcc7dc17103e243c26e43d58d51b80a8546d897c1693",
+    "Dk9Db7pUggU_120_130": "45acb3e423e04c2f804cab34c567b1662648bb7361fa9774b801b73f37e22973",
+    "Dr4GrylmP9M_390_400": "94126b1ecb2fcfb2003c563b00ec33a42d9b9b830763dc11e10551cfc26e39f0",
+    "DsBUJquZ6po_0_10": "91c05421e12eef36e152a692a1b4d3d1bc5327bcc3fa6b9914961ef9c2b34fe0",
+    "DvgyFP7jxh4_70_80": "ec2bb99d6d02c24b9014f0774e114d1396ae15c4ed09d1ad86f285283cd97867",
+    "DwUr_EwHswo_40_50": "858a70d743de8d9ba49e22050af9ba8e42041404a0e29b8e0c1bb514afe58a31",
+    "E4ZkcNYUHfg_210_220": "31b2ebbfd7c363fc9974ba5c3adee4b26f56ab8eac9b4bab6f1fc4506d16bc16",
+    "EI9OD8CKoYY_20_30": "af7b5cc25db85d42e4a552d3b57e2756173acbf5eda4e0be91863b102898a419",
+    "EMsdkma5MU8_30_40": "183e49652f4609d041c5429c29b6c956299eb8e9a76d70588eab79e8085bf491",
+    "EWA0puztuCE_50_60": "d832fe503f4e5791d6fadbae831acd690c844c50663638c2f9505309b443a9a9",
+    "EuWGmg8MBxw_160_170": "a33d3dc69b54e4c331ad27b868bf2e7a14be554ea39ee878a7db9d476e4aee7a",
+    "F-TRR1Qgo9g_90_100": "37bde1ba14cd20306d045f0fdf814ff5bdc4221dceef0404219d1a2df577b70e",
+    "FE0C4xy3YRo_30_40": "210cd00dd3dcd4e7968324e086dc289e6a861e22b0b49d008bfe076670a2e709",
+    "FGnW2s4nrYU_60_70": "a070096e66e5631485ad2abace3c5cfc0309e04b40ffc39a8ed4de16efd36042",
+    "FHgIDw8rGtA_150_160": "e800802f755b8e9560d1454ffcf643c49bc005e394d61070d5145be24968df0f",
+    "FbJMtOawkAo_20_30": "2d86c81123d76007d19ca451702c9eaf245b00545bb07d29c0aed9c9101c2f5c",
+    "Fg765IwFFms_50_60": "b3efa3a613c83dea6072c3f62f6dc3dd8a5077afa460a32ef3b89042a0e3c7bc",
+    "GG5XSsexHGk_370_380": "aabad722c79634fd208b84af8c9fa969ac7ff8cf04af28cef467dc2b3b659d75",
+    "GJHdLtKI37w_10_20": "b5154316c2fca5cd0d70d58fe6e6b93ca523dbc83ffd7ff332b1584cdac4d361",
+    "GKZvKWwrDcE_30_40": "a317f6fd066c7d8d3ea2ca6914aee229e37ff1f456cdad25e75d33f4e63ea654",
+    "GOtmAPjCWRA_30_40": "69d704df208a45aaa76e2e744d127677c9419a1dd5d1e193306537bd3f64d66c",
+    "GgiYd4ZgsQA_50_60": "962adbe29da8a8703c1f3f60bd45d7572c0de5fcfe58ae634247e7157d9e4b7b",
+    "GkjMWXHp0Ek_150_160": "59c3df62f3e7b687dff6586b8adb7862d0955355bfc8b8cf4f1eb129fd6bc5e3",
+    "GlBya1JAQCE_0_10": "72dfe11037b2e2ddeb85c1905acd3e860b03c1d0e626d71c49c774e2faea96b0",
+    "Gtyp2DtLehs_10_20": "66f6b7f31c4cdc5fb2936e1dfd38b07ce338628ef40eab75182463d0c383c9f3",
+    "GxBAyAeGJFk_40_50": "d0caa04281a78f104bb7aa6be5c0b34a0038e17361f3ff0f8f85f294267a92bf",
+    "Hky1DDrf23A_30_40": "23f8be86c4288e38be873a23975a8750c6a19078afce7af3fe972c7273dcee75",
+    "HlFvWY0asH4_40_50": "716705e54231a980b7bb16e2381351c74ec079c53399fc07c4dd45956db1c104",
+    "Hn5l7jGoTuc_100_110": "a71a5f8c53d62890230792c5dfd2dad2a23e68dc9fe3b132575ab99f32b558b6",
+    "I--0mnbN4JI_10_20": "efbb1931caf71edc27d6f91281fbe681c7e7e27a616311ed7b98efc502ecd656",
+    "I3nMKP3u2Wc_30_40": "88ee89a5b9ad414f325a1aa574149b51d65fb2b06af020fa01f028e99fd30581",
+    "ID7NdijmMvE_90_100": "d7a52d36fe4054a0ce068b69f35244386b09854718a8fb39486a0e4643b7d644",
+    "ITP2x6GZGOw_180_190": "d0ec4a782d34d0ac240b4f275fdbacf300d37c3b0dfe24d468a137fe6376cba9",
+    "IUuUEvOBMIs_140_150": "492003825dc83e4bc3d56e6e71ce98b3f43e714d47e025a60ce5c6ab49f637ba",
+    "It4a2G-gbPQ_40_50": "034d828d05dc40a245baa82a9e35d09769713af49fdfb574eb3ee51ff328468e",
+    "IvxMdjfSvQQ_12_22": "4e6efc6e1abb47a1d2a15abbbd6116e7574f8dc43fd62fd9d9a6722bec047abf",
+    "J3MimBwsn_g_5_15": "99273b26ed20198f1410a635332430752966f52d953faeafe174204bcb1d41b9",
+    "JCVDz4BeWTg_30_40": "855b070ee79edf1423089b2db74c0625c5eaca73aea25ff29923704e61fb56e0",
+    "Jcn4AhTKLuk_120_130": "9e8675c72e0c10a8e59cda0ebb0dfb1b8192314375106fda5023712ed3f8e748",
+    "Ju4o24LHKl0_30_40": "15959801d09d7914b30468b66df7c129e5e11baec8a2972af51e0da8f91109e4",
+    "K-_lKMeitkU_200_210": "7550803e0faf57e71f60e7afc106d9b2d51b14a4280ad95195c68bfe58e2bfdb",
+    "KFNee9YkgVI_17_27": "6381636c32bf650bc5da971fc3908b25c298dd0c21059a9af64dbf76c5645a6b",
+    "KMEisCK2xjQ_30_40": "58f9b6d8be9f6c4bdf511c6d6a6afe351a71e933e0806fa6be211a4d7eae6ae9",
+    "KV4CpfKk7FY_30_40": "ed9d421e5027d5bd126eaa7f2fd0b45f456477e19d576fad7d8a234071c7913e",
+    "KZhSh9lwAoI_20_30": "b5cc05eb1948a00f8dd4d6cd0c39e74548c5672ab36826ac1a53c7fd828ae1ad",
+    "Kw-PLfbmjvQ_30_40": "0e7eb11c535d92f36095f5c1ac94d2d0c9e5985bbda4a551fb7e22f49a6b3b3d",
+    "L2zidDxyBjw_220_230": "f8fff0180df7d3a960e52d9bbb4149615891301c307e376f46f6b642e5c06cae",
+    "LE3ux-hbUEg_160_170": "c3bc2859bd79fcf505d416648100dbcf201b00788dc89727d6b50a9c7dec51f7",
+    "LFW5265aG4w_30_40": "bbe7c71e52e3ebfcb4446f3afa26c11adc89a2c77495544d6098c7154750ce65",
+    "LfJH5_vbZuk_170_180": "5b46fea563a32da69360b23e7f504fbe89ca313f6492c8f36e7f3c44ac36f783",
+    "Lke5mGYGlNE_20_30": "c04a81527fb7270924702df0d9499e2fedb943a10ec110a91f02a5227fc7bc45",
+    "MT0Bxc0nkLc_120_130": "72bd72afd3a4dee098489542256e1fbe0f853e95ad1d3ed264f70c50fec6f1cf",
+    "MZVInVyY90o_20_30": "76d57d218992a7edb5db435eb5a16ed9ed1cf241721acfea2248c8c4c3f7fe6b",
+    "Mj3zLi9jRjI_30_40": "02efaa5c4c8683397fa6bdc2072bc307358cc8975d7b78776ed2242899d99857",
+    "Mo-Z_28McaI_90_100": "b57040094f805e2a9aa8becff9337800397977e06e514572d0524c809de5af9d",
+    "Mte4VJKUkWQ_240_250": "4c877d792cd0fc9e486d45f391142e505263c910c60aa3e97dd96e07808c39d0",
+    "NDcJ3G22W0w_60_70": "3d9a8246b4c0e38741a1bbf2167c7a5dbbcf0fe08d53fb7597facbe490eb2906",
+    "NZVSQRzo48o_30_40": "16d413d0255e4a920d41da95b63e5a79e7952f3caca86c6c27e83a29c0ea6849",
+    "Nh3YTYgtEJs_180_190": "3c97666b2238fff98cff2bc099942b5007295e25070466c5cd46e5ac369e19f5",
+    "Njs1QZwQ5jM_21_31": "937b9883376a7474be0a6ff028ce4412c9d30b58baed926eb2f95212d13b4d40",
+    "NmpQX6IohMY_140_150": "7200740f38fbece69da25e56290610e255b597e114d41a03dae4901bdcfe77ca",
+    "Nox8PbNaydY_60_70": "9250c46e3ac64232b2ddf5ad8483147847611889d7a20ae8e5a63ed9d89ca52b",
+    "O0tHJP8wnRc_70_80": "9b98994b22cd5c2c8911a8d11cad4d5f661008140611e9cbab7f9a5f1e606190",
+    "OAzPNdL-wQI_480_490": "69da37464094c4c4f50a8efa163ac90bc868821627746bbfd2f1c65634c6da3e",
+    "OFtExNYmSfM_30_40": "e916a7cff78f2fbb73cb1fe564db7879921690e53c7328684a450fd2a48a29c6",
+    "OJjDafCVsP4_70_80": "faf8b59e3fc359ae8cb57b6336c5f3719c19e795cb7c29f9e8baf3ef8b9a5e24",
+    "OOw5CoIgV00_30_40": "4b07541f52f4527c46d30360367825e36f618b9941403a4a424ae6062ea3e826",
+    "OTattrwc_Qc_300_310": "9cd10bfb93c1593a3d6bf84eeb15f7567e210df8b5b30ae0e0d4f40c44aac32a",
+    "OgMQvYOyH4s_30_40": "179df0cc5fcb85ef06d0dfd2a8c9c9f9fd9887bf13543ac64ffe26eb255a4dab"
+  },
+  "selection": "verified media availability within the predefined split; no model-based selection"
+}

@@ -1,0 +1,107 @@
+{
+  "candidate": "engineering_candidate_normalization-pilot-20260924T135513471318",
+  "candidate_purpose": "pilot",
+  "comparisons": [
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 2.7670833333333302,
+      "ci95_low": -10.200555555555557,
+      "mean_difference": -3.3944444444444457,
+      "metric": "F_event_a",
+      "n_pairs": 100,
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 2.1388888888888884,
+      "ci95_low": -10.25,
+      "mean_difference": -4.027777777777778,
+      "metric": "F_event_av",
+      "n_pairs": 100,
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": -0.08250000000000421,
+      "ci95_low": -7.90125,
+      "mean_difference": -3.9666666666666663,
+      "metric": "F_event_v",
+      "n_pairs": 100,
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": -2.6678776570937988,
+      "ci95_low": -12.50889584572634,
+      "mean_difference": -7.58454388233026,
+      "metric": "F_seg_a",
+      "n_pairs": 100,
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.05561542473693962,
+      "ci95_low": -10.82387484398127,
+      "mean_difference": -5.093104899916045,
+      "metric": "F_seg_av",
+      "n_pairs": 100,
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 1.7956096368228698,
+      "ci95_low": -5.137329997502211,
+      "mean_difference": -1.6163662117609485,
+      "metric": "F_seg_v",
+      "n_pairs": 100,
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": -1.5583401687101324,
+      "ci95_low": -8.211648164489995,
+      "mean_difference": -4.7558377179782685,
+      "metric": "avg_event",
+      "n_pairs": 100,
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.49435912698412404,
+      "ci95_low": -7.541218253968254,
+      "mean_difference": -3.3897619047619054,
+      "metric": "avg_event_level",
+      "n_pairs": 100,
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": -1.901724987211319,
+      "ci95_low": -7.818036087627162,
+      "mean_difference": -4.764671664669086,
+      "metric": "avg_type",
+      "n_pairs": 100,
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": -0.3847685185185215,
+      "ci95_low": -7.535231481481482,
+      "mean_difference": -3.796296296296296,
+      "metric": "avg_type_event",
+      "n_pairs": 100,
+      "seed": 42
+    }
+  ],
+  "condition": "clean",
+  "dataset": "LLP",
+  "direction": "candidate minus reference",
+  "engineering_comparison": true,
+  "interpretation": "Exploratory; development/smoke runs are not confirmatory test evidence",
+  "reference": "a0-fixed-reexport-20260924T134526306346",
+  "reference_purpose": "pilot",
+  "run_hashes": {
+    "candidate": "fef0a76a27bb5eae5d92efff77b474fc5b66ada56cb92923f40ec846abf30533",
+    "reference": "8a66a3a57ab67e40679ebf0303e071540cfb1634ae780f8ed4c386fdcc849604"
+  }
+}

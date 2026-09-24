@@ -1,0 +1,15 @@
+{
+  "all_54_trial_metrics_identical": true,
+  "all_prediction_files_sha256_identical": true,
+  "cache_caveat": "Second run has warm interval caches; timing is not an isolated threading benchmark",
+  "candidate": "sweep-static-clean-20260924T140210094570",
+  "reference": "sweep-static-clean-20260924T140054343112",
+  "runtime_after_seconds": 1.4803756000037538,
+  "runtime_before_seconds": 16.892723800003296,
+  "single_thread_environment": {
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": null,
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  }
+}

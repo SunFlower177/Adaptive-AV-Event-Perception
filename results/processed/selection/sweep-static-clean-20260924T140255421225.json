@@ -1,0 +1,42 @@
+{
+  "comparisons": [
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 2.4205155036920534,
+      "ci95_low": -2.2289053961935497,
+      "contrast": "best candidate-relative minus best full-vocabulary",
+      "interpretation": "Exploratory selected-on-development interval; selection uncertainty is not included",
+      "mean_difference": 0.13660430785587743,
+      "metric": "avg_type",
+      "n_pairs": 166,
+      "seed": 42
+    }
+  ],
+  "frozen_final_parameters": false,
+  "n_clips": 166,
+  "no_grid_expansion_at_boundary": true,
+  "purpose": "development_selection",
+  "run_id": "sweep-static-clean-20260924T140255421225",
+  "top_by_scope": {
+    "candidate_subset": {
+      "alpha": 0.45,
+      "clean_type_segment": 51.319358585676184,
+      "family_clean": 51.319358585676184,
+      "family_mean_type_segment": 51.319358585676184,
+      "score_scope": "candidate_subset",
+      "threshold_stage1": 0.65,
+      "threshold_stage2": 0.85,
+      "trial_id": "candidate_subset-a0.45-t0.65-r0.85"
+    },
+    "full_vocabulary": {
+      "alpha": 0.45,
+      "clean_type_segment": 51.1827542778203,
+      "family_clean": 51.1827542778203,
+      "family_mean_type_segment": 51.1827542778203,
+      "score_scope": "full_vocabulary",
+      "threshold_stage1": 0.65,
+      "threshold_stage2": 0.85,
+      "trial_id": "full_vocabulary-a0.45-t0.65-r0.85"
+    }
+  }
+}

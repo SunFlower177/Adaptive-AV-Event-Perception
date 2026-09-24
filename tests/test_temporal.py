@@ -84,3 +84,11 @@ def test_safeguarded_bbse_remains_bounded_with_finite_memory():
 def test_contiguous_decoder_preserves_singletons_and_gaps():
     events=contiguous_events(np.array([[1],[0],[1]],dtype=bool),["Speech"])
     assert events==[{"event_label":"speech","start":0,"end":1},{"event_label":"speech","start":2,"end":3}]
+
+
+def test_unimodal_controls_never_use_other_modality_when_missing():
+    a=np.array([.9,.1]);v=np.array([.1,.9])
+    audio,_,_=fusion(a,v,mode="audio",available=(False,True))
+    visual,_,_=fusion(a,v,mode="visual",available=(True,False))
+    np.testing.assert_array_equal(audio,[0,0])
+    np.testing.assert_array_equal(visual,[0,0])

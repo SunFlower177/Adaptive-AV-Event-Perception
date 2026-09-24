@@ -35,7 +35,7 @@ def main():
     row=rows[0]
     labels=llp_labels();lock=checkpoint_lock()
     extractor=FrozenFeatures(labels,lock,2.0)
-    config={"variants":["A4","A5"],"prefix_cutpoints":[2,4],"total_seconds":6,
+    config={"variants":["A4","A5"],"prefix_cutpoints":[2,4,8],"total_seconds":10,
             "protocol":"decoded raw observation push API; native waveform suffix and all RGB frames after cutoff changed",
             "purpose":"integration_test","assertion":"bitwise invariant finalized prefix predictions, thresholds, gates and candidates"}
     run_id="causality-raw-"+dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%f")
@@ -43,7 +43,7 @@ def main():
         source=MediaSource(ROOT/row["video"],ROOT/row["audio"])
         observations=[]
         try:
-            for t in range(1,7):
+            for t in range(1,config["total_seconds"]+1):
                 source.audio.seek((t-1)*source.sample_rate)
                 audio=source.audio.read(source.sample_rate,dtype="float32",always_2d=True).mean(axis=1)
                 frame,pts=source.image_at(t-.5)
@@ -53,6 +53,13 @@ def main():
         finally:source.close()
         # Load once before measuring; no repeated checkpoint I/O between runs.
         extractor.model
+        offline,_=extractor.segments(row)
+        causal,_=extractor.segments(row,causal=True)
+        equivalence={}
+        for key in ("audio_scores","visual_scores","audio_features","visual_features"):
+            np.testing.assert_array_equal(offline[key],causal[key],
+                err_msg="Offline and causal segment inputs/encoding differ")
+            equivalence[key]=float(np.max(np.abs(offline[key]-causal[key])))
         checks=[];saved={}
         for variant in config["variants"]:
             arm=yaml.safe_load((ROOT/f"configs/{variant.lower()}.yaml").read_text())
@@ -66,6 +73,7 @@ def main():
                     if cut is not None and index>=cut:
                         current["audio_chunk"]=rng.normal(0,.2,len(current["audio_chunk"])).astype(np.float32)
                         current["frame"]=255-current["frame"]
+                        current["available"]=(index%2==0,index%3!=0)
                     records.append(pipeline.push(**current))
                 return records
             baseline=replay()
@@ -80,7 +88,7 @@ def main():
                                "warm_state_bytes":baseline[-1]["state_bytes"]})
             saved[variant]={head:[record["prediction"][head].astype(int).tolist() for record in baseline]
                             for head in baseline[0]["prediction"]}
-        run.finish(metrics={"passed":True,"checks":checks},predictions=saved,
+        run.finish(metrics={"passed":True,"checks":checks,"offline_causal_feature_difference":equivalence},predictions=saved,
                    diagnostics={"scope":"real frozen encoders, decoded raw audio/image push path",
                                 "limitations":["This checks algorithmic causality, not the transport delay of a live camera or codec"],
                                 "encoder_spec":extractor.spec})

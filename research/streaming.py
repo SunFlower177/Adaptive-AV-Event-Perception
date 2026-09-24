@@ -38,11 +38,12 @@ class CausalAV2A:
         if a.shape!=(len(self.labels),) or v.shape!=a.shape:
             raise ValueError("Vocabulary mismatch")
         # Fixed-alpha candidate discovery is shared between A4 and A5.
+        candidate_av=fusion(a,v,mode="fixed",alpha0=self.config["alpha"],available=available)[0]
         self.history.append((a.copy() if available[0] else np.zeros_like(a),
-                             v.copy() if available[1] else np.zeros_like(v)))
+                             v.copy() if available[1] else np.zeros_like(v),candidate_av.copy()))
         ga=np.mean([old[0] for old in self.history],axis=0)
         gv=np.mean([old[1] for old in self.history],axis=0)
-        global_scores={"audio":ga,"video":gv,"combined":self.config["alpha"]*ga+(1-self.config["alpha"])*gv}
+        global_scores={"audio":ga,"video":gv,"combined":np.mean([old[2] for old in self.history],axis=0)}
         eligible={head:score>self.config["filter_threshold"] for head,score in global_scores.items()}
         ka=cosine(self.previous_audio,audio_features)
         kv=cosine(self.previous_visual,visual_features)

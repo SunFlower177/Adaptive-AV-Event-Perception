@@ -1,0 +1,21 @@
+variant: A5
+backbone: clip_clap
+dataset: AVE
+split: test
+seed: 42
+alpha: 0.45
+filter_threshold: 0.5
+threshold_stage1: 0.75
+threshold_stage2: 0.75
+gamma: 1.0
+audio_window_seconds: 2.0
+fusion_rule: reliability
+threshold_rule: bounded
+candidate_filter: rolling
+verification: none
+beta: 1.0
+eta: 0.2
+delta: 0.1
+candidate_window: 8
+transfer_policy: Use frozen LLP parameters; this initial file is for integration smoke
+  only

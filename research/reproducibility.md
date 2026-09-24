@@ -25,8 +25,8 @@ revealed CLAP's implicit BERT/BART tokenizer downloads; those auxiliary tokenize
 must be pinned even though the selected text encoder is RoBERTa.
 
 Expected populations and actual available media are distinct. The initial
-manifest has 2251 expected clips and zero available media pairs. No complete
-benchmark or 100-clip pilot has run yet.
+manifest lists 2251 expected clips. Current acquisition and pilot evidence are
+reported below; no complete held-out benchmark has run yet.
 
 RunRecord creates immutable run directories with configurations, population,
 checkpoint identities, environment/hardware, Git state, predictions, metrics,
@@ -56,3 +56,34 @@ uncommitted research files in addition to its Git revision and dirty-state log.
 
 The frozen smoke population contains only two videos and cannot support
 benchmark claims. Full evaluation and controls remain pending; see experiments.md.
+
+## Full development execution and recorded selection
+
+Development media availability is frozen at 166/200 preselected clips, with
+all 25 weak-label categories represented. The missing 34 have explicit receipts.
+All 402 canonical AVE test clips are present. Both 100-clip LLP and AVE hardware
+pilots have completed; these are throughput measurements, not complete benchmarks.
+
+    .venv/Scripts/python.exe -m research.freeze_population --split development
+    .venv/Scripts/python.exe -m research.acquire_llp_batch --split confirmation --limit 449 --workers 2 --cleanup-generated-sources
+    .venv/Scripts/python.exe -m research.error_propagation_real --population configs/pilot_llp_population.json --purpose mechanism
+    .venv/Scripts/python.exe -m research.report_mechanism --run-id propagation-real-mechanism-20260924T135047619464
+
+Set process-local OPENBLAS_NUM_THREADS, MKL_NUM_THREADS and OMP_NUM_THREADS to
+1 before scalar sweeps; the environment summary records them. The integration
+audit verified identical metrics and prediction-file hashes for all 54 trials
+with/without this setting on the two-clip smoke. It is not a clean timing
+comparison because the second invocation also reused interval caches.
+
+    .venv/Scripts/python.exe -m research.sweep --spec configs/search_static_clean.json
+    .venv/Scripts/python.exe -m research.sweep --spec configs/search_static_robust.json
+
+Sweep progress and all per-trial predictions/metrics are retained under the run
+directory. A smoke --limit is explicitly tagged and cannot stand for full
+development selection. The clean sweep is exploratory; freezing final settings
+requires review of the full family-balanced robustness criterion.
+
+PowerShell can return a nonzero shell status when native dependency warnings
+are redirected despite successful Python completion. Validate run.json status
+and required output hashes; never infer experimental success from the last
+console line alone. Avoid ErrorActionPreference=Stop around model commands.

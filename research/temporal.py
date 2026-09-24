@@ -33,7 +33,14 @@ def fusion(audio, visual, *, mode="fixed", alpha0=0.45, beta=1.0, available=(Tru
     a, v = validate_scores(audio), validate_scores(visual)
     if a.shape != v.shape or not 0 < alpha0 < 1 or beta < 0:
         raise ValueError("Invalid fusion inputs")
+    if mode not in {"fixed","reliability","hard","audio","visual"}:
+        raise ValueError(f"Unknown fusion rule: {mode}")
     ra, rv = reliability(a), reliability(v)
+    # A unimodal control must never fall back to the other modality.
+    if mode=="audio":
+        return a.copy() if available[0] else np.zeros_like(a),1.0,(ra,rv)
+    if mode=="visual":
+        return v.copy() if available[1] else np.zeros_like(v),0.0,(ra,rv)
     if not any(available):
         return np.zeros_like(a), alpha0, (ra,rv)
     if not available[0]:

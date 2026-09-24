@@ -49,6 +49,8 @@ def environment_summary() -> dict:
         "utc": dt.datetime.now(dt.timezone.utc).isoformat(),
         "python": sys.version, "executable": sys.executable, "platform": platform.platform(),
         "packages": packages,
+        "thread_environment": {key:os.environ.get(key) for key in
+            ("OMP_NUM_THREADS","MKL_NUM_THREADS","OPENBLAS_NUM_THREADS","NUMEXPR_NUM_THREADS")},
         "hardware": {"ram_bytes": psutil.virtual_memory().total, "cpu_logical": os.cpu_count(),
                      "disk_free_bytes": shutil.disk_usage(ROOT).free,
                      "gpu": command_output(["nvidia-smi", "--query-gpu=name,driver_version,memory.total",
@@ -69,6 +71,18 @@ def append_manifest(record: dict, root: Path = ROOT / "results") -> None:
             raise OSError("Incomplete manifest append")
     finally:
         os.close(descriptor)
+
+class TeeStream:
+    """Preserve each run's console output even when a shell log is reused."""
+    def __init__(self,original,record):
+        self.original,self.record=original,record
+    def write(self,text):
+        self.record.write(text)
+        return self.original.write(text)
+    def flush(self):
+        self.record.flush();self.original.flush()
+    def __getattr__(self,name):
+        return getattr(self.original,name)
 
 class RunRecord:
     """Refuses to overwrite a run. Exceptions retain a failed terminal record."""
@@ -95,6 +109,7 @@ class RunRecord:
                            "files": {p.relative_to(ROOT).as_posix(): sha256(p) for p in source_files}}
         self.record = {
             "run_id": self.run_id, "kind": self.kind, "status": "running",
+            "process_id": os.getpid(),
             "started_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
             "command": sys.argv, "seed": self.seed, "config": self.config,
             "dataset_population": self.population, "checkpoints": self.checkpoints,
@@ -103,6 +118,11 @@ class RunRecord:
         write_json(self.path / "run.json", self.record)
         write_json(self.path / "config.json", self.config)
         write_json(self.path / "population.json", self.population)
+        self.original_stdout,self.original_stderr=sys.stdout,sys.stderr
+        self.stdout_log=(self.path/"stdout.log").open("w",encoding="utf-8",buffering=1)
+        self.stderr_log=(self.path/"stderr.log").open("w",encoding="utf-8",buffering=1)
+        sys.stdout=TeeStream(self.original_stdout,self.stdout_log)
+        sys.stderr=TeeStream(self.original_stderr,self.stderr_log)
         return self
 
     def finish(self, *, metrics, predictions, diagnostics):
@@ -114,6 +134,14 @@ class RunRecord:
         self.metrics = metrics
 
     def __exit__(self, exc_type, exc, tb):
+        if exc is not None:
+            self.stderr_log.write("".join(traceback.format_exception(exc_type,exc,tb)))
+        sys.stdout,sys.stderr=self.original_stdout,self.original_stderr
+        self.stdout_log.close();self.stderr_log.close()
+        self.record["console_logs"]=["stdout.log","stderr.log"]
+        self.record["output_sha256"]={name:sha256(self.path/name) for name in
+            ("metrics.json","predictions.json","diagnostics.json","config.json","population.json","stdout.log","stderr.log")
+            if (self.path/name).is_file()}
         self.record["runtime_seconds"] = time.perf_counter() - self.started
         self.record["finished_utc"] = dt.datetime.now(dt.timezone.utc).isoformat()
         self.record["status"] = "completed" if exc is None and self.metrics is not None else "failed"

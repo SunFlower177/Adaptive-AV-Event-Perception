@@ -1,0 +1,8 @@
+{
+  "search": "static_baseline_27_per_normalization",
+  "base_config": "configs/a0_segment.yaml",
+  "population": "configs/llp_development_available.json",
+  "include_candidate_control": true,
+  "condition_scope": "clean",
+  "preregistration": "Engineering screen; same 27 scalar combinations per normalization; no final setting selected from clean-only results."
+}

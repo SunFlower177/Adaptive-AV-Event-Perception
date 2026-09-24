@@ -34,7 +34,11 @@ class CausalFeatureStream:
             raise ValueError("Future raw observation")
         if observed_visual_time < 0 or observed_visual_time > emission_time - 0.5 + 1e-8:
             raise ValueError("Visual protocol samples at or before the bin midpoint")
-        self.audio = np.concatenate((self.audio, chunk))[-self.capacity:].copy()
+        retained_samples=int(round((observed_audio_end-max(0,emission_time-self.encoder.audio_window_seconds))
+                                   *self.sample_rate))
+        if not 0<retained_samples<=self.capacity:
+            raise ValueError("Observed samples do not cover the declared trailing window")
+        self.audio = np.concatenate((self.audio, chunk))[-retained_samples:].copy()
         waveform = self.audio
         if self.sample_rate != 48000:
             import librosa
