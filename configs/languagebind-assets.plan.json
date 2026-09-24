@@ -1,0 +1,221 @@
+{
+  "models": [
+    {
+      "files": [
+        {
+          "bytes": 4614,
+          "expected_lfs_sha256": null,
+          "file": "config.json",
+          "git_blob": "489a204fbbf88be178913631a47eabbcb6103709"
+        },
+        {
+          "bytes": 524657,
+          "expected_lfs_sha256": null,
+          "file": "merges.txt",
+          "git_blob": "bbfec752c9a675946c6dce106def6f35c882dcc2"
+        },
+        {
+          "bytes": 316,
+          "expected_lfs_sha256": null,
+          "file": "preprocessor_config.json",
+          "git_blob": "5a12a1eb250987a4eee0e3e7d7338c4b22724be1"
+        },
+        {
+          "bytes": 1710619975,
+          "expected_lfs_sha256": "99c9382819ef4021e9b2600f030f267d18cc4d5dad39928fdd83ed48887e94bd",
+          "file": "pytorch_model.bin",
+          "git_blob": "8026d7949f4c3a685a22fc47f7f1a6c55b6e7e8b"
+        },
+        {
+          "bytes": 472,
+          "expected_lfs_sha256": null,
+          "file": "special_tokens_map.json",
+          "git_blob": "2c2130b544c0c5a72d5d00da071ba130a9800fb2"
+        },
+        {
+          "bytes": 2224053,
+          "expected_lfs_sha256": null,
+          "file": "tokenizer.json",
+          "git_blob": "c450dc623f789418ff9dcce68b0df76ffba82b99"
+        },
+        {
+          "bytes": 814,
+          "expected_lfs_sha256": null,
+          "file": "tokenizer_config.json",
+          "git_blob": "6617e046bbb5137b664583a54f719f246ed7f6d1"
+        },
+        {
+          "bytes": 862328,
+          "expected_lfs_sha256": null,
+          "file": "vocab.json",
+          "git_blob": "182766ce89b439768edadda342519f33802f5364"
+        }
+      ],
+      "gated": false,
+      "license": "mit",
+      "repo": "LanguageBind/LanguageBind_Image",
+      "requested_repo": "LanguageBind/LanguageBind_Image",
+      "revision": "d8c2e37b439f4fc47c649dc8b90cdcd3a4e0c80e"
+    },
+    {
+      "files": [
+        {
+          "bytes": 4709,
+          "expected_lfs_sha256": null,
+          "file": "config.json",
+          "git_blob": "47a86f81c46a4d0db3d0b3cb5b902851d6aebe84"
+        },
+        {
+          "bytes": 524657,
+          "expected_lfs_sha256": null,
+          "file": "merges.txt",
+          "git_blob": "bbfec752c9a675946c6dce106def6f35c882dcc2"
+        },
+        {
+          "bytes": 1712043213,
+          "expected_lfs_sha256": "b0fbb6a2703c1021d754262b5dde79e69f83b0b53763d327366e4d93efa15253",
+          "file": "pytorch_model.bin",
+          "git_blob": "e18560623120c518e1561c3eeeeadc53a880d439"
+        },
+        {
+          "bytes": 472,
+          "expected_lfs_sha256": null,
+          "file": "special_tokens_map.json",
+          "git_blob": "2c2130b544c0c5a72d5d00da071ba130a9800fb2"
+        },
+        {
+          "bytes": 2224053,
+          "expected_lfs_sha256": null,
+          "file": "tokenizer.json",
+          "git_blob": "c450dc623f789418ff9dcce68b0df76ffba82b99"
+        },
+        {
+          "bytes": 814,
+          "expected_lfs_sha256": null,
+          "file": "tokenizer_config.json",
+          "git_blob": "c4bd00e3dd9152a725e2d266d9678c1c9b3389ed"
+        },
+        {
+          "bytes": 862328,
+          "expected_lfs_sha256": null,
+          "file": "vocab.json",
+          "git_blob": "182766ce89b439768edadda342519f33802f5364"
+        }
+      ],
+      "gated": false,
+      "license": "mit",
+      "repo": "LanguageBind/LanguageBind_Audio_FT",
+      "requested_repo": "LanguageBind/LanguageBind_Audio_FT",
+      "revision": "4820c496563c46acfb1ff9a486fae5319f16257e"
+    },
+    {
+      "files": [
+        {
+          "bytes": 4613,
+          "expected_lfs_sha256": null,
+          "file": "config.json",
+          "git_blob": "7ebf36dc4a52696b7a753d345a4186a7b1a9b8a3"
+        },
+        {
+          "bytes": 524657,
+          "expected_lfs_sha256": null,
+          "file": "merges.txt",
+          "git_blob": "bbfec752c9a675946c6dce106def6f35c882dcc2"
+        },
+        {
+          "bytes": 2114783469,
+          "expected_lfs_sha256": "9c848bd467d20e44b5095a112a3dd946f352c29fcbf17ac08d08ee02a71b9385",
+          "file": "pytorch_model.bin",
+          "git_blob": "62d5641b76a2c8611fbf1dee37c36d6c40062668"
+        },
+        {
+          "bytes": 472,
+          "expected_lfs_sha256": null,
+          "file": "special_tokens_map.json",
+          "git_blob": "2c2130b544c0c5a72d5d00da071ba130a9800fb2"
+        },
+        {
+          "bytes": 2224053,
+          "expected_lfs_sha256": null,
+          "file": "tokenizer.json",
+          "git_blob": "c450dc623f789418ff9dcce68b0df76ffba82b99"
+        },
+        {
+          "bytes": 814,
+          "expected_lfs_sha256": null,
+          "file": "tokenizer_config.json",
+          "git_blob": "8c868c2e634a1973671ae221f9e4e0db45370e6e"
+        },
+        {
+          "bytes": 862328,
+          "expected_lfs_sha256": null,
+          "file": "vocab.json",
+          "git_blob": "182766ce89b439768edadda342519f33802f5364"
+        }
+      ],
+      "gated": false,
+      "license": "mit",
+      "repo": "LanguageBind/LanguageBind_Video_FT",
+      "requested_repo": "LanguageBind/LanguageBind_Video_FT",
+      "revision": "13f52c20ce666a7d017bcd00522039f4ab034a66"
+    },
+    {
+      "files": [
+        {
+          "bytes": 4614,
+          "expected_lfs_sha256": null,
+          "file": "config.json",
+          "git_blob": "489a204fbbf88be178913631a47eabbcb6103709"
+        },
+        {
+          "bytes": 524657,
+          "expected_lfs_sha256": null,
+          "file": "merges.txt",
+          "git_blob": "bbfec752c9a675946c6dce106def6f35c882dcc2"
+        },
+        {
+          "bytes": 316,
+          "expected_lfs_sha256": null,
+          "file": "preprocessor_config.json",
+          "git_blob": "5a12a1eb250987a4eee0e3e7d7338c4b22724be1"
+        },
+        {
+          "bytes": 1710619975,
+          "expected_lfs_sha256": "99c9382819ef4021e9b2600f030f267d18cc4d5dad39928fdd83ed48887e94bd",
+          "file": "pytorch_model.bin",
+          "git_blob": "8026d7949f4c3a685a22fc47f7f1a6c55b6e7e8b"
+        },
+        {
+          "bytes": 472,
+          "expected_lfs_sha256": null,
+          "file": "special_tokens_map.json",
+          "git_blob": "2c2130b544c0c5a72d5d00da071ba130a9800fb2"
+        },
+        {
+          "bytes": 2224053,
+          "expected_lfs_sha256": null,
+          "file": "tokenizer.json",
+          "git_blob": "c450dc623f789418ff9dcce68b0df76ffba82b99"
+        },
+        {
+          "bytes": 814,
+          "expected_lfs_sha256": null,
+          "file": "tokenizer_config.json",
+          "git_blob": "6617e046bbb5137b664583a54f719f246ed7f6d1"
+        },
+        {
+          "bytes": 862328,
+          "expected_lfs_sha256": null,
+          "file": "vocab.json",
+          "git_blob": "182766ce89b439768edadda342519f33802f5364"
+        }
+      ],
+      "gated": false,
+      "license": "mit",
+      "repo": "LanguageBind/LanguageBind_Image",
+      "requested_repo": "lb203/LanguageBind_Image",
+      "revision": "d8c2e37b439f4fc47c649dc8b90cdcd3a4e0c80e"
+    }
+  ],
+  "public_metadata_review_only": true
+}

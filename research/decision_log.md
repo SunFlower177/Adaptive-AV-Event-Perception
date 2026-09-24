@@ -165,3 +165,32 @@ The experiment-integrity audit checked 66 terminal records and available source
 archives without errors. Earlier records lack recorded hashes for their output
 files; this limitation is explicit. New runs additionally hash metrics,
 predictions, diagnostics, configs, populations and per-run console logs.
+
+## Confirmation availability and causal controls (24 September)
+
+LLP confirmation acquisition completed: 340 usable of 449 predefined IDs, all
+25 categories represented; 109 failures are retained without replacements.
+The frozen IDs and receipt hashes are recorded under configs/ and
+results/processed/populations/. No confirmation quality results were inspected.
+Bounded two-worker acquisition of the predefined 1,200 test IDs has started.
+
+The equal-budget offline robustness sweep remains active. While it owns the
+GPU, prepare a nine-setting CPU-only causal baseline grid from the existing
+scalar ranges. This is justified by the absence of offline verification in A4,
+not by observed causal grid results. A5 receives the A4-selected baseline
+settings and offline-selected component settings without another component grid.
+
+LanguageBind public revisions downloaded successfully with verified hashes
+(5,548,297,881 bytes). All three preserved inference branches loaded on CPU
+without missing/unexpected/mismatched checkpoint keys; synthetic image/audio
+and video/audio outputs were finite. GPU compatibility and task confirmation
+remain pending. No new package installation was necessary.
+
+A clean development reliability audit is exploratory. Its descriptive squared
+score-error comparison uses default static alpha, not the tuned static control.
+It does not establish an A1 F1 improvement. Per-segment z-normalization is
+invariant to positive affine raw-score transformations away from its numerical
+floor, so the entropy proxy cannot detect degradation expressed only as an
+affine score compression. Confident errors and legitimate off-screen events
+remain potential failure modes. Keep the declared method until task evidence
+justifies the single permitted revision.

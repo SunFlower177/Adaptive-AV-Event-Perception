@@ -1,0 +1,815 @@
+{
+  "absent_classes": [],
+  "available": 340,
+  "expected": 449,
+  "label_counts": {
+    "Accordion": 16,
+    "Acoustic_guitar": 27,
+    "Baby_cry_infant_cry": 12,
+    "Baby_laughter": 5,
+    "Banjo": 6,
+    "Basketball_bounce": 17,
+    "Blender": 10,
+    "Car": 22,
+    "Cat": 12,
+    "Cello": 23,
+    "Chainsaw": 15,
+    "Cheering": 21,
+    "Chicken_rooster": 17,
+    "Clapping": 23,
+    "Dog": 36,
+    "Fire_alarm": 6,
+    "Frying_(food)": 8,
+    "Helicopter": 21,
+    "Lawn_mower": 9,
+    "Motorcycle": 14,
+    "Singing": 41,
+    "Speech": 184,
+    "Telephone_bell_ringing": 3,
+    "Vacuum_cleaner": 20,
+    "Violin_fiddle": 45
+  },
+  "missing": [
+    {
+      "clip_id": "0F2XPtG9pJM_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 0F2XPtG9pJM: Downloading webpage\n[youtube] 0F2XPtG9pJM: Downloading visionos player API JSON\n\nERROR: [youtube] 0F2XPtG9pJM: Private video\n"
+    },
+    {
+      "clip_id": "0dhEeSX-59I_25_35",
+      "reason": "Media does not cover all bin midpoints: end=9.4"
+    },
+    {
+      "clip_id": "0oUbMWJgokM_170_180",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 0oUbMWJgokM: Downloading webpage\n[youtube] 0oUbMWJgokM: Downloading visionos player API JSON\n\nERROR: [youtube] 0oUbMWJgokM: Private video\n"
+    },
+    {
+      "clip_id": "1BPMaFuSk5Y_12_22",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 1BPMaFuSk5Y: Downloading webpage\n[youtube] 1BPMaFuSk5Y: Downloading visionos player API JSON\n\nWARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] 1BPMaFuSk5Y: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n"
+    },
+    {
+      "clip_id": "1BgsmndYANA_27_37",
+      "reason": "Media does not cover all bin midpoints: end=9.466667"
+    },
+    {
+      "clip_id": "20ysZc0Bp5o_10_20",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 20ysZc0Bp5o: Downloading webpage\n[youtube] 20ysZc0Bp5o: Downloading visionos player API JSON\n[youtube] 20ysZc0Bp5o: Downloading m3u8 information\n[info] 20ysZc0Bp5o: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "2U6WeaRLEds_140_150",
+      "reason": "Expected one ranged media file, got []"
+    },
+    {
+      "clip_id": "2dih3AAlObo_10_20",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 2dih3AAlObo: Downloading webpage\n[youtube] 2dih3AAlObo: Downloading visionos player API JSON\n\nERROR: [youtube] 2dih3AAlObo: Private video\n"
+    },
+    {
+      "clip_id": "2jb3oGyRnWg_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 2jb3oGyRnWg: Downloading webpage\n[youtube] 2jb3oGyRnWg: Downloading initial data API JSON\n[youtube] 2jb3oGyRnWg: Downloading visionos player API JSON\n\nWARNING: [youtube] unable to extract yt initial data; please report this issue on  <URL> , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U\nWARNING: [youtube] Incomplete data received in embedded initial data; re-fetching using API.\nERROR: [youtube] 2jb3oGyRnWg: Private video\n"
+    },
+    {
+      "clip_id": "2uNBP5Bm2to_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 2uNBP5Bm2to: Downloading webpage\n[youtube] 2uNBP5Bm2to: Downloading visionos player API JSON\n\nERROR: [youtube] 2uNBP5Bm2to: This video is unavailable\n"
+    },
+    {
+      "clip_id": "3aO1wVxQhUk_590_600",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 3aO1wVxQhUk: Downloading webpage\n[youtube] 3aO1wVxQhUk: Downloading visionos player API JSON\n[youtube] 3aO1wVxQhUk: Downloading m3u8 information\n[info] 3aO1wVxQhUk: Downloading 1 format(s): 605+140\n[hlsnative] Downloading m3u8 manifest\n[hlsnative] Total fragments: 161\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\3aO1wVxQhUk_590_600\\source.f605.mp4\n[download] Download completed\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "3c70Lv8GH48_90_100",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 3c70Lv8GH48: Downloading webpage\n[youtube] 3c70Lv8GH48: Downloading visionos player API JSON\n\nERROR: [youtube] 3c70Lv8GH48: Private video\n"
+    },
+    {
+      "clip_id": "3oZLoVYIHFQ_50_60",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 3oZLoVYIHFQ: Downloading webpage\n[youtube] 3oZLoVYIHFQ: Downloading visionos player API JSON\n[youtube] 3oZLoVYIHFQ: Downloading m3u8 information\n[info] 3oZLoVYIHFQ: Downloading 1 format(s): 605+140\n[hlsnative] Downloading m3u8 manifest\n[hlsnative] Total fragments: 25\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\3oZLoVYIHFQ_50_60\\source.f605.mp4\n[download] Download completed\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "3zWX4iDWwTE_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 3zWX4iDWwTE: Downloading webpage\n[youtube] 3zWX4iDWwTE: Downloading visionos player API JSON\n\nERROR: [youtube] 3zWX4iDWwTE: Private video\n"
+    },
+    {
+      "clip_id": "403Hzy9-EsY_550_560",
+      "reason": "Expected one ranged media file, got []"
+    },
+    {
+      "clip_id": "4rYS7GAZNVg_18_28",
+      "reason": "Media does not cover all bin midpoints: end=9.4"
+    },
+    {
+      "clip_id": "530yiQ7x99E_570_580",
+      "reason": "Expected one ranged media file, got []"
+    },
+    {
+      "clip_id": "5FmalezMAls_13_23",
+      "reason": "Media does not cover all bin midpoints: end=9.009"
+    },
+    {
+      "clip_id": "5Q2UcVku9-E_150_160",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 5Q2UcVku9-E: Downloading webpage\n[youtube] 5Q2UcVku9-E: Downloading visionos player API JSON\n\nERROR: [youtube] 5Q2UcVku9-E: This video is unavailable\n"
+    },
+    {
+      "clip_id": "5XyD3q9WOJQ_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 5XyD3q9WOJQ: Downloading webpage\n[youtube] 5XyD3q9WOJQ: Downloading visionos player API JSON\n\nERROR: [youtube] 5XyD3q9WOJQ: Video unavailable\n"
+    },
+    {
+      "clip_id": "6-2SCYUDBZw_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 6-2SCYUDBZw: Downloading webpage\n[youtube] 6-2SCYUDBZw: Downloading visionos player API JSON\n\nERROR: [youtube] 6-2SCYUDBZw: This video is unavailable\n"
+    },
+    {
+      "clip_id": "6BwASiY-tzU_21_31",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 6BwASiY-tzU: Downloading webpage\n[youtube] 6BwASiY-tzU: Downloading visionos player API JSON\n\nERROR: [youtube] 6BwASiY-tzU: This video is unavailable\n"
+    },
+    {
+      "clip_id": "6Ix6axuXbnA_470_480",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 6Ix6axuXbnA: Downloading webpage\n[youtube] 6Ix6axuXbnA: Downloading visionos player API JSON\n\nERROR: [youtube] 6Ix6axuXbnA: This video is unavailable\n"
+    },
+    {
+      "clip_id": "6bmJLRXrH-g_11_21",
+      "reason": "Media does not cover all bin midpoints: end=9.066667"
+    },
+    {
+      "clip_id": "6mBfajqi1pg_560_570",
+      "reason": "Expected one ranged media file, got []"
+    },
+    {
+      "clip_id": "6w0A1-5O9bI_70_80",
+      "reason": "Media does not cover all bin midpoints: end=9.333333"
+    },
+    {
+      "clip_id": "7ECzsh5EkP8_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 7ECzsh5EkP8: Downloading webpage\n[youtube] 7ECzsh5EkP8: Downloading visionos player API JSON\n[youtube] 7ECzsh5EkP8: This video is age-restricted; some formats may be missing without authentication. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n[youtube] 7ECzsh5EkP8: Downloading web embedded client config\n[youtube] 7ECzsh5EkP8: Downloading player 7460dd14-main\n[youtube] 7ECzsh5EkP8: Downloading web embedded player API JSON\n\nERROR: [youtube] 7ECzsh5EkP8: Sign in to confirm your age. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n"
+    },
+    {
+      "clip_id": "7LjcPsua1Vw_170_180",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 7LjcPsua1Vw: Downloading webpage\n[youtube] 7LjcPsua1Vw: Downloading visionos player API JSON\n\nERROR: [youtube] 7LjcPsua1Vw: Video unavailable\n"
+    },
+    {
+      "clip_id": "7USy-jxSsUg_30_40",
+      "reason": "Media does not cover all bin midpoints: end=9.0"
+    },
+    {
+      "clip_id": "7Y0xgnuuFW4_21_31",
+      "reason": "Media does not cover all bin midpoints: end=9.009"
+    },
+    {
+      "clip_id": "7Z9KzMO4hbM_180_190",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 7Z9KzMO4hbM: Downloading webpage\n[youtube] 7Z9KzMO4hbM: Downloading visionos player API JSON\n\nERROR: [youtube] 7Z9KzMO4hbM: Private video\n"
+    },
+    {
+      "clip_id": "7mrVq35XPrk_330_340",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 7mrVq35XPrk: Downloading webpage\n[youtube] 7mrVq35XPrk: Downloading visionos player API JSON\n\nERROR: [youtube] 7mrVq35XPrk: This video is unavailable\n"
+    },
+    {
+      "clip_id": "9H1fa9-f3q0_420_430",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 9H1fa9-f3q0: Downloading webpage\n[youtube] 9H1fa9-f3q0: Downloading visionos player API JSON\n\nERROR: [youtube] 9H1fa9-f3q0: Video unavailable\n"
+    },
+    {
+      "clip_id": "9fcxPwWzDM0_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 9fcxPwWzDM0: Downloading webpage\n[youtube] 9fcxPwWzDM0: Downloading visionos player API JSON\n\nERROR: [youtube] 9fcxPwWzDM0: Video unavailable\n"
+    },
+    {
+      "clip_id": "9xszRnKqoTU_270_280",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] 9xszRnKqoTU: Downloading webpage\n[youtube] 9xszRnKqoTU: Downloading visionos player API JSON\n\nERROR: [youtube] 9xszRnKqoTU: Private video\n"
+    },
+    {
+      "clip_id": "ABBJDDsYT68_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] ABBJDDsYT68: Downloading webpage\n[youtube] ABBJDDsYT68: Downloading visionos player API JSON\n\nERROR: [youtube] ABBJDDsYT68: This video is unavailable\n"
+    },
+    {
+      "clip_id": "AErPqu3A5SI_250_260",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] AErPqu3A5SI: Downloading webpage\n[youtube] AErPqu3A5SI: Downloading visionos player API JSON\n\nERROR: [youtube] AErPqu3A5SI: This video has been removed for violating YouTube's Community Guidelines\n"
+    },
+    {
+      "clip_id": "ARZFi1PaUko_30_40",
+      "reason": "Expected one ranged media file, got []"
+    },
+    {
+      "clip_id": "AaITIVxmm2w_120_130",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] AaITIVxmm2w: Downloading webpage\n[youtube] AaITIVxmm2w: Downloading visionos player API JSON\n[youtube] AaITIVxmm2w: Downloading m3u8 information\n[info] AaITIVxmm2w: Downloading 1 format(s): 136+140\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\AaITIVxmm2w_120_130\\source.f136.mp4\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "AsY6Bqnp8I0_590_600",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] AsY6Bqnp8I0: Downloading webpage\n[youtube] AsY6Bqnp8I0: Downloading visionos player API JSON\n[youtube] AsY6Bqnp8I0: Downloading m3u8 information\n[info] AsY6Bqnp8I0: Downloading 1 format(s): 136+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "AtHewToyLTc_21_31",
+      "reason": "Media does not cover all bin midpoints: end=8.975266999999999"
+    },
+    {
+      "clip_id": "B8CXFCBwBxs_540_550",
+      "reason": "Expected one ranged media file, got []"
+    },
+    {
+      "clip_id": "BLi6DZmr_fU_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] BLi6DZmr_fU: Downloading webpage\n[youtube] BLi6DZmr_fU: Downloading visionos player API JSON\n\nERROR: [youtube] BLi6DZmr_fU: Private video\n"
+    },
+    {
+      "clip_id": "BP4Z8KmDLHw_25_35",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] BP4Z8KmDLHw: Downloading webpage\n[youtube] BP4Z8KmDLHw: Downloading visionos player API JSON\n\nERROR: [youtube] BP4Z8KmDLHw: Video unavailable\n"
+    },
+    {
+      "clip_id": "BQmyfqCv4bc_40_50",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] BQmyfqCv4bc: Downloading webpage\n[youtube] BQmyfqCv4bc: Downloading visionos player API JSON\n\nERROR: [youtube] BQmyfqCv4bc: Video unavailable\n"
+    },
+    {
+      "clip_id": "BbB_Gks17K0_50_60",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] BbB_Gks17K0: Downloading webpage\n[youtube] BbB_Gks17K0: Downloading visionos player API JSON\n\nERROR: [youtube] BbB_Gks17K0: This video is unavailable\n"
+    },
+    {
+      "clip_id": "BrH-NJpiTOo_90_100",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] BrH-NJpiTOo: Downloading webpage\n[youtube] BrH-NJpiTOo: Downloading visionos player API JSON\n\nERROR: [youtube] BrH-NJpiTOo: This video has been removed for violating YouTube's Terms of Service\n"
+    },
+    {
+      "clip_id": "BtjZjdUqzvY_4_14",
+      "reason": "Media does not cover all bin midpoints: end=9.0"
+    },
+    {
+      "clip_id": "CVV6bhSYphc_550_560",
+      "reason": "Expected one ranged media file, got []"
+    },
+    {
+      "clip_id": "CVti4WjWXcQ_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] CVti4WjWXcQ: Downloading webpage\n[youtube] CVti4WjWXcQ: Downloading visionos player API JSON\n\nERROR: [youtube] CVti4WjWXcQ: Private video\n"
+    },
+    {
+      "clip_id": "Cj8EEprq2pU_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] Cj8EEprq2pU: Downloading webpage\n[youtube] Cj8EEprq2pU: Downloading visionos player API JSON\n\nERROR: [youtube] Cj8EEprq2pU: This video has been removed for violating YouTube's Terms of Service\n"
+    },
+    {
+      "clip_id": "CxtwZM-7k1M_80_90",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] CxtwZM-7k1M: Downloading webpage\n[youtube] CxtwZM-7k1M: Downloading visionos player API JSON\n\nERROR: [youtube] CxtwZM-7k1M: Private video\n"
+    },
+    {
+      "clip_id": "Cyi2fuiswx8_27_37",
+      "reason": "Media does not cover all bin midpoints: end=9.042"
+    },
+    {
+      "clip_id": "DDVbCC9GbGE_50_60",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] DDVbCC9GbGE: Downloading webpage\n[youtube] DDVbCC9GbGE: Downloading visionos player API JSON\n\nERROR: [youtube] DDVbCC9GbGE: Private video\n"
+    },
+    {
+      "clip_id": "DmfGwmAWqK0_210_220",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] DmfGwmAWqK0: Downloading webpage\n[youtube] DmfGwmAWqK0: Downloading visionos player API JSON\n\nERROR: [youtube] DmfGwmAWqK0: Private video\n"
+    },
+    {
+      "clip_id": "E3bKVGHsA7I_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] E3bKVGHsA7I: Downloading webpage\n[youtube] E3bKVGHsA7I: Downloading visionos player API JSON\n\nERROR: [youtube] E3bKVGHsA7I: This video is unavailable\n"
+    },
+    {
+      "clip_id": "E5mV1b1ol6Y_0_10",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] E5mV1b1ol6Y: Downloading webpage\n[youtube] E5mV1b1ol6Y: Downloading visionos player API JSON\n[youtube] E5mV1b1ol6Y: Downloading m3u8 information\n[info] E5mV1b1ol6Y: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "EOeWgyrX-q8_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] EOeWgyrX-q8: Downloading webpage\n[youtube] EOeWgyrX-q8: Downloading visionos player API JSON\n\nERROR: [youtube] EOeWgyrX-q8: This video is unavailable\n"
+    },
+    {
+      "clip_id": "EuQ6qqoAdUE_290_300",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] EuQ6qqoAdUE: Downloading webpage\n[youtube] EuQ6qqoAdUE: Downloading visionos player API JSON\n\nERROR: [youtube] EuQ6qqoAdUE: Private video\n"
+    },
+    {
+      "clip_id": "F7CqvjjkHyA_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] F7CqvjjkHyA: Downloading webpage\n[youtube] F7CqvjjkHyA: Downloading visionos player API JSON\n\nERROR: [youtube] F7CqvjjkHyA: Private video\n"
+    },
+    {
+      "clip_id": "FHvhhlwmJ3A_20_30",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] FHvhhlwmJ3A: Downloading webpage\n[youtube] FHvhhlwmJ3A: Downloading visionos player API JSON\n\nERROR: [youtube] FHvhhlwmJ3A: This video is unavailable\n"
+    },
+    {
+      "clip_id": "FXM8uAh3nS8_70_80",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] FXM8uAh3nS8: Downloading webpage\n[youtube] FXM8uAh3nS8: Downloading visionos player API JSON\n\nERROR: [youtube] FXM8uAh3nS8: Video unavailable\n"
+    },
+    {
+      "clip_id": "FbcZx5syfXE_0_10",
+      "reason": "Expected one ranged media file, got []"
+    },
+    {
+      "clip_id": "FoTOD4HkfAM_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] FoTOD4HkfAM: Downloading webpage\n[youtube] FoTOD4HkfAM: Downloading visionos player API JSON\n[youtube] FoTOD4HkfAM: Downloading m3u8 information\n[info] FoTOD4HkfAM: Downloading 1 format(s): 606+140\n[hlsnative] Downloading m3u8 manifest\n[hlsnative] Total fragments: 27\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\FoTOD4HkfAM_30_40\\source.f606.mp4\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 19 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 20 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 21 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 22 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 23 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 24 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 25 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 26 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 27 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 28 ...\n[download] Download completed\n\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "GB93d-uKICQ_310_320",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] GB93d-uKICQ: Downloading webpage\n[youtube] GB93d-uKICQ: Downloading visionos player API JSON\n\nERROR: [youtube] GB93d-uKICQ: Private video\n"
+    },
+    {
+      "clip_id": "GBJGRSP2JFg_20_30",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] GBJGRSP2JFg: Downloading webpage\n[youtube] GBJGRSP2JFg: Downloading visionos player API JSON\n\nERROR: [youtube] GBJGRSP2JFg: This video is unavailable\n"
+    },
+    {
+      "clip_id": "GREbxPMiiFU_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] GREbxPMiiFU: Downloading webpage\n[youtube] GREbxPMiiFU: Downloading visionos player API JSON\n\nWARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] GREbxPMiiFU: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n"
+    },
+    {
+      "clip_id": "GWg7TQYUHFo_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] GWg7TQYUHFo: Downloading webpage\n[youtube] GWg7TQYUHFo: Downloading visionos player API JSON\n\nERROR: [youtube] GWg7TQYUHFo: This video has been removed for violating YouTube's Terms of Service\n"
+    },
+    {
+      "clip_id": "GXdiEb8fkVQ_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] GXdiEb8fkVQ: Downloading webpage\n[youtube] GXdiEb8fkVQ: Downloading visionos player API JSON\n\nERROR: [youtube] GXdiEb8fkVQ: This video is unavailable\n"
+    },
+    {
+      "clip_id": "GY-a6Wh7o_g_60_70",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] GY-a6Wh7o_g: Downloading webpage\n[youtube] GY-a6Wh7o_g: Downloading visionos player API JSON\n\nERROR: [youtube] GY-a6Wh7o_g: This video is unavailable\n"
+    },
+    {
+      "clip_id": "GilJAJTcmo8_13_23",
+      "reason": "Media does not cover all bin midpoints: end=8.940603000000001"
+    },
+    {
+      "clip_id": "GjoLR-sdj78_280_290",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] GjoLR-sdj78: Downloading webpage\n[youtube] GjoLR-sdj78: Downloading visionos player API JSON\n[youtube] GjoLR-sdj78: Downloading m3u8 information\n[info] GjoLR-sdj78: Downloading 1 format(s): 136+140\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\GjoLR-sdj78_280_290\\source.f136.mp4\n[download] Got error: 7004718 bytes read, 3417231 more expected. Retrying (1/1)...\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\GjoLR-sdj78_280_290\\source.f136.mp4\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\GjoLR-sdj78_280_290\\source.f140.m4a\n[download] Download completed\n\nERROR: \n[download] Got error: 976430 bytes read, 9026285 more expected. Giving up after 1 retries\n"
+    },
+    {
+      "clip_id": "GmxS8d0B1QE_20_30",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] GmxS8d0B1QE: Downloading webpage\n[youtube] GmxS8d0B1QE: Downloading visionos player API JSON\n[youtube] GmxS8d0B1QE: Downloading m3u8 information\n[info] GmxS8d0B1QE: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "GpPcLJ0b40o_140_150",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] GpPcLJ0b40o: Downloading webpage\n[youtube] GpPcLJ0b40o: Downloading visionos player API JSON\n[youtube] GpPcLJ0b40o: Downloading m3u8 information\n[info] GpPcLJ0b40o: Downloading 1 format(s): 136+140\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\GpPcLJ0b40o_140_150\\source.f136.mp4\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "GvCEvNg0a9w_30_40",
+      "reason": "Media does not cover all bin midpoints: end=9.242199999999999"
+    },
+    {
+      "clip_id": "GzXz1u955mo_170_180",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] GzXz1u955mo: Downloading webpage\n[youtube] GzXz1u955mo: Downloading visionos player API JSON\n\nERROR: [youtube] GzXz1u955mo: Private video\n"
+    },
+    {
+      "clip_id": "H1u4PtqVFMg_370_380",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] H1u4PtqVFMg: Downloading webpage\n[youtube] H1u4PtqVFMg: Downloading visionos player API JSON\n\nERROR: [youtube] H1u4PtqVFMg: Private video\n"
+    },
+    {
+      "clip_id": "H8_q1ovRwv8_90_100",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] H8_q1ovRwv8: Downloading webpage\n[youtube] H8_q1ovRwv8: Downloading visionos player API JSON\n\nERROR: [youtube] H8_q1ovRwv8: This video has been removed for violating YouTube's Terms of Service\n"
+    },
+    {
+      "clip_id": "HLSZ-Me0hgg_510_520",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] HLSZ-Me0hgg: Downloading webpage\n[youtube] HLSZ-Me0hgg: Downloading visionos player API JSON\n\nERROR: [youtube] HLSZ-Me0hgg: Private video\n"
+    },
+    {
+      "clip_id": "Hd4Lrewto7Q_20_30",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] Hd4Lrewto7Q: Downloading webpage\n[youtube] Hd4Lrewto7Q: Downloading visionos player API JSON\n\nERROR: [youtube] Hd4Lrewto7Q: Private video\n"
+    },
+    {
+      "clip_id": "HsFjrit3z4M_310_320",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] HsFjrit3z4M: Downloading webpage\n[youtube] HsFjrit3z4M: Downloading visionos player API JSON\n\nERROR: [youtube] HsFjrit3z4M: Video unavailable\n"
+    },
+    {
+      "clip_id": "HxPdX8caIaM_10_20",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] HxPdX8caIaM: Downloading webpage\n[youtube] HxPdX8caIaM: Downloading visionos player API JSON\n\nERROR: [youtube] HxPdX8caIaM: Private video\n"
+    },
+    {
+      "clip_id": "I35Xp8ugqj4_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] I35Xp8ugqj4: Downloading webpage\n[youtube] I35Xp8ugqj4: Downloading visionos player API JSON\n\nWARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] I35Xp8ugqj4: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n"
+    },
+    {
+      "clip_id": "IBdAV36uQCg_0_10",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] IBdAV36uQCg: Downloading webpage\n[youtube] IBdAV36uQCg: Downloading visionos player API JSON\n\nERROR: [youtube] IBdAV36uQCg: Video unavailable\n"
+    },
+    {
+      "clip_id": "J3YTzD0N_kw_20_30",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] J3YTzD0N_kw: Downloading webpage\n[youtube] J3YTzD0N_kw: Downloading visionos player API JSON\n\nWARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] J3YTzD0N_kw: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n"
+    },
+    {
+      "clip_id": "J6cBf-yBto0_140_150",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] J6cBf-yBto0: Downloading webpage\n[youtube] J6cBf-yBto0: Downloading visionos player API JSON\n\nERROR: [youtube] J6cBf-yBto0: This video is unavailable\n"
+    },
+    {
+      "clip_id": "J7H-6clOB-M_0_10",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] J7H-6clOB-M: Downloading webpage\n[youtube] J7H-6clOB-M: Downloading visionos player API JSON\n\nERROR: [youtube] J7H-6clOB-M: Private video\n"
+    },
+    {
+      "clip_id": "JGdkVx81S-k_20_30",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] JGdkVx81S-k: Downloading webpage\n[youtube] JGdkVx81S-k: Downloading visionos player API JSON\n\nERROR: [youtube] JGdkVx81S-k: This video is unavailable\n"
+    },
+    {
+      "clip_id": "JHZgrp0pMaM_0_10",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] JHZgrp0pMaM: Downloading webpage\n[youtube] JHZgrp0pMaM: Downloading visionos player API JSON\n\nERROR: [youtube] JHZgrp0pMaM: This video is unavailable\n"
+    },
+    {
+      "clip_id": "JIT9v30weXs_20_30",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] JIT9v30weXs: Downloading webpage\n[youtube] JIT9v30weXs: Downloading visionos player API JSON\n[youtube] JIT9v30weXs: Downloading m3u8 information\n[info] JIT9v30weXs: Downloading 1 format(s): 134+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "JRavR1Wdnp0_0_10",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] JRavR1Wdnp0: Downloading webpage\n[youtube] JRavR1Wdnp0: Downloading visionos player API JSON\n\nERROR: [youtube] JRavR1Wdnp0: This video is unavailable\n"
+    },
+    {
+      "clip_id": "KL7xOvr3Bxw_0_10",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] KL7xOvr3Bxw: Downloading webpage\n[youtube] KL7xOvr3Bxw: Downloading visionos player API JSON\n\nERROR: [youtube] KL7xOvr3Bxw: Video unavailable\n"
+    },
+    {
+      "clip_id": "KXZXHrLBpPo_350_360",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] KXZXHrLBpPo: Downloading webpage\n[youtube] KXZXHrLBpPo: Downloading visionos player API JSON\n\nERROR: [youtube] KXZXHrLBpPo: Private video\n"
+    },
+    {
+      "clip_id": "KZbA2DuNLYM_23_33",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] KZbA2DuNLYM: Downloading webpage\n[youtube] KZbA2DuNLYM: Downloading visionos player API JSON\n\nWARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] KZbA2DuNLYM: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n"
+    },
+    {
+      "clip_id": "KoKy3bC91cg_1_11",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] KoKy3bC91cg: Downloading webpage\n[youtube] KoKy3bC91cg: Downloading visionos player API JSON\n\nERROR: [youtube] KoKy3bC91cg: This video is unavailable\n"
+    },
+    {
+      "clip_id": "Kqa-iC4cuMs_370_380",
+      "reason": "Expected one ranged media file, got []"
+    },
+    {
+      "clip_id": "Kw7r1WV8y30_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] Kw7r1WV8y30: Downloading webpage\n[youtube] Kw7r1WV8y30: Downloading visionos player API JSON\n\nERROR: [youtube] Kw7r1WV8y30: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n"
+    },
+    {
+      "clip_id": "KxJCFboTYeU_60_70",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] KxJCFboTYeU: Downloading webpage\n[youtube] KxJCFboTYeU: Downloading visionos player API JSON\n\nERROR: [youtube] KxJCFboTYeU: Video unavailable\n"
+    },
+    {
+      "clip_id": "LGUdvF0PqC0_10_20",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] LGUdvF0PqC0: Downloading webpage\n[youtube] LGUdvF0PqC0: Downloading visionos player API JSON\n\nERROR: [youtube] LGUdvF0PqC0: Private video\n"
+    },
+    {
+      "clip_id": "Lnpe9u8cF50_90_100",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] Lnpe9u8cF50: Downloading webpage\n[youtube] Lnpe9u8cF50: Downloading visionos player API JSON\n[youtube] Lnpe9u8cF50: Downloading m3u8 information\n[info] Lnpe9u8cF50: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "LzgeBj-P29Q_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] LzgeBj-P29Q: Downloading webpage\n[youtube] LzgeBj-P29Q: Downloading visionos player API JSON\n\nERROR: [youtube] LzgeBj-P29Q: Video unavailable\n"
+    },
+    {
+      "clip_id": "MoZc4IsdhiU_20_30",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] MoZc4IsdhiU: Downloading webpage\n[youtube] MoZc4IsdhiU: Downloading visionos player API JSON\n[youtube] MoZc4IsdhiU: Downloading m3u8 information\n[youtube] MoZc4IsdhiU: Downloading player 7460dd14-main\n[youtube] [jsc:deno] Solving JS challenges using deno\n[info] MoZc4IsdhiU: Downloading 1 format(s): 136+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "MqMKjrKRXmI_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] MqMKjrKRXmI: Downloading webpage\n[youtube] MqMKjrKRXmI: Downloading visionos player API JSON\n\nERROR: [youtube] MqMKjrKRXmI: Video unavailable\n"
+    },
+    {
+      "clip_id": "Msme_HbKIik_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] Msme_HbKIik: Downloading webpage\n[youtube] Msme_HbKIik: Downloading visionos player API JSON\n[youtube] Msme_HbKIik: Downloading m3u8 information\n[info] Msme_HbKIik: Downloading 1 format(s): 136+140\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\Msme_HbKIik_30_40\\source.f136.mp4\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n"
+    },
+    {
+      "clip_id": "NIlaWJiRnOQ_19_29",
+      "reason": "Media does not cover all bin midpoints: end=9.133333"
+    },
+    {
+      "clip_id": "NTFPgBw8PlU_18_28",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] NTFPgBw8PlU: Downloading webpage\n[youtube] NTFPgBw8PlU: Downloading visionos player API JSON\n\nERROR: [youtube] NTFPgBw8PlU: This video has been removed for violating YouTube's Terms of Service\n"
+    },
+    {
+      "clip_id": "NyxZOJpXWF4_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] NyxZOJpXWF4: Downloading webpage\n[youtube] NyxZOJpXWF4: Downloading visionos player API JSON\n\nERROR: [youtube] NyxZOJpXWF4: This video is unavailable\n"
+    },
+    {
+      "clip_id": "OHMoNFP6n9g_20_30",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] OHMoNFP6n9g: Downloading webpage\n[youtube] OHMoNFP6n9g: Downloading visionos player API JSON\n\nERROR: [youtube] OHMoNFP6n9g: Video unavailable\n"
+    },
+    {
+      "clip_id": "OYnra-ve09E_30_40",
+      "reason": "[youtube] Extracting URL: <URL>\n[youtube] OYnra-ve09E: Downloading webpage\n[youtube] OYnra-ve09E: Downloading visionos player API JSON\n\nERROR: [youtube] OYnra-ve09E: This video is unavailable\n"
+    }
+  ],
+  "population_file": "configs/llp_confirmation_available.json",
+  "population_sha256": "ffa124e0aa17b52bacfc311f38dab0d61c3198e2153e28bacac51909e5e7dec3",
+  "receipts": {
+    "-2YWkWhIVtQ_30_40": "cfa6369ef6d649aedb60d7425acc40cc50df4d076ed072e04d389a88db1f6b9e",
+    "-7tDh-UQR7Q_50_60": "4e78c9cd8bbfade047473e4a23bbaf8ae1bc2c72b9315431adbe73d88b86e393",
+    "-9D8GR2VBKE_40_50": "91332a2b1856a083f2cfb63150d0b9ba8cb28830cbb6fc352f05c31342fbae95",
+    "00v4G1YbJAE_30_40": "d958bf2384cc4261b9e82695eb7a7e2e2871a4494e1e64b2070912570221e920",
+    "050iiMJKE20_180_190": "d7398013f515fb66aa480dc84145d778c56e33598db015b538cc93125eb10c10",
+    "051ZmzJgOiQ_200_210": "d05bb7ea2edf4eb44a426154ffd591f0179f3e3905c8897f526d157d2b70483c",
+    "07QDI50hlec_50_60": "746b63282078ad85f004ffd89d5e4bfc4fdb99a9f0cf991dcc8faeeb56c8e5f0",
+    "08GFUY-gH68_30_40": "42d848ccc0c9d4c9828d44d6268bc2bfd458820cde6edf536b8365c5cb662908",
+    "0A-Y2CvbVMs_30_40": "8552817144440e17b956925f4ccca2c71a985427744fc3a443649b34841f3b45",
+    "0AuRaeswC-8_20_30": "54926ee6acd91b953ea40ddcfca868e20ce751e18018e3124c0f9e31ed97e428",
+    "0BtXezW-VGI_10_20": "e7697b0e374ddd5033efd7027a8308d4ee51482ccb30a48306b3700116d17db1",
+    "0Ft06J1FdAo_420_430": "647216093caf43820450d1d259b14bd57ea9f6d5e40a32c94756500b53c3fd00",
+    "0J3OzIVLnEI_50_60": "15764f68a363ac9f4100306bd4f46db54e06ae246918e43682b0d0e649cbef2d",
+    "0QXKGC5bXno_30_40": "6d1f8d7494b0b57ac8913bb2b6eb19fdcc467fc054ab799e5f4c0ce484fee399",
+    "0R-2iLl0dXg_100_110": "26d6556930f3f12d7fb47499905b515cb35573029c2280ab6d10e75ca2990755",
+    "0T4gZQwzyKY_30_40": "c82ad155f2d2531a09f588cbb62c48652c9e97a57d9a0d5afa564301a8518ee1",
+    "0_MLIPfb84s_30_40": "484a2b1d81052c40299950825ce55da5a96654a5f912a5245bda6e78ae4ff090",
+    "0bNb6oHg1_w_21_31": "6edc71a9ad58bfefa52f179a2a63eaf014cfa4909dd70e297955ba563241b331",
+    "0gfxwS7Wla8_30_40": "64b59bdd758052b520a50f6eae345079f1a246843cc0735478589814d1fd4eaf",
+    "0iS6S7e_j8Q_20_30": "eaea6870209b7d72592a1ff3baafc5a2d373c935f5c9afe2806a392ba68af642",
+    "0kWsQAObBjo_30_40": "0a8773cb6904012a039c296e6c8c276796e9aaab09969b85e9f7a4ab448d9395",
+    "0l4rszJ8M9E_90_100": "8b736c0a2f66f549186e4cc6375a01c562cc755a8c305c506999d28013c1a232",
+    "0lEavQUSRO4_410_420": "5cec18aabc872f643423e2ca1961b4942a114eaa1f79c6458aba712fba149870",
+    "0lpXFLNGM5E_130_140": "4acf4cf530250670953a161a761233f1b520f4dfc756d63cec7f8cf90d52ff9c",
+    "0mKRXJhlMb0_120_130": "13e97fc5ecc7fbb07896e23503bc13ccd1aa2ee2568fd44455500e7156ae9021",
+    "0yleWcyPyx0_210_220": "ae3ed2c39aec6012be13f47e7a0854dae4555611cdb700c4216bb60faf0cf785",
+    "12-uDhDhWOk_30_40": "be8b51c920e5e5fc7100d5c4c336145ca0f2217bfab2ec4478615a58b2ed1368",
+    "15qmhCMftso_70_80": "547ce3824b7f0b0f74941c08933b57a7e3e38720914f7d8c3ed6f9d980d73a05",
+    "19jWnmYnlD8_30_40": "d47cdbabb8c958226f300d77fb2bb572bdf8023279d72e84cb81bac15127c37a",
+    "1DqXuuPiPho_240_250": "2252136382cbc778f044301c02698a3ce1f9c5e6bf9c309e2b95089562cf28ac",
+    "1FkR8wkSGU8_30_40": "f92f1492a77c8d84c51c6a33fbeafda75d98d8ff6e5104639f315c2d54d8aa7f",
+    "1FlvObIkYvo_10_20": "625b1f86acd3bf629de9df5ed9e2564bda598bade8a831b669ddeba639aac537",
+    "1MMFztEi-Hk_240_250": "47a6da44abb662621a410b20db6fb1008be1f244b6e1bfb51e115a6eea91d020",
+    "1PW3CB-gkHk_30_40": "e8ca6af8b6aad7ead878d5f4c5c6622f1cba08f7ebf4673710cf51b2ebddc7ed",
+    "1Qcxwho5ZLQ_30_40": "de55edae8de6c7523d05d601dec352ed93984cafe9122c3009f55f0342347ff2",
+    "1RJsIRC9sVg_30_40": "2ba73aaf8369b2af7355b9839cdad76d4634a0b1b2dda52066be5a2fab78e3ef",
+    "1TsbyCeoZ_E_30_40": "93477e5902f8f65191376786ccf2f77e8c75c620227ada6fbc93f737168b386a",
+    "1TzFK50oG_g_0_10": "b89c88c0ebcf7f0cf4f74a4816f33d1965fb9bba08687f830789930526f0dc63",
+    "1XaDmkM-AAw_150_160": "ced8857824f0730caaca3314a80aa0c15ddd0dacf5e5c2011f8fd1a290a2efc4",
+    "1ZDVv5aNQfk_30_40": "78bf2259894c4ab89905d1eafa077b8c17ffe93a2bf657a97b67194c7dba7983",
+    "1cpo-8IgL2c_120_130": "031dee7fe3e8757d990f4a423e51fdcb09f1d573eed9e9933562644d4400cf22",
+    "1eOhQvtQHm0_160_170": "f0868dc41e8d9d951ec49fb48a750b96fa7c91cc82106f9214b7b7d21a3f3f50",
+    "1ypY7k2Biao_90_100": "e97288d1710060f9555f35a1045c84ec492334b1748dcc9f7d6b249ee6b818f3",
+    "29-VHfXrz7E_30_40": "97544e0a2dc08398ef6a85c2d1a97b9b66c7f17adff99c4df534fa09596186dc",
+    "2GfYNfKtpK0_30_40": "3055c82cc632d9f973ba6b1e195e9aff4e01ea9608e74edc2c68d9a47d2db315",
+    "2NRDi8g-6Qk_200_210": "a7f9ee0462b17c682e11c4ed85be58ed61f1f474f5fd399081d0641fa2b64e72",
+    "2OJw3xGALI4_60_70": "f4ce0e519f8f3cbd6f40be2704c25f70ef6194098fe2b36490afa74382a20d2b",
+    "2UZmUuUPqr8_90_100": "9732b48b2924e293eb4148b0a64e4773927eba676c492a04c70850627eeb1638",
+    "2UuUxUmhugo_0_10": "28cbe717e159f808d52ef5eb6dcae8f2b9f669374ec1d748fa0b66ef6cd308e6",
+    "2VBTz0clX0U_60_70": "df2cc5c7906cfdfebfc64965d6878f9816d8856ceb223e5bacfe13781e840541",
+    "2ax04zihcPo_140_150": "c828344a6e968ee6bdc578f7bf0e110e3962ff83babfee7e77e7ff12c3fbf0db",
+    "2jQwv1d0DyU_30_40": "97a08044ffa0b3bedef2880606679d06dd3b7d4a98d626bcd95c8cfaeff2b97a",
+    "2vqn1vRl-No_30_40": "b0ec4ddcf33fb49f1ad537c0120c69e9c706e1443a426263598f6af546184915",
+    "2yanV6gJNV0_0_10": "97bc13b73f878beb9b286d73ebb8a9081b967bbbf9e4fdae12cf019e545e693d",
+    "31iv4K9G_4E_30_40": "f4e70a4c900ea652920102dad27ac8cff36e22b49a592163bde67bfd9845eb1c",
+    "35Id1r22ypE_30_40": "88d99e91a1b1f38e26f7cad43dba9741b62ebeff4c66c7bbe8f664d79eb24033",
+    "37whM1O5Yy4_130_140": "08ad6826dbcbb611136434a4d1278982988a27986c92bedf03a93d8d684d4090",
+    "39KgkK23Zmk_0_10": "4bedaeda1a5d62131d6d811f78b8757b3901529ae5035b2361c81204e3d30a9d",
+    "3ERn2kwnfA4_2_12": "30a2c3a84936d5f7165222593c071af158877183ccfdbcc957a5d21adb1ef302",
+    "3KwxaHZD2yU_220_230": "40a3fd979b18f8e2728d8b9732b5ac42557fef43fea27c42d5bcc0790d39467b",
+    "3MO-mchYrHA_30_40": "3887284872ca4a9d7fb29fe4f78c16ef44769c45940632ee06699f22611be75d",
+    "3RIFPfcoHEM_20_30": "c414da82bbd38bc146fd13fb0225dab078dc71355da3f61eb56a475c9aa9e871",
+    "3YypZ-SiVjM_30_40": "0869d255fddbee558208ca7411733ee18ac804d57f220eda5b815718fbf3b47f",
+    "3dKj3OZw7OY_60_70": "9d1647c9aca3d233141306df591c05bd5df2f0347b80d957c830a660ac257304",
+    "3kUHtnaD2-Y_0_10": "af7efe1855bc96ac10ad6bca92edd55fdf834441d3c32da0339b59af78b06d98",
+    "3r9NflVxUQw_320_330": "50849bd216592f37f75d196c2159efc0b84e13aafd7da8abad19cec7a7030673",
+    "3v7q1xTR2LQ_30_40": "be2cf385883c08800a1f9f5e9e64c7bc0e6488f13a518fef0e3db5bb5226f753",
+    "3zZ5Tsskz5I_200_210": "c1957ee42b5797526e184641c6fd6b485446c8806954ccdfb5853acdfd11ce3a",
+    "3zt3Z3qEJvw_110_120": "edd12bee58d9fdf77b4ba064cbaa254945480dd3c8ca0f0ce86daac4e3aadcf4",
+    "41TTeZMRpzs_30_40": "13bd3f2f14b693e5747fa512f9e1901581853087e31231927a5a3dd020d6cf51",
+    "4ANSBlG1pfs_60_70": "e09d5aa6c8757be04ce6bf9f4a7e85020650b19296ca15f93040716d30adc455",
+    "4O9rI-FpqLg_10_20": "b4927d933c8648542b2e45ba89d7503db9658f7af3f2c4ec7be95c2a342e116d",
+    "4tnW9atZKo0_30_40": "5fcfe5f45b4127c327d8dada61b39c38e5117270736f3aa518cb5255c6c8b9c2",
+    "54Ool76D12Q_70_80": "efcbcb70356792485914833457b29aa0b0f93c6dcd7ff3d3613f867d067bbffe",
+    "55GEs-yyOXc_80_90": "35eeaf5d381746b68f4884204f965cbba54022e4951b5d3ad56d0fe340a0044c",
+    "585sVgKWYHg_130_140": "cb69ba9e0fcfa9daf12cff757e934c1f9917fc216c0df68a15accd770880998c",
+    "5IDCyA2GDgs_30_40": "be68b6be61a77588a2e1da0899165f71c1137eb334ad13bc75a0f09dd59faabd",
+    "5JFecNRvbog_150_160": "f7969685e9fe7ea9d262d468629d05c01e333852c6667686599f8a3c76e294b1",
+    "5Ut2Ji8FdMw_30_40": "41a1cfb21dd054bfaf0d45cddf79b0e6229848f8f95403ffb9dfa771827e558c",
+    "5a_l3dBvgFM_30_40": "ce269b4c530270905f160a288ff452ae5b8b4466ce95917e2d7ecc08bf8661f4",
+    "5bS6ZvqET4U_210_220": "c4a92a761baf346f49fcb20337fd09f62c94a08a20884c225a1b66c59723b3f6",
+    "5eAw9Pp6dHk_260_270": "11932c84d9b65b985574c3eda4ad77386d97eef68988819037545dfbbd5f1d96",
+    "5jKH6UTb7sw_30_40": "91933970702bba7e9e30b34d7e0dc2061fd76fa7739cac7ab4949c4cd2528ee7",
+    "5sXb7q-ek7I_60_70": "e721bdb4b4c592c8c3c25c16a320e497dce8522273b1e00b521bfebed6122cdd",
+    "6EeyngaELKA_0_10": "a24ef8ec0177916fa8d0069dd4897152d6a4625967731821d63b0708be58c894",
+    "6FviyjRjgnc_60_70": "9aa625eb9743189e4df28749ed60c57afac49d0dd31d9061aa149e08ed8efc29",
+    "6Iifhd-a9H8_120_130": "09d27bdc5d35e81637da4f4ccf4e5c7374e2388bc5fb1b60b7c2895568017208",
+    "6KfCKGRBxRc_30_40": "e092ae6908ab67fb440bf3aa2725e50bbc3ea9fbe435871afe2092e1c8d80b87",
+    "6PKKgaQgm1g_90_100": "862db40562fbf685582d98721ef10a5a2da0a76747dc942ceb1f539ab17af353",
+    "6SgzzYG-B1Q_30_40": "8f364d6fe667a2ac0699a727380eea281ed652fff899ab6e8c7a0fc109605c70",
+    "6dvq5W-9D04_30_40": "fff21955137bf56e012b3495beaebb122c0323dabf06464563516b48e491ddc7",
+    "6mWz9fxXO7s_490_500": "cfa681d01463dcc9c6ea21d99b9df5d33add98ad31288fc2b28ac6b48ca08a9f",
+    "6pHtlOXBxTI_30_40": "3b42523a6024ad195ccd6df56eaf198ed4c86bb79b5c3f7387044cdb994dbfaf",
+    "74rZ_mljj18_90_100": "8a6e4e88b4cc45d7225c88f894666ecccedd8ec2f07ce2f1e92a50b91b719294",
+    "78yrwc9y1ik_10_20": "76858a9dbc2d6ebcb5c3d819642f0c299674dfc60ee941ac1813bdceef742ebf",
+    "7Cqk1_yMgkE_30_40": "a6c3f8e4666508432a3ac71f87497da3ba5fc7ec5ae08101bc4d1139861419b0",
+    "7KzioU2hP7M_150_160": "1c2965ecf994bff284cbac37b80db66828c539c0040b29fef7b346ace49439fa",
+    "7LVqHbJ6N1E_90_100": "9aae73a2c4c48e6ba59b78e8f36ba0646e5f1a92ede677dc7f6ecfbfdfd3ce17",
+    "7SChBv97cmg_10_20": "c0b60beefd657b31501cdcb186a7aab522a84ba769fef20bd4c32199f494ebc6",
+    "7Vfb0lpJkpU_50_60": "b1331801cd7e6e94151b6a6939a49f2c557baf08321d130bd441ceb742694c6c",
+    "7eO9zH2KCC4_30_40": "f544d194fed244fc33513efb61409607153b39291e204e8661767ad69517bdd9",
+    "7hspZOznOIM_0_10": "59f74adb6e5281d87fd36272bbfdbe18f30fb7cdf3fb4cbc54c886e39f0871d3",
+    "7oPED09nVAk_100_110": "23a219c1a213d9f724388f7162ffb7b6e3034b6e55ef621b10bfa9dcec636bd5",
+    "7rUcPOjvtXc_0_10": "70a8ba0ff35502fa5b2333b9f43f74a3d792472a4128dd1da8bbb6c847ef80b0",
+    "7rYjAdnb3CA_20_30": "8906a905b8ae9678bcb7d6e460a73e8f421845c7eb71201b10a3493386ed4b04",
+    "7uXeXKxHQ6A_300_310": "12f49d265611f3a11530991ff99469e0c42314ad29de31208d5bbd51d1c33bc1",
+    "7y0E-IeaZBE_30_40": "5ec2942c7e8f08dd9e1ae177c16e1b18322624f96579f41459ac810ff9ee0510",
+    "84OQA_JJHPY_390_400": "44a49b1f9b41cce35466688fed9a7a51d2cc0f1bc9c4e2f891fbc2b5ceb6a03b",
+    "8DF2PxdT5tE_390_400": "d97a97ac3bed9041254083a9fb7a0d417ed2487f1cca681482ea91341dc1f5cb",
+    "8a4Zec3h3LM_30_40": "03b028d7664c3a9d43a43f9281f9d77c2dedbbf9fb77be9ef3d08e7958c027c1",
+    "8eR5kuvbjKA_30_40": "dacac8d521cbd0f7270773c3b71bcc1851deb0984ac134aa628edb931d99e0f5",
+    "8hkevfLlY6U_70_80": "5f198713b2f5c23212d5f0ee5f18bd235394ef8dd9e744dc5f0f307e4167db9d",
+    "8jSXancacwQ_30_40": "e21a51a8eddf7bd5752ba4f8ae80363c3a9e6392b7f0843975bb3cbdee50ce50",
+    "8nb6g-GBj7I_60_70": "9b816cce731678c6b36a5e389a0fde9eb85c535f92988363f6b4a2922d678907",
+    "8sW11oczLM4_10_20": "f14b99dbc2614bff3843a08262bc0c0f859d4e6494208726de2eec9a54403909",
+    "8yZnLF45mgs_100_110": "adc7baf4fb039eefc1a9e705f8805ae0032dc371b351e0d0072751e2cb292116",
+    "95Sd0Vy9vRg_40_50": "d6c845d77391abe83818dbadce784808e20e9d32e03dca82defc4c9c9b60fcf3",
+    "99WdRkgJC1Y_140_150": "35468cd60323434b2fea0ca833d5f4f29f09fb63e69cfa51747c02aa5e3c279f",
+    "9IfN8dUgGaQ_30_40": "365b9319b2b1adc8580926ec2aa59acd60d2ece69d805a07fdf751586052652a",
+    "9LloUO5C7do_50_60": "3f44e879b912c82958981134977cde138dbce26f70534a9c48a09e94bb375a29",
+    "9dFgCv-R7i0_0_10": "1c318a1969ff84864be26ac3905b046b7e2e4b01f798db479acd2c6289a91eaa",
+    "9ggKWjpQPeQ_0_10": "5f4bc5f1aa115fd22462db79a57034c8acf7bcf519b198987432d22efe9c97ef",
+    "9jS1INXlQ1w_160_170": "65d8e44830c1cca3f283d09a7d7cbc60fba784d2659fe63d53efe209816ee484",
+    "9nwPHX0NlUQ_30_40": "bcd283d3cec602f6add3a53690b724c6b873236f3743dc1b833a9e972969a0a4",
+    "9osfCQTKjOY_70_80": "6b5710cb64a58964d46c5cc9e285a6825f2eb675aeae563c2ed3747a82f888ee",
+    "9rtvuHifBEY_30_40": "da43ae03aea5a29b72c1cb6124ccdaceaf3d48c71233616369defd94161a2497",
+    "9ui9IiwF6w8_180_190": "9079985b349a9209925c07701e8fdccbe6e9eecfe7f131cc571b91c61d6a2e2f",
+    "9w88_e0QLIw_30_40": "d0871b850a7d43f75ea39c628c21225637aad90c142927a21ce56596372057bc",
+    "AD-m1uu7UhI_0_10": "bf0a695702b7e84f9b860c4a37dedccd322b0506f4458da31e36fdde424dc03c",
+    "AE4ZaQMa2BE_30_40": "832833613ada2602f2370f06ecb420d5cceeb27306bb8e7374d0132b43632832",
+    "AMVvfK6Px8Y_280_290": "b5ec35e5838f1633a22ab84ad15b1f00ec1b45595b2e9e1168c10d8870758563",
+    "AUuZYQpKvPE_80_90": "1aae2aeba45e760155fa71e805a24dadcf4ebab082a335c485bde95965ef690e",
+    "AV-l8lEdUvI_30_40": "ed970057a27092623d8215efcd88ec33af44a5c2948dda421ed158e75f91d6df",
+    "AX1jRw5DVO0_190_200": "cf91da21aa74d988bb23c1b30569b56aa1bcb55e07ae9522cf14894e1ea9caa1",
+    "A_ehwKZ-sBc_0_10": "3bef6900a616b1af3b2074167878b886fe298f1afab89173fa8e82863cdd3efe",
+    "A_rpqF8NTh8_40_50": "32947eafa4ce569495c319e76212571231c8fc839d4492cdfb335598f8d960c2",
+    "AyZOG94lAXc_10_20": "e57c80e68f22aec34a5ebe6eb84d7a4d067e036b7e641ba9ff5857b24350a8fb",
+    "B3yC2M_tgHQ_30_40": "c49839b4729fe09fd1f5ff60d59bff7db43cb9e10cfb28eee633018c3aede7d1",
+    "B47e2vDCzgI_50_60": "9e4170e3dd8ec099d2eda2ee8c748820d255616d13cfaa6cc6e839092946c93a",
+    "B4Q6N08yhp8_80_90": "cde134d07d74553375d78e602921c286aa043d035b6de233cefdd64564d807c7",
+    "B4emRH8vbWQ_10_20": "3c10aabd89f3480b433bf1ef3fbddef95929d45cdb1d4878b0e87357e2e4a3b4",
+    "BAYF00tB5mA_0_10": "da434eccbd75f44d2161af76bca43ed20ec518acbbd5a40f30fa39bcdfdd2f26",
+    "BO7DUflFfIc_30_40": "f5b51ebb54cf017cc93f8fbd654154f5491617cda2777910685477694a76cf17",
+    "BRtGk2YmdJ0_20_30": "50fd00fc029d69a7cd365c4e630f1dc89712675d467bae0c88b9bf9fd3289891",
+    "BUq7YBMxHc4_30_40": "bf2df1ec6bdcfa35c8c04e465001aa55d5beec4aafbcd93f6b56361f63826e09",
+    "BXVhuHTAels_100_110": "57759e9a1e943ede3524949ed34b24ffc621c96b26106ce03303942444f0f85e",
+    "BYEYNxKvij4_70_80": "23d037415c5fd81b9356f91a0fc8f9a280fe8efbd3e5aec324fa6f0c14e1d3bc",
+    "Bcmnnc3dNGw_30_40": "c6052942694f20ac0b48a87f6ea048c93728d8cc2a3236c42ffe96ab6d96534f",
+    "Bd2nhNf9Tp8_240_250": "369d0cb22f6922e452ffe16dd600b3d8ab9493a43162b3f98535f434c2094f9b",
+    "BkuBZMpG9XU_120_130": "be31c4c1c94e15e3b200788fcd7ec3604a02671c37f1119c27bb00e8ca4b7b10",
+    "Bvp91I4IJok_30_40": "6a7ed82f720ad7205b5ce52c454e139b3d8d0e28a568fbc05766ed44e9a0fb1d",
+    "BxU73eU3dEg_0_10": "8165242689ee3f95d6f55ec98732ed3e1a4747bcb815e4dd60cfa13a39ed9e52",
+    "C0_NDX7DVd8_30_40": "8b155cefdf4f71bd6563e2d16768ec550f19e195435f598d92bf8e6370578ffe",
+    "C1fKe7KDd3g_30_40": "18971c2128509f73d0172b6bdb3d08109c8dba8710e91d6173b69eedbce21fce",
+    "C9RkVD1AgtU_60_70": "16bf589eff84d65918fc56514a63c0bd0c591f8dd055dfa963563e358bda9f91",
+    "C9dQ03e94ig_30_40": "89ba16a9bec9dd0786f7df2a279dc8c19c6871bf550f5bb07cbb185ef7604448",
+    "CBAdaQsnfmQ_60_70": "479b6465bff7552850611cafea410be7b4ae7a2883f42de37dd6952c33aa6d7a",
+    "CDPXjPKsRMc_50_60": "0e3d0004b550028217f692f171636ea84bb4f13c29df9201fabac63049c6cca7",
+    "CEtiON3_5yA_530_540": "a572c0d8fe60a575fd1e78e879369991b2167c7d5789e886a8d2e5d92d2118c8",
+    "CFc2Ex8rFr8_460_470": "553f84a9412453981a33ab89dd8bfee8110bf27e0cb8ec1d22a0fc86db98e796",
+    "CFzJQ6eje0Y_30_40": "503355854c128d21109e9abe630a2a028cb685d1bdbf8b0e5cee26cb131cbccf",
+    "CIx729pLHGk_30_40": "e83c2055294da717f05c9544163011c0b7304f4cfc3bbcd5827aacba4c6522b0",
+    "CKexU9L_lpE_20_30": "0e7c96703724dd1bfcec264aaa4904243d863a04f012debe14e4a9b3b8fc6ced",
+    "CN8vnC7zyhw_220_230": "51fe711cbd8521fe574a4308c8bcaf26e6ac46db7307aeac1b8a85270c94ce55",
+    "CNhHSTH60FE_30_40": "6223065d308c4d25216f3d6f11c4fb38f69abad369b806bfad17955386a275ac",
+    "CPkbvoDSkqs_40_50": "d9d864bb70bb7dca774eab61bd1df13bc7e4d17d344f71e2fbdc5d8a3c08d86d",
+    "CYwI2Yo3eYs_60_70": "e1d003ce421079838040544d75489501f610e0df357a55d3d9072defebfc6521",
+    "CizC7WKKPjQ_30_40": "f1dc055ded1fa07cdb83a03f47099f7db8c0c8bdfa6000b89b92086ae549fb60",
+    "CmjceF4lpVg_150_160": "71862e7369402ced0753b21ecbeee015d51fba65f049e34621fea568697d0ec5",
+    "CnXeNxV7se0_20_30": "addcccbd75f660bfb3fd0a79f4730a0bc57536b622f3dbdaa63338897705bf67",
+    "CoU--V817p4_40_50": "e9349030c15315a96bba29f3c1d8b8fe30992ac628aa7d3d422d85c5b2ba2362",
+    "CwUtBoBqSYY_30_40": "ca7d91b291aacf1fe7b5cf71048e667dcb7bcc0863a02496b60daceda302340e",
+    "D0kNXqg7Kcw_20_30": "b9a99c6ebc905a5ff00040413469cfb4907f503ce8ff6003d1a165de9b811df9",
+    "DAF5KEULuGo_230_240": "2f720c4a06e7a79a4cabacbe94594a481030bb0faaadeddc827edd8d91e25f59",
+    "DGeCOmJq0Ow_70_80": "f5f54e1bb9a79ca0fa5d4622606a0d7b67786b875016ac0539b33cfbb3215cda",
+    "DHW0GEDee0k_20_30": "8eacc96934800cce402e437f52a7e5c0927906b04770d955729e2de2bfd68fed",
+    "DJDxBH4Bb2I_100_110": "755835e71d119ca0122bf77fb23ea322776ed330cacbcb0d5e9b3f9cb232526f",
+    "DQ3ZFO2RP04_14_24": "6b604fe5db145775ad45b8dcb1684a6af84c62c38d71da8cc944095ec7d157ee",
+    "DS_kzdgXoV4_30_40": "7311408c6fff2601fa79f42160a40243384413275fa135def90b7e23f33e04a2",
+    "DUfww-VAuFI_60_70": "901fb2bc84f76483f219308b9749631568e15d3026f007bd8bdd2434afa52c0c",
+    "DhFVH7Dvz8A_30_40": "f525f5aab8a8737bf853e960a3cd4d70b860cca68aeb9fe6143b6451f67928ff",
+    "DiBzz6M9cUk_30_40": "327b52af87b4ba3a2dc5bef8286b49624deb86f9846e0fd93de072984dc162e8",
+    "DptWWXVlKHw_40_50": "8554910efa28b6ece8591c53e9bccbeacbbe03d7cfdb34e31c437f69107a8430",
+    "DwzBJ19O0CI_60_70": "da1eaf1ce266caedd8cf23ee79a52a1ca13978bdf8694c03d13cb61836d07409",
+    "Dx4O21IPz1c_80_90": "a86a7acb71dd4b28e017f75ed4dd7f7cf43d4ce7dded09a44881024deb620852",
+    "E509105txOk_130_140": "9e6ae458370ed6edf760f1d06c1db0aad270cf25453461de0fd3f1be1ea5860d",
+    "E6vpA7p7ebI_190_200": "4eff965ce3315767ab3826c00b7c394b0d4d08384e9bd688e414c0e4c7d4204b",
+    "EBCrVc6b7xI_120_130": "203c9484fdbbf49eb01a825834a5e1f8ba533617968a99d2cb26b7f68ec8fd84",
+    "EDJ-vOyHFNE_20_30": "29f5ad1765c5478ab372d31d734419bc2a57372af19635be22982d140965caab",
+    "EE6x3fRHk7M_20_30": "6f22c9a38e4e154530d414d85c01bc2cea17f5ab1d37a41cc0cbb78dc57895f2",
+    "EMDr5DqtfwY_30_40": "a0d4545aedbe014b925be83cb036a19c7ccafbf5b02f1261723f42f3a78736ed",
+    "ESvhM605xUk_70_80": "40c625850934a92b715cc06da52c8bb55e34c140ab620c53b6d01af59a4ab2a9",
+    "EUtpm8jPQes_0_10": "5be10ab209198034fa1980bf5869e495a1c05a92190dfcd6869a5f57c036561f",
+    "EaYQInm5Q14_240_250": "7baa2d9e41392d519cdd7975475867d0b1a88462ff53bb274e20c16df476d072",
+    "EbB_904ZztM_150_160": "492d7de19de8ef4f6ba7a336f5cf64e2f7653d83212c08bcd990c6b51fe40b15",
+    "EbMfK3MVPYU_0_10": "2cfb89ae2302809810e060ee7c83212956727efb5111a3e000bb81fcec6df268",
+    "EdSlrD3HGk8_110_120": "99e9bc7864b6f1b0a8ef3d8e44ec03c3847545ba776cc4583f2f880833239573",
+    "EggoG-tK9C0_0_10": "31c97bec932d0c469a7ef4fe88290f4c4b768b3a9024081c5f0bbbd9e3b53c17",
+    "EikptOF21-s_30_40": "26d0dc3900af2199636b3e87de115b7451968ab116e9b0231a867a6df0770cdd",
+    "Ek8XKK6LE6Y_30_40": "a3cab4347dd9c7f69dd1669fcea02f9178105e97b95c9605a24ea7ab11a99ff9",
+    "ElcySYXYtew_10_20": "3663d2e28ae89daf2f2631283557d1863c8ba1e7d80fd8cd6ae1fa6fe522f788",
+    "EmJch5XooOQ_0_10": "0705d4ca897a204a598d8bec3b60bd382349534060bf72ca3cf86abd5e47ddc8",
+    "Eo_FyQjui1k_10_20": "a91f15a6bd0296e6146586e0d0f48324a9e6153318195c57e0703ce8721c8f29",
+    "Eoc5RJc83Iw_60_70": "486ad54e18683570d999ed51f2ce0d4702742c6aa1ed41ebc20d5fb878f8a276",
+    "Ep3yRHFevHo_0_10": "c72c5f9775e9b017a32bfbb10cde471be1af48391bf36bde396ef4a76af211a2",
+    "EwTLLwJtDyo_180_190": "67c758fd718720e7f58c473655b83e959e87849173dc97ffe8b124f2ae71452a",
+    "EybwVFGORSo_370_380": "6431440d03c5a16dae98ff97d61dc3945e97b9d2c90945732ccc642b531e820b",
+    "F3NPz3dUJsI_30_40": "3cc5711fb0ab5fd0d1e064f3c659f14c14df860eb363657151d7abb07cd12602",
+    "FB5g9CP-M6w_30_40": "eb624869859e8444f5359909cc3d52e3b9d6d8af2b3ac07eb187887e354fd378",
+    "FC8HlNb6iFE_0_10": "b652652399bc54cadcae7f833bb0b94397328764c922d9c0495b0b7a9c5beff0",
+    "FImr2xBfqTs_30_40": "8b91df1518927d3953f6de0c374b5410c134c174ff7c7a95d40fd4f725949319",
+    "FKjHrCvqJL0_170_180": "e64cf144abfdf2712a7e08a4c2a9a8487ab8f65aca182c75cf96f957edee601f",
+    "FLYjmRy39_g_10_20": "c6dc4f3ac006faba7ac70d1f08c54ab24f466667e3937003c901666ea0c7a616",
+    "FR0cOQrzaWQ_280_290": "229756b30460b4887df4e085d3030eb1c000f2d06682c41e715d6bb5771f6541",
+    "FR4em-G3gfo_30_40": "66da3f9dacc4d5e76dd9e0b97e2a910ec35f43a4e91f8932e763d252dd22efc5",
+    "FRzVTWTQyI8_50_60": "e8d740cbfa4989db09c24b9381b047629cc6c30b7cefd5c0146486b3442ada70",
+    "FTA0TnNtGlM_10_20": "ce84c0368bd9ed8ef1064d3212807f7ccc78b2fe7db564e9bbe9dd267f6f4204",
+    "FdbtgaHTI9o_200_210": "96f5b44061e089f12ec33661d4d438ed71a0eebb8642d9113b51e20071448cf1",
+    "Fdp9dfnaLuY_30_40": "0507ff193cb54ce38d6bc6cd78a7a8fe578c9078514a94f88c9cc287c77a5604",
+    "FgCtqIgZlkU_30_40": "148daeb3293cbabe0b928136531f3a2be75b11d94a74bf350e9c4ba9eb426525",
+    "FjtO-xQD_To_30_40": "4469010dbaf145546b7e1132c37a9600ca67009ec14940d7c4637da932bd66a5",
+    "FpnKchSo3VE_160_170": "f800e3fffb63339186703447e2c00a09041d87bba1cd14bc27fd73d07a3b244d",
+    "FtvApi4UlEM_30_40": "89da0621160d775f6d9a7099a9f7815464cace8b7478a6bd5c05f29ca5d30927",
+    "FwGq6BRGWns_40_50": "d34e4ab0aeab313081547403dfe6e334e818a59088c8edfa98a878c0f3c5288b",
+    "FwODSWGmEdY_80_90": "55de55f0e2ce79f4fb2ea1a5b7bdc6bb92ebef4bf21d6e641444057384c02436",
+    "FzpI8ggObiE_280_290": "6b4e8e91287c8782f32bbca6a6ca8ebf2ecfb57a870d0444bc2a39a3246ceae7",
+    "G2jkaWZrsjE_310_320": "0b306ddf29fd69c19b52e1aada3d1627280ba8b1d09ffd063a46e7296183d507",
+    "G3Szo_Im5rs_30_40": "01001538171e50bb06ddb594337986fbdda27e2dae88c5e36cc5a6f230e99ee2",
+    "GE8GjxkhqJQ_170_180": "4f92f0cc78206fd6e640be01740881d5b8195039c880503d3b2de4cfec7ea0f5",
+    "GEoZoRyYc1Q_90_100": "c7a114b2ba62b939e50f1f5d0bc0d13fde5d336b40edf935cd191fba446119b3",
+    "GGr5RlDlG7U_90_100": "bed4c1a1fb5d8628c2afb3042b6812bc4636b03c66c7d27b04dab67943fdff82",
+    "GIo3jkn2bt0_30_40": "09a56b9ba51be0aa9e9fba74d2b7a79fb3313444cd6171755de81144817a18ad",
+    "GJbpzOoDmO4_210_220": "83d3df29b3facb7b15bd88b4b8a40e70f3bd8aa6cc986669eedf5c1a65ea82bb",
+    "GMbYPPN6SNk_90_100": "73eaf0d3ef98f2b56d30ebc858ff11870901cc502f45e1d0a74a90035cff5d2e",
+    "GTrzjZECYKI_50_60": "f687b905edc36da6dc56e5a44d44bb7c40e71b1bb582ccde5c963ac0c6a21309",
+    "GTxET6TlBRM_30_40": "b1fa07ab5bafc2062354960db3560108da39629b0734fc16a9fbf66264530a5c",
+    "Gb2iX2TZ5v8_290_300": "04eb7878faba7a1b8ce3ad506b1fa50236b2753b61a53febe82e135af43e6067",
+    "GsNgBm53CGw_250_260": "826232d9cc6ce2ab8db88a2fb7839177531e28feffb8418c587258a6dfe594df",
+    "GtiLAXlEZvU_40_50": "46eb63eed74a508ef61855a4e65290aa8187a3ad9a9153f7baf0857321fba5e9",
+    "Gus-voUdc1U_30_40": "a80545186cd84740a26742c52bee9f0e7843a59484a24daa07405387a4913dd9",
+    "H-zboGVCulQ_250_260": "f55aa1a2986e745479931e45ce1e5d489f8e28efe48d7489cfc2f472c5a2f81e",
+    "H0j1eqsKVEw_120_130": "fa694e7984ed72a3347ccd5375ac95c8562f8eb44a737bf6f516e89a2170c8e3",
+    "H49jElTxnzQ_50_60": "e49a416ce8c80d6ddc5e532aa36e30ba7f27b5213d5c0d7178f5f9daa810ba95",
+    "H74oGbW1sw8_10_20": "542a26bacafad1665a0abc53d6931dd2c10529a90ffa123263b3c2f102f8b048",
+    "HEi4GzCQCfc_350_360": "c5c184ee6dbb016d534187e675710efd6ab7e2e9f9f465c0ec81f9c67ec6d0ca",
+    "HHO8LjlRIf4_30_40": "2ca70d8552180e3e2ee5cbd6d45263bc33f2d643bde7f57551ba0cfbc88bd661",
+    "HJZUFlrj2xk_0_10": "8a755c80d48cfdc44a54f1ba3614575cfdaca0ae1c15d617647a61613080c638",
+    "HJfi8BlRNYk_30_40": "fab8c864a1023918142074aaddd3260504e612afb8ae5507a66d7786ceeaf4ca",
+    "HUrt-wFxTEY_50_60": "52209dbb5b6182b2e9165b9054256be8dda4b08f195ece4e290be66bf18acc6a",
+    "HZGkfYuEh7w_100_110": "74cd458c5d1163b88f97a27c0912574ea7b5aebddbd10cefff661b82bd1c9f6d",
+    "H_dVhOw7p64_80_90": "c7e37ab158c8908cd5360817c3db6fdaffb65457a515f4dae246dc1d4366d298",
+    "HaFqd2SZezE_20_30": "405fc19b21dda16d23523273c626592a3ff7c51163aab4de267e7f27ff9ed2e7",
+    "Hln9D0soCes_420_430": "4cede88141ded725ee03a82424717879897294d1d0b5f1ade3d1ff54651de8c8",
+    "HuaiNWPbTFE_20_30": "e8ce74d61c7fe340afe43c9a8791c8fea2ada964d8f8fd7edfb77f00899d72c8",
+    "HzzJAWWJ-pQ_30_40": "4e7d82edf47adbdfdce67553abea5870082b41e4440659d83a65873b0ce73fc6",
+    "I6Drk3QmQn8_60_70": "f26f40b89d0ee9d3b928964c58fa19a003d845e7a66958d299af4a840b503f8f",
+    "IGPYTFL2vd4_20_30": "caf6f510ccfb35dc559208743391cc9cfa72197d918b933f1ba8ce3e51c9fb07",
+    "IGaYfRj5dJQ_460_470": "acec537bd3fad59e8fa84cb5bcd955f037d26011f10fdc3f39087885936fc1ca",
+    "IN_sIxaaRsY_380_390": "3a555b457602b3eba768a10649916c7b495a54068b75159b3f4666f869365cb5",
+    "IPAPtsik2uU_0_10": "544a17d60bea3877908267ac5c9b2a918838f5ef7826cde938aff7753547d15c",
+    "IiOj18HpE8E_30_40": "edfe71107d6d04b1017e3073b5efe8679c1b877e07fa108301c8b9aec6fbfe9c",
+    "Im1UwtffSmY_30_40": "755327a0828ddb8707dddb798b273ee6eba232df3d24f66321a969e3fcdf52df",
+    "IsKSYL5B-Us_10_20": "10dc9c40726583a7c90255dba9c94eb867cf63937e2c02305658360cc0ca9921",
+    "IwpvkdsO12s_230_240": "71cb92e89f7dc943d0676ac7d04a1c5b6995a4b3962575a94abddfdd1d5f846c",
+    "IzJtqrr3_4o_30_40": "175058d3ef14ba35bb5cb3c328068f6ec9a25ba5ada49e399e0b3cf4901e4b3c",
+    "J1SkRrovroE_170_180": "0eb25a5419724be1b8fb25d3542b2f443dbabc043468800af3aa73c374b5c332",
+    "J8sZgIgUv6A_30_40": "b7e89d1c2ee76afb8ba4591443a4329bd09485a463f3e2039dd0b4dbee1fc314",
+    "JKdmCnXxlKA_30_40": "08528a630572ef53a0863cf70938d787d6f123b0984261920d0488a0cd71c200",
+    "JZ82xaUBcIY_470_480": "4e21aeeb093cfb3446d95d2938083a8bd98365f6af2ead51a70d194e008cebce",
+    "JfjB3Tz3U_U_30_40": "54b22ff16f4aac69721500654f64ae437beb8410f210d15039ed08a9042fdba0",
+    "JgZCSNt7s2I_17_27": "5521555ece4a58699f398db2bcc369a5b090359e001e76e5aeaad6964f65d3c2",
+    "Jhgm6EjninI_20_30": "a841c0bd340a811071c2b8aa291c23bfc43d450ac3f62c6a85b4661aaa1d13ac",
+    "Js8vb6_jjR4_30_40": "dc8b21f2b306ff524dc0059d714e5f7b40d9ff5a1e24b3554ea1a4eaaba0cb3d",
+    "JurJCOlwHnI_30_40": "6d6611056d34af63ce4b604f350e45cd78a9d578ce0ce8f31306dc974b276051",
+    "K4CrCEHGnwU_10_20": "3bb75d3a1fd17389c01b1f379792325e72aba4b1dd7a0b4eb1b8373f9ade61a7",
+    "K4SxwnI3EE4_70_80": "65ddbfc29d68fc58f978407b19997756b1c028546e4822ece3730aeabc5b079a",
+    "KCOHsYmUa20_190_200": "ba2fd9223d761595631c113f526bd82e1ecf8a661687e796f2e4f857922aa0e5",
+    "KGxvfuRj444_160_170": "396975237854def6e660c83314f473dff721ed32d0d1dbe55902a7f4c75ffe67",
+    "KHeMI0Qmnqg_110_120": "b91e99b9f5b2f52352c5869ce557029f9b5c2887c520b3a88e6f699d1b991cc8",
+    "KHv3w-UiXeQ_20_30": "98a30830a3b2bbc112779e41246ca24b66f90d8469f0036752f2c114976d2e7d",
+    "KL4uiNB7lMA_150_160": "f6a7db40139fe8b3cb4bb1a3ad2556a49b237c162c7c3a6aab3a26dc5499d0e7",
+    "KMhuOpxiU5Y_0_10": "548d7cb9fe8db14ed5da08f4fc46ea04f308f75752a705628f1fb01d3212dd46",
+    "KW2B-Rv8bjs_30_40": "1e7fb02760dca0ebe5cdaad9b8f0e1d712e40f933bbe249b1c8ca9a16d741953",
+    "KWqZGTZQUwA_110_120": "fee9eab889b6b8564189a8fa42a8a2963fe6d697a06ad327e42201f8e7a6b020",
+    "KXumlH_SF5Y_100_110": "bf75a317fa25a225d599f1dbb905f219f81d60cf89e91ccfe5492166ef373779",
+    "KaNCiByIxx0_130_140": "62f180ca167bdcab64d12ba417170e9a0ebf300a5a36b98157c06bd8d86ec421",
+    "KbeILnzvciI_30_40": "f68390c46eb290fc9969c35b756578ec3c7898066a3ce66ff23cee251a048923",
+    "Ke5YRnqT94o_130_140": "d531d5139d066a9f8b7133087e279ee286e58c88b8edc8343751c7d2429d20cc",
+    "Ki5FZjVfs7s_190_200": "6fbaba654a68350f47d02afe0eb4f72bb1efb68701d23547053a46bce05cd500",
+    "Kqjqdx-jfMw_180_190": "9822281757174c5e9ad22a30c644f03168772dc5a69993fc6e4ee03cdf22f76b",
+    "L-42QHWGyJU_370_380": "bcb62f883ac34a82aadf96cbc3647552b82533119feb57a55f7afeaff5baaa5d",
+    "LAVr291jgR8_210_220": "b980dfb9b8589d5654aba790c07de4212da2b8d2c4efcbbc2a76e603c5acdfad",
+    "LBbDtEE9l2Q_18_28": "2689cf0635ea3e3778e37e5abdd2528366f4456984c469ea8c06bc0570c9921f",
+    "LGeLv_bEBSA_420_430": "980112896b30e710e87f26a11367c75266b916979db04095c976bd55a4c5380a",
+    "LH_cTOUJPhU_330_340": "b20b7953c0f28e2bd23680b9e37b9129f6c3c4e01588e8d6f3538120a129885a",
+    "LMqpXcUyLTU_0_10": "31d6633d4e644a4426a517fc0de67b3773899de65fe060231db14cd4083e0cd0",
+    "LNGPfZsCqKY_18_28": "8a476ea919923edd6cbd6bbb3180c217b824c694efc3a2f41f98414082328dd2",
+    "LO_DK-3poPg_130_140": "9c8c65cf4ef18d7a966ada56b737d0bc880b788d86b2342f7f1df14b8049f2f9",
+    "LYadFGHyPow_350_360": "deb4bea8d9f4b89c1992d0d5f19781f7a8b10986a7b0331cec636921ccdfccd7",
+    "L_NiIDd9qQQ_110_120": "7771ba899e563887d9bd214eaa039a32de80aa3f55f6a360d7cad1b759c3a999",
+    "LbVxnuv3Ebw_130_140": "17f19e1f35f25ae78499c7ce55ec983e8ee6e0eccf4783789b34397e9cff8c57",
+    "LlWf9r1ziZk_30_40": "4af6bf52c6c0b78ef01e402880de92c7f64a4acfc3e2f943bad4fd95c3cfb636",
+    "Lpc7Ws6PSfg_2_12": "3a9116561953f1acfbc515969a762206e545ce81dd743fdeaaa6956696bfc8e8",
+    "LrWwi0-wcrg_30_40": "69dfaa65ca9b93ab621a82e8ba57e42ad18502b1cc2902e83bac03f7b8dc7def",
+    "LxFenjME4NQ_0_10": "0b405af215d01af53ae9e88f5a72ea163074971684a81675f8f675d15b20aade",
+    "M0viHJ8hTxE_70_80": "2e6af3b158c5d3ae751ce83d925ae039d2ad4c2a55d22dbef506eadcaef41295",
+    "M1xbDGcD284_30_40": "248b5ad0178fd98061f515250bdfa78ee5c3dc30ff16e0c214e564f81c4eb285",
+    "M7mcD0npbjI_50_60": "5469749b92f6dc5efc0a78ed4ad844de213e941ca1a42e2d3f0493314d0c4f1a",
+    "MTOS1YA9cjI_30_40": "6bf57fe6a95577ce6b3500058e9ff3b2ee2ba421be38cedd7cdbee3a772890d6",
+    "MTkN3EBB1uY_70_80": "f020b25904bd6c300418296b83087d0b632dcfc5f8afac77fc1fe7fb7fc6a5f1",
+    "M_Bk6sPg7O4_10_20": "57d109f6c1a14ba8e5950516a57895574a7c315da238d1aaffab968330d1bc98",
+    "Mc79pRPTjXw_10_20": "5a656b210faa6acfb686f3cc104b79b74e54e7f4c3d940c26f79f3d3a6ffbca4",
+    "MpWZU83HzL8_30_40": "75105e58161063eb8da70b0b3feef5fe4d050d6b66b51df044b5a2b33b26b77e",
+    "MvlIx9Dlf7U_180_190": "a7c4801cf804c0507b8eb81935d57e7cf6a462cc2661332744aaa0d3f7e698cc",
+    "N6JTpk6UdgQ_30_40": "572ad90f9ac517e6ad73dea92bb2603d47495e510d2361fc5b7b124fbec2b58b",
+    "NAkYzdSLN44_30_40": "833eaea405d028a2e8904758fd952f84bdcd0bcdb6a3c473a827db1c0fe3bb7b",
+    "NBFMvfX_yWA_180_190": "aada55174d07cb0b1c95f48e2561f6d4abc0ec167894b946464336d8d503b49f",
+    "NBfoeB2u52c_30_40": "c3dad8a84e50dfff900b8513add9bd4944f8a8bbe32e9c163d2319e395245220",
+    "NHPWU9bKcc4_210_220": "76b2483a5f8ddb9686dfc1205ec2148fe80a106eac8dde105b95d894d43816b2",
+    "NHs8LJTwrRU_13_23": "95d7ec44b760ebcef813ff22f8554758b6d5a251491fa4d5702f6466d037ab81",
+    "NM6U_DyP_0o_30_40": "9ad385910df41d2ee00a6296bd0703601c6e9bd4a94e54d559a40160b1ce5a80",
+    "NjIY8G7o-cI_120_130": "53d55cc5ef25ed0007a5819a2139f5c89a1299f80f38ebb53f96b85e3f1a586e",
+    "NkXfDQE9P70_50_60": "e5e72d10beb41c3d924b76eadaede15ecd84797757d31621f7b47dc77d7e953a",
+    "NoHGNjEB3Ss_60_70": "f40a154bc3e8c150ba4a76a6fdec02744738e561fcc659da533dec0c3e918535",
+    "NokSF2SXqA8_30_40": "d12d5d6800809fa80f06598a1127d25f5b419d9af5c3b33c3671ab0419e87417",
+    "NorHGeReG2s_10_20": "ccb0754176e0377d0fe0053ba47886615ffdf892cdf1f511b69aaabce133ea55",
+    "Np6XrFtNBY4_160_170": "83aca1a6e43e95b22c5961d87c4d7ff82b9b68010eb6234525eed8716236577d",
+    "Nszf2gBWruU_30_40": "c45faad4c885709d01e6dc648756bb90194ef282065b45027962357608a681dd",
+    "O1n-pt3waz8_30_40": "722f92d4a192c6bea74294f4a972fa85c992cae19ac3dccce3d3edb1a1385290",
+    "O9d8Yg9H0BQ_30_40": "3dcfd27c98d1d8232a5b8f2c9154f1b2cf5ba57cb25ff1f5b2561aad5bbb7302",
+    "OUoplkiyF54_30_40": "15a9e89975accbf3ed528f1fde9a4f689c4c6c3826b3879e93e2f55bf87f7a6c",
+    "OWrp89_xwVw_80_90": "7ee130a9179c386f1ebb2c5992bc31c5fc50a384c2b411ede9aabbf369c827f7",
+    "OaJuXaA7tp8_30_40": "986792013ab960bd94d71d4e7b1845482f5231ce64e5c66fbc8e567497df1436",
+    "OaXr8Ns_o9g_80_90": "8f002c48da3f09f8261eeff4ef3802815558c4d64233464bf942d4b39319932d",
+    "Of_01ci6ErU_20_30": "d524523405d9c2556a16cdfeff62660eda686214d37eaeab57e33aa8c55eda9e",
+    "OqoCNCPb1Fg_60_70": "0fb7a2e7e32342f3a2078fe8c4bbfbff4d038b7408b519ce183c2c4ac430e217",
+    "Ow2ooQlgGV4_420_430": "fea5bc4323158c1cbe8b3c5f9a3747fa2455cccad4e2c9e28f38ead58ca36ed4",
+    "P5wB7xTZRR8_130_140": "2d2972c9db8751281b71fc120a9319d02d2710c16bcf82bd0b2d62e8973982c7",
+    "P8saKKI43tA_20_30": "59fa59b77258518fefd66c8e95104717c54873b71229103fc73b09c6c740559a",
+    "PAoRcQiNJGI_10_20": "8322b3bfd653dba12b4df48e91f0893c743259f3dcb544797d3613f9164e84ab"
+  },
+  "selection": "verified media availability within the predefined split; no model-based selection"
+}

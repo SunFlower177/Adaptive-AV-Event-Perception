@@ -1,0 +1,3158 @@
+{
+  "code_sha256": "461d664d6f6dfd9d26350b41af8611c608e798641e2806410a7b1d0156464716",
+  "completed_media": 340,
+  "config": {
+    "cleanup_generated_sources": true,
+    "limit": 449,
+    "split": "confirmation",
+    "workers": 2
+  },
+  "planned_ids": [
+    "-2YWkWhIVtQ_30_40",
+    "-7tDh-UQR7Q_50_60",
+    "-9D8GR2VBKE_40_50",
+    "00v4G1YbJAE_30_40",
+    "050iiMJKE20_180_190",
+    "051ZmzJgOiQ_200_210",
+    "07QDI50hlec_50_60",
+    "08GFUY-gH68_30_40",
+    "0A-Y2CvbVMs_30_40",
+    "0AuRaeswC-8_20_30",
+    "0BtXezW-VGI_10_20",
+    "0F2XPtG9pJM_30_40",
+    "0Ft06J1FdAo_420_430",
+    "0J3OzIVLnEI_50_60",
+    "0QXKGC5bXno_30_40",
+    "0R-2iLl0dXg_100_110",
+    "0T4gZQwzyKY_30_40",
+    "0_MLIPfb84s_30_40",
+    "0bNb6oHg1_w_21_31",
+    "0dhEeSX-59I_25_35",
+    "0gfxwS7Wla8_30_40",
+    "0iS6S7e_j8Q_20_30",
+    "0kWsQAObBjo_30_40",
+    "0l4rszJ8M9E_90_100",
+    "0lEavQUSRO4_410_420",
+    "0lpXFLNGM5E_130_140",
+    "0mKRXJhlMb0_120_130",
+    "0oUbMWJgokM_170_180",
+    "0yleWcyPyx0_210_220",
+    "12-uDhDhWOk_30_40",
+    "15qmhCMftso_70_80",
+    "19jWnmYnlD8_30_40",
+    "1BPMaFuSk5Y_12_22",
+    "1BgsmndYANA_27_37",
+    "1DqXuuPiPho_240_250",
+    "1FkR8wkSGU8_30_40",
+    "1FlvObIkYvo_10_20",
+    "1MMFztEi-Hk_240_250",
+    "1PW3CB-gkHk_30_40",
+    "1Qcxwho5ZLQ_30_40",
+    "1RJsIRC9sVg_30_40",
+    "1TsbyCeoZ_E_30_40",
+    "1TzFK50oG_g_0_10",
+    "1XaDmkM-AAw_150_160",
+    "1ZDVv5aNQfk_30_40",
+    "1cpo-8IgL2c_120_130",
+    "1eOhQvtQHm0_160_170",
+    "1ypY7k2Biao_90_100",
+    "20ysZc0Bp5o_10_20",
+    "29-VHfXrz7E_30_40",
+    "2GfYNfKtpK0_30_40",
+    "2NRDi8g-6Qk_200_210",
+    "2OJw3xGALI4_60_70",
+    "2U6WeaRLEds_140_150",
+    "2UZmUuUPqr8_90_100",
+    "2UuUxUmhugo_0_10",
+    "2VBTz0clX0U_60_70",
+    "2ax04zihcPo_140_150",
+    "2dih3AAlObo_10_20",
+    "2jQwv1d0DyU_30_40",
+    "2jb3oGyRnWg_30_40",
+    "2uNBP5Bm2to_30_40",
+    "2vqn1vRl-No_30_40",
+    "2yanV6gJNV0_0_10",
+    "31iv4K9G_4E_30_40",
+    "35Id1r22ypE_30_40",
+    "37whM1O5Yy4_130_140",
+    "39KgkK23Zmk_0_10",
+    "3ERn2kwnfA4_2_12",
+    "3KwxaHZD2yU_220_230",
+    "3MO-mchYrHA_30_40",
+    "3RIFPfcoHEM_20_30",
+    "3YypZ-SiVjM_30_40",
+    "3aO1wVxQhUk_590_600",
+    "3c70Lv8GH48_90_100",
+    "3dKj3OZw7OY_60_70",
+    "3kUHtnaD2-Y_0_10",
+    "3oZLoVYIHFQ_50_60",
+    "3r9NflVxUQw_320_330",
+    "3v7q1xTR2LQ_30_40",
+    "3zWX4iDWwTE_30_40",
+    "3zZ5Tsskz5I_200_210",
+    "3zt3Z3qEJvw_110_120",
+    "403Hzy9-EsY_550_560",
+    "41TTeZMRpzs_30_40",
+    "4ANSBlG1pfs_60_70",
+    "4O9rI-FpqLg_10_20",
+    "4rYS7GAZNVg_18_28",
+    "4tnW9atZKo0_30_40",
+    "530yiQ7x99E_570_580",
+    "54Ool76D12Q_70_80",
+    "55GEs-yyOXc_80_90",
+    "585sVgKWYHg_130_140",
+    "5FmalezMAls_13_23",
+    "5IDCyA2GDgs_30_40",
+    "5JFecNRvbog_150_160",
+    "5Q2UcVku9-E_150_160",
+    "5Ut2Ji8FdMw_30_40",
+    "5XyD3q9WOJQ_30_40",
+    "5a_l3dBvgFM_30_40",
+    "5bS6ZvqET4U_210_220",
+    "5eAw9Pp6dHk_260_270",
+    "5jKH6UTb7sw_30_40",
+    "5sXb7q-ek7I_60_70",
+    "6-2SCYUDBZw_30_40",
+    "6BwASiY-tzU_21_31",
+    "6EeyngaELKA_0_10",
+    "6FviyjRjgnc_60_70",
+    "6Iifhd-a9H8_120_130",
+    "6Ix6axuXbnA_470_480",
+    "6KfCKGRBxRc_30_40",
+    "6PKKgaQgm1g_90_100",
+    "6SgzzYG-B1Q_30_40",
+    "6bmJLRXrH-g_11_21",
+    "6dvq5W-9D04_30_40",
+    "6mBfajqi1pg_560_570",
+    "6mWz9fxXO7s_490_500",
+    "6pHtlOXBxTI_30_40",
+    "6w0A1-5O9bI_70_80",
+    "74rZ_mljj18_90_100",
+    "78yrwc9y1ik_10_20",
+    "7Cqk1_yMgkE_30_40",
+    "7ECzsh5EkP8_30_40",
+    "7KzioU2hP7M_150_160",
+    "7LVqHbJ6N1E_90_100",
+    "7LjcPsua1Vw_170_180",
+    "7SChBv97cmg_10_20",
+    "7USy-jxSsUg_30_40",
+    "7Vfb0lpJkpU_50_60",
+    "7Y0xgnuuFW4_21_31",
+    "7Z9KzMO4hbM_180_190",
+    "7eO9zH2KCC4_30_40",
+    "7hspZOznOIM_0_10",
+    "7mrVq35XPrk_330_340",
+    "7oPED09nVAk_100_110",
+    "7rUcPOjvtXc_0_10",
+    "7rYjAdnb3CA_20_30",
+    "7uXeXKxHQ6A_300_310",
+    "7y0E-IeaZBE_30_40",
+    "84OQA_JJHPY_390_400",
+    "8DF2PxdT5tE_390_400",
+    "8a4Zec3h3LM_30_40",
+    "8eR5kuvbjKA_30_40",
+    "8hkevfLlY6U_70_80",
+    "8jSXancacwQ_30_40",
+    "8nb6g-GBj7I_60_70",
+    "8sW11oczLM4_10_20",
+    "8yZnLF45mgs_100_110",
+    "95Sd0Vy9vRg_40_50",
+    "99WdRkgJC1Y_140_150",
+    "9H1fa9-f3q0_420_430",
+    "9IfN8dUgGaQ_30_40",
+    "9LloUO5C7do_50_60",
+    "9dFgCv-R7i0_0_10",
+    "9fcxPwWzDM0_30_40",
+    "9ggKWjpQPeQ_0_10",
+    "9jS1INXlQ1w_160_170",
+    "9nwPHX0NlUQ_30_40",
+    "9osfCQTKjOY_70_80",
+    "9rtvuHifBEY_30_40",
+    "9ui9IiwF6w8_180_190",
+    "9w88_e0QLIw_30_40",
+    "9xszRnKqoTU_270_280",
+    "ABBJDDsYT68_30_40",
+    "AD-m1uu7UhI_0_10",
+    "AE4ZaQMa2BE_30_40",
+    "AErPqu3A5SI_250_260",
+    "AMVvfK6Px8Y_280_290",
+    "ARZFi1PaUko_30_40",
+    "AUuZYQpKvPE_80_90",
+    "AV-l8lEdUvI_30_40",
+    "AX1jRw5DVO0_190_200",
+    "A_ehwKZ-sBc_0_10",
+    "A_rpqF8NTh8_40_50",
+    "AaITIVxmm2w_120_130",
+    "AsY6Bqnp8I0_590_600",
+    "AtHewToyLTc_21_31",
+    "AyZOG94lAXc_10_20",
+    "B3yC2M_tgHQ_30_40",
+    "B47e2vDCzgI_50_60",
+    "B4Q6N08yhp8_80_90",
+    "B4emRH8vbWQ_10_20",
+    "B8CXFCBwBxs_540_550",
+    "BAYF00tB5mA_0_10",
+    "BLi6DZmr_fU_30_40",
+    "BO7DUflFfIc_30_40",
+    "BP4Z8KmDLHw_25_35",
+    "BQmyfqCv4bc_40_50",
+    "BRtGk2YmdJ0_20_30",
+    "BUq7YBMxHc4_30_40",
+    "BXVhuHTAels_100_110",
+    "BYEYNxKvij4_70_80",
+    "BbB_Gks17K0_50_60",
+    "Bcmnnc3dNGw_30_40",
+    "Bd2nhNf9Tp8_240_250",
+    "BkuBZMpG9XU_120_130",
+    "BrH-NJpiTOo_90_100",
+    "BtjZjdUqzvY_4_14",
+    "Bvp91I4IJok_30_40",
+    "BxU73eU3dEg_0_10",
+    "C0_NDX7DVd8_30_40",
+    "C1fKe7KDd3g_30_40",
+    "C9RkVD1AgtU_60_70",
+    "C9dQ03e94ig_30_40",
+    "CBAdaQsnfmQ_60_70",
+    "CDPXjPKsRMc_50_60",
+    "CEtiON3_5yA_530_540",
+    "CFc2Ex8rFr8_460_470",
+    "CFzJQ6eje0Y_30_40",
+    "CIx729pLHGk_30_40",
+    "CKexU9L_lpE_20_30",
+    "CN8vnC7zyhw_220_230",
+    "CNhHSTH60FE_30_40",
+    "CPkbvoDSkqs_40_50",
+    "CVV6bhSYphc_550_560",
+    "CVti4WjWXcQ_30_40",
+    "CYwI2Yo3eYs_60_70",
+    "CizC7WKKPjQ_30_40",
+    "Cj8EEprq2pU_30_40",
+    "CmjceF4lpVg_150_160",
+    "CnXeNxV7se0_20_30",
+    "CoU--V817p4_40_50",
+    "CwUtBoBqSYY_30_40",
+    "CxtwZM-7k1M_80_90",
+    "Cyi2fuiswx8_27_37",
+    "D0kNXqg7Kcw_20_30",
+    "DAF5KEULuGo_230_240",
+    "DDVbCC9GbGE_50_60",
+    "DGeCOmJq0Ow_70_80",
+    "DHW0GEDee0k_20_30",
+    "DJDxBH4Bb2I_100_110",
+    "DQ3ZFO2RP04_14_24",
+    "DS_kzdgXoV4_30_40",
+    "DUfww-VAuFI_60_70",
+    "DhFVH7Dvz8A_30_40",
+    "DiBzz6M9cUk_30_40",
+    "DmfGwmAWqK0_210_220",
+    "DptWWXVlKHw_40_50",
+    "DwzBJ19O0CI_60_70",
+    "Dx4O21IPz1c_80_90",
+    "E3bKVGHsA7I_30_40",
+    "E509105txOk_130_140",
+    "E5mV1b1ol6Y_0_10",
+    "E6vpA7p7ebI_190_200",
+    "EBCrVc6b7xI_120_130",
+    "EDJ-vOyHFNE_20_30",
+    "EE6x3fRHk7M_20_30",
+    "EMDr5DqtfwY_30_40",
+    "EOeWgyrX-q8_30_40",
+    "ESvhM605xUk_70_80",
+    "EUtpm8jPQes_0_10",
+    "EaYQInm5Q14_240_250",
+    "EbB_904ZztM_150_160",
+    "EbMfK3MVPYU_0_10",
+    "EdSlrD3HGk8_110_120",
+    "EggoG-tK9C0_0_10",
+    "EikptOF21-s_30_40",
+    "Ek8XKK6LE6Y_30_40",
+    "ElcySYXYtew_10_20",
+    "EmJch5XooOQ_0_10",
+    "Eo_FyQjui1k_10_20",
+    "Eoc5RJc83Iw_60_70",
+    "Ep3yRHFevHo_0_10",
+    "EuQ6qqoAdUE_290_300",
+    "EwTLLwJtDyo_180_190",
+    "EybwVFGORSo_370_380",
+    "F3NPz3dUJsI_30_40",
+    "F7CqvjjkHyA_30_40",
+    "FB5g9CP-M6w_30_40",
+    "FC8HlNb6iFE_0_10",
+    "FHvhhlwmJ3A_20_30",
+    "FImr2xBfqTs_30_40",
+    "FKjHrCvqJL0_170_180",
+    "FLYjmRy39_g_10_20",
+    "FR0cOQrzaWQ_280_290",
+    "FR4em-G3gfo_30_40",
+    "FRzVTWTQyI8_50_60",
+    "FTA0TnNtGlM_10_20",
+    "FXM8uAh3nS8_70_80",
+    "FbcZx5syfXE_0_10",
+    "FdbtgaHTI9o_200_210",
+    "Fdp9dfnaLuY_30_40",
+    "FgCtqIgZlkU_30_40",
+    "FjtO-xQD_To_30_40",
+    "FoTOD4HkfAM_30_40",
+    "FpnKchSo3VE_160_170",
+    "FtvApi4UlEM_30_40",
+    "FwGq6BRGWns_40_50",
+    "FwODSWGmEdY_80_90",
+    "FzpI8ggObiE_280_290",
+    "G2jkaWZrsjE_310_320",
+    "G3Szo_Im5rs_30_40",
+    "GB93d-uKICQ_310_320",
+    "GBJGRSP2JFg_20_30",
+    "GE8GjxkhqJQ_170_180",
+    "GEoZoRyYc1Q_90_100",
+    "GGr5RlDlG7U_90_100",
+    "GIo3jkn2bt0_30_40",
+    "GJbpzOoDmO4_210_220",
+    "GMbYPPN6SNk_90_100",
+    "GREbxPMiiFU_30_40",
+    "GTrzjZECYKI_50_60",
+    "GTxET6TlBRM_30_40",
+    "GWg7TQYUHFo_30_40",
+    "GXdiEb8fkVQ_30_40",
+    "GY-a6Wh7o_g_60_70",
+    "Gb2iX2TZ5v8_290_300",
+    "GilJAJTcmo8_13_23",
+    "GjoLR-sdj78_280_290",
+    "GmxS8d0B1QE_20_30",
+    "GpPcLJ0b40o_140_150",
+    "GsNgBm53CGw_250_260",
+    "GtiLAXlEZvU_40_50",
+    "Gus-voUdc1U_30_40",
+    "GvCEvNg0a9w_30_40",
+    "GzXz1u955mo_170_180",
+    "H-zboGVCulQ_250_260",
+    "H0j1eqsKVEw_120_130",
+    "H1u4PtqVFMg_370_380",
+    "H49jElTxnzQ_50_60",
+    "H74oGbW1sw8_10_20",
+    "H8_q1ovRwv8_90_100",
+    "HEi4GzCQCfc_350_360",
+    "HHO8LjlRIf4_30_40",
+    "HJZUFlrj2xk_0_10",
+    "HJfi8BlRNYk_30_40",
+    "HLSZ-Me0hgg_510_520",
+    "HUrt-wFxTEY_50_60",
+    "HZGkfYuEh7w_100_110",
+    "H_dVhOw7p64_80_90",
+    "HaFqd2SZezE_20_30",
+    "Hd4Lrewto7Q_20_30",
+    "Hln9D0soCes_420_430",
+    "HsFjrit3z4M_310_320",
+    "HuaiNWPbTFE_20_30",
+    "HxPdX8caIaM_10_20",
+    "HzzJAWWJ-pQ_30_40",
+    "I35Xp8ugqj4_30_40",
+    "I6Drk3QmQn8_60_70",
+    "IBdAV36uQCg_0_10",
+    "IGPYTFL2vd4_20_30",
+    "IGaYfRj5dJQ_460_470",
+    "IN_sIxaaRsY_380_390",
+    "IPAPtsik2uU_0_10",
+    "IiOj18HpE8E_30_40",
+    "Im1UwtffSmY_30_40",
+    "IsKSYL5B-Us_10_20",
+    "IwpvkdsO12s_230_240",
+    "IzJtqrr3_4o_30_40",
+    "J1SkRrovroE_170_180",
+    "J3YTzD0N_kw_20_30",
+    "J6cBf-yBto0_140_150",
+    "J7H-6clOB-M_0_10",
+    "J8sZgIgUv6A_30_40",
+    "JGdkVx81S-k_20_30",
+    "JHZgrp0pMaM_0_10",
+    "JIT9v30weXs_20_30",
+    "JKdmCnXxlKA_30_40",
+    "JRavR1Wdnp0_0_10",
+    "JZ82xaUBcIY_470_480",
+    "JfjB3Tz3U_U_30_40",
+    "JgZCSNt7s2I_17_27",
+    "Jhgm6EjninI_20_30",
+    "Js8vb6_jjR4_30_40",
+    "JurJCOlwHnI_30_40",
+    "K4CrCEHGnwU_10_20",
+    "K4SxwnI3EE4_70_80",
+    "KCOHsYmUa20_190_200",
+    "KGxvfuRj444_160_170",
+    "KHeMI0Qmnqg_110_120",
+    "KHv3w-UiXeQ_20_30",
+    "KL4uiNB7lMA_150_160",
+    "KL7xOvr3Bxw_0_10",
+    "KMhuOpxiU5Y_0_10",
+    "KW2B-Rv8bjs_30_40",
+    "KWqZGTZQUwA_110_120",
+    "KXZXHrLBpPo_350_360",
+    "KXumlH_SF5Y_100_110",
+    "KZbA2DuNLYM_23_33",
+    "KaNCiByIxx0_130_140",
+    "KbeILnzvciI_30_40",
+    "Ke5YRnqT94o_130_140",
+    "Ki5FZjVfs7s_190_200",
+    "KoKy3bC91cg_1_11",
+    "Kqa-iC4cuMs_370_380",
+    "Kqjqdx-jfMw_180_190",
+    "Kw7r1WV8y30_30_40",
+    "KxJCFboTYeU_60_70",
+    "L-42QHWGyJU_370_380",
+    "LAVr291jgR8_210_220",
+    "LBbDtEE9l2Q_18_28",
+    "LGUdvF0PqC0_10_20",
+    "LGeLv_bEBSA_420_430",
+    "LH_cTOUJPhU_330_340",
+    "LMqpXcUyLTU_0_10",
+    "LNGPfZsCqKY_18_28",
+    "LO_DK-3poPg_130_140",
+    "LYadFGHyPow_350_360",
+    "L_NiIDd9qQQ_110_120",
+    "LbVxnuv3Ebw_130_140",
+    "LlWf9r1ziZk_30_40",
+    "Lnpe9u8cF50_90_100",
+    "Lpc7Ws6PSfg_2_12",
+    "LrWwi0-wcrg_30_40",
+    "LxFenjME4NQ_0_10",
+    "LzgeBj-P29Q_30_40",
+    "M0viHJ8hTxE_70_80",
+    "M1xbDGcD284_30_40",
+    "M7mcD0npbjI_50_60",
+    "MTOS1YA9cjI_30_40",
+    "MTkN3EBB1uY_70_80",
+    "M_Bk6sPg7O4_10_20",
+    "Mc79pRPTjXw_10_20",
+    "MoZc4IsdhiU_20_30",
+    "MpWZU83HzL8_30_40",
+    "MqMKjrKRXmI_30_40",
+    "Msme_HbKIik_30_40",
+    "MvlIx9Dlf7U_180_190",
+    "N6JTpk6UdgQ_30_40",
+    "NAkYzdSLN44_30_40",
+    "NBFMvfX_yWA_180_190",
+    "NBfoeB2u52c_30_40",
+    "NHPWU9bKcc4_210_220",
+    "NHs8LJTwrRU_13_23",
+    "NIlaWJiRnOQ_19_29",
+    "NM6U_DyP_0o_30_40",
+    "NTFPgBw8PlU_18_28",
+    "NjIY8G7o-cI_120_130",
+    "NkXfDQE9P70_50_60",
+    "NoHGNjEB3Ss_60_70",
+    "NokSF2SXqA8_30_40",
+    "NorHGeReG2s_10_20",
+    "Np6XrFtNBY4_160_170",
+    "Nszf2gBWruU_30_40",
+    "NyxZOJpXWF4_30_40",
+    "O1n-pt3waz8_30_40",
+    "O9d8Yg9H0BQ_30_40",
+    "OHMoNFP6n9g_20_30",
+    "OUoplkiyF54_30_40",
+    "OWrp89_xwVw_80_90",
+    "OYnra-ve09E_30_40",
+    "OaJuXaA7tp8_30_40",
+    "OaXr8Ns_o9g_80_90",
+    "Of_01ci6ErU_20_30",
+    "OqoCNCPb1Fg_60_70",
+    "Ow2ooQlgGV4_420_430",
+    "P5wB7xTZRR8_130_140",
+    "P8saKKI43tA_20_30",
+    "PAoRcQiNJGI_10_20"
+  ],
+  "results": [
+    {
+      "clip_id": "-2YWkWhIVtQ_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 16956528,
+      "status": "completed"
+    },
+    {
+      "clip_id": "-7tDh-UQR7Q_50_60",
+      "error": null,
+      "generated_source_bytes_removed": 17580382,
+      "status": "completed"
+    },
+    {
+      "clip_id": "-9D8GR2VBKE_40_50",
+      "error": null,
+      "generated_source_bytes_removed": 6289531,
+      "status": "completed"
+    },
+    {
+      "clip_id": "00v4G1YbJAE_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 4232981,
+      "status": "completed"
+    },
+    {
+      "clip_id": "051ZmzJgOiQ_200_210",
+      "error": null,
+      "generated_source_bytes_removed": 14123807,
+      "status": "completed"
+    },
+    {
+      "clip_id": "07QDI50hlec_50_60",
+      "error": null,
+      "generated_source_bytes_removed": 19874195,
+      "status": "completed"
+    },
+    {
+      "clip_id": "050iiMJKE20_180_190",
+      "error": null,
+      "generated_source_bytes_removed": 142425406,
+      "status": "completed"
+    },
+    {
+      "clip_id": "08GFUY-gH68_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 3579784,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0AuRaeswC-8_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 1822638,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0A-Y2CvbVMs_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 3119089,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0F2XPtG9pJM_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 0F2XPtG9pJM: Downloading webpage\n[youtube] 0F2XPtG9pJM: Downloading visionos player API JSON\n\nERROR: [youtube] 0F2XPtG9pJM: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "0BtXezW-VGI_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 17125583,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0Ft06J1FdAo_420_430",
+      "error": null,
+      "generated_source_bytes_removed": 34794812,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0J3OzIVLnEI_50_60",
+      "error": null,
+      "generated_source_bytes_removed": 21697925,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0R-2iLl0dXg_100_110",
+      "error": null,
+      "generated_source_bytes_removed": 68559474,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0T4gZQwzyKY_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 14320172,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0_MLIPfb84s_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 11987436,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0bNb6oHg1_w_21_31",
+      "error": null,
+      "generated_source_bytes_removed": 4892585,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0QXKGC5bXno_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 43790324,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0dhEeSX-59I_25_35",
+      "error": "Media does not cover all bin midpoints: end=9.4",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "0gfxwS7Wla8_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 9914497,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0iS6S7e_j8Q_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 12514565,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0kWsQAObBjo_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 8689790,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0lEavQUSRO4_410_420",
+      "error": null,
+      "generated_source_bytes_removed": 32884231,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0l4rszJ8M9E_90_100",
+      "error": null,
+      "generated_source_bytes_removed": 14524102,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0mKRXJhlMb0_120_130",
+      "error": null,
+      "generated_source_bytes_removed": 19286042,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0oUbMWJgokM_170_180",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 0oUbMWJgokM: Downloading webpage\n[youtube] 0oUbMWJgokM: Downloading visionos player API JSON\n\nERROR: [youtube] 0oUbMWJgokM: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "0lpXFLNGM5E_130_140",
+      "error": null,
+      "generated_source_bytes_removed": 142016425,
+      "status": "completed"
+    },
+    {
+      "clip_id": "12-uDhDhWOk_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 6917709,
+      "status": "completed"
+    },
+    {
+      "clip_id": "15qmhCMftso_70_80",
+      "error": null,
+      "generated_source_bytes_removed": 4817490,
+      "status": "completed"
+    },
+    {
+      "clip_id": "19jWnmYnlD8_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 14866247,
+      "status": "completed"
+    },
+    {
+      "clip_id": "0yleWcyPyx0_210_220",
+      "error": null,
+      "generated_source_bytes_removed": 121776276,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1BPMaFuSk5Y_12_22",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 1BPMaFuSk5Y: Downloading webpage\n[youtube] 1BPMaFuSk5Y: Downloading visionos player API JSON\n\nWARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] 1BPMaFuSk5Y: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "1BgsmndYANA_27_37",
+      "error": "Media does not cover all bin midpoints: end=9.466667",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "1DqXuuPiPho_240_250",
+      "error": null,
+      "generated_source_bytes_removed": 12527434,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1FkR8wkSGU8_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 4844463,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1FlvObIkYvo_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 965553,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1PW3CB-gkHk_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 10964234,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1Qcxwho5ZLQ_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 8654178,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1MMFztEi-Hk_240_250",
+      "error": null,
+      "generated_source_bytes_removed": 87673702,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1RJsIRC9sVg_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 24650699,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1TzFK50oG_g_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 2154861,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1TsbyCeoZ_E_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 24899657,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1ZDVv5aNQfk_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 17587539,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1XaDmkM-AAw_150_160",
+      "error": null,
+      "generated_source_bytes_removed": 32886679,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1cpo-8IgL2c_120_130",
+      "error": null,
+      "generated_source_bytes_removed": 151972432,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1ypY7k2Biao_90_100",
+      "error": null,
+      "generated_source_bytes_removed": 5565517,
+      "status": "completed"
+    },
+    {
+      "clip_id": "20ysZc0Bp5o_10_20",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 20ysZc0Bp5o: Downloading webpage\n[youtube] 20ysZc0Bp5o: Downloading visionos player API JSON\n[youtube] 20ysZc0Bp5o: Downloading m3u8 information\n[info] 20ysZc0Bp5o: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "29-VHfXrz7E_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 2860289,
+      "status": "completed"
+    },
+    {
+      "clip_id": "1eOhQvtQHm0_160_170",
+      "error": null,
+      "generated_source_bytes_removed": 89187996,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2GfYNfKtpK0_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 24112045,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2OJw3xGALI4_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 3843229,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2NRDi8g-6Qk_200_210",
+      "error": null,
+      "generated_source_bytes_removed": 61190116,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2UZmUuUPqr8_90_100",
+      "error": null,
+      "generated_source_bytes_removed": 58391561,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2UuUxUmhugo_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 17734283,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2VBTz0clX0U_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 19309876,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2ax04zihcPo_140_150",
+      "error": null,
+      "generated_source_bytes_removed": 6114443,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2dih3AAlObo_10_20",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 2dih3AAlObo: Downloading webpage\n[youtube] 2dih3AAlObo: Downloading visionos player API JSON\n\nERROR: [youtube] 2dih3AAlObo: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "2U6WeaRLEds_140_150",
+      "error": "Expected one ranged media file, got []",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "2jb3oGyRnWg_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 2jb3oGyRnWg: Downloading webpage\n[youtube] 2jb3oGyRnWg: Downloading initial data API JSON\n[youtube] 2jb3oGyRnWg: Downloading visionos player API JSON\n\nWARNING: [youtube] unable to extract yt initial data; please report this issue on  <URL> , filling out the appropriate issue template. Confirm you are on the latest version using  yt-dlp -U\nWARNING: [youtube] Incomplete data received in embedded initial data; re-fetching using API.\nERROR: [youtube] 2jb3oGyRnWg: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "2uNBP5Bm2to_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 2uNBP5Bm2to: Downloading webpage\n[youtube] 2uNBP5Bm2to: Downloading visionos player API JSON\n\nERROR: [youtube] 2uNBP5Bm2to: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "2jQwv1d0DyU_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 22508280,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2vqn1vRl-No_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 17753379,
+      "status": "completed"
+    },
+    {
+      "clip_id": "2yanV6gJNV0_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 10356861,
+      "status": "completed"
+    },
+    {
+      "clip_id": "31iv4K9G_4E_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 7133683,
+      "status": "completed"
+    },
+    {
+      "clip_id": "35Id1r22ypE_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 7260015,
+      "status": "completed"
+    },
+    {
+      "clip_id": "39KgkK23Zmk_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 15853083,
+      "status": "completed"
+    },
+    {
+      "clip_id": "37whM1O5Yy4_130_140",
+      "error": null,
+      "generated_source_bytes_removed": 53723112,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3ERn2kwnfA4_2_12",
+      "error": null,
+      "generated_source_bytes_removed": 1167139,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3KwxaHZD2yU_220_230",
+      "error": null,
+      "generated_source_bytes_removed": 21443774,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3RIFPfcoHEM_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 17296414,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3MO-mchYrHA_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 23215818,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3YypZ-SiVjM_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 5272492,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3c70Lv8GH48_90_100",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 3c70Lv8GH48: Downloading webpage\n[youtube] 3c70Lv8GH48: Downloading visionos player API JSON\n\nERROR: [youtube] 3c70Lv8GH48: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "3aO1wVxQhUk_590_600",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 3aO1wVxQhUk: Downloading webpage\n[youtube] 3aO1wVxQhUk: Downloading visionos player API JSON\n[youtube] 3aO1wVxQhUk: Downloading m3u8 information\n[info] 3aO1wVxQhUk: Downloading 1 format(s): 605+140\n[hlsnative] Downloading m3u8 manifest\n[hlsnative] Total fragments: 161\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\3aO1wVxQhUk_590_600\\source.f605.mp4\n[download] Download completed\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "3dKj3OZw7OY_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 31518121,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3oZLoVYIHFQ_50_60",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 3oZLoVYIHFQ: Downloading webpage\n[youtube] 3oZLoVYIHFQ: Downloading visionos player API JSON\n[youtube] 3oZLoVYIHFQ: Downloading m3u8 information\n[info] 3oZLoVYIHFQ: Downloading 1 format(s): 605+140\n[hlsnative] Downloading m3u8 manifest\n[hlsnative] Total fragments: 25\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\3oZLoVYIHFQ_50_60\\source.f605.mp4\n[download] Download completed\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "3kUHtnaD2-Y_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 49521180,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3v7q1xTR2LQ_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 3206648,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3zWX4iDWwTE_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 3zWX4iDWwTE: Downloading webpage\n[youtube] 3zWX4iDWwTE: Downloading visionos player API JSON\n\nERROR: [youtube] 3zWX4iDWwTE: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "3zZ5Tsskz5I_200_210",
+      "error": null,
+      "generated_source_bytes_removed": 5963491,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3r9NflVxUQw_320_330",
+      "error": null,
+      "generated_source_bytes_removed": 86150344,
+      "status": "completed"
+    },
+    {
+      "clip_id": "3zt3Z3qEJvw_110_120",
+      "error": null,
+      "generated_source_bytes_removed": 16100652,
+      "status": "completed"
+    },
+    {
+      "clip_id": "41TTeZMRpzs_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 11818611,
+      "status": "completed"
+    },
+    {
+      "clip_id": "4ANSBlG1pfs_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 6480157,
+      "status": "completed"
+    },
+    {
+      "clip_id": "4O9rI-FpqLg_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 4612644,
+      "status": "completed"
+    },
+    {
+      "clip_id": "4rYS7GAZNVg_18_28",
+      "error": "Media does not cover all bin midpoints: end=9.4",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "4tnW9atZKo0_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 33640672,
+      "status": "completed"
+    },
+    {
+      "clip_id": "403Hzy9-EsY_550_560",
+      "error": "Expected one ranged media file, got []",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "54Ool76D12Q_70_80",
+      "error": null,
+      "generated_source_bytes_removed": 138130575,
+      "status": "completed"
+    },
+    {
+      "clip_id": "530yiQ7x99E_570_580",
+      "error": "Expected one ranged media file, got []",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "585sVgKWYHg_130_140",
+      "error": null,
+      "generated_source_bytes_removed": 8653077,
+      "status": "completed"
+    },
+    {
+      "clip_id": "55GEs-yyOXc_80_90",
+      "error": null,
+      "generated_source_bytes_removed": 58525424,
+      "status": "completed"
+    },
+    {
+      "clip_id": "5IDCyA2GDgs_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 4024421,
+      "status": "completed"
+    },
+    {
+      "clip_id": "5FmalezMAls_13_23",
+      "error": "Media does not cover all bin midpoints: end=9.009",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "5Q2UcVku9-E_150_160",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 5Q2UcVku9-E: Downloading webpage\n[youtube] 5Q2UcVku9-E: Downloading visionos player API JSON\n\nERROR: [youtube] 5Q2UcVku9-E: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "5JFecNRvbog_150_160",
+      "error": null,
+      "generated_source_bytes_removed": 8596112,
+      "status": "completed"
+    },
+    {
+      "clip_id": "5XyD3q9WOJQ_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 5XyD3q9WOJQ: Downloading webpage\n[youtube] 5XyD3q9WOJQ: Downloading visionos player API JSON\n\nERROR: [youtube] 5XyD3q9WOJQ: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "5a_l3dBvgFM_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 2802953,
+      "status": "completed"
+    },
+    {
+      "clip_id": "5Ut2Ji8FdMw_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 43200837,
+      "status": "completed"
+    },
+    {
+      "clip_id": "5bS6ZvqET4U_210_220",
+      "error": null,
+      "generated_source_bytes_removed": 30977474,
+      "status": "completed"
+    },
+    {
+      "clip_id": "5eAw9Pp6dHk_260_270",
+      "error": null,
+      "generated_source_bytes_removed": 32858118,
+      "status": "completed"
+    },
+    {
+      "clip_id": "5sXb7q-ek7I_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 10492459,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6-2SCYUDBZw_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 6-2SCYUDBZw: Downloading webpage\n[youtube] 6-2SCYUDBZw: Downloading visionos player API JSON\n\nERROR: [youtube] 6-2SCYUDBZw: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "5jKH6UTb7sw_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 52854209,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6BwASiY-tzU_21_31",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 6BwASiY-tzU: Downloading webpage\n[youtube] 6BwASiY-tzU: Downloading visionos player API JSON\n\nERROR: [youtube] 6BwASiY-tzU: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "6EeyngaELKA_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 1274510,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6FviyjRjgnc_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 4018323,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6Ix6axuXbnA_470_480",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 6Ix6axuXbnA: Downloading webpage\n[youtube] 6Ix6axuXbnA: Downloading visionos player API JSON\n\nERROR: [youtube] 6Ix6axuXbnA: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "6Iifhd-a9H8_120_130",
+      "error": null,
+      "generated_source_bytes_removed": 8596543,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6PKKgaQgm1g_90_100",
+      "error": null,
+      "generated_source_bytes_removed": 43214527,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6SgzzYG-B1Q_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 11623814,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6bmJLRXrH-g_11_21",
+      "error": "Media does not cover all bin midpoints: end=9.066667",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "6dvq5W-9D04_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 2665876,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6mBfajqi1pg_560_570",
+      "error": "Expected one ranged media file, got []",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "6mWz9fxXO7s_490_500",
+      "error": null,
+      "generated_source_bytes_removed": 61546895,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6pHtlOXBxTI_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 30142599,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6KfCKGRBxRc_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 53009137,
+      "status": "completed"
+    },
+    {
+      "clip_id": "6w0A1-5O9bI_70_80",
+      "error": "Media does not cover all bin midpoints: end=9.333333",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "78yrwc9y1ik_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 10750557,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7Cqk1_yMgkE_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 2925834,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7ECzsh5EkP8_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 7ECzsh5EkP8: Downloading webpage\n[youtube] 7ECzsh5EkP8: Downloading visionos player API JSON\n[youtube] 7ECzsh5EkP8: This video is age-restricted; some formats may be missing without authentication. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n[youtube] 7ECzsh5EkP8: Downloading web embedded client config\n[youtube] 7ECzsh5EkP8: Downloading player 7460dd14-main\n[youtube] 7ECzsh5EkP8: Downloading web embedded player API JSON\n\nERROR: [youtube] 7ECzsh5EkP8: Sign in to confirm your age. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "7KzioU2hP7M_150_160",
+      "error": null,
+      "generated_source_bytes_removed": 10400692,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7LVqHbJ6N1E_90_100",
+      "error": null,
+      "generated_source_bytes_removed": 29646802,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7LjcPsua1Vw_170_180",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 7LjcPsua1Vw: Downloading webpage\n[youtube] 7LjcPsua1Vw: Downloading visionos player API JSON\n\nERROR: [youtube] 7LjcPsua1Vw: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "7SChBv97cmg_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 4595322,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7USy-jxSsUg_30_40",
+      "error": "Media does not cover all bin midpoints: end=9.0",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "74rZ_mljj18_90_100",
+      "error": null,
+      "generated_source_bytes_removed": 106090980,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7Vfb0lpJkpU_50_60",
+      "error": null,
+      "generated_source_bytes_removed": 34423960,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7Z9KzMO4hbM_180_190",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 7Z9KzMO4hbM: Downloading webpage\n[youtube] 7Z9KzMO4hbM: Downloading visionos player API JSON\n\nERROR: [youtube] 7Z9KzMO4hbM: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "7Y0xgnuuFW4_21_31",
+      "error": "Media does not cover all bin midpoints: end=9.009",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "7hspZOznOIM_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 16443184,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7mrVq35XPrk_330_340",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 7mrVq35XPrk: Downloading webpage\n[youtube] 7mrVq35XPrk: Downloading visionos player API JSON\n\nERROR: [youtube] 7mrVq35XPrk: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "7eO9zH2KCC4_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 47195232,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7rUcPOjvtXc_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 6550017,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7oPED09nVAk_100_110",
+      "error": null,
+      "generated_source_bytes_removed": 54494763,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7rYjAdnb3CA_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 16345349,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7y0E-IeaZBE_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 41767974,
+      "status": "completed"
+    },
+    {
+      "clip_id": "84OQA_JJHPY_390_400",
+      "error": null,
+      "generated_source_bytes_removed": 46139550,
+      "status": "completed"
+    },
+    {
+      "clip_id": "7uXeXKxHQ6A_300_310",
+      "error": null,
+      "generated_source_bytes_removed": 78848780,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8a4Zec3h3LM_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 45367103,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8DF2PxdT5tE_390_400",
+      "error": null,
+      "generated_source_bytes_removed": 158049932,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8hkevfLlY6U_70_80",
+      "error": null,
+      "generated_source_bytes_removed": 7148936,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8eR5kuvbjKA_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 96415904,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8jSXancacwQ_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 17967901,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8nb6g-GBj7I_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 32946204,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8sW11oczLM4_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 4568148,
+      "status": "completed"
+    },
+    {
+      "clip_id": "95Sd0Vy9vRg_40_50",
+      "error": null,
+      "generated_source_bytes_removed": 8693275,
+      "status": "completed"
+    },
+    {
+      "clip_id": "99WdRkgJC1Y_140_150",
+      "error": null,
+      "generated_source_bytes_removed": 24665261,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9H1fa9-f3q0_420_430",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 9H1fa9-f3q0: Downloading webpage\n[youtube] 9H1fa9-f3q0: Downloading visionos player API JSON\n\nERROR: [youtube] 9H1fa9-f3q0: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "9IfN8dUgGaQ_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 50373792,
+      "status": "completed"
+    },
+    {
+      "clip_id": "8yZnLF45mgs_100_110",
+      "error": null,
+      "generated_source_bytes_removed": 91742302,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9dFgCv-R7i0_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 6652639,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9fcxPwWzDM0_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 9fcxPwWzDM0: Downloading webpage\n[youtube] 9fcxPwWzDM0: Downloading visionos player API JSON\n\nERROR: [youtube] 9fcxPwWzDM0: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "9LloUO5C7do_50_60",
+      "error": null,
+      "generated_source_bytes_removed": 23574251,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9jS1INXlQ1w_160_170",
+      "error": null,
+      "generated_source_bytes_removed": 31563861,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9ggKWjpQPeQ_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 26206030,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9osfCQTKjOY_70_80",
+      "error": null,
+      "generated_source_bytes_removed": 18508464,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9rtvuHifBEY_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 8325996,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9nwPHX0NlUQ_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 39496634,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9w88_e0QLIw_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 12582095,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9xszRnKqoTU_270_280",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] 9xszRnKqoTU: Downloading webpage\n[youtube] 9xszRnKqoTU: Downloading visionos player API JSON\n\nERROR: [youtube] 9xszRnKqoTU: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "ABBJDDsYT68_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] ABBJDDsYT68: Downloading webpage\n[youtube] ABBJDDsYT68: Downloading visionos player API JSON\n\nERROR: [youtube] ABBJDDsYT68: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "AD-m1uu7UhI_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 37000050,
+      "status": "completed"
+    },
+    {
+      "clip_id": "9ui9IiwF6w8_180_190",
+      "error": null,
+      "generated_source_bytes_removed": 110102163,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AErPqu3A5SI_250_260",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] AErPqu3A5SI: Downloading webpage\n[youtube] AErPqu3A5SI: Downloading visionos player API JSON\n\nERROR: [youtube] AErPqu3A5SI: This video has been removed for violating YouTube's Community Guidelines\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "AMVvfK6Px8Y_280_290",
+      "error": null,
+      "generated_source_bytes_removed": 62183196,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AE4ZaQMa2BE_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 96646239,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AUuZYQpKvPE_80_90",
+      "error": null,
+      "generated_source_bytes_removed": 34295246,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AV-l8lEdUvI_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 18388139,
+      "status": "completed"
+    },
+    {
+      "clip_id": "ARZFi1PaUko_30_40",
+      "error": "Expected one ranged media file, got []",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "A_ehwKZ-sBc_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 4189701,
+      "status": "completed"
+    },
+    {
+      "clip_id": "A_rpqF8NTh8_40_50",
+      "error": null,
+      "generated_source_bytes_removed": 4019763,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AaITIVxmm2w_120_130",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] AaITIVxmm2w: Downloading webpage\n[youtube] AaITIVxmm2w: Downloading visionos player API JSON\n[youtube] AaITIVxmm2w: Downloading m3u8 information\n[info] AaITIVxmm2w: Downloading 1 format(s): 136+140\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\AaITIVxmm2w_120_130\\source.f136.mp4\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "AsY6Bqnp8I0_590_600",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] AsY6Bqnp8I0: Downloading webpage\n[youtube] AsY6Bqnp8I0: Downloading visionos player API JSON\n[youtube] AsY6Bqnp8I0: Downloading m3u8 information\n[info] AsY6Bqnp8I0: Downloading 1 format(s): 136+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "AX1jRw5DVO0_190_200",
+      "error": null,
+      "generated_source_bytes_removed": 95751625,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AtHewToyLTc_21_31",
+      "error": "Media does not cover all bin midpoints: end=8.975266999999999",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "B3yC2M_tgHQ_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 6974253,
+      "status": "completed"
+    },
+    {
+      "clip_id": "AyZOG94lAXc_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 3899518,
+      "status": "completed"
+    },
+    {
+      "clip_id": "B47e2vDCzgI_50_60",
+      "error": null,
+      "generated_source_bytes_removed": 39463619,
+      "status": "completed"
+    },
+    {
+      "clip_id": "B4Q6N08yhp8_80_90",
+      "error": null,
+      "generated_source_bytes_removed": 38239844,
+      "status": "completed"
+    },
+    {
+      "clip_id": "B4emRH8vbWQ_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 1220971,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BAYF00tB5mA_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 736272,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BLi6DZmr_fU_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] BLi6DZmr_fU: Downloading webpage\n[youtube] BLi6DZmr_fU: Downloading visionos player API JSON\n\nERROR: [youtube] BLi6DZmr_fU: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "BO7DUflFfIc_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 4678241,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BP4Z8KmDLHw_25_35",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] BP4Z8KmDLHw: Downloading webpage\n[youtube] BP4Z8KmDLHw: Downloading visionos player API JSON\n\nERROR: [youtube] BP4Z8KmDLHw: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "BQmyfqCv4bc_40_50",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] BQmyfqCv4bc: Downloading webpage\n[youtube] BQmyfqCv4bc: Downloading visionos player API JSON\n\nERROR: [youtube] BQmyfqCv4bc: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "BRtGk2YmdJ0_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 9107518,
+      "status": "completed"
+    },
+    {
+      "clip_id": "B8CXFCBwBxs_540_550",
+      "error": "Expected one ranged media file, got []",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "BUq7YBMxHc4_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 9614071,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BXVhuHTAels_100_110",
+      "error": null,
+      "generated_source_bytes_removed": 19716964,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BbB_Gks17K0_50_60",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] BbB_Gks17K0: Downloading webpage\n[youtube] BbB_Gks17K0: Downloading visionos player API JSON\n\nERROR: [youtube] BbB_Gks17K0: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "BYEYNxKvij4_70_80",
+      "error": null,
+      "generated_source_bytes_removed": 7873976,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Bd2nhNf9Tp8_240_250",
+      "error": null,
+      "generated_source_bytes_removed": 23944361,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BkuBZMpG9XU_120_130",
+      "error": null,
+      "generated_source_bytes_removed": 11001954,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BrH-NJpiTOo_90_100",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] BrH-NJpiTOo: Downloading webpage\n[youtube] BrH-NJpiTOo: Downloading visionos player API JSON\n\nERROR: [youtube] BrH-NJpiTOo: This video has been removed for violating YouTube's Terms of Service\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "BtjZjdUqzvY_4_14",
+      "error": "Media does not cover all bin midpoints: end=9.0",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "Bcmnnc3dNGw_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 51117267,
+      "status": "completed"
+    },
+    {
+      "clip_id": "BxU73eU3dEg_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 6996806,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Bvp91I4IJok_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 54599664,
+      "status": "completed"
+    },
+    {
+      "clip_id": "C0_NDX7DVd8_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 39519818,
+      "status": "completed"
+    },
+    {
+      "clip_id": "C9RkVD1AgtU_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 16529513,
+      "status": "completed"
+    },
+    {
+      "clip_id": "C1fKe7KDd3g_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 10617038,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CBAdaQsnfmQ_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 5293507,
+      "status": "completed"
+    },
+    {
+      "clip_id": "C9dQ03e94ig_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 18290812,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CDPXjPKsRMc_50_60",
+      "error": null,
+      "generated_source_bytes_removed": 24663265,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CEtiON3_5yA_530_540",
+      "error": null,
+      "generated_source_bytes_removed": 25459912,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CFc2Ex8rFr8_460_470",
+      "error": null,
+      "generated_source_bytes_removed": 22761579,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CFzJQ6eje0Y_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 12493556,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CIx729pLHGk_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 1423944,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CKexU9L_lpE_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 8143683,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CNhHSTH60FE_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 6486071,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CPkbvoDSkqs_40_50",
+      "error": null,
+      "generated_source_bytes_removed": 12681880,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CN8vnC7zyhw_220_230",
+      "error": null,
+      "generated_source_bytes_removed": 41258733,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CVti4WjWXcQ_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] CVti4WjWXcQ: Downloading webpage\n[youtube] CVti4WjWXcQ: Downloading visionos player API JSON\n\nERROR: [youtube] CVti4WjWXcQ: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "CYwI2Yo3eYs_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 29399163,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CizC7WKKPjQ_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 17065279,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Cj8EEprq2pU_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] Cj8EEprq2pU: Downloading webpage\n[youtube] Cj8EEprq2pU: Downloading visionos player API JSON\n\nERROR: [youtube] Cj8EEprq2pU: This video has been removed for violating YouTube's Terms of Service\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "CmjceF4lpVg_150_160",
+      "error": null,
+      "generated_source_bytes_removed": 17509610,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CVV6bhSYphc_550_560",
+      "error": "Expected one ranged media file, got []",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "CoU--V817p4_40_50",
+      "error": null,
+      "generated_source_bytes_removed": 2722439,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CnXeNxV7se0_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 59177198,
+      "status": "completed"
+    },
+    {
+      "clip_id": "CxtwZM-7k1M_80_90",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] CxtwZM-7k1M: Downloading webpage\n[youtube] CxtwZM-7k1M: Downloading visionos player API JSON\n\nERROR: [youtube] CxtwZM-7k1M: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "CwUtBoBqSYY_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 32015085,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Cyi2fuiswx8_27_37",
+      "error": "Media does not cover all bin midpoints: end=9.042",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "D0kNXqg7Kcw_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 1877568,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DDVbCC9GbGE_50_60",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] DDVbCC9GbGE: Downloading webpage\n[youtube] DDVbCC9GbGE: Downloading visionos player API JSON\n\nERROR: [youtube] DDVbCC9GbGE: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "DGeCOmJq0Ow_70_80",
+      "error": null,
+      "generated_source_bytes_removed": 20071479,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DHW0GEDee0k_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 2731537,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DJDxBH4Bb2I_100_110",
+      "error": null,
+      "generated_source_bytes_removed": 30337123,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DAF5KEULuGo_230_240",
+      "error": null,
+      "generated_source_bytes_removed": 53141567,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DQ3ZFO2RP04_14_24",
+      "error": null,
+      "generated_source_bytes_removed": 1734085,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DS_kzdgXoV4_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 14214065,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DUfww-VAuFI_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 5323090,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DhFVH7Dvz8A_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 11437529,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DmfGwmAWqK0_210_220",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] DmfGwmAWqK0: Downloading webpage\n[youtube] DmfGwmAWqK0: Downloading visionos player API JSON\n\nERROR: [youtube] DmfGwmAWqK0: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "DiBzz6M9cUk_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 69008287,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DptWWXVlKHw_40_50",
+      "error": null,
+      "generated_source_bytes_removed": 8171776,
+      "status": "completed"
+    },
+    {
+      "clip_id": "DwzBJ19O0CI_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 20415033,
+      "status": "completed"
+    },
+    {
+      "clip_id": "E3bKVGHsA7I_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] E3bKVGHsA7I: Downloading webpage\n[youtube] E3bKVGHsA7I: Downloading visionos player API JSON\n\nERROR: [youtube] E3bKVGHsA7I: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "Dx4O21IPz1c_80_90",
+      "error": null,
+      "generated_source_bytes_removed": 3186547,
+      "status": "completed"
+    },
+    {
+      "clip_id": "E5mV1b1ol6Y_0_10",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] E5mV1b1ol6Y: Downloading webpage\n[youtube] E5mV1b1ol6Y: Downloading visionos player API JSON\n[youtube] E5mV1b1ol6Y: Downloading m3u8 information\n[info] E5mV1b1ol6Y: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "E6vpA7p7ebI_190_200",
+      "error": null,
+      "generated_source_bytes_removed": 10949312,
+      "status": "completed"
+    },
+    {
+      "clip_id": "E509105txOk_130_140",
+      "error": null,
+      "generated_source_bytes_removed": 73305726,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EBCrVc6b7xI_120_130",
+      "error": null,
+      "generated_source_bytes_removed": 40420499,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EDJ-vOyHFNE_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 7994275,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EE6x3fRHk7M_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 4707202,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EOeWgyrX-q8_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] EOeWgyrX-q8: Downloading webpage\n[youtube] EOeWgyrX-q8: Downloading visionos player API JSON\n\nERROR: [youtube] EOeWgyrX-q8: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "EMDr5DqtfwY_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 3259816,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EUtpm8jPQes_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 1764070,
+      "status": "completed"
+    },
+    {
+      "clip_id": "ESvhM605xUk_70_80",
+      "error": null,
+      "generated_source_bytes_removed": 20387163,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EaYQInm5Q14_240_250",
+      "error": null,
+      "generated_source_bytes_removed": 16595527,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EbMfK3MVPYU_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 588122,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EbB_904ZztM_150_160",
+      "error": null,
+      "generated_source_bytes_removed": 30646252,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EdSlrD3HGk8_110_120",
+      "error": null,
+      "generated_source_bytes_removed": 17237091,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EggoG-tK9C0_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 1195503,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EikptOF21-s_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 61713208,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Ek8XKK6LE6Y_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 117601807,
+      "status": "completed"
+    },
+    {
+      "clip_id": "ElcySYXYtew_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 36207195,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EmJch5XooOQ_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 5443833,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Eo_FyQjui1k_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 34586033,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Eoc5RJc83Iw_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 49388074,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EuQ6qqoAdUE_290_300",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] EuQ6qqoAdUE: Downloading webpage\n[youtube] EuQ6qqoAdUE: Downloading visionos player API JSON\n\nERROR: [youtube] EuQ6qqoAdUE: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "Ep3yRHFevHo_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 6449502,
+      "status": "completed"
+    },
+    {
+      "clip_id": "EwTLLwJtDyo_180_190",
+      "error": null,
+      "generated_source_bytes_removed": 20082986,
+      "status": "completed"
+    },
+    {
+      "clip_id": "F3NPz3dUJsI_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 39617613,
+      "status": "completed"
+    },
+    {
+      "clip_id": "F7CqvjjkHyA_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] F7CqvjjkHyA: Downloading webpage\n[youtube] F7CqvjjkHyA: Downloading visionos player API JSON\n\nERROR: [youtube] F7CqvjjkHyA: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "EybwVFGORSo_370_380",
+      "error": null,
+      "generated_source_bytes_removed": 46429067,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FB5g9CP-M6w_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 24282857,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FHvhhlwmJ3A_20_30",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] FHvhhlwmJ3A: Downloading webpage\n[youtube] FHvhhlwmJ3A: Downloading visionos player API JSON\n\nERROR: [youtube] FHvhhlwmJ3A: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "FC8HlNb6iFE_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 49076659,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FImr2xBfqTs_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 6354781,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FLYjmRy39_g_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 11097982,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FKjHrCvqJL0_170_180",
+      "error": null,
+      "generated_source_bytes_removed": 74774526,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FR4em-G3gfo_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 9614063,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FRzVTWTQyI8_50_60",
+      "error": null,
+      "generated_source_bytes_removed": 19975416,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FTA0TnNtGlM_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 7605950,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FXM8uAh3nS8_70_80",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] FXM8uAh3nS8: Downloading webpage\n[youtube] FXM8uAh3nS8: Downloading visionos player API JSON\n\nERROR: [youtube] FXM8uAh3nS8: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "FbcZx5syfXE_0_10",
+      "error": "Expected one ranged media file, got []",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "FR0cOQrzaWQ_280_290",
+      "error": null,
+      "generated_source_bytes_removed": 94817134,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FdbtgaHTI9o_200_210",
+      "error": null,
+      "generated_source_bytes_removed": 22095641,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FgCtqIgZlkU_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 7758175,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FjtO-xQD_To_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 3225818,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Fdp9dfnaLuY_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 26562776,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FpnKchSo3VE_160_170",
+      "error": null,
+      "generated_source_bytes_removed": 14146610,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FoTOD4HkfAM_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] FoTOD4HkfAM: Downloading webpage\n[youtube] FoTOD4HkfAM: Downloading visionos player API JSON\n[youtube] FoTOD4HkfAM: Downloading m3u8 information\n[info] FoTOD4HkfAM: Downloading 1 format(s): 606+140\n[hlsnative] Downloading m3u8 manifest\n[hlsnative] Total fragments: 27\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\FoTOD4HkfAM_30_40\\source.f606.mp4\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 19 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 20 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 21 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 22 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 23 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 24 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 25 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 26 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 27 ...\n[download] Got error: HTTP Error 500: Internal Server Error. Retrying (1/1)...\n[download] fragment not found; Skipping fragment 28 ...\n[download] Download completed\n\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: \n[download] Got error: HTTP Error 500: Internal Server Error. Giving up after 1 retries\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "FtvApi4UlEM_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 7916747,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FwGq6BRGWns_40_50",
+      "error": null,
+      "generated_source_bytes_removed": 2704864,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FwODSWGmEdY_80_90",
+      "error": null,
+      "generated_source_bytes_removed": 48055311,
+      "status": "completed"
+    },
+    {
+      "clip_id": "FzpI8ggObiE_280_290",
+      "error": null,
+      "generated_source_bytes_removed": 11933798,
+      "status": "completed"
+    },
+    {
+      "clip_id": "G2jkaWZrsjE_310_320",
+      "error": null,
+      "generated_source_bytes_removed": 80112491,
+      "status": "completed"
+    },
+    {
+      "clip_id": "G3Szo_Im5rs_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 37936875,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GB93d-uKICQ_310_320",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] GB93d-uKICQ: Downloading webpage\n[youtube] GB93d-uKICQ: Downloading visionos player API JSON\n\nERROR: [youtube] GB93d-uKICQ: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "GBJGRSP2JFg_20_30",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] GBJGRSP2JFg: Downloading webpage\n[youtube] GBJGRSP2JFg: Downloading visionos player API JSON\n\nERROR: [youtube] GBJGRSP2JFg: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "GEoZoRyYc1Q_90_100",
+      "error": null,
+      "generated_source_bytes_removed": 3837489,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GE8GjxkhqJQ_170_180",
+      "error": null,
+      "generated_source_bytes_removed": 10950288,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GGr5RlDlG7U_90_100",
+      "error": null,
+      "generated_source_bytes_removed": 54419542,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GIo3jkn2bt0_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 26241064,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GMbYPPN6SNk_90_100",
+      "error": null,
+      "generated_source_bytes_removed": 36141615,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GREbxPMiiFU_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] GREbxPMiiFU: Downloading webpage\n[youtube] GREbxPMiiFU: Downloading visionos player API JSON\n\nWARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] GREbxPMiiFU: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "GJbpzOoDmO4_210_220",
+      "error": null,
+      "generated_source_bytes_removed": 17369733,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GTxET6TlBRM_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 11302536,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GWg7TQYUHFo_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] GWg7TQYUHFo: Downloading webpage\n[youtube] GWg7TQYUHFo: Downloading visionos player API JSON\n\nERROR: [youtube] GWg7TQYUHFo: This video has been removed for violating YouTube's Terms of Service\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "GXdiEb8fkVQ_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] GXdiEb8fkVQ: Downloading webpage\n[youtube] GXdiEb8fkVQ: Downloading visionos player API JSON\n\nERROR: [youtube] GXdiEb8fkVQ: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "GY-a6Wh7o_g_60_70",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] GY-a6Wh7o_g: Downloading webpage\n[youtube] GY-a6Wh7o_g: Downloading visionos player API JSON\n\nERROR: [youtube] GY-a6Wh7o_g: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "GTrzjZECYKI_50_60",
+      "error": null,
+      "generated_source_bytes_removed": 10380581,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GilJAJTcmo8_13_23",
+      "error": "Media does not cover all bin midpoints: end=8.940603000000001",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "Gb2iX2TZ5v8_290_300",
+      "error": null,
+      "generated_source_bytes_removed": 64408918,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GmxS8d0B1QE_20_30",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] GmxS8d0B1QE: Downloading webpage\n[youtube] GmxS8d0B1QE: Downloading visionos player API JSON\n[youtube] GmxS8d0B1QE: Downloading m3u8 information\n[info] GmxS8d0B1QE: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "GpPcLJ0b40o_140_150",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] GpPcLJ0b40o: Downloading webpage\n[youtube] GpPcLJ0b40o: Downloading visionos player API JSON\n[youtube] GpPcLJ0b40o: Downloading m3u8 information\n[info] GpPcLJ0b40o: Downloading 1 format(s): 136+140\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\GpPcLJ0b40o_140_150\\source.f136.mp4\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "GjoLR-sdj78_280_290",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] GjoLR-sdj78: Downloading webpage\n[youtube] GjoLR-sdj78: Downloading visionos player API JSON\n[youtube] GjoLR-sdj78: Downloading m3u8 information\n[info] GjoLR-sdj78: Downloading 1 format(s): 136+140\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\GjoLR-sdj78_280_290\\source.f136.mp4\n[download] Got error: 7004718 bytes read, 3417231 more expected. Retrying (1/1)...\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\GjoLR-sdj78_280_290\\source.f136.mp4\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\GjoLR-sdj78_280_290\\source.f140.m4a\n[download] Download completed\n\nERROR: \n[download] Got error: 976430 bytes read, 9026285 more expected. Giving up after 1 retries\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "GtiLAXlEZvU_40_50",
+      "error": null,
+      "generated_source_bytes_removed": 38387080,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Gus-voUdc1U_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 9730720,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GsNgBm53CGw_250_260",
+      "error": null,
+      "generated_source_bytes_removed": 44546246,
+      "status": "completed"
+    },
+    {
+      "clip_id": "GzXz1u955mo_170_180",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] GzXz1u955mo: Downloading webpage\n[youtube] GzXz1u955mo: Downloading visionos player API JSON\n\nERROR: [youtube] GzXz1u955mo: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "GvCEvNg0a9w_30_40",
+      "error": "Media does not cover all bin midpoints: end=9.242199999999999",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "H-zboGVCulQ_250_260",
+      "error": null,
+      "generated_source_bytes_removed": 67149663,
+      "status": "completed"
+    },
+    {
+      "clip_id": "H1u4PtqVFMg_370_380",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] H1u4PtqVFMg: Downloading webpage\n[youtube] H1u4PtqVFMg: Downloading visionos player API JSON\n\nERROR: [youtube] H1u4PtqVFMg: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "H0j1eqsKVEw_120_130",
+      "error": null,
+      "generated_source_bytes_removed": 51519236,
+      "status": "completed"
+    },
+    {
+      "clip_id": "H49jElTxnzQ_50_60",
+      "error": null,
+      "generated_source_bytes_removed": 29996028,
+      "status": "completed"
+    },
+    {
+      "clip_id": "H8_q1ovRwv8_90_100",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] H8_q1ovRwv8: Downloading webpage\n[youtube] H8_q1ovRwv8: Downloading visionos player API JSON\n\nERROR: [youtube] H8_q1ovRwv8: This video has been removed for violating YouTube's Terms of Service\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "H74oGbW1sw8_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 25889935,
+      "status": "completed"
+    },
+    {
+      "clip_id": "HHO8LjlRIf4_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 1814163,
+      "status": "completed"
+    },
+    {
+      "clip_id": "HJZUFlrj2xk_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 14880121,
+      "status": "completed"
+    },
+    {
+      "clip_id": "HJfi8BlRNYk_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 130639477,
+      "status": "completed"
+    },
+    {
+      "clip_id": "HLSZ-Me0hgg_510_520",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] HLSZ-Me0hgg: Downloading webpage\n[youtube] HLSZ-Me0hgg: Downloading visionos player API JSON\n\nERROR: [youtube] HLSZ-Me0hgg: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "HUrt-wFxTEY_50_60",
+      "error": null,
+      "generated_source_bytes_removed": 9920520,
+      "status": "completed"
+    },
+    {
+      "clip_id": "HEi4GzCQCfc_350_360",
+      "error": null,
+      "generated_source_bytes_removed": 166375597,
+      "status": "completed"
+    },
+    {
+      "clip_id": "HZGkfYuEh7w_100_110",
+      "error": null,
+      "generated_source_bytes_removed": 6148750,
+      "status": "completed"
+    },
+    {
+      "clip_id": "HaFqd2SZezE_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 4968052,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Hd4Lrewto7Q_20_30",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] Hd4Lrewto7Q: Downloading webpage\n[youtube] Hd4Lrewto7Q: Downloading visionos player API JSON\n\nERROR: [youtube] Hd4Lrewto7Q: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "H_dVhOw7p64_80_90",
+      "error": null,
+      "generated_source_bytes_removed": 107642349,
+      "status": "completed"
+    },
+    {
+      "clip_id": "HsFjrit3z4M_310_320",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] HsFjrit3z4M: Downloading webpage\n[youtube] HsFjrit3z4M: Downloading visionos player API JSON\n\nERROR: [youtube] HsFjrit3z4M: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "Hln9D0soCes_420_430",
+      "error": null,
+      "generated_source_bytes_removed": 26720207,
+      "status": "completed"
+    },
+    {
+      "clip_id": "HxPdX8caIaM_10_20",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] HxPdX8caIaM: Downloading webpage\n[youtube] HxPdX8caIaM: Downloading visionos player API JSON\n\nERROR: [youtube] HxPdX8caIaM: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "HuaiNWPbTFE_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 2030443,
+      "status": "completed"
+    },
+    {
+      "clip_id": "I35Xp8ugqj4_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] I35Xp8ugqj4: Downloading webpage\n[youtube] I35Xp8ugqj4: Downloading visionos player API JSON\n\nWARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] I35Xp8ugqj4: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "I6Drk3QmQn8_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 9292252,
+      "status": "completed"
+    },
+    {
+      "clip_id": "IBdAV36uQCg_0_10",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] IBdAV36uQCg: Downloading webpage\n[youtube] IBdAV36uQCg: Downloading visionos player API JSON\n\nERROR: [youtube] IBdAV36uQCg: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "HzzJAWWJ-pQ_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 48865537,
+      "status": "completed"
+    },
+    {
+      "clip_id": "IGPYTFL2vd4_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 1937095,
+      "status": "completed"
+    },
+    {
+      "clip_id": "IN_sIxaaRsY_380_390",
+      "error": null,
+      "generated_source_bytes_removed": 90950992,
+      "status": "completed"
+    },
+    {
+      "clip_id": "IPAPtsik2uU_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 27182102,
+      "status": "completed"
+    },
+    {
+      "clip_id": "IGaYfRj5dJQ_460_470",
+      "error": null,
+      "generated_source_bytes_removed": 152474039,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Im1UwtffSmY_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 4335718,
+      "status": "completed"
+    },
+    {
+      "clip_id": "IiOj18HpE8E_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 21123934,
+      "status": "completed"
+    },
+    {
+      "clip_id": "IsKSYL5B-Us_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 27638633,
+      "status": "completed"
+    },
+    {
+      "clip_id": "IzJtqrr3_4o_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 19179370,
+      "status": "completed"
+    },
+    {
+      "clip_id": "IwpvkdsO12s_230_240",
+      "error": null,
+      "generated_source_bytes_removed": 159234205,
+      "status": "completed"
+    },
+    {
+      "clip_id": "J3YTzD0N_kw_20_30",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] J3YTzD0N_kw: Downloading webpage\n[youtube] J3YTzD0N_kw: Downloading visionos player API JSON\n\nWARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] J3YTzD0N_kw: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "J6cBf-yBto0_140_150",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] J6cBf-yBto0: Downloading webpage\n[youtube] J6cBf-yBto0: Downloading visionos player API JSON\n\nERROR: [youtube] J6cBf-yBto0: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "J7H-6clOB-M_0_10",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] J7H-6clOB-M: Downloading webpage\n[youtube] J7H-6clOB-M: Downloading visionos player API JSON\n\nERROR: [youtube] J7H-6clOB-M: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "J8sZgIgUv6A_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 7690125,
+      "status": "completed"
+    },
+    {
+      "clip_id": "J1SkRrovroE_170_180",
+      "error": null,
+      "generated_source_bytes_removed": 27079053,
+      "status": "completed"
+    },
+    {
+      "clip_id": "JGdkVx81S-k_20_30",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] JGdkVx81S-k: Downloading webpage\n[youtube] JGdkVx81S-k: Downloading visionos player API JSON\n\nERROR: [youtube] JGdkVx81S-k: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "JHZgrp0pMaM_0_10",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] JHZgrp0pMaM: Downloading webpage\n[youtube] JHZgrp0pMaM: Downloading visionos player API JSON\n\nERROR: [youtube] JHZgrp0pMaM: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "JIT9v30weXs_20_30",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] JIT9v30weXs: Downloading webpage\n[youtube] JIT9v30weXs: Downloading visionos player API JSON\n[youtube] JIT9v30weXs: Downloading m3u8 information\n[info] JIT9v30weXs: Downloading 1 format(s): 134+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "JRavR1Wdnp0_0_10",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] JRavR1Wdnp0: Downloading webpage\n[youtube] JRavR1Wdnp0: Downloading visionos player API JSON\n\nERROR: [youtube] JRavR1Wdnp0: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "JKdmCnXxlKA_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 33915966,
+      "status": "completed"
+    },
+    {
+      "clip_id": "JfjB3Tz3U_U_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 17569607,
+      "status": "completed"
+    },
+    {
+      "clip_id": "JgZCSNt7s2I_17_27",
+      "error": null,
+      "generated_source_bytes_removed": 1627901,
+      "status": "completed"
+    },
+    {
+      "clip_id": "JZ82xaUBcIY_470_480",
+      "error": null,
+      "generated_source_bytes_removed": 143120920,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Jhgm6EjninI_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 2489899,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Js8vb6_jjR4_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 6146819,
+      "status": "completed"
+    },
+    {
+      "clip_id": "JurJCOlwHnI_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 7094270,
+      "status": "completed"
+    },
+    {
+      "clip_id": "K4CrCEHGnwU_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 10425566,
+      "status": "completed"
+    },
+    {
+      "clip_id": "K4SxwnI3EE4_70_80",
+      "error": null,
+      "generated_source_bytes_removed": 14318170,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KCOHsYmUa20_190_200",
+      "error": null,
+      "generated_source_bytes_removed": 10653036,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KGxvfuRj444_160_170",
+      "error": null,
+      "generated_source_bytes_removed": 10797610,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KHeMI0Qmnqg_110_120",
+      "error": null,
+      "generated_source_bytes_removed": 11162854,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KHv3w-UiXeQ_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 7520871,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KL7xOvr3Bxw_0_10",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] KL7xOvr3Bxw: Downloading webpage\n[youtube] KL7xOvr3Bxw: Downloading visionos player API JSON\n\nERROR: [youtube] KL7xOvr3Bxw: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "KMhuOpxiU5Y_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 10050798,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KW2B-Rv8bjs_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 8007894,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KWqZGTZQUwA_110_120",
+      "error": null,
+      "generated_source_bytes_removed": 7627164,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KXZXHrLBpPo_350_360",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] KXZXHrLBpPo: Downloading webpage\n[youtube] KXZXHrLBpPo: Downloading visionos player API JSON\n\nERROR: [youtube] KXZXHrLBpPo: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "KL4uiNB7lMA_150_160",
+      "error": null,
+      "generated_source_bytes_removed": 29374640,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KZbA2DuNLYM_23_33",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] KZbA2DuNLYM: Downloading webpage\n[youtube] KZbA2DuNLYM: Downloading visionos player API JSON\n\nWARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] KZbA2DuNLYM: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "KXumlH_SF5Y_100_110",
+      "error": null,
+      "generated_source_bytes_removed": 35406211,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KaNCiByIxx0_130_140",
+      "error": null,
+      "generated_source_bytes_removed": 21009108,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KbeILnzvciI_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 59118253,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Ke5YRnqT94o_130_140",
+      "error": null,
+      "generated_source_bytes_removed": 35852789,
+      "status": "completed"
+    },
+    {
+      "clip_id": "KoKy3bC91cg_1_11",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] KoKy3bC91cg: Downloading webpage\n[youtube] KoKy3bC91cg: Downloading visionos player API JSON\n\nERROR: [youtube] KoKy3bC91cg: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "Ki5FZjVfs7s_190_200",
+      "error": null,
+      "generated_source_bytes_removed": 58161586,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Kqjqdx-jfMw_180_190",
+      "error": null,
+      "generated_source_bytes_removed": 34475858,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Kw7r1WV8y30_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] Kw7r1WV8y30: Downloading webpage\n[youtube] Kw7r1WV8y30: Downloading visionos player API JSON\n\nERROR: [youtube] Kw7r1WV8y30: Please sign in. Use --cookies-from-browser or --cookies for the authentication. See  <URL>  for how to manually pass cookies. Also see  <URL>  for tips on effectively exporting YouTube cookies\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "KxJCFboTYeU_60_70",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] KxJCFboTYeU: Downloading webpage\n[youtube] KxJCFboTYeU: Downloading visionos player API JSON\n\nERROR: [youtube] KxJCFboTYeU: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "Kqa-iC4cuMs_370_380",
+      "error": "Expected one ranged media file, got []",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "L-42QHWGyJU_370_380",
+      "error": null,
+      "generated_source_bytes_removed": 89688944,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LBbDtEE9l2Q_18_28",
+      "error": null,
+      "generated_source_bytes_removed": 4571836,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LGUdvF0PqC0_10_20",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] LGUdvF0PqC0: Downloading webpage\n[youtube] LGUdvF0PqC0: Downloading visionos player API JSON\n\nERROR: [youtube] LGUdvF0PqC0: Private video\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "LGeLv_bEBSA_420_430",
+      "error": null,
+      "generated_source_bytes_removed": 41286291,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LAVr291jgR8_210_220",
+      "error": null,
+      "generated_source_bytes_removed": 150527987,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LH_cTOUJPhU_330_340",
+      "error": null,
+      "generated_source_bytes_removed": 18576034,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LMqpXcUyLTU_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 2534621,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LNGPfZsCqKY_18_28",
+      "error": null,
+      "generated_source_bytes_removed": 853230,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LO_DK-3poPg_130_140",
+      "error": null,
+      "generated_source_bytes_removed": 21841444,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LYadFGHyPow_350_360",
+      "error": null,
+      "generated_source_bytes_removed": 49676024,
+      "status": "completed"
+    },
+    {
+      "clip_id": "L_NiIDd9qQQ_110_120",
+      "error": null,
+      "generated_source_bytes_removed": 18344827,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LlWf9r1ziZk_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 14634911,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LbVxnuv3Ebw_130_140",
+      "error": null,
+      "generated_source_bytes_removed": 42066998,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Lnpe9u8cF50_90_100",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] Lnpe9u8cF50: Downloading webpage\n[youtube] Lnpe9u8cF50: Downloading visionos player API JSON\n[youtube] Lnpe9u8cF50: Downloading m3u8 information\n[info] Lnpe9u8cF50: Downloading 1 format(s): 135+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "Lpc7Ws6PSfg_2_12",
+      "error": null,
+      "generated_source_bytes_removed": 2108424,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LxFenjME4NQ_0_10",
+      "error": null,
+      "generated_source_bytes_removed": 13137049,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LzgeBj-P29Q_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] LzgeBj-P29Q: Downloading webpage\n[youtube] LzgeBj-P29Q: Downloading visionos player API JSON\n\nERROR: [youtube] LzgeBj-P29Q: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "M0viHJ8hTxE_70_80",
+      "error": null,
+      "generated_source_bytes_removed": 32193521,
+      "status": "completed"
+    },
+    {
+      "clip_id": "M1xbDGcD284_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 16557338,
+      "status": "completed"
+    },
+    {
+      "clip_id": "M7mcD0npbjI_50_60",
+      "error": null,
+      "generated_source_bytes_removed": 13058339,
+      "status": "completed"
+    },
+    {
+      "clip_id": "MTOS1YA9cjI_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 6377078,
+      "status": "completed"
+    },
+    {
+      "clip_id": "MTkN3EBB1uY_70_80",
+      "error": null,
+      "generated_source_bytes_removed": 8369659,
+      "status": "completed"
+    },
+    {
+      "clip_id": "M_Bk6sPg7O4_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 9550012,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Mc79pRPTjXw_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 3760701,
+      "status": "completed"
+    },
+    {
+      "clip_id": "LrWwi0-wcrg_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 25208223,
+      "status": "completed"
+    },
+    {
+      "clip_id": "MoZc4IsdhiU_20_30",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] MoZc4IsdhiU: Downloading webpage\n[youtube] MoZc4IsdhiU: Downloading visionos player API JSON\n[youtube] MoZc4IsdhiU: Downloading m3u8 information\n[youtube] MoZc4IsdhiU: Downloading player 7460dd14-main\n[youtube] [jsc:deno] Solving JS challenges using deno\n[info] MoZc4IsdhiU: Downloading 1 format(s): 136+140\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "MqMKjrKRXmI_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] MqMKjrKRXmI: Downloading webpage\n[youtube] MqMKjrKRXmI: Downloading visionos player API JSON\n\nERROR: [youtube] MqMKjrKRXmI: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "Msme_HbKIik_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] Msme_HbKIik: Downloading webpage\n[youtube] Msme_HbKIik: Downloading visionos player API JSON\n[youtube] Msme_HbKIik: Downloading m3u8 information\n[info] Msme_HbKIik: Downloading 1 format(s): 136+140\n[download] Destination: D:\\PythonProgram\\AV2A-main\\datasets\\.incoming\\LLP\\Msme_HbKIik_30_40\\source.f136.mp4\n\nERROR: unable to download video data: HTTP Error 403: Forbidden\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "MpWZU83HzL8_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 7621518,
+      "status": "completed"
+    },
+    {
+      "clip_id": "MvlIx9Dlf7U_180_190",
+      "error": null,
+      "generated_source_bytes_removed": 34523828,
+      "status": "completed"
+    },
+    {
+      "clip_id": "N6JTpk6UdgQ_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 19104810,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NBFMvfX_yWA_180_190",
+      "error": null,
+      "generated_source_bytes_removed": 74512642,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NBfoeB2u52c_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 2975824,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NAkYzdSLN44_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 41229269,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NHs8LJTwrRU_13_23",
+      "error": null,
+      "generated_source_bytes_removed": 1392307,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NIlaWJiRnOQ_19_29",
+      "error": "Media does not cover all bin midpoints: end=9.133333",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "NHPWU9bKcc4_210_220",
+      "error": null,
+      "generated_source_bytes_removed": 77600974,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NTFPgBw8PlU_18_28",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] NTFPgBw8PlU: Downloading webpage\n[youtube] NTFPgBw8PlU: Downloading visionos player API JSON\n\nERROR: [youtube] NTFPgBw8PlU: This video has been removed for violating YouTube's Terms of Service\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "NM6U_DyP_0o_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 115983966,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NjIY8G7o-cI_120_130",
+      "error": null,
+      "generated_source_bytes_removed": 138186430,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NkXfDQE9P70_50_60",
+      "error": null,
+      "generated_source_bytes_removed": 7805437,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NoHGNjEB3Ss_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 4644861,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NorHGeReG2s_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 8875832,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NokSF2SXqA8_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 38362122,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Np6XrFtNBY4_160_170",
+      "error": null,
+      "generated_source_bytes_removed": 57639606,
+      "status": "completed"
+    },
+    {
+      "clip_id": "NyxZOJpXWF4_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] NyxZOJpXWF4: Downloading webpage\n[youtube] NyxZOJpXWF4: Downloading visionos player API JSON\n\nERROR: [youtube] NyxZOJpXWF4: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "O1n-pt3waz8_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 13670910,
+      "status": "completed"
+    },
+    {
+      "clip_id": "O9d8Yg9H0BQ_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 14627706,
+      "status": "completed"
+    },
+    {
+      "clip_id": "OHMoNFP6n9g_20_30",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] OHMoNFP6n9g: Downloading webpage\n[youtube] OHMoNFP6n9g: Downloading visionos player API JSON\n\nERROR: [youtube] OHMoNFP6n9g: Video unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "OUoplkiyF54_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 51608922,
+      "status": "completed"
+    },
+    {
+      "clip_id": "OWrp89_xwVw_80_90",
+      "error": null,
+      "generated_source_bytes_removed": 10565407,
+      "status": "completed"
+    },
+    {
+      "clip_id": "OYnra-ve09E_30_40",
+      "error": "[youtube] Extracting URL: <URL>\n[youtube] OYnra-ve09E: Downloading webpage\n[youtube] OYnra-ve09E: Downloading visionos player API JSON\n\nERROR: [youtube] OYnra-ve09E: This video is unavailable\n",
+      "generated_source_bytes_removed": 0,
+      "status": "failed"
+    },
+    {
+      "clip_id": "OaJuXaA7tp8_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 20714516,
+      "status": "completed"
+    },
+    {
+      "clip_id": "OaXr8Ns_o9g_80_90",
+      "error": null,
+      "generated_source_bytes_removed": 18407305,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Of_01ci6ErU_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 3532826,
+      "status": "completed"
+    },
+    {
+      "clip_id": "OqoCNCPb1Fg_60_70",
+      "error": null,
+      "generated_source_bytes_removed": 2126997,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Ow2ooQlgGV4_420_430",
+      "error": null,
+      "generated_source_bytes_removed": 96772116,
+      "status": "completed"
+    },
+    {
+      "clip_id": "P5wB7xTZRR8_130_140",
+      "error": null,
+      "generated_source_bytes_removed": 25177867,
+      "status": "completed"
+    },
+    {
+      "clip_id": "P8saKKI43tA_20_30",
+      "error": null,
+      "generated_source_bytes_removed": 8166006,
+      "status": "completed"
+    },
+    {
+      "clip_id": "PAoRcQiNJGI_10_20",
+      "error": null,
+      "generated_source_bytes_removed": 14678901,
+      "status": "completed"
+    },
+    {
+      "clip_id": "Nszf2gBWruU_30_40",
+      "error": null,
+      "generated_source_bytes_removed": 46555968,
+      "status": "completed"
+    }
+  ],
+  "status": "completed"
+}

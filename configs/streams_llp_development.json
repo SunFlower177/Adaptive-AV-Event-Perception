@@ -1,0 +1,266 @@
+{
+  "clips_per_stream": 10,
+  "condition_policy": "10-clip streams: clean 0:30, noise 0 dB 30:60, blur sigma4 60:90, clean 90:100",
+  "dataset": "LLP",
+  "group_cluster": "Bootstrap stream groups, averaging the two orders first; never resample individual seconds",
+  "label_protocol": "clean-source recovery; concatenated labels; no cross-clip annotation of natural continuity",
+  "omitted_ids": [
+    "-0bNnlJmBM0_30_40",
+    "-14BFlDzjS4_6_16",
+    "-3G-bs5JaW8_100_110",
+    "-7yHd8yVL7o_10_20",
+    "06xprMsre2M_80_90",
+    "0dVXlandefw_4_14",
+    "0hE-lduyMng_150_160",
+    "0qx_L11zBAY_30_40",
+    "0zAFUHzL5kU_23_33",
+    "3-Zuj5gO60g_5_15",
+    "7OhK3f4X1VQ_7_17",
+    "FbJMtOawkAo_20_30",
+    "IvxMdjfSvQQ_12_22",
+    "J3MimBwsn_g_5_15",
+    "KFNee9YkgVI_17_27",
+    "Lke5mGYGlNE_20_30"
+  ],
+  "orders": [
+    "forward",
+    "reverse"
+  ],
+  "population_sha256": "d683e8a7c04aab30702b9a0a4170adac6a04c845ef633e9f3582444ce26949d5",
+  "profiles": [
+    "clean",
+    "staged_noise_blur"
+  ],
+  "sample_rate": 44100,
+  "seed": 42,
+  "selection": "most common native rate among complete >=10-second waveforms; SHA ranking; no model scores",
+  "split": "development",
+  "streams": [
+    {
+      "clip_ids": [
+        "5PRDmll4w5g_60_70",
+        "KZhSh9lwAoI_20_30",
+        "AfBK1v5Llss_8_18",
+        "AuM1rU__KQA_360_370",
+        "ATecKAA7Ydc_130_140",
+        "2UjAPgJudZU_100_110",
+        "6pw5sDsjCio_100_110",
+        "8OHjU9PCt7Y_0_10",
+        "NZVSQRzo48o_30_40",
+        "A-PigXQWChs_30_40"
+      ],
+      "stream_id": "development-000"
+    },
+    {
+      "clip_ids": [
+        "Nox8PbNaydY_60_70",
+        "0ioAyzjtiZI_30_40",
+        "E4ZkcNYUHfg_210_220",
+        "8WLIDa9U9Ug_340_350",
+        "Dk9Db7pUggU_120_130",
+        "DD0iSzxHJ_Q_0_10",
+        "DgElEEFPRaE_570_580",
+        "2vxm0s-RdOY_260_270",
+        "DsBUJquZ6po_0_10",
+        "4-b0IdcVTqw_20_30"
+      ],
+      "stream_id": "development-001"
+    },
+    {
+      "clip_ids": [
+        "FHgIDw8rGtA_150_160",
+        "72xG8v65vOU_30_40",
+        "OJjDafCVsP4_70_80",
+        "DG2eXe5Xrp0_30_40",
+        "FE0C4xy3YRo_30_40",
+        "FGnW2s4nrYU_60_70",
+        "DvgyFP7jxh4_70_80",
+        "Mte4VJKUkWQ_240_250",
+        "5XPkYYaXgLc_230_240",
+        "KMEisCK2xjQ_30_40"
+      ],
+      "stream_id": "development-002"
+    },
+    {
+      "clip_ids": [
+        "Ju4o24LHKl0_30_40",
+        "0sqE1PT9w4E_0_10",
+        "4bSKwakkWIE_0_10",
+        "BaUfQOf2U6w_110_120",
+        "Kw-PLfbmjvQ_30_40",
+        "1uy12CfHhDk_170_180",
+        "9-grzj23Bos_0_10",
+        "6TX5z51nhvQ_30_40",
+        "LE3ux-hbUEg_160_170",
+        "LfJH5_vbZuk_170_180"
+      ],
+      "stream_id": "development-003"
+    },
+    {
+      "clip_ids": [
+        "1NAoH6dROvo_30_40",
+        "84vFdTtO2Vk_10_20",
+        "GxBAyAeGJFk_40_50",
+        "An2wy6lxaVQ_290_300",
+        "Mo-Z_28McaI_90_100",
+        "DSwEi6cwPjM_170_180",
+        "9qeBzzC27PE_300_310",
+        "3-BAZ9IRM1s_530_540",
+        "435H0Ai36E4_40_50",
+        "I--0mnbN4JI_10_20"
+      ],
+      "stream_id": "development-004"
+    },
+    {
+      "clip_ids": [
+        "KV4CpfKk7FY_30_40",
+        "LFW5265aG4w_30_40",
+        "2jzZGsHGIGg_30_40",
+        "OFtExNYmSfM_30_40",
+        "BbiDC4kHcpY_0_10",
+        "EI9OD8CKoYY_20_30",
+        "Dr4GrylmP9M_390_400",
+        "8nfl_0VXMZs_30_40",
+        "GJHdLtKI37w_10_20",
+        "DwUr_EwHswo_40_50"
+      ],
+      "stream_id": "development-005"
+    },
+    {
+      "clip_ids": [
+        "NDcJ3G22W0w_60_70",
+        "5TpfTyEWr3k_70_80",
+        "AO15xf8M-N0_20_30",
+        "EMsdkma5MU8_30_40",
+        "2QB4g9ZeJmw_60_70",
+        "7yeWLEus7OI_80_90",
+        "OOw5CoIgV00_30_40",
+        "Jcn4AhTKLuk_120_130",
+        "AK9paigQCcA_70_80",
+        "OAzPNdL-wQI_480_490"
+      ],
+      "stream_id": "development-006"
+    },
+    {
+      "clip_ids": [
+        "BHLdOTsouJw_30_40",
+        "Hky1DDrf23A_30_40",
+        "IUuUEvOBMIs_140_150",
+        "OgMQvYOyH4s_30_40",
+        "NmpQX6IohMY_140_150",
+        "8aDEqlAiLoo_140_150",
+        "8H9V40ek4q8_30_40",
+        "Ae6pZjdGfRY_30_40",
+        "I3nMKP3u2Wc_30_40",
+        "BzwjKmH0J-o_130_140"
+      ],
+      "stream_id": "development-007"
+    },
+    {
+      "clip_ids": [
+        "9NolcbOJZQo_30_40",
+        "AGdT1gXPouk_200_210",
+        "9cwBZS6IoQE_29_39",
+        "L2zidDxyBjw_220_230",
+        "7YChvLYpyUk_30_40",
+        "EWA0puztuCE_50_60",
+        "3IVP5Gna8sI_30_40",
+        "DWV1qTrO7Bs_180_190",
+        "AIN9E2dwVtg_30_40",
+        "CSuoHEFbWVs_100_110"
+      ],
+      "stream_id": "development-008"
+    },
+    {
+      "clip_ids": [
+        "6puZFsJvC64_70_80",
+        "Hn5l7jGoTuc_100_110",
+        "OTattrwc_Qc_300_310",
+        "GOtmAPjCWRA_30_40",
+        "GkjMWXHp0Ek_150_160",
+        "JCVDz4BeWTg_30_40",
+        "DR8HpVUhdbA_11_21",
+        "CJ81qB9p4UM_30_40",
+        "Cg6Rryw1zls_140_150",
+        "GG5XSsexHGk_370_380"
+      ],
+      "stream_id": "development-009"
+    },
+    {
+      "clip_ids": [
+        "6TRJu1kHIJY_10_20",
+        "4sXCFq_FrPo_100_110",
+        "AEmpI-ntHpc_320_330",
+        "ITP2x6GZGOw_180_190",
+        "Fg765IwFFms_50_60",
+        "F-TRR1Qgo9g_90_100",
+        "Nh3YTYgtEJs_180_190",
+        "MT0Bxc0nkLc_120_130",
+        "It4a2G-gbPQ_40_50",
+        "B_xS6aJj_Jc_30_40"
+      ],
+      "stream_id": "development-010"
+    },
+    {
+      "clip_ids": [
+        "2Lg4zowpNxE_30_40",
+        "7bPt8dhIAiU_120_130",
+        "GgiYd4ZgsQA_50_60",
+        "GlBya1JAQCE_0_10",
+        "43JvH6ly2rc_240_250",
+        "18eo1PeY1KM_0_10",
+        "2i82jVZy1pk_100_110",
+        "A2k8DsBeCvc_40_50",
+        "CFODHCyurtc_140_150",
+        "Mj3zLi9jRjI_30_40"
+      ],
+      "stream_id": "development-011"
+    },
+    {
+      "clip_ids": [
+        "7MXZvu6cjuU_90_100",
+        "4zPHNzZiZlU_280_290",
+        "3WETCdylMfY_300_310",
+        "CmzO2WG_rK4_10_20",
+        "B4FiW4xiK0Q_30_40",
+        "Gtyp2DtLehs_10_20",
+        "BTrSKQ9EI4o_0_10",
+        "9WzF78LNQYQ_180_190",
+        "BbDf0ZKc4zA_30_40",
+        "ID7NdijmMvE_90_100"
+      ],
+      "stream_id": "development-012"
+    },
+    {
+      "clip_ids": [
+        "3xgysBvOy6s_280_290",
+        "6fgxUTmkGmA_90_100",
+        "HlFvWY0asH4_40_50",
+        "4R29rXTkzOU_90_100",
+        "GKZvKWwrDcE_30_40",
+        "4nsff2073p4_80_90",
+        "Dk4YYDzk6v4_140_150",
+        "Njs1QZwQ5jM_21_31",
+        "C1Gy-TCPU1k_30_40",
+        "AuxLUHyzMoQ_30_40"
+      ],
+      "stream_id": "development-013"
+    },
+    {
+      "clip_ids": [
+        "ArVDnCbQ6mU_30_40",
+        "K-_lKMeitkU_200_210",
+        "A2VKrhHv3R8_200_210",
+        "B6qzrmrFOms_100_110",
+        "MZVInVyY90o_20_30",
+        "0eAGbJEQhJ8_0_10",
+        "EuWGmg8MBxw_160_170",
+        "33SlPXN3NPk_0_10",
+        "O0tHJP8wnRc_70_80",
+        "7g3idUTE1KM_30_40"
+      ],
+      "stream_id": "development-014"
+    }
+  ],
+  "synthetic_stream_caveat": "Artificial hard cuts and ordering; not natural long-video generalization"
+}

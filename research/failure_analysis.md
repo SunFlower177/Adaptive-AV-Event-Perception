@@ -66,3 +66,21 @@ error preference. Its failed run and interruption reconciliation are retained.
 The successful retry is a separate run. A later shell nonzero status caused by
 nonterminating stderr warnings is distinguished from Python run completion using
 run.json and artifact validation.
+
+## Deterministic descriptive failure plots
+
+The report script research.diagnose_run reads saved LLP predictions, checks exact
+population coverage, applies the run's declared label transformation, and
+computes pooled segment counts, strict one-to-one event counts, per-class
+support, and target-event bin recall by duration. These pooled metrics are
+distinct from the original LLP video/class-macro metrics.
+
+Examples are selected by lowest strict joint-event F1 among nonempty joint
+targets, then greatest missed-bin count, then clip ID. The earlier untuned
+100-clip A0-segment pilot was used to validate the reporting path. Its selected
+6puZFsJvC64_70_80 plot shows correct audio banjo bins alongside missed joint
+banjo/clapping and joint false positives. This selected case illustrates a
+possible modality/fusion error, not its population frequency or proof that a
+dynamic gate would fix it. The generated plot was visually checked for labels,
+layout and legend consistency. Re-run on frozen held-out methods before the
+final failure analysis.

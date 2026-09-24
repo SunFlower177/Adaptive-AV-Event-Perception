@@ -80,7 +80,7 @@ def main():
         plt.close(fig)
         summary["synthetic_propagation"]={"run_id":record["run_id"],
              "comparisons_csv":"results/tables/synthetic_propagation_comparisons.csv",
-             "limitation":"binary-history immunity is structural; real corrupted-sequence study remains required"}
+             "limitation":"binary-history immunity is structural; interpret alongside separately recorded real raw-burst diagnostics and pending task-level robustness"}
     write_json(ROOT/"results/processed/engineering_summary.json",summary)
     print(json.dumps(summary),flush=True)
 

@@ -1,0 +1,160 @@
+{
+  "historical_tokenizer_alias": "lb203/LanguageBind_Image resolves to LanguageBind/LanguageBind_Image",
+  "models": {
+    "LanguageBind/LanguageBind_Audio_FT": {
+      "directory": ".cache\\huggingface\\hub\\models--LanguageBind--LanguageBind_Audio_FT\\snapshots\\4820c496563c46acfb1ff9a486fae5319f16257e",
+      "files": [
+        {
+          "bytes": 4709,
+          "file": "config.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Audio_FT/snapshots/4820c496563c46acfb1ff9a486fae5319f16257e/config.json",
+          "sha256": "69f84d3dc45c2938ea61e7ebfe01e8780fb5a5a0198d0507961904fd534fec04"
+        },
+        {
+          "bytes": 524657,
+          "file": "merges.txt",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Audio_FT/snapshots/4820c496563c46acfb1ff9a486fae5319f16257e/merges.txt",
+          "sha256": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85"
+        },
+        {
+          "bytes": 1712043213,
+          "file": "pytorch_model.bin",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Audio_FT/snapshots/4820c496563c46acfb1ff9a486fae5319f16257e/pytorch_model.bin",
+          "sha256": "b0fbb6a2703c1021d754262b5dde79e69f83b0b53763d327366e4d93efa15253"
+        },
+        {
+          "bytes": 472,
+          "file": "special_tokens_map.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Audio_FT/snapshots/4820c496563c46acfb1ff9a486fae5319f16257e/special_tokens_map.json",
+          "sha256": "c4864a9376a8401918425bed71fc14fc0e81f9b59ec45c1cf96cccb2df508eac"
+        },
+        {
+          "bytes": 2224053,
+          "file": "tokenizer.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Audio_FT/snapshots/4820c496563c46acfb1ff9a486fae5319f16257e/tokenizer.json",
+          "sha256": "d8b124290bc4bcd18cd3f72747f525e2a1d8c266cf3089e52da38ee417564ac5"
+        },
+        {
+          "bytes": 814,
+          "file": "tokenizer_config.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Audio_FT/snapshots/4820c496563c46acfb1ff9a486fae5319f16257e/tokenizer_config.json",
+          "sha256": "59e95d8f8a4dbecad515b59723a04ec9fc7bc269f84f10de0fc3fc93c503d875"
+        },
+        {
+          "bytes": 862328,
+          "file": "vocab.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Audio_FT/snapshots/4820c496563c46acfb1ff9a486fae5319f16257e/vocab.json",
+          "sha256": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+        }
+      ],
+      "license": "mit",
+      "revision": "4820c496563c46acfb1ff9a486fae5319f16257e"
+    },
+    "LanguageBind/LanguageBind_Image": {
+      "directory": ".cache\\huggingface\\hub\\models--LanguageBind--LanguageBind_Image\\snapshots\\d8c2e37b439f4fc47c649dc8b90cdcd3a4e0c80e",
+      "files": [
+        {
+          "bytes": 4614,
+          "file": "config.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Image/snapshots/d8c2e37b439f4fc47c649dc8b90cdcd3a4e0c80e/config.json",
+          "sha256": "04b4eb8bf1c69372fc74c0a8799c4850898f8fe3c57a2da01eddae240bc9aeac"
+        },
+        {
+          "bytes": 524657,
+          "file": "merges.txt",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Image/snapshots/d8c2e37b439f4fc47c649dc8b90cdcd3a4e0c80e/merges.txt",
+          "sha256": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85"
+        },
+        {
+          "bytes": 316,
+          "file": "preprocessor_config.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Image/snapshots/d8c2e37b439f4fc47c649dc8b90cdcd3a4e0c80e/preprocessor_config.json",
+          "sha256": "910e70b3956ac9879ebc90b22fb3bc8a75b6a0677814500101a4c072bd7857bd"
+        },
+        {
+          "bytes": 1710619975,
+          "file": "pytorch_model.bin",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Image/snapshots/d8c2e37b439f4fc47c649dc8b90cdcd3a4e0c80e/pytorch_model.bin",
+          "sha256": "99c9382819ef4021e9b2600f030f267d18cc4d5dad39928fdd83ed48887e94bd"
+        },
+        {
+          "bytes": 472,
+          "file": "special_tokens_map.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Image/snapshots/d8c2e37b439f4fc47c649dc8b90cdcd3a4e0c80e/special_tokens_map.json",
+          "sha256": "c4864a9376a8401918425bed71fc14fc0e81f9b59ec45c1cf96cccb2df508eac"
+        },
+        {
+          "bytes": 2224053,
+          "file": "tokenizer.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Image/snapshots/d8c2e37b439f4fc47c649dc8b90cdcd3a4e0c80e/tokenizer.json",
+          "sha256": "d8b124290bc4bcd18cd3f72747f525e2a1d8c266cf3089e52da38ee417564ac5"
+        },
+        {
+          "bytes": 814,
+          "file": "tokenizer_config.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Image/snapshots/d8c2e37b439f4fc47c649dc8b90cdcd3a4e0c80e/tokenizer_config.json",
+          "sha256": "dcd36778f63c9dc04e892240ef9b17c89d935ded810c777ac83048f5a9281825"
+        },
+        {
+          "bytes": 862328,
+          "file": "vocab.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Image/snapshots/d8c2e37b439f4fc47c649dc8b90cdcd3a4e0c80e/vocab.json",
+          "sha256": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+        }
+      ],
+      "license": "mit",
+      "revision": "d8c2e37b439f4fc47c649dc8b90cdcd3a4e0c80e"
+    },
+    "LanguageBind/LanguageBind_Video_FT": {
+      "directory": ".cache\\huggingface\\hub\\models--LanguageBind--LanguageBind_Video_FT\\snapshots\\13f52c20ce666a7d017bcd00522039f4ab034a66",
+      "files": [
+        {
+          "bytes": 4613,
+          "file": "config.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Video_FT/snapshots/13f52c20ce666a7d017bcd00522039f4ab034a66/config.json",
+          "sha256": "c3497045f07a7a1265b17e408b0e02bb58e7dc748244222bc545b171da9b5f26"
+        },
+        {
+          "bytes": 524657,
+          "file": "merges.txt",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Video_FT/snapshots/13f52c20ce666a7d017bcd00522039f4ab034a66/merges.txt",
+          "sha256": "f526393189112391ce6f9795d4695f704121ce452c3aad1f5335cc41337eba85"
+        },
+        {
+          "bytes": 2114783469,
+          "file": "pytorch_model.bin",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Video_FT/snapshots/13f52c20ce666a7d017bcd00522039f4ab034a66/pytorch_model.bin",
+          "sha256": "9c848bd467d20e44b5095a112a3dd946f352c29fcbf17ac08d08ee02a71b9385"
+        },
+        {
+          "bytes": 472,
+          "file": "special_tokens_map.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Video_FT/snapshots/13f52c20ce666a7d017bcd00522039f4ab034a66/special_tokens_map.json",
+          "sha256": "c4864a9376a8401918425bed71fc14fc0e81f9b59ec45c1cf96cccb2df508eac"
+        },
+        {
+          "bytes": 2224053,
+          "file": "tokenizer.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Video_FT/snapshots/13f52c20ce666a7d017bcd00522039f4ab034a66/tokenizer.json",
+          "sha256": "d8b124290bc4bcd18cd3f72747f525e2a1d8c266cf3089e52da38ee417564ac5"
+        },
+        {
+          "bytes": 814,
+          "file": "tokenizer_config.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Video_FT/snapshots/13f52c20ce666a7d017bcd00522039f4ab034a66/tokenizer_config.json",
+          "sha256": "c098282a97423d1c621c4e1e8f30be5d82d6071d90345d437323e85b827e32eb"
+        },
+        {
+          "bytes": 862328,
+          "file": "vocab.json",
+          "path": ".cache/huggingface/hub/models--LanguageBind--LanguageBind_Video_FT/snapshots/13f52c20ce666a7d017bcd00522039f4ab034a66/vocab.json",
+          "sha256": "5047b556ce86ccaf6aa22b3ffccfc52d391ea4accdab9c2f2407da5b742d4363"
+        }
+      ],
+      "license": "mit",
+      "revision": "13f52c20ce666a7d017bcd00522039f4ab034a66"
+    }
+  },
+  "schema_version": 1,
+  "source": "Official LanguageBind Hugging Face models"
+}

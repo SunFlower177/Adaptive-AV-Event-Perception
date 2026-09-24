@@ -1,0 +1,7 @@
+{
+  "search": "causal_static_9",
+  "base_config": "configs/a4.yaml",
+  "population": "configs/llp_development_available.json",
+  "condition_scope": "clean",
+  "preregistration": "Exploratory screen only. A4 alpha {0.25,0.45,0.65} x threshold_stage1 {0.65,0.75,0.85}; candidate window 8; no verification."
+}

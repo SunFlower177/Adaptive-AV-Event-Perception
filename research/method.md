@@ -140,3 +140,18 @@ These elementary boundedness/contraction facts are properties of exponential
 forgetting, not novelty claims or guarantees of improved prediction accuracy.
 An invariant detector can be inaccurate. The real-burst study therefore reports
 clean conditional recall, post-burst FP/FN changes and censored recovery together.
+
+## Reliability proxy limitations
+
+These sigmoid z-scores are not calibrated probabilities. For a positive scalar
+a and arbitrary b, z(a*x+b)=z(x) when the numerical variance floor is inactive.
+A positive affine compression of raw logits therefore leaves the entropy proxy
+unchanged. A model may also be confidently wrong or semantically correct for an
+off-screen/audible-only event without being useful for a joint audio-visual
+decision. Agreement is not sufficient evidence of correctness; disagreement
+can be legitimate. Audit these possibilities using labels only after inference,
+and compare task metrics against tuned static fusion before claiming robustness.
+
+The primary alpha is per segment, shared across categories. It uses no
+corruption severity, SNR label, or target annotation. Known transport absence is
+provided equally to all arms. Category-dependent alpha remains secondary.

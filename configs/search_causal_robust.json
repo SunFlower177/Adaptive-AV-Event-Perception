@@ -1,0 +1,7 @@
+{
+  "search": "causal_static_9",
+  "base_config": "configs/a4.yaml",
+  "population": "configs/llp_development_available.json",
+  "condition_scope": "robust",
+  "preregistration": "Declared before causal grid evaluation. Nine A4 alpha/stage1 trials; same eight equal families and 28 cells as offline selection. A5 inherits selected A4 alpha/stage1 and offline-selected beta/eta/delta. No test, confirmation, or AVE tuning; no window search for primary method."
+}

@@ -70,3 +70,15 @@ from saved results. Record failures and decisions in `decision_log.md`.
 The goal is complete only after every definition-of-done item in
 `goal_objective.md` is verified. Compilation, synthetic tests and plausible
 results are insufficient evidence of successful benchmark reproduction.
+
+## Latest execution checkpoint, 24 September
+
+- Confirmation media frozen at 340/449 with all categories; 1,200-ID test
+  acquisition continues without replacements.
+- Primary 54-trial, 28-cell robustness sweep active on the single GPU.
+- Nine-trial A4 clean screen completed; robust causal selection queued.
+- Continuous raw replay implemented with cross-splice context tests; clean and
+  staged 100-second real-encoder smokes queued.
+- LanguageBind pinned assets and CPU compatibility complete; GPU smoke queued.
+- Failure diagnostics and selected baseline plots generated from saved outputs.
+- No confirmation/test-based tuning or final method efficacy claim.

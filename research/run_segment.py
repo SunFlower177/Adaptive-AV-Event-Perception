@@ -15,6 +15,7 @@ from research.populations import population_for,labels_for
 from research.evaluate_ave import evaluate_ave
 from research.temporal import fusion
 from research.features import FrozenFeatures
+from research.encoder_factory import prepare_encoder
 from research.engine import predict_offline, validate_config
 from research.streaming import predict_causal, CausalAV2A
 from research.evaluate import evaluate_llp
@@ -63,7 +64,6 @@ def main():
     config|={"expected_population_size":expected_population_size,"selected_population_size":len(population),
               "excluded_available_ids":sorted(available_ids-{r["clip_id"] for r in population}),
               "coverage_fraction":len(population)/expected_population_size,"purpose":args.purpose,"limit":args.limit,"expected_missing_ids":missing,"frozen_population_file":str(args.population) if args.population else None}
-    lock=checkpoint_lock()
     configure()
     random.seed(config["seed"])
     np.random.seed(config["seed"])
@@ -77,8 +77,7 @@ def main():
                  "gamma","fusion_rule","threshold_rule","candidate_filter","verification",
                  "beta","eta","delta","candidate_window","score_scope"}
     method_config={key:value for key,value in config.items() if key in method_keys}
-    extractor=(FrozenFeatures(labels,lock,config["audio_window_seconds"]) if args.condition=="clean" else
-               CorruptedFeatures(labels,lock,config["audio_window_seconds"],corruption))
+    lock,extractor=prepare_encoder(config,labels,corruption)
     run_id=args.run_id or config["variant"].lower()+"-"+args.purpose+"-"+dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%f")
     with RunRecord(run_id,config,population=population,checkpoints=lock,seed=config["seed"],
                    kind="matched_"+args.purpose) as run:

@@ -87,3 +87,34 @@ PowerShell can return a nonzero shell status when native dependency warnings
 are redirected despite successful Python completion. Validate run.json status
 and required output hashes; never infer experimental success from the last
 console line alone. Avoid ErrorActionPreference=Stop around model commands.
+
+## Causal search, continuous replay, and queued integration
+
+    python -m research.causal_sweep --spec configs/search_causal_clean.json --parent-run sweep-static-clean-20260924T140255421225
+    python -m research.causal_sweep --spec configs/search_causal_robust.json --parent-run sweep-static-robust-20260924T141444984283
+    python -m research.run_continuous --streams configs/streams_llp_development.json --limit-streams 1 --profile clean --purpose smoke
+    python -m research.run_continuous --streams configs/streams_llp_development.json --limit-streams 1 --profile staged_noise_blur --purpose smoke
+    python -m research.languagebind_smoke --device cuda
+    python -m research.diagnose_run --run-id a0-segment-pilot-20260924T134529728638
+
+The first causal search is complete; the others depend on the current GPU queue.
+The cached causal runner requires a completed parent and the exact frozen
+development population. It excludes all whole-video arrays. Prefix arrays are
+not a substitute for raw streaming latency measurement.
+
+To continue the declared follow-up sequence after the static sweep:
+
+    python -m research.followup_queue --spec configs/after_static_sweep.json
+
+Do not start a duplicate queue. Its JSON journal under results/processed/queues/
+records PID, prerequisite, commands, per-stage logs, return codes and hashes.
+It waits at most twelve hours for the named already-running prerequisite and
+does not run follow-ups after a failed or missing prerequisite process.
+Successful inference stages require new completed run records with matching
+metrics/predictions/diagnostics hashes. It performs no parameter freeze or test
+quality evaluation. Research conclusions still require review of the results.
+
+    python -m research.check_integrity
+
+This additionally verifies indexed trial and continuous-stream child files.
+Legacy runs without original output hashes retain that explicit limitation.

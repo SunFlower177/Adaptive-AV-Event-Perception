@@ -1,0 +1,74 @@
+{
+  "wait_for_run": "sweep-static-robust-20260924T141444984283",
+  "max_wait_hours": 12,
+  "policy": "Sequential only after prerequisite completed. These are reports, declared causal selection, and integration smokes; no automatic scientific parameter freeze or test quality evaluation.",
+  "stages": [
+    {
+      "module": "research.report_sweep",
+      "args": [
+        "--run-id",
+        "sweep-static-robust-20260924T141444984283"
+      ],
+      "expectation": "command_success"
+    },
+    {
+      "module": "research.causal_sweep",
+      "args": [
+        "--spec",
+        "configs/search_causal_robust.json",
+        "--parent-run",
+        "sweep-static-robust-20260924T141444984283"
+      ],
+      "expectation": "completed_run"
+    },
+    {
+      "module": "research.run_continuous",
+      "args": [
+        "--streams",
+        "configs/streams_llp_development.json",
+        "--limit-streams",
+        "1",
+        "--profile",
+        "clean",
+        "--purpose",
+        "smoke"
+      ],
+      "expectation": "completed_run"
+    },
+    {
+      "module": "research.run_continuous",
+      "args": [
+        "--streams",
+        "configs/streams_llp_development.json",
+        "--limit-streams",
+        "1",
+        "--profile",
+        "staged_noise_blur",
+        "--purpose",
+        "smoke"
+      ],
+      "expectation": "completed_run"
+    },
+    {
+      "module": "research.languagebind_smoke",
+      "args": [
+        "--device",
+        "cuda"
+      ],
+      "expectation": "completed_run"
+    },
+    {
+      "module": "research.reliability_audit",
+      "args": [
+        "--sweep-run",
+        "sweep-static-robust-20260924T141444984283"
+      ],
+      "expectation": "command_success"
+    },
+    {
+      "module": "research.check_integrity",
+      "args": [],
+      "expectation": "command_success"
+    }
+  ]
+}

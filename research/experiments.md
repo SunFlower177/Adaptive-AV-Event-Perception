@@ -20,13 +20,13 @@ historical and canonical evaluations separately.
 
 | Block | Arms | Population | Conditions | Status |
 | --- | --- | --- | --- | --- |
-| Historical reproduction | A0-release, A0-fixed | Matched LLP | Clean | Two-clip smoke only |
+| Historical reproduction | A0-release, A0-fixed | Matched LLP | Clean | 100-clip development comparison complete; full population pending |
 | Primary offline | A0-segment, A1, A2, A3 | Frozen LLP development, confirmation, then test | Clean + compact corruptions | Two-clip smoke only |
 | Causal | A4, A5 | Same LLP videos, then concatenated streams | Clean + compact corruptions | Two-clip smoke and raw causal integration |
-| Controls | Tuned static fusion, static threshold, audio-only, visual-only, hard selection, safeguarded BBSE | Same population and conditions | Paired comparisons | Partial rule implementations; full runs pending |
+| Controls | Tuned static fusion, static threshold, audio-only, visual-only, hard selection, safeguarded BBSE | Same population and conditions | Paired comparisons | All controls implemented and smoke-tested; full runs pending |
 | Transfer | Frozen main configurations | AVE canonical 402 | Clean + representative conditions | Acquisition and runtime pilot complete; accuracy pending |
-| Backbone confirmation | A0-segment and preferred method | Matched representative subset | Clean + selected corruptions | LanguageBind pending |
-| Mechanism | Original, safeguarded, bounded, oracle-clean history | Fixed score sequences and real corruption pairs | Wrong history entries and score bursts | Synthetic block complete; real-video block pending |
+| Backbone confirmation | A0-segment and preferred method | Matched representative subset | Clean + selected corruptions | CPU checkpoint/inference compatibility passed; task confirmation pending |
+| Mechanism | Original, safeguarded, bounded, oracle-clean history | Fixed score sequences and real corruption pairs | Wrong history entries and score bursts | Synthetic and 100-clip real-burst diagnostics complete; held-out confirmation pending |
 
 ## Frozen small search spaces
 
@@ -136,3 +136,30 @@ predictions and metrics with hashes, cache provenance, console logs and terminal
 status. A partial sweep cannot produce a final ranking. Search integration smokes
 are labeled separately. Freeze any selected configuration in a distinct recorded
 step; do not silently overwrite historical defaults.
+
+## Causal baseline search, declared before causal quality search (24 September)
+
+Streaming has no retrospective verification, so the offline stage-1 optimum
+need not be an appropriate A4 control. Search only the existing alpha values
+{0.25, 0.45, 0.65} and stage-1 thresholds {0.65, 0.75, 0.85}: nine A4 trials.
+Keep the primary candidate window at eight observations. Use the same frozen
+166 development clips and the same eight-family, 28-cell robustness objective.
+A clean-only screen remains exploratory. Neither expands the original ranges.
+
+A5 inherits the selected A4 alpha and stage-1 threshold. Its beta, eta and delta
+transfer from the offline component selection; do not run an additional causal
+component grid. Report clean and family-specific tradeoffs. All selection is
+development-only and requires a separate freeze step before confirmation/test.
+
+The causal sweep reads only prefix-local arrays from completed encoder runs.
+It excludes global scores and interval verification and reconstructs only the
+common known-availability flags. It performs no encoder inference and is not a
+latency benchmark. Real raw continuous replay measures deployment processing.
+
+Synthetic continuous groups contain ten complete, common-native-rate clips,
+selected by availability and SHA ordering. Preserve model and native audio
+window state across splices. Compare forward/reverse orders and staged
+clean/noise/blur/recovery profiles. An explicitly privileged reset-at-splice
+control resets candidate/threshold state but retains continuous audio context.
+Bootstrap stream groups, averaging order/realization replicates within groups.
+Do not interpret artificial cuts as natural long-video generalization.

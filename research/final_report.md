@@ -4,7 +4,7 @@ Updated 24 September 2026. This is an execution checkpoint, not a completed thes
 
 The original implementation remains unchanged on upstream-snapshot. Research
 changes are isolated on research/reliability-causal-av2a, with a pinned local
-CLIP+CLAP environment. The current regression suite contains 48 passing tests.
+CLIP+CLAP environment. The current regression suite contains 57 passing tests.
 
 Completed evidence:
 
@@ -22,14 +22,15 @@ Completed evidence:
   diagnostic with 1,476 effect records, paired summaries and generated figures.
 - Development population frozen at 166 verified clips from 200 predetermined
   IDs, all 25 weak-label categories represented. The missing 34 are disclosed.
-  All 402 canonical AVE test clips are acquired; LLP confirmation acquisition
-  continues with bounded workers.
+  All 402 canonical AVE test clips are acquired. LLP confirmation is frozen at
+  340 of 449 predetermined IDs, with all categories represented; test acquisition
+  is running with bounded workers.
 
 The main engineering finding is a large default-parameter difference between
 full-vocabulary and candidate-relative normalization. A diagnostic pooling-order
 mistake was corrected and its old artifacts retained. A fair control search gives
 both protocols the same predeclared 27 scalar settings. The full development
-clean screen is complete; the family-balanced robustness search is next.
+clean screen is complete; the family-balanced robustness search is running.
 After the equal clean-only grid, the best normalization protocols have nearly
 identical scores and select the same scalar setting. This remains development
 selection evidence, not a confirmed method gain. No setting has been selected
@@ -43,7 +44,19 @@ This does not yet establish superior deployment accuracy or robustness.
 A1, A2, A3 and A5 performance hypotheses remain UNRESOLVED. Prefix invariance
 has passed the implemented checks; continuous-stream quality, deployment timing,
 held-out robustness, AVE transfer, required ablations and LanguageBind
-confirmation are still pending. Novelty remains provisional.
+task confirmation are still pending. LanguageBind checkpoint loading and finite
+CPU inference passed; GPU compatibility is queued after the primary sweep.
+Novelty remains provisional.
+
+The nine-setting A4 clean development screen also completed on all 166 clips.
+Causal robustness selection remains pending; no scalar settings are frozen yet.
+Continuous raw 100-second replay is implemented and has unit tests across splice
+boundaries; real-encoder integration runs are queued behind the baseline sweep.
+A follow-up queue runs sequentially and stops on failed or missing artifacts.
+
+Strict-event/per-class/duration diagnostics and reproducibly selected failure
+plots were generated from the earlier 100-clip baseline pilot. They are
+descriptive development examples, not evidence of an innovation's superiority.
 
 Evidence is indexed in results/manifest.jsonl. Generate tables and plots using:
 
