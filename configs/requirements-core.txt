@@ -1,0 +1,8 @@
+# Lightweight research tooling; encoder dependencies installed separately.
+numpy==1.23.5
+scipy==1.14.1
+pandas==2.2.2
+pytest==8.3.5
+psutil==6.0.0
+PyYAML==6.0.2
+matplotlib==3.9.2

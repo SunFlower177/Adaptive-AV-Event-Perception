@@ -1,0 +1,14 @@
+variant: A0-fixed
+backbone: clip_clap
+dataset: LLP
+split: development
+seed: 42
+alpha: 0.45
+filter_threshold: 0.5
+threshold_stage1: 0.75
+threshold_stage2: 0.75
+gamma: 1.0
+method: bbse-cosine
+fusion: early
+without_filter_classes: false
+without_refine_segments: false

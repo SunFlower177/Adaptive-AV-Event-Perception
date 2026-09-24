@@ -1,0 +1,444 @@
+{
+  "executable": "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+  "git": {
+    "branch": {
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "research/reliability-causal-av2a"
+    },
+    "diff": {
+      "returncode": 0,
+      "stderr": "warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it",
+      "stdout": "diff --git a/.gitignore b/.gitignore\nindex 76d295f..5dfab2e 100644\n--- a/.gitignore\n+++ b/.gitignore\n@@ -10,8 +10,18 @@ cropped_files/\n __pycache__\n .vscode/\n *.wav\n-*.sh\n *.out\n-*.txt\n sample_audio_chunks/\n-cropped_files/\n\\ No newline at end of file\n+cropped_files/\n+/.bootstrap/\n+/.venv/\n+/.tools/\n+/.cache/\n+/datasets/\n+/checkpoints/\n+/results/raw/\n+/results/logs/\n+/.pytest_cache/\n+*.pyc\n+*.npz\n+*.npy"
+    },
+    "revision": {
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "f05b9f62c80e813b032e5506d6b9eed47f1f9830"
+    },
+    "status": {
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "M .gitignore\n?? configs/\n?? research/\n?? scripts/\n?? tests/"
+    }
+  },
+  "hardware": {
+    "cpu_logical": 16,
+    "disk_free_bytes": 927855792128,
+    "gpu": {
+      "returncode": 0,
+      "stderr": "",
+      "stdout": "NVIDIA GeForce RTX 5070 Ti, 616.92, 16303 MiB"
+    },
+    "ram_bytes": 66095271936
+  },
+  "packages": [
+    {
+      "name": "accelerate",
+      "version": "0.33.0"
+    },
+    {
+      "name": "audioread",
+      "version": "3.1.0"
+    },
+    {
+      "name": "av",
+      "version": "12.3.0"
+    },
+    {
+      "name": "beautifulsoup4",
+      "version": "4.15.0"
+    },
+    {
+      "name": "braceexpand",
+      "version": "0.1.7"
+    },
+    {
+      "name": "certifi",
+      "version": "2026.7.22"
+    },
+    {
+      "name": "cffi",
+      "version": "2.1.1"
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.1"
+    },
+    {
+      "name": "click",
+      "version": "8.5.0"
+    },
+    {
+      "name": "clip",
+      "version": "1.0"
+    },
+    {
+      "name": "cloudpickle",
+      "version": "3.1.2"
+    },
+    {
+      "name": "colorama",
+      "version": "0.4.6"
+    },
+    {
+      "name": "contourpy",
+      "version": "1.3.2"
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1"
+    },
+    {
+      "name": "decorator",
+      "version": "5.3.1"
+    },
+    {
+      "name": "decord",
+      "version": "0.6.0"
+    },
+    {
+      "name": "docker-pycreds",
+      "version": "0.4.0"
+    },
+    {
+      "name": "einops",
+      "version": "0.8.0"
+    },
+    {
+      "name": "exceptiongroup",
+      "version": "1.3.1"
+    },
+    {
+      "name": "filelock",
+      "version": "3.32.3"
+    },
+    {
+      "name": "fonttools",
+      "version": "4.65.0"
+    },
+    {
+      "name": "fsspec",
+      "version": "2024.6.1"
+    },
+    {
+      "name": "ftfy",
+      "version": "6.2.3"
+    },
+    {
+      "name": "fvcore",
+      "version": "0.1.5.post20221221"
+    },
+    {
+      "name": "gdown",
+      "version": "5.2.0"
+    },
+    {
+      "name": "gitdb",
+      "version": "4.0.12"
+    },
+    {
+      "name": "GitPython",
+      "version": "3.1.62"
+    },
+    {
+      "name": "h5py",
+      "version": "3.11.0"
+    },
+    {
+      "name": "huggingface-hub",
+      "version": "0.24.6"
+    },
+    {
+      "name": "idna",
+      "version": "3.20"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.0"
+    },
+    {
+      "name": "iopath",
+      "version": "0.1.10"
+    },
+    {
+      "name": "Jinja2",
+      "version": "3.1.6"
+    },
+    {
+      "name": "joblib",
+      "version": "1.6.0"
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1"
+    },
+    {
+      "name": "laion_clap",
+      "version": "1.1.6"
+    },
+    {
+      "name": "lazy-loader",
+      "version": "0.6"
+    },
+    {
+      "name": "librosa",
+      "version": "0.10.2.post1"
+    },
+    {
+      "name": "llvmlite",
+      "version": "0.43.0"
+    },
+    {
+      "name": "MarkupSafe",
+      "version": "3.0.3"
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.9.2"
+    },
+    {
+      "name": "mpmath",
+      "version": "1.3.0"
+    },
+    {
+      "name": "msgpack",
+      "version": "1.2.2"
+    },
+    {
+      "name": "networkx",
+      "version": "3.4.2"
+    },
+    {
+      "name": "numba",
+      "version": "0.60.0"
+    },
+    {
+      "name": "numpy",
+      "version": "1.23.5"
+    },
+    {
+      "name": "opencv-python-headless",
+      "version": "4.10.0.84"
+    },
+    {
+      "name": "packaging",
+      "version": "26.3"
+    },
+    {
+      "name": "pandas",
+      "version": "2.2.2"
+    },
+    {
+      "name": "parameterized",
+      "version": "0.9.0"
+    },
+    {
+      "name": "peft",
+      "version": "0.12.0"
+    },
+    {
+      "name": "pillow",
+      "version": "10.4.0"
+    },
+    {
+      "name": "platformdirs",
+      "version": "4.11.12"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.6.0"
+    },
+    {
+      "name": "pooch",
+      "version": "1.9.0"
+    },
+    {
+      "name": "portalocker",
+      "version": "4.4.0"
+    },
+    {
+      "name": "progressbar",
+      "version": "2.5"
+    },
+    {
+      "name": "protobuf",
+      "version": "5.29.6"
+    },
+    {
+      "name": "psutil",
+      "version": "6.0.0"
+    },
+    {
+      "name": "pycparser",
+      "version": "3.0"
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3"
+    },
+    {
+      "name": "PySocks",
+      "version": "1.7.1"
+    },
+    {
+      "name": "pytest",
+      "version": "8.3.5"
+    },
+    {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0"
+    },
+    {
+      "name": "pytorchvideo",
+      "version": "0.1.5"
+    },
+    {
+      "name": "pytz",
+      "version": "2026.4"
+    },
+    {
+      "name": "PyYAML",
+      "version": "6.0.2"
+    },
+    {
+      "name": "regex",
+      "version": "2026.9.10"
+    },
+    {
+      "name": "requests",
+      "version": "2.34.2"
+    },
+    {
+      "name": "safetensors",
+      "version": "0.8.0"
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.5.1"
+    },
+    {
+      "name": "scipy",
+      "version": "1.14.1"
+    },
+    {
+      "name": "sentry-sdk",
+      "version": "2.70.0"
+    },
+    {
+      "name": "setproctitle",
+      "version": "1.3.7"
+    },
+    {
+      "name": "setuptools",
+      "version": "84.0.0"
+    },
+    {
+      "name": "six",
+      "version": "1.17.0"
+    },
+    {
+      "name": "smmap",
+      "version": "5.0.3"
+    },
+    {
+      "name": "soundfile",
+      "version": "0.12.1"
+    },
+    {
+      "name": "soupsieve",
+      "version": "2.10"
+    },
+    {
+      "name": "soxr",
+      "version": "1.1.0"
+    },
+    {
+      "name": "sympy",
+      "version": "1.14.0"
+    },
+    {
+      "name": "tabulate",
+      "version": "0.10.0"
+    },
+    {
+      "name": "termcolor",
+      "version": "3.3.0"
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.7.0"
+    },
+    {
+      "name": "tokenizers",
+      "version": "0.13.3"
+    },
+    {
+      "name": "tomli",
+      "version": "2.4.1"
+    },
+    {
+      "name": "torch",
+      "version": "2.7.1+cu128"
+    },
+    {
+      "name": "torchaudio",
+      "version": "2.7.1+cu128"
+    },
+    {
+      "name": "torchlibrosa",
+      "version": "0.1.0"
+    },
+    {
+      "name": "torchvision",
+      "version": "0.22.1+cu128"
+    },
+    {
+      "name": "tqdm",
+      "version": "4.66.5"
+    },
+    {
+      "name": "transformers",
+      "version": "4.31.0"
+    },
+    {
+      "name": "typing_extensions",
+      "version": "4.16.0"
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.4"
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0"
+    },
+    {
+      "name": "wandb",
+      "version": "0.17.8"
+    },
+    {
+      "name": "wcwidth",
+      "version": "0.2.14"
+    },
+    {
+      "name": "webdataset",
+      "version": "0.2.100"
+    },
+    {
+      "name": "wget",
+      "version": "3.2"
+    },
+    {
+      "name": "yacs",
+      "version": "0.1.8"
+    },
+    {
+      "name": "yt-dlp",
+      "version": "2026.8.19"
+    }
+  ],
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.10.18 (main, Sep 18 2025, 19:42:01) [MSC v.1944 64 bit (AMD64)]",
+  "utc": "2026-09-24T12:00:32.728334+00:00"
+}

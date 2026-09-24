@@ -1,0 +1,8536 @@
+{
+  "background_index": 28,
+  "class_names_by_index": {
+    "0": "church bell",
+    "1": "male speech, man speaking",
+    "2": "bark",
+    "3": "fixed-wing aircraft, airplane",
+    "4": "race car, auto racing",
+    "5": "female speech, woman speaking",
+    "6": "helicopter",
+    "7": "violin, fiddle",
+    "8": "flute",
+    "9": "ukulele",
+    "10": "frying (food)",
+    "11": "truck",
+    "12": "shofar",
+    "13": "motorcycle",
+    "14": "acoustic guitar",
+    "15": "train horn",
+    "16": "clock",
+    "17": "banjo",
+    "18": "goat",
+    "19": "baby cry, infant cry",
+    "20": "bus",
+    "21": "chainsaw",
+    "22": "cat",
+    "23": "horse",
+    "24": "toilet flush",
+    "25": "rodents, rats, mice",
+    "26": "accordion",
+    "27": "mandolin"
+  },
+  "release_first_target_mismatches": [
+    {
+      "canonical": {
+        "class": "female speech, woman speaking",
+        "end": 4,
+        "start": 1
+      },
+      "release_first": {
+        "class": "male speech, man speaking",
+        "end": 4,
+        "start": 1
+      },
+      "source_id": "0qvQIuQoODo"
+    },
+    {
+      "canonical": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "release_first": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "source_id": "-9_5_2i4igQ"
+    },
+    {
+      "canonical": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "release_first": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "source_id": "1cmo1SGxJnc"
+    },
+    {
+      "canonical": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "release_first": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "source_id": "0f_iTO5t3hU"
+    }
+  ],
+  "sources": {
+    "Annotations.txt": "0d24a9ec5cd4ceb779ebd83d74e83ec8e55c5e468cede3f320fb57346c9dd321",
+    "labels.h5": "998d314a6bb37f00c0a0d89fe5e63c409b50c32d669d20507249611d6671fdd8",
+    "test_order.h5": "f9bb79defc1f784ca5dda9cdd3ee52af6d24ccb399a1cfab6bf0d373f5681076"
+  },
+  "targets": [
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 131,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_id": "EsfJpLbBeb4"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 5,
+        "start": 0
+      },
+      "official_row": 171,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "hOuyJFqb4JM"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 73,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_id": "XGVkq0Kl2aw"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 93,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_id": "cfoJrTWCMeA"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 148,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_id": "7jL_B4oX7xc"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 78,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_id": "3Bu43fLiyoM"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 42,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_id": "b_CLr2QHAVA"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 6,
+        "start": 0
+      },
+      "official_row": 10,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "Hhqvvc4qu2Y"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 84,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_id": "XR0EgZreEio"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 157,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_id": "M-fNi-L59Gk"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 5
+      },
+      "official_row": 27,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_id": "K5AE5C5FUQk"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 109,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_id": "ePf6temHLPg"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 7
+      },
+      "official_row": 166,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        0,
+        0,
+        0
+      ],
+      "source_id": "-leVhma9zaA"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 6
+      },
+      "official_row": 68,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_id": "aCyWUJkT_5U"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 4,
+        "start": 0
+      },
+      "official_row": 94,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "o-9ZgsfDQnY"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 3,
+        "start": 0
+      },
+      "official_row": 146,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "XK6D6pTotPM"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 86,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_id": "k6SR8d5y6o8"
+    },
+    {
+      "event": {
+        "class": "church bell",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 107,
+      "segment_class_indices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_id": "ehtav23phEw"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 10,
+        "start": 1
+      },
+      "official_row": 217,
+      "segment_class_indices": [
+        28,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_id": "0PRVVZXqqv4"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 8,
+        "start": 0
+      },
+      "official_row": 191,
+      "segment_class_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        28,
+        28
+      ],
+      "source_id": "-en7GAdXAQk"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 3,
+        "start": 0
+      },
+      "official_row": 257,
+      "segment_class_indices": [
+        1,
+        1,
+        1,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "0vJPhb4hqUw"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 339,
+      "segment_class_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_id": "0NmA9tKpBdw"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 10,
+        "start": 6
+      },
+      "official_row": 244,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_id": "-GL6Sw_U1gk"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 254,
+      "segment_class_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_id": "16g2BbGnkqw"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 9,
+        "start": 0
+      },
+      "official_row": 299,
+      "segment_class_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        28
+      ],
+      "source_id": "-X4Ir4_DY5E"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 10,
+        "start": 6
+      },
+      "official_row": 189,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_id": "0jr-YC7JdwQ"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 358,
+      "segment_class_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_id": "-HJ6gu8nvYI"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 216,
+      "segment_class_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_id": "-KXbozG7cxQ"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 361,
+      "segment_class_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_id": "-0O7GsELcIQ"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 10,
+        "start": 2
+      },
+      "official_row": 242,
+      "segment_class_indices": [
+        28,
+        28,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_id": "-x1JLdRWdIM"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 10,
+        "start": 7
+      },
+      "official_row": 205,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        1,
+        1,
+        1
+      ],
+      "source_id": "-fLESpwoaCI"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 10,
+        "start": 4
+      },
+      "official_row": 335,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_id": "-hr5XT5TOEY"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 9,
+        "start": 4
+      },
+      "official_row": 313,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        1,
+        1,
+        1,
+        1,
+        1,
+        28
+      ],
+      "source_id": "10oHszPLzGg"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 8,
+        "start": 1
+      },
+      "official_row": 251,
+      "segment_class_indices": [
+        28,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        28,
+        28
+      ],
+      "source_id": "-ZpfXjmTrI8"
+    },
+    {
+      "event": {
+        "class": "male speech, man speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 348,
+      "segment_class_indices": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "source_id": "0NIIiiFRmhs"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 4,
+        "start": 0
+      },
+      "official_row": 391,
+      "segment_class_indices": [
+        2,
+        2,
+        2,
+        2,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "88hi2RUL7UE"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 2,
+        "start": 0
+      },
+      "official_row": 388,
+      "segment_class_indices": [
+        2,
+        2,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "41TTeZMRpzs"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 5,
+        "start": 3
+      },
+      "official_row": 396,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        2,
+        2,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "C36VKCXQT3c"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 6,
+        "start": 1
+      },
+      "official_row": 447,
+      "segment_class_indices": [
+        28,
+        2,
+        2,
+        2,
+        2,
+        2,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "BXmugBgPWcA"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 3,
+        "start": 0
+      },
+      "official_row": 418,
+      "segment_class_indices": [
+        2,
+        2,
+        2,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "Iu25yrsetUM"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 6,
+        "start": 0
+      },
+      "official_row": 398,
+      "segment_class_indices": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "McyzwLkySCM"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 10,
+        "start": 1
+      },
+      "official_row": 521,
+      "segment_class_indices": [
+        28,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "source_id": "47MR-rUOrx4"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 10,
+        "start": 1
+      },
+      "official_row": 518,
+      "segment_class_indices": [
+        28,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "source_id": "4dmBaDl584M"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 8,
+        "start": 0
+      },
+      "official_row": 420,
+      "segment_class_indices": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        28,
+        28
+      ],
+      "source_id": "4dbhc3pklcQ"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 4,
+        "start": 0
+      },
+      "official_row": 394,
+      "segment_class_indices": [
+        2,
+        2,
+        2,
+        2,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "Dc8UmmjIAWE"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 6,
+        "start": 4
+      },
+      "official_row": 441,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        2,
+        2,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "FRp2f-WKa7s"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 5,
+        "start": 0
+      },
+      "official_row": 458,
+      "segment_class_indices": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "ALP8_z817Uw"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 10,
+        "start": 1
+      },
+      "official_row": 469,
+      "segment_class_indices": [
+        28,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "source_id": "-BJNMHMZDcU"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 5,
+        "start": 0
+      },
+      "official_row": 477,
+      "segment_class_indices": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "Baue01N86wE"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 9,
+        "start": 7
+      },
+      "official_row": 476,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        2,
+        2,
+        28
+      ],
+      "source_id": "9nn7njUNYP8"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 10,
+        "start": 1
+      },
+      "official_row": 421,
+      "segment_class_indices": [
+        28,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "source_id": "LpfewILEuUU"
+    },
+    {
+      "event": {
+        "class": "bark",
+        "end": 10,
+        "start": 5
+      },
+      "official_row": 436,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "source_id": "ElVlgv58uLI"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 648,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "8bpsyzwKMaU"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 678,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "45Joz4cqbc8"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 603,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "5aJWAISV1UU"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 553,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "5-K1o6veuZI"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 703,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "-X7d4l-QEh0"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 680,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "7iIBkME4bSM"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 657,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "6a1dJ49KuuM"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 554,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "8B4pp_c9c0E"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 7
+      },
+      "official_row": 711,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        3,
+        3,
+        3
+      ],
+      "source_id": "94_vBTqolrY"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 9,
+        "start": 0
+      },
+      "official_row": 699,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        28
+      ],
+      "source_id": "7nGprDHshLY"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 616,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "B2yCH3NGBrU"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 6,
+        "start": 0
+      },
+      "official_row": 670,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "7_IIQ0li42M"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 6
+      },
+      "official_row": 656,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "J4IqYJ_IT3c"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 613,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "7p8PscFO5IQ"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 664,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "CWzWbKAR7po"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 578,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "KIcnXRsvIe4"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 653,
+      "segment_class_indices": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "DQfZnVP5LP0"
+    },
+    {
+      "event": {
+        "class": "fixed-wing aircraft, airplane",
+        "end": 10,
+        "start": 2
+      },
+      "official_row": 636,
+      "segment_class_indices": [
+        28,
+        28,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "source_id": "9y1lQfK0CSY"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 860,
+      "segment_class_indices": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_id": "52al3EPPW2A"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 771,
+      "segment_class_indices": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_id": "3iQzI1r6Ow4"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 10,
+        "start": 3
+      },
+      "official_row": 780,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_id": "1RQpv8AZQYk"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 750,
+      "segment_class_indices": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_id": "5Lksz_pAFx8"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 6,
+        "start": 3
+      },
+      "official_row": 779,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        4,
+        4,
+        4,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "-y7tnKy2Kgw"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 6,
+        "start": 3
+      },
+      "official_row": 839,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        4,
+        4,
+        4,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "4AaY8e2SDgE"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 10,
+        "start": 3
+      },
+      "official_row": 738,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_id": "6Cg0TkI_GKk"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 9,
+        "start": 5
+      },
+      "official_row": 886,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        4,
+        4,
+        4,
+        4,
+        28
+      ],
+      "source_id": "4LaTWnw4_Z8"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 785,
+      "segment_class_indices": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_id": "-WOcO4B-Jis"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 9,
+        "start": 0
+      },
+      "official_row": 889,
+      "segment_class_indices": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        28
+      ],
+      "source_id": "5ppzGZHPIDM"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 10,
+        "start": 5
+      },
+      "official_row": 828,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_id": "33fbMHu4nzo"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 10,
+        "start": 5
+      },
+      "official_row": 781,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_id": "7DLmBTAGLmI"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 8,
+        "start": 6
+      },
+      "official_row": 844,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        4,
+        4,
+        28,
+        28
+      ],
+      "source_id": "1ElntnVDwas"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 10,
+        "start": 5
+      },
+      "official_row": 906,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_id": "6XNavva3RYk"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 8,
+        "start": 0
+      },
+      "official_row": 786,
+      "segment_class_indices": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        28,
+        28
+      ],
+      "source_id": "6d7aULxnMVY"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 882,
+      "segment_class_indices": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_id": "0eUKfO9ZNdM"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 843,
+      "segment_class_indices": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_id": "5xEJrUcH7Gw"
+    },
+    {
+      "event": {
+        "class": "race car, auto racing",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 812,
+      "segment_class_indices": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "source_id": "1_4SgnRUZoA"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1009,
+      "segment_class_indices": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "source_id": "10WAJUeI3vo"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 991,
+      "segment_class_indices": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "source_id": "-A8vyL66iIU"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 3
+      },
+      "official_row": 944,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "source_id": "1PtJ6jckef0"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 3,
+        "start": 0
+      },
+      "official_row": 963,
+      "segment_class_indices": [
+        5,
+        5,
+        5,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "1BkHCsfaduk"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1005,
+      "segment_class_indices": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "source_id": "1eDacKns0Hk"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 1
+      },
+      "official_row": 957,
+      "segment_class_indices": [
+        28,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "source_id": "1XMIboVxwTk"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1003,
+      "segment_class_indices": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "source_id": "19oVEEA5G4c"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1050,
+      "segment_class_indices": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "source_id": "1PA-eGzyIhM"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 4,
+        "start": 1
+      },
+      "official_row": 931,
+      "segment_class_indices": [
+        28,
+        5,
+        5,
+        5,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "0qvQIuQoODo"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1078,
+      "segment_class_indices": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "source_id": "-Y5nYQIRkJ0"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 1
+      },
+      "official_row": 933,
+      "segment_class_indices": [
+        28,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "source_id": "1aYj7WHd5RM"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1004,
+      "segment_class_indices": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "source_id": "-5EoTUVneQA"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 7
+      },
+      "official_row": 1000,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        5,
+        5,
+        5
+      ],
+      "source_id": "15OKLCZema8"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 969,
+      "segment_class_indices": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "source_id": "-bwf8Sp82iA"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1038,
+      "segment_class_indices": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "source_id": "1LzDdG0rn9o"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 10,
+        "start": 5
+      },
+      "official_row": 996,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "source_id": "0dh-PjhhN9U"
+    },
+    {
+      "event": {
+        "class": "female speech, woman speaking",
+        "end": 6,
+        "start": 0
+      },
+      "official_row": 915,
+      "segment_class_indices": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "0E6nE2jPiTs"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 6
+      },
+      "official_row": 1148,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        6,
+        6,
+        6,
+        6
+      ],
+      "source_id": "7jZmLlZ7Pxo"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1207,
+      "segment_class_indices": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "source_id": "07tRPkQBQRg"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 1
+      },
+      "official_row": 1112,
+      "segment_class_indices": [
+        28,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "source_id": "6v3UI7HbprE"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 8,
+        "start": 6
+      },
+      "official_row": 1181,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        6,
+        6,
+        28,
+        28
+      ],
+      "source_id": "4HxIyosr-AM"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1229,
+      "segment_class_indices": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "source_id": "43IxB0Hz2RA"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 2
+      },
+      "official_row": 1170,
+      "segment_class_indices": [
+        28,
+        28,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "source_id": "3LqKwILBqKk"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 7
+      },
+      "official_row": 1118,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        6,
+        6,
+        6
+      ],
+      "source_id": "ANAGPl7QZ0k"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1195,
+      "segment_class_indices": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "source_id": "F9-W5ZCxDhs"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1180,
+      "segment_class_indices": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "source_id": "1vw4LB-D2zo"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1137,
+      "segment_class_indices": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "source_id": "1HOdVz725U0"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1089,
+      "segment_class_indices": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "source_id": "5pac-XjDskw"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 3,
+        "start": 1
+      },
+      "official_row": 1130,
+      "segment_class_indices": [
+        28,
+        6,
+        6,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "7PJ8lktkdHg"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1158,
+      "segment_class_indices": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "source_id": "Ery7CcrMD4s"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 5,
+        "start": 0
+      },
+      "official_row": 1182,
+      "segment_class_indices": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "AavEub0hTD8"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1237,
+      "segment_class_indices": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "source_id": "BDDxfr4xf0k"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1254,
+      "segment_class_indices": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "source_id": "9CKK9FTLqRw"
+    },
+    {
+      "event": {
+        "class": "helicopter",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1257,
+      "segment_class_indices": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "source_id": "Fpz0yvhcXBk"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1444,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "source_id": "0Gd5jNxWRTM"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1434,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "source_id": "-pyreSm_sQs"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1420,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "source_id": "-M-J1wStU48"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1296,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "source_id": "-OuFhaw1uFA"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1261,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "source_id": "-8t1Nj0WSag"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1374,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "source_id": "-PljzzluWNw"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 7,
+        "start": 2
+      },
+      "official_row": 1442,
+      "segment_class_indices": [
+        28,
+        28,
+        7,
+        7,
+        7,
+        7,
+        7,
+        28,
+        28,
+        28
+      ],
+      "source_id": "-skRBLEnyW4"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1271,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "source_id": "-lOf63NuemY"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1321,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "source_id": "024vJIboFg4"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1291,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "source_id": "-tQ_wuruRB4"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 5,
+        "start": 0
+      },
+      "official_row": 1367,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "-HA1YY-tfUo"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 7
+      },
+      "official_row": 1409,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        7,
+        7,
+        7
+      ],
+      "source_id": "-67UNKFmRLk"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1354,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "source_id": "-AVRvAlbRIg"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 6,
+        "start": 0
+      },
+      "official_row": 1381,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "-UYecGJqgBg"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1402,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "source_id": "-XUkTaI-mxc"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1279,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "source_id": "-Rr7pnVemdc"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 3,
+        "start": 1
+      },
+      "official_row": 1343,
+      "segment_class_indices": [
+        28,
+        7,
+        7,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "-CaG-H32hMg"
+    },
+    {
+      "event": {
+        "class": "violin, fiddle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1443,
+      "segment_class_indices": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "source_id": "-QR7nHlMqhc"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1478,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "-yGno5_ywmA"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1590,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "0-SnwMhYG1k"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1537,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "2ADAPGLJJzk"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1463,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "03jRqksffAw"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1564,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "1JCAUjzgee8"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 4
+      },
+      "official_row": 1580,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "-HpCjiutVuE"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1518,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "06OMekgtQkM"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1531,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "07uyW4Y3og0"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1487,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "-GK0GKqrr5c"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1469,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "0gB3liqZO3Y"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1477,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "0XREe1fQLHY"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1470,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "02rnKVawh0E"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 5,
+        "start": 0
+      },
+      "official_row": 1586,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "1ECScX5ai4k"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1522,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "0BP5R5ADZko"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1484,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "0P8acnEXs0Q"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1504,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "0gvG0FT2JO4"
+    },
+    {
+      "event": {
+        "class": "flute",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1556,
+      "segment_class_indices": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "source_id": "1sjmFJzDG0o"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1715,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "02ybUyAOt-M"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1623,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "16cpSo6bBCE"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1648,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "0M1o_44OS74"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1627,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "-IT9xQaXudA"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1681,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "0qOweC3BsE0"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1752,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "0TKdfV2_l1A"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1726,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "1hx6q-hUWzY"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1650,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "2hh_VXjk5JY"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1753,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "1eT10fiwAEI"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1772,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "1lRBHIMM0A0"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1635,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "215zKW1YIr4"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1675,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "1f-HZ_QFxdQ"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 8
+      },
+      "official_row": 1712,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        9,
+        9
+      ],
+      "source_id": "0OAP5Vq_NQM"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1676,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "1y2nPnpYUmc"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1707,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "1Yha-cJ83vs"
+    },
+    {
+      "event": {
+        "class": "ukulele",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1686,
+      "segment_class_indices": [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "source_id": "-9Icd-D57Yo"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1961,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_id": "9GmZFnAJsjE"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1848,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_id": "7n4LwRcCA6I"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 4
+      },
+      "official_row": 1895,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_id": "8HbKrFYTWI4"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 5,
+        "start": 0
+      },
+      "official_row": 1893,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "7ZTBswMDOW0"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1913,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_id": "5DhRsc0Rcjs"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1898,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_id": "4gZQO_9-HPI"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 6,
+        "start": 0
+      },
+      "official_row": 1960,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "2u1uhPJjG0E"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1830,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_id": "AiPaclfScPk"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1940,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_id": "5AU-uj5YWqI"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1936,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_id": "-Owu1H-JG9w"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 8
+      },
+      "official_row": 1889,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        10,
+        10
+      ],
+      "source_id": "0eTnDw0z8MQ"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1934,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_id": "3e85HcbgUu4"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 5
+      },
+      "official_row": 1815,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_id": "1N2Qke7eo9k"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1864,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_id": "0rrQS9Nt48s"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1832,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_id": "02sD1KJeoGA"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 3,
+        "start": 0
+      },
+      "official_row": 1923,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "5wejTnHEa9c"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 8,
+        "start": 6
+      },
+      "official_row": 1921,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        10,
+        10,
+        28,
+        28
+      ],
+      "source_id": "2IvlhZhAQXg"
+    },
+    {
+      "event": {
+        "class": "frying (food)",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1824,
+      "segment_class_indices": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+      ],
+      "source_id": "5jGW04-qCqA"
+    },
+    {
+      "event": {
+        "class": "truck",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2037,
+      "segment_class_indices": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "source_id": "-AVzYvKHwPg"
+    },
+    {
+      "event": {
+        "class": "truck",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2098,
+      "segment_class_indices": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "source_id": "-6TQKeeULa0"
+    },
+    {
+      "event": {
+        "class": "truck",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1992,
+      "segment_class_indices": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "source_id": "-X0vNLwH1C0"
+    },
+    {
+      "event": {
+        "class": "truck",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2018,
+      "segment_class_indices": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "source_id": "-DXUMMSmd-A"
+    },
+    {
+      "event": {
+        "class": "truck",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2033,
+      "segment_class_indices": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "source_id": "-fU6g_dGmAU"
+    },
+    {
+      "event": {
+        "class": "truck",
+        "end": 10,
+        "start": 6
+      },
+      "official_row": 2002,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        11,
+        11,
+        11,
+        11
+      ],
+      "source_id": "-XeZTbdHjHI"
+    },
+    {
+      "event": {
+        "class": "truck",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2021,
+      "segment_class_indices": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "source_id": "-XLSWr8TIAQ"
+    },
+    {
+      "event": {
+        "class": "truck",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 1976,
+      "segment_class_indices": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "source_id": "-g3TklnBeGQ"
+    },
+    {
+      "event": {
+        "class": "truck",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2073,
+      "segment_class_indices": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "source_id": "-G69HG5BGNo"
+    },
+    {
+      "event": {
+        "class": "truck",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2096,
+      "segment_class_indices": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "source_id": "-8jVnlHDsso"
+    },
+    {
+      "event": {
+        "class": "truck",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2017,
+      "segment_class_indices": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "source_id": "-BXMX3yEPto"
+    },
+    {
+      "event": {
+        "class": "truck",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2063,
+      "segment_class_indices": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "source_id": "-GYwMQJmQEo"
+    },
+    {
+      "event": {
+        "class": "truck",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2043,
+      "segment_class_indices": [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      "source_id": "-IKMo9-20Zc"
+    },
+    {
+      "event": {
+        "class": "shofar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2113,
+      "segment_class_indices": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "source_id": "JcR5RqymM_8"
+    },
+    {
+      "event": {
+        "class": "shofar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2137,
+      "segment_class_indices": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "source_id": "SZxC8Y1d27w"
+    },
+    {
+      "event": {
+        "class": "shofar",
+        "end": 5,
+        "start": 0
+      },
+      "official_row": 2175,
+      "segment_class_indices": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "1mJRKAD0O-M"
+    },
+    {
+      "event": {
+        "class": "shofar",
+        "end": 5,
+        "start": 0
+      },
+      "official_row": 2189,
+      "segment_class_indices": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "ddU9u9pBszc"
+    },
+    {
+      "event": {
+        "class": "shofar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2136,
+      "segment_class_indices": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "source_id": "PRriMdEO23I"
+    },
+    {
+      "event": {
+        "class": "shofar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2118,
+      "segment_class_indices": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "source_id": "zaSl51J20-o"
+    },
+    {
+      "event": {
+        "class": "shofar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2169,
+      "segment_class_indices": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "source_id": "etUOhOzhZ-c"
+    },
+    {
+      "event": {
+        "class": "shofar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2195,
+      "segment_class_indices": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "source_id": "AJXpyRSl0N8"
+    },
+    {
+      "event": {
+        "class": "shofar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2159,
+      "segment_class_indices": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "source_id": "NLuzDn-xrgQ"
+    },
+    {
+      "event": {
+        "class": "shofar",
+        "end": 10,
+        "start": 2
+      },
+      "official_row": 2190,
+      "segment_class_indices": [
+        28,
+        28,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "source_id": "S1RCREycn4s"
+    },
+    {
+      "event": {
+        "class": "motorcycle",
+        "end": 10,
+        "start": 6
+      },
+      "official_row": 2264,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        13,
+        13,
+        13,
+        13
+      ],
+      "source_id": "-yJF5hr0j2E"
+    },
+    {
+      "event": {
+        "class": "motorcycle",
+        "end": 10,
+        "start": 7
+      },
+      "official_row": 2221,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        13,
+        13,
+        13
+      ],
+      "source_id": "-jXKNLiTd4k"
+    },
+    {
+      "event": {
+        "class": "motorcycle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2291,
+      "segment_class_indices": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "source_id": "1E45OfstoFo"
+    },
+    {
+      "event": {
+        "class": "motorcycle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2261,
+      "segment_class_indices": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "source_id": "-eO7J5kuaUg"
+    },
+    {
+      "event": {
+        "class": "motorcycle",
+        "end": 10,
+        "start": 2
+      },
+      "official_row": 2263,
+      "segment_class_indices": [
+        28,
+        28,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "source_id": "0Dt-pH0pW-Y"
+    },
+    {
+      "event": {
+        "class": "motorcycle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2299,
+      "segment_class_indices": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "source_id": "-HmuMoykRqA"
+    },
+    {
+      "event": {
+        "class": "motorcycle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2254,
+      "segment_class_indices": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "source_id": "0VonGBmATx8"
+    },
+    {
+      "event": {
+        "class": "motorcycle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2297,
+      "segment_class_indices": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "source_id": "1PV6TCRQTok"
+    },
+    {
+      "event": {
+        "class": "motorcycle",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2229,
+      "segment_class_indices": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "source_id": "05c_JwurbrU"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 8,
+        "start": 0
+      },
+      "official_row": 2390,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        28,
+        28
+      ],
+      "source_id": "--sbZ5YMSm4"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2320,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-FU3-n6XvbI"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2450,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-1v35Pyt2v8"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2382,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-1Fcf1ifAho"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2424,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-44qKBR8bGQ"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2355,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-DOcQ2NVnHE"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2381,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-6yqaqO4Jco"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2365,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-2ojh56BlSQ"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2341,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-E7Q8Z2w5pA"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2354,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-7bvjkedz-Q"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2359,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "--vNfjUwxnc"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2326,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-660yf6Dwb0"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2438,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-DWrgPM-NSw"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2346,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-FIGpCo9VoM"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2308,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-BEsuk8TTPs"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2397,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-9_5_2i4igQ"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2456,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-5lX_xVW5oE"
+    },
+    {
+      "event": {
+        "class": "acoustic guitar",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2386,
+      "segment_class_indices": [
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14,
+        14
+      ],
+      "source_id": "-1wShjRIMEI"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2657,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "6NAcuyS_vjs"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2530,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "3O8GirGuUL4"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2630,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "-5QrBL6MzLg"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2520,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "2ubvf7fB5co"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2570,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "0_eJQ3UbQ1U"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 5
+      },
+      "official_row": 2601,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "5NwrPL4p0Co"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2636,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "6Q7JIacR29o"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2607,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "1hQLr88iCvg"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2518,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "2LLmf6lEvX8"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 7
+      },
+      "official_row": 2491,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        15,
+        15,
+        15
+      ],
+      "source_id": "1VVcSXcb51o"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2592,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "6Rv0x3NewpY"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2641,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "7_BtnZxpN-I"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2574,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "79jBK-NLpsM"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2510,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "2Zctd8ryM9M"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2501,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "59y9J_MBC_Y"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2651,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "52giNcwzggo"
+    },
+    {
+      "event": {
+        "class": "train horn",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2525,
+      "segment_class_indices": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "source_id": "5DYvxX5j27w"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2707,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "2vBIH5rfxV4"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2787,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "IJCt1QRXB2c"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2814,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "CsBXfaWNS84"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2670,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "2uOqzDrthyA"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2741,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "9uJbrJ15FdM"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2709,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "AHFXM8T-hx0"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2734,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "2jkFn9zX8GY"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2784,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "3tWv_tZWTjs"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2769,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "OplrWEqbX10"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2748,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "4SewzEbAkgs"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2743,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "T192PyU-mko"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2667,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "FuWDfaQjbvs"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2682,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "RoIS0PkFCPo"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2671,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "DwL4s6GZNzg"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2668,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "IO_KCzzaV9Y"
+    },
+    {
+      "event": {
+        "class": "clock",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2754,
+      "segment_class_indices": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "source_id": "45Fs-dHFwpQ"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2852,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "2RC9m3ztmBg"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2998,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "4MZ6HsL2eaE"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3003,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "2vJ4gKp_sag"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2835,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "4-AQAJIOLuM"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 5
+      },
+      "official_row": 2960,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "1Wad6w0CjXk"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2990,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "3gScc4I0l2Q"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2969,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "78xOH_VHip8"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2872,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "7LGNvCLyIh0"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2885,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "3D6DZfMIfcU"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2856,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "-fJyZgz9uvc"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2936,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "2oo9XbOXxpQ"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2899,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "0d4LVcuLR6c"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2900,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "3DNK6BxlnyQ"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2862,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "2FV62F09ICM"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2997,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "4wIzbiihgE4"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2915,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "0VFJ5fVLe_A"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2831,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "-9xKC8r1Ww0"
+    },
+    {
+      "event": {
+        "class": "banjo",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 2876,
+      "segment_class_indices": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17,
+        17
+      ],
+      "source_id": "0l4rszJ8M9E"
+    },
+    {
+      "event": {
+        "class": "goat",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3021,
+      "segment_class_indices": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "source_id": "95BBXTWKR4U"
+    },
+    {
+      "event": {
+        "class": "goat",
+        "end": 2,
+        "start": 0
+      },
+      "official_row": 3106,
+      "segment_class_indices": [
+        18,
+        18,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "6KjK4KUKm0U"
+    },
+    {
+      "event": {
+        "class": "goat",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3052,
+      "segment_class_indices": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "source_id": "73zZ8qsYftM"
+    },
+    {
+      "event": {
+        "class": "goat",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3047,
+      "segment_class_indices": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "source_id": "8PFRw4AgcjM"
+    },
+    {
+      "event": {
+        "class": "goat",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3070,
+      "segment_class_indices": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "source_id": "8xTIvAitUsw"
+    },
+    {
+      "event": {
+        "class": "goat",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3073,
+      "segment_class_indices": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "source_id": "0Kmngfi6USI"
+    },
+    {
+      "event": {
+        "class": "goat",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3020,
+      "segment_class_indices": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "source_id": "-GecFRVdJ58"
+    },
+    {
+      "event": {
+        "class": "goat",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3015,
+      "segment_class_indices": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "source_id": "7lLbVG85YcE"
+    },
+    {
+      "event": {
+        "class": "goat",
+        "end": 7,
+        "start": 0
+      },
+      "official_row": 3034,
+      "segment_class_indices": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        28,
+        28,
+        28
+      ],
+      "source_id": "1SMerEFcw_E"
+    },
+    {
+      "event": {
+        "class": "goat",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3078,
+      "segment_class_indices": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "source_id": "5eDSROXbHbA"
+    },
+    {
+      "event": {
+        "class": "baby cry, infant cry",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3137,
+      "segment_class_indices": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19
+      ],
+      "source_id": "29btFLxZNs4"
+    },
+    {
+      "event": {
+        "class": "baby cry, infant cry",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3141,
+      "segment_class_indices": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19
+      ],
+      "source_id": "2ULEIoRKW_Q"
+    },
+    {
+      "event": {
+        "class": "baby cry, infant cry",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3146,
+      "segment_class_indices": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19
+      ],
+      "source_id": "2hZ8I2fqG9k"
+    },
+    {
+      "event": {
+        "class": "baby cry, infant cry",
+        "end": 10,
+        "start": 3
+      },
+      "official_row": 3138,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19
+      ],
+      "source_id": "2gZWXqZK18E"
+    },
+    {
+      "event": {
+        "class": "baby cry, infant cry",
+        "end": 2,
+        "start": 0
+      },
+      "official_row": 3164,
+      "segment_class_indices": [
+        19,
+        19,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "0D5CBzE1trY"
+    },
+    {
+      "event": {
+        "class": "baby cry, infant cry",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3154,
+      "segment_class_indices": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19
+      ],
+      "source_id": "4EK_G7Kn8yU"
+    },
+    {
+      "event": {
+        "class": "baby cry, infant cry",
+        "end": 4,
+        "start": 0
+      },
+      "official_row": 3182,
+      "segment_class_indices": [
+        19,
+        19,
+        19,
+        19,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "2NO6vZMwCe0"
+    },
+    {
+      "event": {
+        "class": "baby cry, infant cry",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3188,
+      "segment_class_indices": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19,
+        19
+      ],
+      "source_id": "4V3TFiHFqDc"
+    },
+    {
+      "event": {
+        "class": "bus",
+        "end": 10,
+        "start": 4
+      },
+      "official_row": 3196,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "source_id": "12pTWInk-LI"
+    },
+    {
+      "event": {
+        "class": "bus",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3232,
+      "segment_class_indices": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "source_id": "28ft_4MAWkQ"
+    },
+    {
+      "event": {
+        "class": "bus",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3253,
+      "segment_class_indices": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "source_id": "1N2CRbsSJDs"
+    },
+    {
+      "event": {
+        "class": "bus",
+        "end": 6,
+        "start": 3
+      },
+      "official_row": 3243,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        20,
+        20,
+        20,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "1xIoEndn2U4"
+    },
+    {
+      "event": {
+        "class": "bus",
+        "end": 3,
+        "start": 0
+      },
+      "official_row": 3208,
+      "segment_class_indices": [
+        20,
+        20,
+        20,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "2Lej8aE00uw"
+    },
+    {
+      "event": {
+        "class": "bus",
+        "end": 8,
+        "start": 4
+      },
+      "official_row": 3250,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        20,
+        20,
+        20,
+        20,
+        28,
+        28
+      ],
+      "source_id": "-r8VXRqHpmg"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3272,
+      "segment_class_indices": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "source_id": "0wDHmbmKG3g"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3369,
+      "segment_class_indices": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "source_id": "48h1ibWL_8c"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 8
+      },
+      "official_row": 3373,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        21,
+        21
+      ],
+      "source_id": "7bgTxPSZ2-o"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3311,
+      "segment_class_indices": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "source_id": "4v6G5PJkMkY"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3374,
+      "segment_class_indices": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "source_id": "5J0IFzqU9-E"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3268,
+      "segment_class_indices": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "source_id": "5d0TnzxTgKM"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 1
+      },
+      "official_row": 3385,
+      "segment_class_indices": [
+        28,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "source_id": "-9ummbDsgFM"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 9,
+        "start": 6
+      },
+      "official_row": 3396,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        21,
+        21,
+        21,
+        28
+      ],
+      "source_id": "-JFnkRrPLBM"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 3
+      },
+      "official_row": 3297,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "source_id": "-HDFlW6kofA"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3271,
+      "segment_class_indices": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "source_id": "2vqn1vRl-No"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 7
+      },
+      "official_row": 3317,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        21,
+        21,
+        21
+      ],
+      "source_id": "-IBinZS3e2I"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3370,
+      "segment_class_indices": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "source_id": "8YjckYU7TzI"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3416,
+      "segment_class_indices": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "source_id": "7nnOX-yZ-wE"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3411,
+      "segment_class_indices": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "source_id": "5mKfMbsjeAs"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 4,
+        "start": 2
+      },
+      "official_row": 3381,
+      "segment_class_indices": [
+        28,
+        28,
+        21,
+        21,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "59svx6RTX6E"
+    },
+    {
+      "event": {
+        "class": "chainsaw",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3335,
+      "segment_class_indices": [
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21,
+        21
+      ],
+      "source_id": "1FF_PjIL4l4"
+    },
+    {
+      "event": {
+        "class": "cat",
+        "end": 7,
+        "start": 3
+      },
+      "official_row": 3450,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        22,
+        22,
+        22,
+        22,
+        28,
+        28,
+        28
+      ],
+      "source_id": "0iaK9Evi2_U"
+    },
+    {
+      "event": {
+        "class": "cat",
+        "end": 5,
+        "start": 2
+      },
+      "official_row": 3448,
+      "segment_class_indices": [
+        28,
+        28,
+        22,
+        22,
+        22,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "0cH_NlhhMAs"
+    },
+    {
+      "event": {
+        "class": "cat",
+        "end": 6,
+        "start": 3
+      },
+      "official_row": 3463,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        22,
+        22,
+        22,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "-vSHHbZKMXg"
+    },
+    {
+      "event": {
+        "class": "cat",
+        "end": 10,
+        "start": 2
+      },
+      "official_row": 3462,
+      "segment_class_indices": [
+        28,
+        28,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22
+      ],
+      "source_id": "-D6DyrLZuQQ"
+    },
+    {
+      "event": {
+        "class": "cat",
+        "end": 10,
+        "start": 5
+      },
+      "official_row": 3453,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        22,
+        22,
+        22,
+        22,
+        22
+      ],
+      "source_id": "-W9N8xqohLA"
+    },
+    {
+      "event": {
+        "class": "cat",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3425,
+      "segment_class_indices": [
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22,
+        22
+      ],
+      "source_id": "0kY6vhTc4yE"
+    },
+    {
+      "event": {
+        "class": "horse",
+        "end": 8,
+        "start": 6
+      },
+      "official_row": 3522,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        23,
+        23,
+        28,
+        28
+      ],
+      "source_id": "2HCu_qeYJr8"
+    },
+    {
+      "event": {
+        "class": "horse",
+        "end": 6,
+        "start": 0
+      },
+      "official_row": 3540,
+      "segment_class_indices": [
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "1Bj4gCz6cYs"
+    },
+    {
+      "event": {
+        "class": "horse",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3504,
+      "segment_class_indices": [
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23
+      ],
+      "source_id": "0PZQL-Msz0s"
+    },
+    {
+      "event": {
+        "class": "horse",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3537,
+      "segment_class_indices": [
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23
+      ],
+      "source_id": "--I2373YpgM"
+    },
+    {
+      "event": {
+        "class": "horse",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3543,
+      "segment_class_indices": [
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23
+      ],
+      "source_id": "2GMcRVbcRlE"
+    },
+    {
+      "event": {
+        "class": "horse",
+        "end": 8,
+        "start": 3
+      },
+      "official_row": 3535,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        23,
+        23,
+        23,
+        23,
+        23,
+        28,
+        28
+      ],
+      "source_id": "1fPw99TZGoA"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 10,
+        "start": 6
+      },
+      "official_row": 3574,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        24,
+        24,
+        24,
+        24
+      ],
+      "source_id": "04zOu5UFyo0"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 9,
+        "start": 7
+      },
+      "official_row": 3694,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        24,
+        24,
+        28
+      ],
+      "source_id": "3FtIudGgafQ"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 6,
+        "start": 0
+      },
+      "official_row": 3545,
+      "segment_class_indices": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "0suFvKAWJnU"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 5,
+        "start": 0
+      },
+      "official_row": 3583,
+      "segment_class_indices": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "48VL2d-B8qU"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 4,
+        "start": 0
+      },
+      "official_row": 3710,
+      "segment_class_indices": [
+        24,
+        24,
+        24,
+        24,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "6iZ5R_J9wKI"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 3,
+        "start": 0
+      },
+      "official_row": 3696,
+      "segment_class_indices": [
+        24,
+        24,
+        24,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "17BnUuWiMbU"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3619,
+      "segment_class_indices": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "source_id": "2MOf0CdgxKE"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 10,
+        "start": 4
+      },
+      "official_row": 3551,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "source_id": "4yfjPSziK9o"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3708,
+      "segment_class_indices": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "source_id": "7S8eTN2BvtU"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 7,
+        "start": 4
+      },
+      "official_row": 3664,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        24,
+        24,
+        24,
+        28,
+        28,
+        28
+      ],
+      "source_id": "1BeiD534Whs"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 4,
+        "start": 0
+      },
+      "official_row": 3590,
+      "segment_class_indices": [
+        24,
+        24,
+        24,
+        24,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "5YXKWYlR2ac"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 9,
+        "start": 0
+      },
+      "official_row": 3633,
+      "segment_class_indices": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        28
+      ],
+      "source_id": "-2C9ZpNhIvg"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3651,
+      "segment_class_indices": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "source_id": "4bDk1x5CMrs"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 2,
+        "start": 0
+      },
+      "official_row": 3672,
+      "segment_class_indices": [
+        24,
+        24,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "7tJSm5ke3a4"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 7,
+        "start": 0
+      },
+      "official_row": 3600,
+      "segment_class_indices": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        28,
+        28,
+        28
+      ],
+      "source_id": "67BsqRkh-dU"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3629,
+      "segment_class_indices": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "source_id": "67GyakZWaFk"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 4,
+        "start": 0
+      },
+      "official_row": 3544,
+      "segment_class_indices": [
+        24,
+        24,
+        24,
+        24,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "2tLgG0hmUpU"
+    },
+    {
+      "event": {
+        "class": "toilet flush",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3677,
+      "segment_class_indices": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "source_id": "72iyxc7ueU4"
+    },
+    {
+      "event": {
+        "class": "rodents, rats, mice",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3808,
+      "segment_class_indices": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "source_id": "IhBtYx4iLGo"
+    },
+    {
+      "event": {
+        "class": "rodents, rats, mice",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3755,
+      "segment_class_indices": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "source_id": "OpSuHI3sbk0"
+    },
+    {
+      "event": {
+        "class": "rodents, rats, mice",
+        "end": 10,
+        "start": 3
+      },
+      "official_row": 3754,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "source_id": "AdrFi95wthc"
+    },
+    {
+      "event": {
+        "class": "rodents, rats, mice",
+        "end": 10,
+        "start": 5
+      },
+      "official_row": 3819,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "source_id": "TqDLxzFAqJU"
+    },
+    {
+      "event": {
+        "class": "rodents, rats, mice",
+        "end": 10,
+        "start": 5
+      },
+      "official_row": 3827,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "source_id": "5DgTnYsx4h8"
+    },
+    {
+      "event": {
+        "class": "rodents, rats, mice",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3810,
+      "segment_class_indices": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "source_id": "MPoYClwucBo"
+    },
+    {
+      "event": {
+        "class": "rodents, rats, mice",
+        "end": 5,
+        "start": 0
+      },
+      "official_row": 3792,
+      "segment_class_indices": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "9Ih-K4r6_wI"
+    },
+    {
+      "event": {
+        "class": "rodents, rats, mice",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3757,
+      "segment_class_indices": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "source_id": "3S7H4_G4y6U"
+    },
+    {
+      "event": {
+        "class": "rodents, rats, mice",
+        "end": 8,
+        "start": 0
+      },
+      "official_row": 3775,
+      "segment_class_indices": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        28,
+        28
+      ],
+      "source_id": "2VlAviwfpmQ"
+    },
+    {
+      "event": {
+        "class": "rodents, rats, mice",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3793,
+      "segment_class_indices": [
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "source_id": "4Oxt706phPE"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 4,
+        "start": 0
+      },
+      "official_row": 3916,
+      "segment_class_indices": [
+        26,
+        26,
+        26,
+        26,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28
+      ],
+      "source_id": "1Hw3xjIJsL8"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3873,
+      "segment_class_indices": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "source_id": "5oMbn1p15Y8"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3932,
+      "segment_class_indices": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "source_id": "2f3Kovv6XRI"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 10,
+        "start": 6
+      },
+      "official_row": 3979,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        26,
+        26,
+        26,
+        26
+      ],
+      "source_id": "3bwwVglEWA0"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3836,
+      "segment_class_indices": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "source_id": "3l4HqVEHCEs"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3986,
+      "segment_class_indices": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "source_id": "2Lb6weWw8zI"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 7,
+        "start": 0
+      },
+      "official_row": 3964,
+      "segment_class_indices": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        28,
+        28,
+        28
+      ],
+      "source_id": "4L__Qg_b6IE"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3846,
+      "segment_class_indices": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "source_id": "5JXa2-I5sOM"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3923,
+      "segment_class_indices": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "source_id": "59nR0HbNqqo"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 9,
+        "start": 5
+      },
+      "official_row": 3863,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        26,
+        26,
+        26,
+        26,
+        28
+      ],
+      "source_id": "3HALajB-U3A"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3912,
+      "segment_class_indices": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "source_id": "0WoZeAMSMvU"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 10,
+        "start": 8
+      },
+      "official_row": 3963,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        26,
+        26
+      ],
+      "source_id": "05NnIDWrYT4"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3864,
+      "segment_class_indices": [
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "source_id": "0_wopBSgNhc"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 10,
+        "start": 7
+      },
+      "official_row": 3857,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        28,
+        26,
+        26,
+        26
+      ],
+      "source_id": "27jUPieRDT8"
+    },
+    {
+      "event": {
+        "class": "accordion",
+        "end": 7,
+        "start": 4
+      },
+      "official_row": 3947,
+      "segment_class_indices": [
+        28,
+        28,
+        28,
+        28,
+        26,
+        26,
+        26,
+        28,
+        28,
+        28
+      ],
+      "source_id": "1NYCiPBzn-E"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 4074,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "1cmo1SGxJnc"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 4090,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "29u0b2PgRWg"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 3993,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "3IoG53iXgSY"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 4091,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "7M2PNOXFDAI"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 4140,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "-MtoePIUMdk"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 4063,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "67Ggu0qTBAQ"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 4018,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "7cxgLJ1Csy4"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 4060,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "-K3qiMrZIfw"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 7,
+        "start": 0
+      },
+      "official_row": 4069,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        28,
+        28,
+        28
+      ],
+      "source_id": "81-VYLDZTeg"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 4057,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "7ZgzxaPO1Ug"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 4113,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "0f_iTO5t3hU"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 4065,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "-PE8geTWt-g"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 4015,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "43aE5Z0lSvk"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 4079,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "5hwzGG2XdBc"
+    },
+    {
+      "event": {
+        "class": "mandolin",
+        "end": 10,
+        "start": 0
+      },
+      "official_row": 4073,
+      "segment_class_indices": [
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "source_id": "6SSbFLc-dfE"
+    }
+  ]
+}

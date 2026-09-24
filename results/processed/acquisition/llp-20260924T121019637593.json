@@ -1,0 +1,25 @@
+{
+  "config": {
+    "limit": 3,
+    "offset": 0,
+    "overwrite": false,
+    "split": "development"
+  },
+  "results": [
+    {
+      "clip_id": "-0bNnlJmBM0_30_40",
+      "error": null,
+      "status": "completed"
+    },
+    {
+      "clip_id": "-14BFlDzjS4_6_16",
+      "error": "Invalid cropped duration 9.802; expected 10.0",
+      "status": "failed"
+    },
+    {
+      "clip_id": "-3G-bs5JaW8_100_110",
+      "error": null,
+      "status": "completed"
+    }
+  ]
+}
