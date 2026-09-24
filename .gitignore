@@ -1,0 +1,17 @@
+*.pth
+*.mp4
+*.mp3
+*.jpg
+*.vscode
+cache_dir/
+cache_dir
+cropped_files/
+.checkpoints/
+__pycache__
+.vscode/
+*.wav
+*.sh
+*.out
+*.txt
+sample_audio_chunks/
+cropped_files/
