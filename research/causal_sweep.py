@@ -51,6 +51,8 @@ def main():
     parser.add_argument("--spec",type=Path,required=True)
     parser.add_argument("--parent-run",required=True)
     parser.add_argument("--limit",type=int,help="Integration smoke only")
+    parser.add_argument("--reuse-completed",help="Copy matching completed causal cells instead of recomputing")
+    parser.add_argument("--check-reuse-only",action="store_true",help="Validate completed-cell reuse without inference")
     args=parser.parse_args()
     spec=json.loads(args.spec.read_text(encoding="utf-8"))
     if spec["search"]!="causal_static_9":raise ValueError("Unknown predeclared causal grid")
@@ -87,11 +89,32 @@ def main():
         "parent_run_sha256":sha256(parent_path/"run.json"),"limit":args.limit,
         "selection_status":"development causal ranking only; freeze in a separate recorded step",
         "input_policy":"Only seven prefix-array keys plus common known availability; no global context or refinement"}
+    reuse=None
+    if args.reuse_completed:
+        if args.limit:raise ValueError("Full completed cells cannot be reused in a subset smoke")
+        from research.causal_reuse import prepare_causal_reuse
+        reuse=prepare_causal_reuse(args.reuse_completed,trials,cells,population,parent["checkpoints"],lookup)
+        config["reuse_completed"]={key:reuse[key] for key in ("parent_run","parent_run_sha256")}
+    if args.check_reuse_only:
+        if reuse is None:raise ValueError("Reuse validation requires --reuse-completed")
+        print(json.dumps({"valid":True,"completed_cells":len(reuse["completed_cells"]),
+                          "remaining_cells":len(cells)-len(reuse["completed_cells"]),
+                          "reused_trials":len(reuse["progress"]["trial_artifacts"]),"encoder_inference":False}),flush=True)
+        return
     run_id="sweep-causal-"+spec["condition_scope"]+"-"+dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%f")
     with RunRecord(run_id,config,population=population,checkpoints=parent["checkpoints"],
                    seed=42,kind="causal_validation_sweep") as run:
         all_metrics=[];artifacts=[];feature_records=[]
+        if reuse:
+            from research.sweep_resume import copy_completed
+            copy_completed(reuse,run.path)
+            all_metrics=list(reuse["progress"]["cell_metrics"])
+            artifacts=list(reuse["progress"]["trial_artifacts"])
+            feature_records=list(reuse["feature_records"])
+            write_json(run.path/"progress.json",reuse["progress"])
+            write_json(run.path/"feature_records.json",feature_records)
         for cell in cells:
+            if reuse and cell["cell_id"] in reuse["completed_cells"]:continue
             predictions={trial["trial_id"]:{head:[] for head in ("audio","video","combined")} for trial in trials}
             for row in population:
                 metadata=lookup[(cell["cell_id"],row["clip_id"])]
@@ -122,6 +145,7 @@ def main():
                     "metrics_sha256":sha256(directory/"metrics.json"),
                     "predictions_path":(directory/"predictions.json").relative_to(run.path).as_posix(),
                     "predictions_sha256":sha256(directory/"predictions.json"),"status":"completed"})
+            write_json(run.path/"feature_records.json",feature_records)
             write_json(run.path/"progress.json",{"completed_cells":len(artifacts)//len(trials),
                 "trial_artifacts":artifacts,"cell_metrics":all_metrics})
             print(json.dumps({"cell":cell["cell_id"],"clips":len(population),"trials":len(trials)}),flush=True)

@@ -5,7 +5,7 @@ from pathlib import Path
 import psutil
 from research.artifacts import ROOT,sha256,write_json
 
-ALLOWED_MODULES={"research.report_sweep","research.reliability_audit","research.causal_sweep",
+ALLOWED_MODULES={"research.report_sweep","research.report_robust_selection","research.reliability_audit","research.causal_sweep",
                  "research.run_continuous","research.languagebind_smoke","research.check_integrity"}
 
 def validate_stage(stage):
@@ -19,10 +19,10 @@ def completed_new_runs(before,after,module):
     found=[]
     for path in sorted(set(after)-set(before)):
         record=json.loads(path.read_text(encoding="utf-8"))
-        if record["status"]!="completed":raise RuntimeError("Queued stage left a non-completed run: "+record["run_id"])
         command=record["command"][0].replace("\\","/")
         if not command.endswith(module.replace(".","/")+".py"):
             continue
+        if record["status"]!="completed":raise RuntimeError("Queued stage left a non-completed run: "+record["run_id"])
         for name in ("metrics.json","predictions.json","diagnostics.json"):
             target=path.parent/name
             if not target.is_file() or record.get("output_sha256",{}).get(name)!=sha256(target):

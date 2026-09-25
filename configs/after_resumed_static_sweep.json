@@ -1,0 +1,35 @@
+{
+  "wait_for_run": "sweep-static-robust-20260925T013740189165",
+  "max_wait_hours": 12,
+  "note": "Resumed prerequisite; derive reports and causal CPU comparison only. No static/component freeze or new GPU block.",
+  "stages": [
+    {
+      "module": "research.report_sweep",
+      "args": [
+        "--run-id",
+        "sweep-static-robust-20260925T013740189165"
+      ],
+      "expectation": "command_success"
+    },
+    {
+      "module": "research.report_robust_selection",
+      "args": [
+        "--run-id",
+        "sweep-static-robust-20260925T013740189165"
+      ],
+      "expectation": "command_success"
+    },
+    {
+      "module": "research.causal_sweep",
+      "args": [
+        "--spec",
+        "configs/search_causal_robust.json",
+        "--parent-run",
+        "sweep-static-robust-20260925T013740189165",
+        "--reuse-completed",
+        "sweep-causal-clean-20260924T144830074686"
+      ],
+      "expectation": "completed_run"
+    }
+  ]
+}

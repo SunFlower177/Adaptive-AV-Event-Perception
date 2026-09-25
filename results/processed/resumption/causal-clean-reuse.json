@@ -1,0 +1,11 @@
+{
+  "encoder_inference": false,
+  "parent_run": "sweep-causal-clean-20260924T144830074686",
+  "parent_run_sha256": "a067ef7f266804927372474111b04fe9712ab083f45c6e7043eea9bdac3fae5b",
+  "reused_cells": [
+    "clean-seed13"
+  ],
+  "trials": 9,
+  "valid": true,
+  "verified_features": 166
+}

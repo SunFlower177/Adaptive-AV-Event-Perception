@@ -162,3 +162,18 @@ config, selected media and prediction semantics are required. Transfer uses
 --dataset AVE --split test with an explicit frozen available-ID file and
 --condition-scope representative. The existing ave_canonical_test.json is an
 annotation document, not that ID-list file. Do not pass it as --population.
+
+## Reusing causal clean results after resumed baseline completion
+
+The completed nine-trial clean A4 search must not be repeated inside its
+robustness search. causal_sweep now accepts --reuse-completed
+sweep-causal-clean-20260924T144830074686. Read-only validation passed for all
+nine trials, 18 child outputs and 166 exact encoder caches. Prediction modules,
+prefix allowlist, extraction/grid function syntax trees, media, scalars and
+corruption protocols must match. Only orchestration changes are permitted.
+
+The new configs/after_resumed_static_sweep.json waits for the resumed static
+parent, generates its two reports, then runs the remaining 27 causal cells on
+cached prefix arrays using CPU only. It does not freeze settings or start a new
+GPU experiment. The old paused queue/spec remains unchanged. Actual baseline
+tradeoffs will be reviewed before component selection proceeds.
