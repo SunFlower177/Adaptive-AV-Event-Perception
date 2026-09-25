@@ -84,3 +84,18 @@ possible modality/fusion error, not its population frequency or proof that a
 dynamic gate would fix it. The generated plot was visually checked for labels,
 layout and legend consistency. Re-run on frozen held-out methods before the
 final failure analysis.
+
+## Static-control challenge to the propagation interpretation (25 September)
+
+A new CPU-only reanalysis derives static decisions from the saved real-burst
+scores and reads all existing rule predictions unchanged. It performs no encoder
+inference and no rerun of completed rule experiments. Generated evidence:
+[static-control table](../results/processed/mechanism/mechanism-static-reanalysis-20260925T021550583952.md).
+
+At default settings the bounded detector behaves nearly like a static detector;
+their clean candidate-conditional F1/recall are almost identical. Static state has
+zero lingering threshold displacement by construction. The prior reduced-drift
+finding therefore does not establish that A2's adaptation is useful. This is
+development/default-scalar oracle-candidate evidence, not a final rejection of
+every tuned A2 setting. Preserve the negative interpretation and complete the
+already-declared tuned static-threshold comparison; do not expand the search.

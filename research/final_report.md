@@ -4,7 +4,7 @@ Updated 25 September 2026. This is an execution checkpoint, not a completed thes
 
 The original implementation remains unchanged on upstream-snapshot. Research
 changes are isolated on research/reliability-causal-av2a, with a pinned local
-CLIP+CLAP environment. The expanded resumption regression suite passes 71 tests. The archived
+CLIP+CLAP environment. The expanded research regression suite passes 75 tests. The archived
 test command, log hash and warning count are in results/processed/resumption/.
 
 Completed evidence:
@@ -85,3 +85,18 @@ the implemented equations and frozen protocol without claiming positive method
 results. Component-report code rejects undeclared grids, incomplete searches,
 smokes and held-out data for selection. Scalar freezes require explicit commands
 and refuse silent replacement.
+
+## Static-control challenge to the propagation interpretation (25 September)
+
+A new CPU-only reanalysis derives static decisions from the saved real-burst
+scores and reads all existing rule predictions unchanged. It performs no encoder
+inference and no rerun of completed rule experiments. Generated evidence:
+[static-control table](../results/processed/mechanism/mechanism-static-reanalysis-20260925T021550583952.md).
+
+At default settings the bounded detector behaves nearly like a static detector;
+their clean candidate-conditional F1/recall are almost identical. Static state has
+zero lingering threshold displacement by construction. The prior reduced-drift
+finding therefore does not establish that A2's adaptation is useful. This is
+development/default-scalar oracle-candidate evidence, not a final rejection of
+every tuned A2 setting. Preserve the negative interpretation and complete the
+already-declared tuned static-threshold comparison; do not expand the search.

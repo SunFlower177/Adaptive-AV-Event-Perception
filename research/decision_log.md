@@ -288,3 +288,32 @@ parent, generates its two reports, then runs the remaining 27 causal cells on
 cached prefix arrays using CPU only. It does not freeze settings or start a new
 GPU experiment. The old paused queue/spec remains unchanged. Actual baseline
 tradeoffs will be reviewed before component selection proceeds.
+
+## Static-control challenge to the propagation interpretation (25 September)
+
+A new CPU-only reanalysis derives static decisions from the saved real-burst
+scores and reads all existing rule predictions unchanged. It performs no encoder
+inference and no rerun of completed rule experiments. Generated evidence:
+[static-control table](../results/processed/mechanism/mechanism-static-reanalysis-20260925T021550583952.md).
+
+At default settings the bounded detector behaves nearly like a static detector;
+their clean candidate-conditional F1/recall are almost identical. Static state has
+zero lingering threshold displacement by construction. The prior reduced-drift
+finding therefore does not establish that A2's adaptation is useful. This is
+development/default-scalar oracle-candidate evidence, not a final rejection of
+every tuned A2 setting. Preserve the negative interpretation and complete the
+already-declared tuned static-threshold comparison; do not expand the search.
+
+## Transfer source independence audit, 25 September
+
+The source-ID audit found no AVE overlap with LLP development. Three AVE sources
+overlap the declared LLP confirmation set and five overlap the declared LLP
+test set. The available canonical AVE population is frozen at 402 clips; a
+source-disjoint sensitivity of 394 clips excludes all eight before any AVE
+quality evaluation. This checks source identity, not exact crop equivalence.
+
+Use configs/ave_test_available.json for primary transfer and
+configs/ave_test_disjoint_llp.json only as a reporting sensitivity from the same
+saved outputs. Do not rerun encoders for that subset. Transfer is not a fully
+independent replication of LLP evaluation when overlapping sources are retained.
+Do not pool the two datasets as independent observations.

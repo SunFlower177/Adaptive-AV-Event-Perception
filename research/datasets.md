@@ -36,3 +36,17 @@ Sources:
 - https://github.com/YapengTian/AVVP-ECCV20
 - https://github.com/YapengTian/AVE-ECCV18
 - https://drive.google.com/file/d/1FjKwe79e0u96vdjIVwfRQ1V6SoDHe7kK/view
+
+## Transfer source independence audit, 25 September
+
+The source-ID audit found no AVE overlap with LLP development. Three AVE sources
+overlap the declared LLP confirmation set and five overlap the declared LLP
+test set. The available canonical AVE population is frozen at 402 clips; a
+source-disjoint sensitivity of 394 clips excludes all eight before any AVE
+quality evaluation. This checks source identity, not exact crop equivalence.
+
+Use configs/ave_test_available.json for primary transfer and
+configs/ave_test_disjoint_llp.json only as a reporting sensitivity from the same
+saved outputs. Do not rerun encoders for that subset. Transfer is not a fully
+independent replication of LLP evaluation when overlapping sources are retained.
+Do not pool the two datasets as independent observations.

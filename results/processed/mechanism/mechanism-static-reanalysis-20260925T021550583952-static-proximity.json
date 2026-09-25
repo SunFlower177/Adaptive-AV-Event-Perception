@@ -1,0 +1,16 @@
+{
+  "bounded_vs_static_clean_differing_class_bins": 6,
+  "bounded_vs_static_clean_differing_clips": 6,
+  "clean_threshold_absolute_displacement": {
+    "max": 0.0552858473191864,
+    "median": 0.00038917080570594065,
+    "p95": 0.006357942908859721
+  },
+  "condition_used_once_for_clean_summary": "noise_0db",
+  "generator_sha256": "9511d9f3bbf3dfdbec09b31858090f6cd3c2d22f97f966b8d42b5021e69b545d",
+  "note": "Descriptive candidate-conditional default-scalar observations; bins are not independent samples",
+  "parent_run": "propagation-real-mechanism-20260924T135047619464",
+  "run_id": "mechanism-static-reanalysis-20260925T021550583952",
+  "run_sha256": "11fad58514def2e8c48a5accfcc044ff59e0d645865bbddb39f134894c70ed41",
+  "total_candidate_class_bins": 10760
+}

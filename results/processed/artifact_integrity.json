@@ -70,6 +70,12 @@
     "sweep-static-clean-20260924T140210094570",
     "sweep-static-clean-20260924T140255421225"
   ],
-  "terminal_records": 70,
-  "unmanifested_runs": []
+  "terminal_records": 71,
+  "unmanifested_runs": [
+    {
+      "process_alive_and_workspace": true,
+      "run_id": "sweep-static-robust-20260925T013740189165",
+      "status": "running"
+    }
+  ]
 }

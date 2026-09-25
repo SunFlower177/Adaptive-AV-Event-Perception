@@ -100,7 +100,7 @@ class RunRecord:
     def __enter__(self):
         self.path.mkdir(parents=True, exist_ok=False)
         self.started = time.perf_counter()
-        patterns = ["*.py", "*.yml", "research/*.py", "configs/*", "scripts/*", "tests/*.py"]
+        patterns = ["*.py", "*.yml", "research/*.py", "configs/**/*", "scripts/*", "tests/*.py"]
         source_files = sorted({p for pattern in patterns for p in ROOT.glob(pattern) if p.is_file()})
         with zipfile.ZipFile(self.path / "source.zip", "w", compression=zipfile.ZIP_DEFLATED) as archive:
             for source in source_files:

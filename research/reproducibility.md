@@ -177,3 +177,29 @@ parent, generates its two reports, then runs the remaining 27 causal cells on
 cached prefix arrays using CPU only. It does not freeze settings or start a new
 GPU experiment. The old paused queue/spec remains unchanged. Actual baseline
 tradeoffs will be reviewed before component selection proceeds.
+
+## Saved-score mechanism controls and transfer populations
+
+    python -m research.mechanism_static_control --parent-run propagation-real-mechanism-20260924T135047619464
+
+This new static analysis has completed as
+mechanism-static-reanalysis-20260925T021550583952. Regenerate its tables without
+repeating static inference:
+
+    python -m research.mechanism_static_control --report-run mechanism-static-reanalysis-20260925T021550583952
+    python -m research.report_static_proximity --run-id mechanism-static-reanalysis-20260925T021550583952
+
+Metadata-only population commands:
+
+    python -m research.source_overlap_audit
+    python -m research.freeze_ave_population
+
+The AVE populations are now frozen, so future transfer uses
+configs/ave_test_available.json (402 clips). Derive the 394-source sensitivity:
+
+    python -m research.report_matrix --run-id AVE_MATRIX_RUN --population-filter configs/ave_test_disjoint_llp.json
+
+A filter must already have been archived at the source run's start. Future
+source snapshots now include nested configs/frozen/ files. This corrects an
+omission in the old flat config glob; no frozen subdirectory existed in the
+old experiment snapshots. Prediction and feature-cache semantics are unchanged.

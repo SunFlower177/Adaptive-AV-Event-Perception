@@ -268,3 +268,17 @@ specified before any held-out analysis. It is an approximate bootstrap interval,
 not exact coverage; zero empirical variance does not establish population
 certainty. No p-values are reported. Secondary metrics/families retain clearly
 labeled pairwise intervals conditional on the fixed noise assets and grid.
+
+## Transfer source independence audit, 25 September
+
+The source-ID audit found no AVE overlap with LLP development. Three AVE sources
+overlap the declared LLP confirmation set and five overlap the declared LLP
+test set. The available canonical AVE population is frozen at 402 clips; a
+source-disjoint sensitivity of 394 clips excludes all eight before any AVE
+quality evaluation. This checks source identity, not exact crop equivalence.
+
+Use configs/ave_test_available.json for primary transfer and
+configs/ave_test_disjoint_llp.json only as a reporting sensitivity from the same
+saved outputs. Do not rerun encoders for that subset. Transfer is not a fully
+independent replication of LLP evaluation when overlapping sources are retained.
+Do not pool the two datasets as independent observations.

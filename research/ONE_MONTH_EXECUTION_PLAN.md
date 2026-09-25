@@ -135,3 +135,18 @@ Resumption implementation milestone: 71 tests passed (2 existing
 torchvision deprecation warnings). Exact log identity and command are recorded
 in results/processed/resumption/tests-20260925.json. No package or encoder
 change was required. Baseline GPU sweep and pending-only acquisition continue.
+
+## Additional P0 evidence while the baseline sweep continues
+
+Saved-score static-control reanalysis weakens the default A2 mechanism claim:
+bounded decisions are nearly static on the prior development diagnostic.
+Keep the independently tuned static control and preserve the negative finding.
+The generated table is linked from failure_analysis.md and final_report.md.
+
+AVE populations are frozen at 402 primary and 394 source-disjoint sensitivity
+clips. None overlap LLP development; eight overlap declared LLP evaluation
+sources. Both transfer views will reuse the same predictions. The updated
+suite passes 75 tests, with only the existing torchvision warnings.
+The baseline GPU sweep, pending-only acquisition and bounded report/CPU queue
+continue. No confirmation/test quality evaluation or final efficacy decision
+has begun.

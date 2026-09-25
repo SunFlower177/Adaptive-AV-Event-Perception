@@ -43,3 +43,8 @@ correct predictions; measure both beneficial and harmful effects.
 Novelty remains provisional. Dynamic fusion, uncertainty gating, forgetting and
 streaming memory are established concepts. SCoPE and Cue2Rule materially narrow
 the possible task-specific contribution. No publication claim is supported yet.
+
+Training-free here means no fitted encoder, prompt or gating-network weights.
+The small declared scalar searches use labeled development evaluation; this
+project does not claim label-free hyperparameter selection. Transfer scalars
+are frozen before confirmation, test and AVE task results are inspected.

@@ -155,3 +155,8 @@ and compare task metrics against tuned static fusion before claiming robustness.
 The primary alpha is per segment, shared across categories. It uses no
 corruption severity, SNR label, or target annotation. Known transport absence is
 provided equally to all arms. Category-dependent alpha remains secondary.
+
+Training-free here means no fitted encoder, prompt or gating-network weights.
+The small declared scalar searches use labeled development evaluation; this
+project does not claim label-free hyperparameter selection. Transfer scalars
+are frozen before confirmation, test and AVE task results are inspected.

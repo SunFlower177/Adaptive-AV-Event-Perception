@@ -13,6 +13,11 @@ def test_report_preserves_paired_vectors_and_declared_reference(tmp_path):
         index.append({"trial_id":group,"cell_id":"clean","metrics_path":name})
     ids,names,vectors=load_vectors(tmp_path,index,cells,["A0-segment","A2"],{"v1":"s1","v2":"s2"})
     assert ids==["v1","v2"] and names==["avg_type"]
+    cellscores={}
+    subset,_,values=load_vectors(tmp_path,index,cells,["A0-segment","A2"],
+        {"v1":"s1","v2":"s2"},{"v2"},cellscores,"avg_type")
+    assert subset==["v2"] and values["A2"]["avg_type"]["clean"].tolist()==[43]
+    assert cellscores[("A0-segment","clean")]==40
     assert (vectors["A2"]["avg_type"]["family_mean"]-vectors["A0-segment"]["avg_type"]["family_mean"]).tolist()==[3,3]
     with pytest.raises(ValueError,match="source identities"):
         load_vectors(tmp_path,index,cells,["A0-segment","A2"],{"v1":"wrong","v2":"s2"})
