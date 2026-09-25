@@ -24,3 +24,13 @@ If A1 fails, remove fusion from the principal method. If A3 does not improve on
 A2, prefer A2. If neither improves task performance, present the negative result
 and reproduction/mechanism findings as the thesis outcome; do not invent an
 accuracy or novelty claim.
+
+
+The 25 September mechanism audit distinguishes persistent algorithm state from
+one-step embedding carryover. This strengthens attribution but does not by
+itself establish a novel adaptation method. The static-threshold counterexample
+remains material: the default bounded rule can suppress drift largely by
+behaving almost statically. Online label-shift guarantees in ICML 2018, CVPR
+2025 and UAI 2026 provide relevant prior theory with different assumptions;
+see the qualified review rather than claiming AV2A uses an inherently invalid
+joint-confusion normalization.

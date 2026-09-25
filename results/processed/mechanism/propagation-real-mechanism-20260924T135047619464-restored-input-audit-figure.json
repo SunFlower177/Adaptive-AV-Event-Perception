@@ -1,0 +1,227 @@
+{
+  "generator_sha256": "d0e8f935818a707c0b4115442980952f27092287631e3db89fe48766d70183ce",
+  "intervals": [
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.82,
+      "ci95_low": 0.35,
+      "condition": "noise_0db",
+      "mean_difference": 0.57,
+      "metric": "future_decision_changes",
+      "n_pairs": 100,
+      "rule": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.74,
+      "ci95_low": 0.35,
+      "condition": "noise_0db",
+      "mean_difference": 0.53,
+      "metric": "future_decision_changes",
+      "n_pairs": 100,
+      "rule": "safeguarded_bbse",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.1,
+      "ci95_low": 0.01,
+      "condition": "noise_0db",
+      "mean_difference": 0.05,
+      "metric": "future_decision_changes",
+      "n_pairs": 100,
+      "rule": "oracle_clean_history",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "condition": "noise_0db",
+      "mean_difference": 0.0,
+      "metric": "future_decision_changes",
+      "n_pairs": 100,
+      "rule": "bounded",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "condition": "noise_0db",
+      "mean_difference": 0.0,
+      "metric": "future_decision_changes",
+      "n_pairs": 100,
+      "rule": "static",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.5447937605909737,
+      "ci95_low": -0.9402952433273642,
+      "condition": "noise_0db",
+      "mean_difference": -0.2086952177509454,
+      "metric": "suffix_f1_change",
+      "n_pairs": 100,
+      "rule": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.43784632034632026,
+      "ci95_low": -1.0001324698693121,
+      "condition": "noise_0db",
+      "mean_difference": -0.31074890022258445,
+      "metric": "suffix_f1_change",
+      "n_pairs": 100,
+      "rule": "safeguarded_bbse",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.11971104231166137,
+      "ci95_low": -0.0421052631578948,
+      "condition": "noise_0db",
+      "mean_difference": 0.028482972136222882,
+      "metric": "suffix_f1_change",
+      "n_pairs": 100,
+      "rule": "oracle_clean_history",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "condition": "noise_0db",
+      "mean_difference": 0.0,
+      "metric": "suffix_f1_change",
+      "n_pairs": 100,
+      "rule": "bounded",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "condition": "noise_0db",
+      "mean_difference": 0.0,
+      "metric": "suffix_f1_change",
+      "n_pairs": 100,
+      "rule": "static",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 1.83,
+      "ci95_low": 1.04,
+      "condition": "blur_severe",
+      "mean_difference": 1.41,
+      "metric": "future_decision_changes",
+      "n_pairs": 100,
+      "rule": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 1.5,
+      "ci95_low": 0.88,
+      "condition": "blur_severe",
+      "mean_difference": 1.18,
+      "metric": "future_decision_changes",
+      "n_pairs": 100,
+      "rule": "safeguarded_bbse",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.53,
+      "ci95_low": 0.25,
+      "condition": "blur_severe",
+      "mean_difference": 0.38,
+      "metric": "future_decision_changes",
+      "n_pairs": 100,
+      "rule": "oracle_clean_history",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.08,
+      "ci95_low": 0.01,
+      "condition": "blur_severe",
+      "mean_difference": 0.04,
+      "metric": "future_decision_changes",
+      "n_pairs": 100,
+      "rule": "bounded",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "condition": "blur_severe",
+      "mean_difference": 0.0,
+      "metric": "future_decision_changes",
+      "n_pairs": 100,
+      "rule": "static",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": -0.2314262618595942,
+      "ci95_low": -2.0645982897372894,
+      "condition": "blur_severe",
+      "mean_difference": -1.0930374873791866,
+      "metric": "suffix_f1_change",
+      "n_pairs": 100,
+      "rule": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.04504838941953918,
+      "ci95_low": -1.6094115479188134,
+      "condition": "blur_severe",
+      "mean_difference": -0.7211917661812298,
+      "metric": "suffix_f1_change",
+      "n_pairs": 100,
+      "rule": "safeguarded_bbse",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.919680068029048,
+      "ci95_low": -0.04619072697645274,
+      "condition": "blur_severe",
+      "mean_difference": 0.451074383341013,
+      "metric": "suffix_f1_change",
+      "n_pairs": 100,
+      "rule": "oracle_clean_history",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.04761904761904759,
+      "ci95_low": -0.13437439753229236,
+      "condition": "blur_severe",
+      "mean_difference": -0.035473298631193376,
+      "metric": "suffix_f1_change",
+      "n_pairs": 100,
+      "rule": "bounded",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "condition": "blur_severe",
+      "mean_difference": 0.0,
+      "metric": "suffix_f1_change",
+      "n_pairs": 100,
+      "rule": "static",
+      "seed": 42
+    }
+  ],
+  "source_audit": "results/processed/mechanism/propagation-real-mechanism-20260924T135047619464-restored-input-audit.json",
+  "source_audit_sha256": "9b52d6c7917d7bf6633558f250e3be4022b6a2eb0972a811154718f88a18db8b"
+}

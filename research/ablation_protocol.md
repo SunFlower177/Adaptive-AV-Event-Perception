@@ -90,3 +90,20 @@ semantics. New verifier intervals can require inference; existing segments
 never do. A3 repeat requires --a3-rationale identifying the completed evidence
 for that conditional block. Pointwise intervals diagnose factor effects; they
 are not a new scalar search or multiplicity-adjusted efficacy claim.
+
+
+Streaming controls are replayed after each complete frozen confirmation parent:
+
+    python -m research.stream_ablations --parent-run CONTINUOUS_PARENT --check-only
+    python -m research.stream_ablations --parent-run CONTINUOUS_PARENT
+    python -m research.report_stream_ablations --runs ALL_EIGHT_ABLATION_RUNS
+
+Windows 4/16 are applied to both A4 and A5; beta=0 and Delta=0 apply to A5.
+Original A4/A5 emissions are copied from the parent. Their reaggregated metrics
+must equal the original metrics exactly. The new predictions use recorded
+cross-splice observations with preserved dtypes and timestamps, never isolated
+clip features. The collection report requires all eight parent profile/order/
+seed runs and averages replicates within stream groups before resampling.
+CPU replay does not estimate deployment latency. Completed groups are durable
+in progress.json; automatic interrupted-run resume for this small CPU-only
+ablation runner is not yet implemented.

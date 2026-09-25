@@ -198,3 +198,14 @@ is nonzero. Temporal attenuation affects stationary gain as well as forgetting,
 and uncertainty gating can make the resulting detector nearly static. Default
 saved-score diagnostics show precisely that concern. A simpler static rule is
 therefore a substantive competing explanation, not a token baseline.
+
+
+Persistent-history attribution requires equal exogenous inputs, including
+previous embeddings used to compute temporal similarity. Equal current scores
+alone are insufficient. The real noise-burst pilot illustrates this boundary:
+its scores recover one bin before its temporal-similarity inputs. Audited
+suffix results exclude that carryover bin and retain a matched static control.
+BBSE assumptions also require care: joint-confusion normalization is legitimate
+in the original label-shift estimator, and calibration is not universally
+required. Its guarantees do not automatically transfer to adaptive multi-label
+pseudo-history under changing class-conditional sensor observations.

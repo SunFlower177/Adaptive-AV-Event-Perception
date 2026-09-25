@@ -144,3 +144,23 @@ can also change proposal boundaries or trigger its single-event shortcut and
 all-rejected fallback. Interpret final metrics alongside stage-specific misses
 and false positives. The causal arms have no retrospective verifier, so their
 difference from offline AV2A is not an isolated change in temporal state.
+
+
+## 2026-09-25: corrected exogenous-input recovery boundary
+
+The saved real-burst audit now checks both current observation vectors and the
+previous audio/visual embeddings used by temporal similarity. All 100 noise
+bursts require zero-based bin 6 for pure persistent-state attribution; current
+scores alone were restored at bin 5. Blur remains at bin 5 on all 100 clips.
+No predictions or encoders were rerun. The old five-bin analysis remains an
+input-carryover-plus-state diagnostic and is retained unchanged.
+
+After complete restoration, original noise-burst predictions differ from the
+clean counterfactual by 0.57 class-bins per clip, versus zero for bounded state;
+bounded-minus-original is -0.57 [95% paired CI -0.82, -0.35]. Static-minus-bounded
+suffix conditional F1 is -0.01931 percentage points [CI -0.13636, 0.07843].
+These are default-scalar, oracle-candidate development diagnostics. They support
+studying persistent state but do not establish useful adaptation over static
+thresholds. Positive/negative history injections are unaffected by this audit.
+Generated table:
+[restored-input audit](../results/processed/mechanism/propagation-real-mechanism-20260924T135047619464-restored-input-audit.md).

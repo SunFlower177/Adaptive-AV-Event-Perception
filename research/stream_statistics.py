@@ -78,6 +78,9 @@ def paired_recovery(clean,staged,*,start_bin=90,threshold_tolerance=1e-3,minimum
         if all(np.array_equal(va[key],vb[key]) for key in ("audio_features","visual_features")):
             start=i;break
     if start is None:return {"eligible":False,"reason":"No restored current/previous embedding suffix","records":[]}
+    if len(clean)-start_bin-start<minimum_suffix:
+        return {"eligible":False,"reason":"Restored input suffix shorter than required observation horizon","records":[],
+                "restored_start_bin":start_bin+start,"horizon_bins":len(clean)-start_bin-start}
     rows=[]
     for model in clean[0]["models"]:
         for head in ("audio","video","combined"):
@@ -97,4 +100,4 @@ def paired_recovery(clean,staged,*,start_bin=90,threshold_tolerance=1e-3,minimum
     return {"eligible":True,"restored_start_bin":start_bin+start,"current_observation_carryover_bins":observation_start,"previous_embedding_carryover_bins":start-observation_start,
         "horizon_bins":len(clean)-start_bin-start,"threshold_tolerance":threshold_tolerance,
         "minimum_observed_suffix":minimum_suffix,"records":rows,
-        "note":"Relative to clean counterfactual, not correctness; remaining finite suffix must stay recovered, with at least three observed bins"}
+        "note":f"Relative to clean counterfactual, not correctness; remaining finite suffix must stay recovered, with at least {minimum_suffix} observed bins"}

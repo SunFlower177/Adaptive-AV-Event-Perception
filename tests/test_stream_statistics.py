@@ -39,3 +39,10 @@ def test_counterfactual_recovery_waits_until_encoder_inputs_are_restored():
     assert result["previous_embedding_carryover_bins"]==1
     assert result["records"][0]["decision_recovery"]["delay_bins"]==0
     assert not paired_recovery(clean,[row(i,2) for i in range(5)],start_bin=0)["eligible"]
+
+
+def test_restored_input_suffix_too_short_is_ineligible_not_a_recovery_observation():
+    clean=[row(i) for i in range(5)]
+    shifted=[row(0,2),row(1,2),row(2),row(3),row(4)]
+    result=paired_recovery(clean,shifted,start_bin=0)
+    assert not result["eligible"] and result["horizon_bins"]==2 and result["records"]==[]

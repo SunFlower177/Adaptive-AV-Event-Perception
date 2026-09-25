@@ -4,7 +4,7 @@ Updated 25 September 2026. This is an execution checkpoint, not a completed thes
 
 The original implementation remains unchanged on upstream-snapshot. Research
 changes are isolated on research/reliability-causal-av2a, with a pinned local
-CLIP+CLAP environment. The expanded research regression suite passes 102 tests. The archived
+CLIP+CLAP environment. The expanded research regression suite passes 105 tests. The archived
 test command, log hash and warning count are in results/processed/resumption/.
 
 Completed evidence:
@@ -110,3 +110,11 @@ false-positive joint bins. This is a precision-recall tradeoff, not evidence
 that removing verification improves F1. Main offline arms keep that verifier;
 changes in proposed intervals can still affect its downstream behavior.
 See the stage table linked in failure_analysis.md. No encoders were rerun.
+
+
+The later saved-feature recovery audit corrects one temporal boundary: noise
+scores recover at bin 5, but the prior audio embedding still differs then.
+Pure persistent-state effects therefore use bins 6-9; blur uses bins 5-9.
+The noise comparison still shows lower bounded-state drift, while the matched
+static suffix-F1 comparison remains inconclusive. Earlier trajectories and
+summaries are preserved; baseline_reproduction.md records both interpretations.

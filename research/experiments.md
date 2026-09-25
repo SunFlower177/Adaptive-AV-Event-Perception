@@ -377,3 +377,45 @@ Required one-factor ablations are now specified in
 [ablation_protocol.md](ablation_protocol.md) and configs/ablation_protocol.json.
 Main control outputs must be reused. These reduced-condition diagnostics do not
 replace the complete primary robustness comparisons or justify new searches.
+
+
+## 2026-09-25: corrected exogenous-input recovery boundary
+
+The saved real-burst audit now checks both current observation vectors and the
+previous audio/visual embeddings used by temporal similarity. All 100 noise
+bursts require zero-based bin 6 for pure persistent-state attribution; current
+scores alone were restored at bin 5. Blur remains at bin 5 on all 100 clips.
+No predictions or encoders were rerun. The old five-bin analysis remains an
+input-carryover-plus-state diagnostic and is retained unchanged.
+
+After complete restoration, original noise-burst predictions differ from the
+clean counterfactual by 0.57 class-bins per clip, versus zero for bounded state;
+bounded-minus-original is -0.57 [95% paired CI -0.82, -0.35]. Static-minus-bounded
+suffix conditional F1 is -0.01931 percentage points [CI -0.13636, 0.07843].
+These are default-scalar, oracle-candidate development diagnostics. They support
+studying persistent state but do not establish useful adaptation over static
+thresholds. Positive/negative history injections are unaffected by this audit.
+Generated table:
+[restored-input audit](../results/processed/mechanism/propagation-real-mechanism-20260924T135047619464-restored-input-audit.md).
+
+
+## 2026-09-25: stream sensitivities and verification status
+
+Prepared six fixed-setting CPU stream controls: W=4/16 for A4 and A5, beta=0
+for A5, and Delta=0 for A5. Exact raw cross-splice vectors are replayed; saved
+A4/A5 emissions are reused. Collection reporting requires the eight declared
+parent replicates and resamples complete stream groups. A separate analytical
+CLI fixture verifies paired effects and rejection of incomplete collections.
+No quality ablation has run. The latest full suite passes 105 tests; the new
+collection-report fixture additionally passes its focused test.
+
+The input-restoration audit is reproducible with:
+
+    python -m research.audit_mechanism_recovery --parent-run propagation-real-mechanism-20260924T135047619464 --static-run mechanism-static-reanalysis-20260925T021550583952
+    python -m research.plot_mechanism_recovery --audit results/processed/mechanism/propagation-real-mechanism-20260924T135047619464-restored-input-audit.json
+
+The PNG/PDF figure was visually checked. It separates changed decisions from
+candidate-conditional suffix accuracy changes and explicitly retains the
+static counterexample. Continuous recovery now rejects input-restored horizons
+shorter than the declared three observed bins, rather than counting them as
+eligible recovery observations.
