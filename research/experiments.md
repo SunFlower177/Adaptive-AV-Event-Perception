@@ -188,3 +188,83 @@ No robust settings or efficacy conclusions are frozen. No new experiment may
 start without an explicit user resume. Tomorrow's conditional priorities are
 baseline robustness completion, control freeze, pending acquisition, then
 declared component evaluation.
+
+## Component execution and control budget, declared before component search
+
+After reviewing the complete robust baseline grid, freeze the full-vocabulary
+A0-segment scalar setting using the existing family-balanced objective.
+Full-vocabulary coordinates remain primary across offline/causal methods.
+Always retain the independently tuned candidate-relative engineering control,
+including if it is stronger; do not hide a baseline deficit.
+
+A1 uses three beta settings; A2 nine eta/Delta settings; A3 27 combinations,
+all with the shared frozen alpha/stage-1/verification thresholds. No new values
+or encoder changes. The static-threshold control receives the same existing
+27-point alpha/stage-1/stage-2 grid so the comparator is not deliberately weak.
+Audio-only, visual-only, hard selection and safeguarded BBSE retain the shared
+baseline scalar settings and their predeclared internal rules.
+
+This is 70 new component/control configurations. Copy three completed static
+results from the parent: tuned A0 (also the best static-fusion control), default
+matched A0, and best candidate-relative engineering control. Do not rerun them.
+Segment encodings must exist in the completed parent cache; only genuinely new
+verification intervals may require encoder inference. Share exact intervals.
+
+Select within groups on development only. For A3's confirmatory comparator,
+choose the best individual component on development before held-out evaluation;
+also report contrasts with both components. A positive development ranking is
+not confirmatory evidence. Use paired video/source uncertainty and report the
+clean-versus-corruption tradeoff, not only the selection aggregate.
+
+For robust intervals, average realizations within each video's severity,
+severities within family, then families equally; bootstrap videos afterward.
+Do not treat seeds, frames or corruption cells as independent videos. Report
+these as pairwise intervals unless simultaneous coverage is separately supplied.
+
+## Explicit resumption, 25 September 2026
+
+The user's resume instruction revokes the preceding pause restriction.
+Read the phase checkpoint, deadline plan, decision log and goal objective first.
+Verified branch research/reliability-causal-av2a; HEAD and tag at
+731625aa73983c4322e8e32b5b63ff10a6cf27e3; initially clean working tree.
+All 1,726 checkpoint inventory files, 70 terminal records, 900 indexed child
+artifacts and 830 completed-cell feature caches passed identity checks.
+
+The exact recorded preflight passed, then resumed the remaining 23 cells as
+sweep-static-robust-20260925T013740189165. All 270 prior trial-cell results were
+copied byte-identically; their five cells are skipped. The old paused run and
+checkpoint document remain immutable. No completed experiment was rerun.
+
+Pending-only test acquisition resumes the 996 unrecorded IDs from the paused
+journal, excluding all 204 recorded attempts (both successes and failures).
+This is dataset preparation, not test-quality evaluation. Two bounded workers
+preserve receipts and cleanup only verified generated source files.
+
+Prepare component/statistics code while the baseline sweep owns the GPU.
+No parameter freeze or innovation selection occurs before the full 28-cell
+ranking is available. Keep the October 31 deadline and existing P0/P1/P2 order.
+
+## Held-out runner and uncertainty additions, before held-out evaluation
+
+The prepared evaluate_matrix runner evaluates all frozen offline groups together,
+sharing segment and interval encodings. A separate completed development freeze
+is mandatory. LLP evaluation requires disjoint development source IDs and an
+explicit available-population file. It can resume verified complete cells from
+a stopped incomplete run without repeating them. Final test acquisition must
+finish before the final test population is frozen.
+
+Representative transfer conditions are clean, 0 dB environmental noise and
+severe Gaussian blur, each at seed 13. These cover both asymmetric degradation
+cases without a new severity search. AVE shifts remain forbidden. Cross-dataset
+source overlap is recorded and must receive a disjoint-source sensitivity
+analysis if nonempty; it must not be silently described as independent transfer.
+
+In addition to pairwise video-bootstrap intervals, report approximate simultaneous
+intervals over the five predeclared primary offline family-mean contrasts:
+A1-A0, A2-A0, A2-static, A2-safeguarded, A3-best-individual. Resample the same
+video indices jointly and use the centered maximum absolute statistic with
+fixed empirical standard errors (2,000 draws, seed 42). This procedure is
+specified before any held-out analysis. It is an approximate bootstrap interval,
+not exact coverage; zero empirical variance does not establish population
+certainty. No p-values are reported. Secondary metrics/families retain clearly
+labeled pairwise intervals conditional on the fixed noise assets and grid.

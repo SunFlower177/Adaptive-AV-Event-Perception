@@ -1,0 +1,214 @@
+# Experiments — thesis draft, 25 September 2026
+
+**Status.** This is the protocol and reporting structure. Final task results
+and claims are pending. Generate all numerical result tables from manifests
+and per-video metrics; do not insert selected favorable values manually.
+
+## Research questions
+
+1. Does A1 improve robustness over the tuned fixed-fusion control, and do its
+   proxy values distinguish useful from misleading modality evidence?
+2. Does A2 improve the clean/robust task tradeoff and post-corruption recovery
+   over original feedback, static thresholds and safeguarded feedback?
+3. Does A3 add a useful benefit over its best individual component, selected
+   on development data before held-out comparison?
+4. Can A4/A5 produce strictly causal, bounded-memory decisions with acceptable
+   latency and behavior at event transitions and distribution shifts?
+
+A development winner is a candidate for confirmation, not an answer to these
+questions. Retain A1/A2/A3 negative results. Prefer the simplest supported method;
+do not prefer the combined method merely because it is the proposed full model.
+
+## Data and scope of inference
+
+LLP's 649 validation IDs were divided before inference into 200 declared
+development IDs and 449 disjoint confirmation IDs using the recorded seed and
+label-coverage procedure. The frozen available sets contain 166 development
+and 340 confirmation clips, each covering all 25 weak-label categories.
+Acquisition failures and duration exclusions are recorded rather than replaced.
+The official 1,200-ID test list is separate; its availability acquisition has
+resumed and its final usable population is not frozen yet.
+
+All 402 canonical AVE test clips are available. No AVE result may select
+hyperparameters. Four local first-annotation targets disagree with canonical
+targets; canonical segment evaluation and historical evaluation must be named
+separately. AVE's joint labels do not establish full audio-only or visual-only
+ground truth. Report modality-head performance against joint targets only with
+that qualification.
+
+Every comparison uses identical media hashes and an explicit population
+manifest. Report missingness by category and duration, source-ID overlap,
+partial-tail exclusions and a strict-duration sensitivity analysis. Dataset
+availability does not establish that the evaluation population matches the
+published one. LLP/AVE supplied vocabularies also do not establish genuinely
+unseen-category generalization relative to foundation-model pretraining.
+OV-AVEBench remains optional P2 and cannot delay the core evaluation.
+
+## Baselines and selection
+
+Report A0-release, A0-fixed and A0-segment separately. The original implementation
+and its local upstream snapshot are preserved. Because the operational GPU
+requires a different PyTorch/CUDA environment, exact paper-number reproduction
+is not assumed. Engineering corrections and input changes must be distinguished
+from algorithmic gains.
+
+Both full-vocabulary and candidate-relative normalization receive the same
+27-point baseline grid: alpha in {0.25,0.45,0.65}, initial threshold in
+{0.65,0.75,0.85}, and verification threshold in {0.65,0.75,0.85}.
+Keep default-parameter results. The matched primary method uses fixed-vocabulary
+coordinates; always retain the independently tuned candidate-relative control,
+including when it performs better. Do not expand the grid at boundary optima.
+
+Freeze the primary baseline only after the full declared robustness search.
+Then search three A1 beta values {0.5,1,2}, nine A2 eta/Delta pairs with eta in
+{0.1,0.2,0.5} and Delta in {0.05,0.1,0.2}, and their 27 A3 combinations.
+These share the frozen baseline alpha and thresholds. A static-threshold
+control receives its own existing 27-point scalar grid. Audio-only, visual-only,
+hard selection and safeguarded feedback use the shared scalar settings and
+predeclared internal rules. This comprises 70 new configurations; copy three
+completed baseline controls without rerunning them.
+
+For each group retain the family-balanced and clean-only selection. Only the
+former defines the primary comparison. Select A3's best individual-component
+reference on development, then freeze that identity before confirmation/test.
+The A4 causal grid has nine existing alpha/initial-threshold pairs; no interval
+threshold applies. A5 inherits those two A4 scalars and transfers beta/eta/Delta
+from offline component selection. It receives no additional causal component
+search.
+
+## Compact robustness protocol
+
+The primary matrix has 14 conditions and 28 cells. Stochastic conditions use
+the same three seeds, 13/37/73, across all methods; deterministic conditions
+run once.
+
+| Family | Conditions | Cells |
+| --- | --- | ---: |
+| Clean | Unchanged source | 1 |
+| Environmental noise | 10 and 0 dB, three realizations each | 6 |
+| Audio dropout | 30% and 50%, three realizations each | 6 |
+| Audio failure | Known unavailability; delivered silence | 2 |
+| Visual blur | Gaussian sigma 2 and 4 at 224-pixel reference scale | 2 |
+| Occlusion | 30% and 50%, three realizations each | 6 |
+| Visual dropout | 30%, three realizations | 3 |
+| Temporal shift | Audio -1 and +1 second | 2 |
+
+DEMAND environmental recordings supply documented nuisance noise. SNR is set
+per bin without future-energy normalization; zero-source-energy handling is
+recorded. Added noise, silence, occlusion and dropout use a declared
+clean-source recovery target. The resulting labels are not exhaustive
+annotations of every event in the observed mixture. Keep this interpretation
+explicit, particularly for potentially recognizable environmental noise.
+
+For audio shifts, shift audio ground truth by the same offset and recompute
+the audio-visual intersection. Use zero-filled boundaries without wraparound.
+AVE shifts are excluded because joint-only labels cannot reconstruct this
+transformation. Under causal replay, timestamps refer to the delivered
+misaligned stream; advancing prerecorded audio is a desynchronization stress,
+not access to future physical events in deployment.
+
+Do not feed corruption severity or hidden corruption masks to a method.
+Known transport absence is available to all arms. Single-modality corruptions
+provide the one-reliable/one-unreliable comparisons; they are not duplicated
+as additional independent evidence. Plot family-specific and severity-specific
+results so an aggregate cannot conceal a clean deficit or modality failure.
+
+## Metrics and uncertainty
+
+Report all ten original LLP metrics, modality-specific segment and event
+results, and strict maximum-cardinality one-to-one event matching at IoU 0.5
+as a sensitivity analysis. Distinguish original event matching from the strict
+metric. Report per-class failures and duration-dependent recall. AVE uses
+canonical one-second accuracy and explicit background handling with its
+joint-label limitation.
+
+For each video, first average realization-specific metrics within condition,
+then conditions within family, then the eight families equally. Average these
+video values for the primary robustness criterion. Bootstrap the paired
+video/source units after this within-video aggregation: 2,000 draws, seed 42,
+95% percentile intervals. Frames, seeds and corruption cells are not
+independent samples. If multiple clips share a source, use source clustering;
+the current implementation rejects duplicates rather than silently treating
+them as independent.
+
+Name primary contrasts before held-out analysis: A1 minus tuned static fusion;
+A2 minus original, static and safeguarded thresholds; A3 minus its
+development-selected best component; A5 minus A4. Report effect sizes, clean
+tradeoffs and uncertainty. Development-selected intervals omit selection
+uncertainty and remain exploratory. Pairwise 95% intervals do not provide
+simultaneous coverage. Apply Holm correction if reporting confirmatory
+p-values; do not manufacture p-values by counting bootstrap signs.
+
+## Mechanism and failure analysis
+
+One-history-entry interventions leave scores fixed and alter a single early
+binary feedback entry. These isolate the original feedback path but
+structural immunity of A2 is insufficient evidence of usefulness. Real-input
+noise/blur bursts and controlled score perturbations complement this test.
+
+Measure threshold displacement, post-burst decision changes, false positives,
+false negatives, clean recall and recovery censored at the end of observation.
+Oracle clean-history and reset controls are privileged diagnostics, not
+deployable competitors. Short clips provide little recovery time; continuous
+streams test persistence under a longer horizon. Retain cases where original
+feedback helps.
+
+Required mechanism ablations isolate dynamic versus fixed fusion, soft versus
+hard selection, static/original/safeguarded/bounded state, temporal similarity,
+agreement and uncertainty gates, displacement bounds and memory length.
+Use selected development settings and one-factor comparisons; no tuning every
+ablation on test. Because the chosen gate and bound can merely make the
+detector more conservative, analyze false-positive/false-negative tradeoffs
+and score discrimination as well as aggregate F1.
+
+Select failure examples reproducibly from stored predictions. Include
+confidently wrong modalities, legitimate audio/visual disagreement, jointly
+wrong agreement, short events, recovery failures and beneficial feedback.
+Label worst-case selection as such; it is not a prevalence estimate.
+
+## Strict causal and continuous-stream evaluation
+
+A4/A5 must pass future-suffix intervention tests on raw inputs and availability
+metadata, including multiple cutoffs. Report isolated-clip performance and
+continuous replay separately. For continuous replay, concatenate ten complete,
+common-native-rate clips into 100-second groups and preserve encoder context,
+candidate history and threshold state through every splice. Report forward
+and reverse orders and staged clean/noise/blur/recovery distributions. An oracle
+reset-at-splice control retains continuous audio context while resetting model
+state; it is explicitly privileged.
+
+The current development grouping contains 15 disjoint groups; 16 available
+development clips are omitted by complete-duration, native-rate and grouping
+requirements. Synthetic cuts are controlled stress tests, not natural
+long-video generalization. Resample independent stream groups after averaging
+order/realization replicates. Use variable-length strict metrics for the full
+stream and the original LLP metrics only on ten-second summaries.
+
+Measure model initialization separately from warm processing. State one second
+of observation accumulation in addition to processing latency; report median,
+p95, throughput and real-time deadline misses. Measure GPU peak allocation,
+process RSS and online array-state payload separately. Cached feature replay
+cannot estimate live encoder latency. Offline verification runtime is also
+distinct from basic segment extraction. Logging may grow with stream length
+even when online algorithm state is bounded.
+
+## Transfer, reporting and reproducibility
+
+After freezing LLP scalar choices, evaluate canonical AVE without tuning.
+Perform representative LanguageBind clean/corruption confirmation using pinned
+assets; report inability to transfer or compatibility failures as results.
+Full LanguageBind and additional corruption levels are P1; open-vocabulary
+benchmark expansion and learned calibration are P2.
+
+Every run records command, resolved config, source snapshot, Git commit/dirty
+state, environment, encoder identities, media population, corruption seeds,
+predictions, metrics, diagnostics, runtime and terminal status. Derived
+tables/figures identify and hash source runs. An incomplete experiment cannot
+produce a final ranking. A resumed sweep preserves completed cells, logs and
+cache provenance, and labels unrecoverable historical timing as unavailable.
+
+The result section will state each hypothesis as supported, unsupported or
+inconclusive using held-out evidence. Statistical ambiguity is not success.
+A useful thesis may establish a negative result about naive reliability fusion,
+characterize feedback tradeoffs, or demonstrate the costs of strict causality
+without claiming that every proposed component improves AVEP.

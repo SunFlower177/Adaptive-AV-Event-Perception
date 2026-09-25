@@ -1,0 +1,11 @@
+{
+  "command": ".venv/Scripts/python.exe -m pytest -q",
+  "duration_seconds": 10.27,
+  "log_encoding": "utf-16",
+  "log_path": "results\\logs\\resumption-tests-20260925.log",
+  "log_sha256": "703b3cd6ada4afd6a0281eb831fe515342a7c33fefcb5276a656b696dfc4d87f",
+  "passed": 71,
+  "recorded_utc": "2026-09-25T02:08:13.044221+00:00",
+  "return_code": 0,
+  "warnings": 2
+}

@@ -118,3 +118,47 @@ quality evaluation. Research conclusions still require review of the results.
 
 This additionally verifies indexed trial and continuous-stream child files.
 Legacy runs without original output hashes retain that explicit limitation.
+
+## Resumed P0 stage
+
+The checkpoint was verified before any work; evidence is in
+results/processed/resumption/2026-09-25.json. The resumed robustness run is
+sweep-static-robust-20260925T013740189165; do not start a duplicate.
+Do not reuse the old follow-up queue, whose prerequisite is the paused parent.
+
+Pending acquisition command (already running after the explicit resume):
+
+    python -m research.acquire_llp_batch --split test --limit 996 --workers 2 --cleanup-generated-sources --resume-from results/processed/acquisition/llp-batch-20260924T144407541958.json
+
+After full baseline completion and review, the prepared next steps are:
+
+    python -m research.report_robust_selection --run-id sweep-static-robust-20260925T013740189165
+    python -m research.freeze_static_baseline --parent-run sweep-static-robust-20260925T013740189165
+    python -m research.component_search --baseline-freeze configs/frozen/static_baseline.json --condition-scope clean --limit 2
+    python -m research.component_search --baseline-freeze configs/frozen/static_baseline.json --condition-scope robust
+
+The freeze and component search have not yet run. A partial baseline cannot
+produce the required freeze. The two-clip component call is a new integration
+check, not a replay of previous completed experiments.
+
+After the full component search completes, inspect the generated group report:
+
+    python -m research.report_components --run-id COMPONENT_RUN --baseline-freeze configs/frozen/static_baseline.json
+
+Only after reviewing the actual clean/family tradeoffs, add
+--freeze-output configs/frozen/components.json. This fixes scalar settings and
+the A3 comparison reference; it does not declare efficacy. Do not select from
+confirmation/test results. Thesis draft text is in thesis_method.md and
+thesis_experiments.md; final numerical tables remain generated from saved runs.
+
+Prepared held-out commands (run only after development freezes and review):
+
+    python -m research.evaluate_matrix --component-freeze configs/frozen/components.json --split confirmation --population configs/llp_confirmation_available.json --condition-scope robust --check-only
+    python -m research.evaluate_matrix --component-freeze configs/frozen/components.json --split confirmation --population configs/llp_confirmation_available.json --condition-scope robust
+    python -m research.report_matrix --run-id MATRIX_RUN
+
+The matrix's --resume-from STOPPED_RUN reuses complete verified cells; the same
+config, selected media and prediction semantics are required. Transfer uses
+--dataset AVE --split test with an explicit frozen available-ID file and
+--condition-scope representative. The existing ave_canonical_test.json is an
+annotation document, not that ID-list file. Do not pass it as --population.

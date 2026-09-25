@@ -107,3 +107,31 @@ No robust settings or efficacy conclusions are frozen. No new experiment may
 start without an explicit user resume. Tomorrow's conditional priorities are
 baseline robustness completion, control freeze, pending acquisition, then
 declared component evaluation.
+
+## Explicit resumption, 25 September 2026
+
+The user's resume instruction revokes the preceding pause restriction.
+Read the phase checkpoint, deadline plan, decision log and goal objective first.
+Verified branch research/reliability-causal-av2a; HEAD and tag at
+731625aa73983c4322e8e32b5b63ff10a6cf27e3; initially clean working tree.
+All 1,726 checkpoint inventory files, 70 terminal records, 900 indexed child
+artifacts and 830 completed-cell feature caches passed identity checks.
+
+The exact recorded preflight passed, then resumed the remaining 23 cells as
+sweep-static-robust-20260925T013740189165. All 270 prior trial-cell results were
+copied byte-identically; their five cells are skipped. The old paused run and
+checkpoint document remain immutable. No completed experiment was rerun.
+
+Pending-only test acquisition resumes the 996 unrecorded IDs from the paused
+journal, excluding all 204 recorded attempts (both successes and failures).
+This is dataset preparation, not test-quality evaluation. Two bounded workers
+preserve receipts and cleanup only verified generated source files.
+
+Prepare component/statistics code while the baseline sweep owns the GPU.
+No parameter freeze or innovation selection occurs before the full 28-cell
+ranking is available. Keep the October 31 deadline and existing P0/P1/P2 order.
+
+Resumption implementation milestone: 71 tests passed (2 existing
+torchvision deprecation warnings). Exact log identity and command are recorded
+in results/processed/resumption/tests-20260925.json. No package or encoder
+change was required. Baseline GPU sweep and pending-only acquisition continue.

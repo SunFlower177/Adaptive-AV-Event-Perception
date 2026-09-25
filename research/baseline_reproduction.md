@@ -1,6 +1,6 @@
 # Baseline reproduction record
 
-Status: historical pilots and clean development searches completed; full benchmark reproduction remains incomplete. Paused at the user's request.
+Status: historical pilots and clean development searches completed; full benchmark reproduction remains incomplete. Explicitly resumed on 25 September 2026.
 
 ## Source provenance
 
@@ -105,3 +105,12 @@ No robust settings or efficacy conclusions are frozen. No new experiment may
 start without an explicit user resume. Tomorrow's conditional priorities are
 baseline robustness completion, control freeze, pending acquisition, then
 declared component evaluation.
+
+## Resumed baseline search, 25 September 2026
+
+The original paused record and tag remain intact. The resumed run is
+sweep-static-robust-20260925T013740189165. Its first five cells reuse all 270
+prior trial results byte-identically. Completed-cache recovery passed for all
+830 catalogued files. Seven of 28 cells are complete at this documentation
+update; the live progress.json, rather than this timestamped note, is authoritative.
+No final robust scalar setting is frozen before the full grid completes.

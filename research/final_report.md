@@ -1,10 +1,11 @@
 # Research report - IN PROGRESS
 
-Updated 24 September 2026. This is an execution checkpoint, not a completed thesis.
+Updated 25 September 2026. This is an execution checkpoint, not a completed thesis.
 
 The original implementation remains unchanged on upstream-snapshot. Research
 changes are isolated on research/reliability-causal-av2a, with a pinned local
-CLIP+CLAP environment. The current regression suite contains 59 passing tests.
+CLIP+CLAP environment. The expanded resumption regression suite passes 71 tests. The archived
+test command, log hash and warning count are in results/processed/resumption/.
 
 Completed evidence:
 
@@ -24,13 +25,14 @@ Completed evidence:
   IDs, all 25 weak-label categories represented. The missing 34 are disclosed.
   All 402 canonical AVE test clips are acquired. LLP confirmation is frozen at
   340 of 449 predetermined IDs, with all categories represented; test acquisition
-  is paused at 150 verified clips.
+  has resumed only the 996 previously unrecorded IDs; final test availability
+  is not frozen.
 
 The main engineering finding is a large default-parameter difference between
 full-vocabulary and candidate-relative normalization. A diagnostic pooling-order
 mistake was corrected and its old artifacts retained. A fair control search gives
 both protocols the same predeclared 27 scalar settings. The full development
-clean screen is complete; the family-balanced robustness search is paused with 5/28 cells preserved.
+clean screen is complete; the family-balanced robustness search resumed from its five preserved cells.
 After the equal clean-only grid, the best normalization protocols have nearly
 identical scores and select the same scalar setting. This remains development
 selection evidence, not a confirmed method gain. No setting has been selected
@@ -73,4 +75,13 @@ The final report must verify every definition-of-done item in goal_objective.md,
 retain negative findings, distinguish engineering corrections from contributions,
 and state exactly which empirical hypotheses the completed experiments support.
 
-Execution is paused at the user's request. See PHASE_CHECKPOINT_2026-09-24.md.
+The user's explicit resume instruction on 25 September revoked the pause.
+Checkpoint 731625a and tag phase-checkpoint-2026-09-24 remain intact.
+The resumed sweep preserves the original 270 trial-cell results and reuses
+completed encoder caches. No completed experiment was rerun.
+
+Thesis drafts are in thesis_method.md and thesis_experiments.md. They specify
+the implemented equations and frozen protocol without claiming positive method
+results. Component-report code rejects undeclared grids, incomplete searches,
+smokes and held-out data for selection. Scalar freezes require explicit commands
+and refuse silent replacement.

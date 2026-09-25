@@ -1,0 +1,153 @@
+{
+  "candidate_minus_full": [
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 2.4205155036920534,
+      "ci95_low": -2.2289053961935497,
+      "family": "clean",
+      "mean_difference": 0.13660430785587743,
+      "n_pairs": 166,
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "ci95_high": 2.4205155036920534,
+      "ci95_low": -2.2289053961935497,
+      "family": "family_mean",
+      "mean_difference": 0.13660430785587743,
+      "n_pairs": 166,
+      "seed": 42
+    }
+  ],
+  "final_parameters_frozen": false,
+  "interpretation": "Exploratory development selection; intervals resample videos after seed/severity/family averaging and exclude selection uncertainty",
+  "n_clips": 166,
+  "parent_run": "sweep-static-clean-20260924T140255421225",
+  "parent_run_sha256": "557e09b6643484cb3f7f085f577b8256c7db898848e98910e15cbb60d73ab093",
+  "selections": [
+    {
+      "clean_type_segment": 51.1827542778203,
+      "config": {
+        "alpha": 0.45,
+        "audio_window_seconds": 2.0,
+        "backbone": "clip_clap",
+        "beta": 1.0,
+        "candidate_filter": "full_video",
+        "dataset": "LLP",
+        "delta": 0.1,
+        "eta": 0.2,
+        "filter_threshold": 0.5,
+        "fusion_rule": "fixed",
+        "gamma": 1.0,
+        "score_scope": "full_vocabulary",
+        "seed": 42,
+        "split": "development",
+        "threshold_rule": "original",
+        "threshold_stage1": 0.65,
+        "threshold_stage2": 0.85,
+        "variant": "A0-segment",
+        "verification": "offline"
+      },
+      "criterion": "family_balanced",
+      "family_mean_type_segment": 51.1827542778203,
+      "family_scores": {
+        "clean": 51.1827542778203
+      },
+      "scope": "full_vocabulary",
+      "trial_id": "full_vocabulary-a0.45-t0.65-r0.85"
+    },
+    {
+      "clean_type_segment": 51.1827542778203,
+      "config": {
+        "alpha": 0.45,
+        "audio_window_seconds": 2.0,
+        "backbone": "clip_clap",
+        "beta": 1.0,
+        "candidate_filter": "full_video",
+        "dataset": "LLP",
+        "delta": 0.1,
+        "eta": 0.2,
+        "filter_threshold": 0.5,
+        "fusion_rule": "fixed",
+        "gamma": 1.0,
+        "score_scope": "full_vocabulary",
+        "seed": 42,
+        "split": "development",
+        "threshold_rule": "original",
+        "threshold_stage1": 0.65,
+        "threshold_stage2": 0.85,
+        "variant": "A0-segment",
+        "verification": "offline"
+      },
+      "criterion": "clean_only",
+      "family_mean_type_segment": 51.1827542778203,
+      "family_scores": {
+        "clean": 51.1827542778203
+      },
+      "scope": "full_vocabulary",
+      "trial_id": "full_vocabulary-a0.45-t0.65-r0.85"
+    },
+    {
+      "clean_type_segment": 51.319358585676184,
+      "config": {
+        "alpha": 0.45,
+        "audio_window_seconds": 2.0,
+        "backbone": "clip_clap",
+        "beta": 1.0,
+        "candidate_filter": "full_video",
+        "dataset": "LLP",
+        "delta": 0.1,
+        "eta": 0.2,
+        "filter_threshold": 0.5,
+        "fusion_rule": "fixed",
+        "gamma": 1.0,
+        "score_scope": "candidate_subset",
+        "seed": 42,
+        "split": "development",
+        "threshold_rule": "original",
+        "threshold_stage1": 0.65,
+        "threshold_stage2": 0.85,
+        "variant": "engineering_candidate_normalization",
+        "verification": "offline"
+      },
+      "criterion": "family_balanced",
+      "family_mean_type_segment": 51.319358585676184,
+      "family_scores": {
+        "clean": 51.319358585676184
+      },
+      "scope": "candidate_subset",
+      "trial_id": "candidate_subset-a0.45-t0.65-r0.85"
+    },
+    {
+      "clean_type_segment": 51.319358585676184,
+      "config": {
+        "alpha": 0.45,
+        "audio_window_seconds": 2.0,
+        "backbone": "clip_clap",
+        "beta": 1.0,
+        "candidate_filter": "full_video",
+        "dataset": "LLP",
+        "delta": 0.1,
+        "eta": 0.2,
+        "filter_threshold": 0.5,
+        "fusion_rule": "fixed",
+        "gamma": 1.0,
+        "score_scope": "candidate_subset",
+        "seed": 42,
+        "split": "development",
+        "threshold_rule": "original",
+        "threshold_stage1": 0.65,
+        "threshold_stage2": 0.85,
+        "variant": "engineering_candidate_normalization",
+        "verification": "offline"
+      },
+      "criterion": "clean_only",
+      "family_mean_type_segment": 51.319358585676184,
+      "family_scores": {
+        "clean": 51.319358585676184
+      },
+      "scope": "candidate_subset",
+      "trial_id": "candidate_subset-a0.45-t0.65-r0.85"
+    }
+  ]
+}

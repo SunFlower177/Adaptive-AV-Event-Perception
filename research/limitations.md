@@ -1,8 +1,10 @@
 # Current limitations
 
-No full LLP/AVE quality evaluation, frozen hyperparameter selection, real-media
-corruption matrix, representative LanguageBind comparison or final hypothesis
-test is complete. Two-clip smoke results are not estimates of benchmark quality.
+No held-out LLP/AVE quality evaluation, final scalar freeze, representative
+LanguageBind comparison or final hypothesis test is complete. The full-development
+clean screen is complete, and the 28-cell real-media robustness selection sweep
+has resumed. Development searches and integration smokes do not establish
+held-out benchmark quality.
 
 The operational environment is a Blackwell-compatible port, not the original
 PyTorch/CUDA environment. Missing and changed YouTube media prevent assuming

@@ -1,0 +1,20 @@
+{
+  "branch": "research/reliability-causal-av2a",
+  "checkpoint_commit": "731625aa73983c4322e8e32b5b63ff10a6cf27e3",
+  "checkpoint_inventory_files_verified": 1726,
+  "checkpoint_inventory_sha256": "22c0c0e2eeacfa0a8e65c45454baafdaa5fe572fff67b9d6038230925d4bb44c",
+  "checkpoint_tag": "phase-checkpoint-2026-09-24",
+  "child_artifacts_verified": 900,
+  "completed_feature_caches_verified": 830,
+  "copied_control_files_hash_verified": 540,
+  "existing_trial_results_preserved": 270,
+  "initial_head": "731625aa73983c4322e8e32b5b63ff10a6cf27e3",
+  "initial_working_tree_clean": true,
+  "note": "An initial read-only ad hoc audit assumed all legacy predictions were mappings; corrected to handle list-based records. No artifact mismatch or invalid experiment was found.",
+  "parent_run_sha256": "59e08228e6ca7ad3501713e124bf3e99cdeb867fe837cb1bef5721be09c228d5",
+  "recorded_utc": "2026-09-25T01:47:01.925544+00:00",
+  "resumed_run": "sweep-static-robust-20260925T013740189165",
+  "resumed_source_commit": "731625aa73983c4322e8e32b5b63ff10a6cf27e3",
+  "terminal_records_verified": 70,
+  "verification_performed_before_new_work": true
+}

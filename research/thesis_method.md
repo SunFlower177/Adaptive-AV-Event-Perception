@@ -1,0 +1,178 @@
+# Method — thesis draft, 25 September 2026
+
+**Status.** This section specifies the implemented, preregistered comparison.
+It is not a claim that the proposed components improve accuracy. Scalar choices
+remain pending the completed development searches. Equations below describe
+the current code; future changes must be versioned and justified.
+
+## Task and matched inputs
+
+Given audio and video observations and a supplied vocabulary of C event names,
+the system emits audio, visual and joint event indicators for each one-second
+bin. Joint labels denote an event both audible and visible in that bin. A
+high-confidence audio-only event is therefore not sufficient evidence of a
+joint event. LLP provides separate modality annotations; AVE supplies joint
+annotations and cannot support the same independent modality-ground-truth
+claims.
+
+The primary backbone is frozen CLIP ViT-B/32 plus non-fusion CLAP. Let x_t^a
+and x_t^v denote encoder features at emission time t. Audio is cropped in its
+native sampling rate to [max(0,t-2),t] before resampling; the visual input is
+the latest decoded frame with timestamp at most t-0.5. These segment inputs
+are shared by all matched offline arms and the streaming feature interface.
+The offline arms additionally use whole-clip candidate evidence and interval
+verification. Consequently, matched segment inputs alone do not make an
+offline arm causal.
+
+For raw text-similarity vector z_t^m, the primary score is
+
+    p_t^m(c) = sigmoid((z_t^m(c) - mean_c z_t^m(c)) / std_sample,c z_t^m(c)).
+
+Degenerate vectors receive score 0.5. These relative scores are not calibrated
+posterior probabilities. The vocabulary is fixed within an experiment, so its
+composition affects the normalization. The release instead uses a
+candidate-relative normalization; we evaluate that engineering difference
+with an independent, equally sized scalar search.
+
+A0-release preserves the released execution and output behavior. A0-fixed
+corrects the identified audio export error and documented execution guards.
+A0-segment introduces the shared segment inputs, deterministic sampling,
+fixed-vocabulary score coordinates and contiguous one-second decoding.
+A1, A2 and A3 are compared against A0-segment. The engineering changes are
+reported separately and are not attributed to the research components.
+
+## A1: segment reliability fusion
+
+For each score define an entropy-based decisiveness proxy,
+
+    u_t^m(c) = 1 - h(p_t^m(c)) / log 2,
+    h(p) = -p log p - (1-p) log(1-p).
+
+Let K_t^m contain the three highest-scoring classes, or all classes if C<3,
+with deterministic ties. The modality proxy is
+
+    r_t^m = mean_{c in K_t^m} u_t^m(c).
+
+For prior audio weight alpha_0 and nonnegative sensitivity beta, use
+
+    alpha_t = clip_[0.1,0.9] sigmoid(
+                  logit(alpha_0) + beta log((r_t^a+epsilon)/(r_t^v+epsilon))),
+    p_t^av(c) = alpha_t p_t^a(c) + (1-alpha_t) p_t^v(c),
+
+with epsilon=10^-6. This is one weight per segment, not a category-specific
+gate. Known transport absence selects the available modality and is supplied
+equally to every method. Delivered silence is distinct from transport absence.
+The method does not receive noise severity, corruption masks or annotations.
+
+The offline candidate filter and interval verifier retain the shared fixed
+alpha_0. Thus A1 changes segment fusion without changing those two decisions
+through an additional adaptive rule. Unimodal outputs are unchanged by A1.
+
+Entropy weighting, modality gating and log-odds weighting are established
+ideas. The empirical question is whether this inexpensive score-shape proxy
+helps this AVEP task after the static baseline is properly tuned. The method
+does not estimate calibrated correctness: positive affine compression of raw
+similarities leaves z-normalized scores unchanged, and confidently incorrect
+or off-screen evidence can receive a high proxy value.
+
+## Original feedback and A2: bounded evidence state
+
+In the matched original recurrence, the history contains prior predictions
+made at changing thresholds. In schematic notation, with candidate-masked
+score p_i and stored binary decision y_i,
+
+    C_(t-1) = (1/(t-1)) sum_{i<t} p_i y_i^T,
+    n_(t-1) = sum_{i<t} y_i,
+    w_t = (C_(t-1)^T C_(t-1) + I)^(-1) C_(t-1)^T p_t.
+
+The threshold increment uses w_t, p_t, an exponentially decaying function of
+n_(t-1), and temporal visual similarity where applicable. The implementation
+solves the regularized system; it does not explicitly invert a matrix.
+The original already uses ridge regularization of one. A mistaken decision can
+alter subsequent counts and the soft confusion matrix, but the existence of
+that pathway alone does not show that it harms task accuracy. Neither fitted
+weights nor visual cosine are guaranteed nonnegative, so the original
+threshold trajectory need not decrease monotonically.
+
+A2 replaces adaptive binary-decision feedback with a bounded signed state.
+Define positive-clamped adjacent embedding cosines k_t^a and k_t^v, using
+zero on the first observation. For the joint head,
+
+    k_t^av = (r_t^a k_t^a + r_t^v k_t^v)/(r_t^a+r_t^v+epsilon).
+
+Let d_t(c) be the Jensen–Shannon divergence between the Bernoulli vectors
+(p_t^a(c),1-p_t^a(c)) and (p_t^v(c),1-p_t^v(c)), divided by log 2. Update gates
+are g_t^a=u_t^a, g_t^v=u_t^v, and
+
+    g_t^av(c) = min(u_t^a(c),u_t^v(c)) (1-d_t(c)).
+
+A known absent modality has zero gate, and the joint gate is zero if either
+modality is absent. For each head separately, initialize m_0=0 and compute
+
+    tau_t(c) = clip_[0.05,0.95](tau_0 - Delta k_t m_(t-1)(c)),
+    y_t(c) = 1[p_t(c) > tau_t(c)],
+    e_t(c) = clip_[-1,1]((p_t(c)-tau_0)/s),
+    m_t(c) = (1-eta) k_t m_(t-1)(c) + eta g_t(c) e_t(c).
+
+Here s=0.25. The evidence anchor tau_0 is fixed; the adaptive decision y_t is
+not fed into the state. Negative evidence can increase a future threshold.
+Small gates suppress uncertain input evidence while the retained state decays.
+Candidate admissibility and physical observation availability also constrain
+emitted decisions. A3 combines this state with A1 fusion.
+
+For 0<=eta<=1, 0<=k,g<=1 and |e|<=1, induction gives |m_t(c)|<=1.
+For anchors within the safety interval, threshold displacement from the anchor
+is at most Delta. If two trajectories receive identical future scores, gates
+and similarities, their state difference contracts by at most (1-eta) per
+step. This premise excludes ongoing corruption or changed score coordinates.
+At eta=0 it gives no strict contraction. These elementary stability
+properties of exponential forgetting are not novelty claims. They guarantee
+neither correctness nor finite binary-decision recovery near a decision
+boundary. Task accuracy, clean recall, false positives/negatives and censored
+recovery must therefore be measured together.
+
+## Controls and causal projection
+
+Controls include tuned fixed fusion, a separately tuned static threshold,
+audio-only and visual-only combined-head predictors, hard reliability selection,
+and a safeguarded original feedback rule. The last uses a bounded eight-step
+confidence-weighted history, nonnegative ridge fitting, limited steps/ratios,
+anchor leakage and threshold bounds. It retains binary history, helping test
+whether generic safeguards explain a benefit attributed to replacing feedback.
+Its safeguards are fixed before evaluation, rather than individually tuned.
+
+A4 uses the original recurrence with strictly causal inputs. A5 uses A1 and A2
+with the same causal candidate policy. For each head, candidate activity is
+the mean score over at most the eight most recent observed bins exceeding the
+shared filter threshold. Joint candidate activity uses the shared fixed fusion
+rule in both arms. Categories can enter and leave the active set. All category
+names are supplied initially: this is online vocabulary activation, not
+unrestricted discovery of previously unnamed event categories.
+
+The deployed push interface accepts only the current native one-second audio
+chunk, an observed timestamped frame and availability metadata. It retains a
+two-second audio buffer, previous embeddings and bounded candidate history.
+A4 maintains O(C^2) sufficient statistics; A5 has O(C) temporal state. The
+candidate history is O(WC) for fixed W=8. Frozen encoder weights and bounded
+feature buffers are additional fixed costs. Output logging and post-hoc event
+grouping are external to the online model and are measured separately.
+
+Both causal arms emit immutable decisions at t using observations through t;
+they have no whole-video filtering, future smoothing or interval re-encoding.
+End-to-end suffix-intervention tests modify future raw audio, frames and
+availability signals and require earlier decisions, masks, gates and thresholds
+to remain identical. Real-file replay is an experimental adapter, not a claim
+that camera transport or decoder delay has been measured. Latency reports must
+separate the one-second observation accumulation, processing time, initialization
+and external transport.
+
+## Attribution and provisional contribution
+
+Adaptive fusion, uncertainty proxies, forgetting, regularization and causal
+state are prior ideas. The possible contribution is a carefully controlled
+analysis of training-free AVEP under modality degradation, a minimal
+fixed-anchor alternative to feedback history, and a reproducible causal
+projection with measured recovery and task tradeoffs. Whether any method
+component deserves a positive contribution claim remains unresolved.
+See literature_review.md and novelty_matrix.md for the current primary-source
+audit, including the close training-free AVEP overlap with SCoPE.
