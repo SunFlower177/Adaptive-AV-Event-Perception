@@ -1,0 +1,128 @@
+{
+  "finished_utc": "2026-09-25T05:24:22.075915+00:00",
+  "parent_run_sha256": "0de6b59d41f6eaa65b6bdd97395e59954f3de93c32038def2657bf2cb23c1af9",
+  "process_id": 21160,
+  "spec": {
+    "max_wait_hours": 12,
+    "note": "Resumed prerequisite; derive reports and causal CPU comparison only. No static/component freeze or new GPU block.",
+    "stages": [
+      {
+        "args": [
+          "--run-id",
+          "sweep-static-robust-20260925T013740189165"
+        ],
+        "expectation": "command_success",
+        "module": "research.report_sweep"
+      },
+      {
+        "args": [
+          "--run-id",
+          "sweep-static-robust-20260925T013740189165"
+        ],
+        "expectation": "command_success",
+        "module": "research.report_robust_selection"
+      },
+      {
+        "args": [
+          "--spec",
+          "configs/search_causal_robust.json",
+          "--parent-run",
+          "sweep-static-robust-20260925T013740189165",
+          "--reuse-completed",
+          "sweep-causal-clean-20260924T144830074686"
+        ],
+        "expectation": "completed_run",
+        "module": "research.causal_sweep"
+      }
+    ],
+    "wait_for_run": "sweep-static-robust-20260925T013740189165"
+  },
+  "spec_sha256": "ccdd5f44ba03f932217b6e4df941c382384871748e46646472571782055c2ac1",
+  "stages": [
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.report_sweep",
+        "--run-id",
+        "sweep-static-robust-20260925T013740189165"
+      ],
+      "log": "results/logs/queue-20260925T021126394733-0.log",
+      "log_sha256": "ccd0b08ff79fda5a826c4f3cb658988c965357f5d76cf3fc053efc48adbd1d31",
+      "process_id": 25172,
+      "returncode": 0,
+      "runtime_seconds": 1.199610899999243,
+      "stage": {
+        "args": [
+          "--run-id",
+          "sweep-static-robust-20260925T013740189165"
+        ],
+        "expectation": "command_success",
+        "module": "research.report_sweep"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.report_robust_selection",
+        "--run-id",
+        "sweep-static-robust-20260925T013740189165"
+      ],
+      "log": "results/logs/queue-20260925T021126394733-1.log",
+      "log_sha256": "65f1eef68c73c715cf9195a9b156e8942cce01c2578d306ff2aedea6930cf4c7",
+      "process_id": 17620,
+      "returncode": 0,
+      "runtime_seconds": 0.8319852000004175,
+      "stage": {
+        "args": [
+          "--run-id",
+          "sweep-static-robust-20260925T013740189165"
+        ],
+        "expectation": "command_success",
+        "module": "research.report_robust_selection"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.causal_sweep",
+        "--spec",
+        "configs/search_causal_robust.json",
+        "--parent-run",
+        "sweep-static-robust-20260925T013740189165",
+        "--reuse-completed",
+        "sweep-causal-clean-20260924T144830074686"
+      ],
+      "log": "results/logs/queue-20260925T021126394733-2.log",
+      "log_sha256": "274499d38ed4cb695a315cf114d808d13bf77f8b108d40edfb2990779e678cdc",
+      "process_id": 14600,
+      "returncode": 0,
+      "runs": [
+        {
+          "run_id": "sweep-causal-robust-20260925T052021369662",
+          "run_sha256": "1cddb8599ac9d4aac26dceccbd49d60bf00050bf0e0b2b3b70babac6890a09c3"
+        }
+      ],
+      "runtime_seconds": 241.72452429999976,
+      "stage": {
+        "args": [
+          "--spec",
+          "configs/search_causal_robust.json",
+          "--parent-run",
+          "sweep-static-robust-20260925T013740189165",
+          "--reuse-completed",
+          "sweep-causal-clean-20260924T144830074686"
+        ],
+        "expectation": "completed_run",
+        "module": "research.causal_sweep"
+      },
+      "status": "completed"
+    }
+  ],
+  "started_utc": "2026-09-25T02:11:26.395733+00:00",
+  "status": "completed"
+}

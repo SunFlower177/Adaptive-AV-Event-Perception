@@ -1,0 +1,12 @@
+{
+  "source_run": "sweep-static-robust-20260924T141444984283",
+  "source_run_sha256": "59e08228e6ca7ad3501713e124bf3e99cdeb867fe837cb1bef5721be09c228d5",
+  "resumed_run": "sweep-static-robust-20260925T013740189165",
+  "resumed_run_sha256": "0de6b59d41f6eaa65b6bdd97395e59954f3de93c32038def2657bf2cb23c1af9",
+  "preserved_original_trials": 270,
+  "verified_byte_identical_files": 540,
+  "completed_cells": 28,
+  "completed_trials": 1512,
+  "status": "passed",
+  "note": "Read-only verification after terminal completion; no prediction or feature inference"
+}

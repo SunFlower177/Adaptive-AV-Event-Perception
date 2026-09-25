@@ -1,0 +1,13 @@
+{
+  "run_id": "sweep-components-clean-20260925T052330595024",
+  "run_sha256": "6aef87e59d32aace4372f9424a524555279b5f3ec0ed097e75ea13aa004b9ab3",
+  "status": "passed",
+  "n_clips": 2,
+  "new_trials": 70,
+  "inherited_controls": 0,
+  "checked_child_files": 140,
+  "runtime_seconds": 15.345372699999643,
+  "feature_records": 2,
+  "segments_cache_hits": 2,
+  "interpretation": "Integration only; no method effectiveness conclusion or scalar changes"
+}

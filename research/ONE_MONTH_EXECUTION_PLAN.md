@@ -241,3 +241,40 @@ All 996 stored development noise waveforms passed post-export SNR and identity
 checks. These findings do not change the declared search or P0 priority order.
 Next major action remains complete-grid review, immutable baseline freeze,
 then the component integration check and A1/A2/A3/strong-control search.
+
+## 2026-09-25: baseline robustness complete and shared scalars frozen
+
+The resumed baseline search completed all 28 cells and 1,512 trial-cell outputs
+on 166 development clips. All 270 original trials (540 files) were verified
+byte-identical after completion. The 830 originally recovered feature caches
+were reused; no completed baseline cell was restarted. The resumed portion
+took 3.708 hours.
+
+Both normalization schemes, and their clean-only selections, choose
+alpha=0.45, tau1=0.65,
+tau2=0.85. Generated robustness scores are
+43.92108 for full vocabulary
+and 43.37938 for candidate
+relative. Candidate minus full is -0.54170 percentage
+points, with a paired 95% interval [-2.04181, 0.98694].
+The overall normalization comparison is inconclusive. Audio-failure and visual
+degradation families trade off; their intervals are exploratory and pointwise.
+No global superiority claim follows from this development selection.
+
+The immutable choice is configs/frozen/static_baseline.json. Keep full-vocabulary
+coordinates as predeclared and retain the tuned candidate-relative control.
+Do not expand the grid despite boundary threshold choices. The complete reports
+are results/processed/selection/sweep-static-robust-20260925T013740189165.json and its paired-family report.
+
+The CPU A4 robustness search also completed all 28 cells with nine settings,
+copying the nine old clean trials instead of rerunning them. Its best setting is
+A4-a0.45-t0.85, with development family mean 33.52373
+and clean score 40.14530. A5 settings still await the
+offline component freeze; this comparison is not an isolated causal cost.
+
+The two-clip component integration sweep
+sweep-components-clean-20260925T052330595024 passed all 70 new configurations;
+140 child artifacts were verified, and both segment records were cache hits.
+It supplies no efficacy evidence. Next is the 73-configuration, 28-cell
+component development comparison: 70 new settings plus three copied controls.
+Confirmation/test remain untouched.
