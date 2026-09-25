@@ -1,0 +1,24 @@
+{
+  "causal_freeze_sha256": "f5863cf91aa193ca113db91e0c9a8fdb947ddcb357150ac37fa45c422d220ec8",
+  "causal_preflight": {
+    "cells": 28,
+    "clips": 166,
+    "copied_a4_cells": 28,
+    "encoder_inference": false
+  },
+  "completed_cells": 28,
+  "component_freeze_sha256": "e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997",
+  "confirmation_preflight": {
+    "cells": 28,
+    "clips": 340,
+    "encoder_inference": false,
+    "trials": 11
+  },
+  "figure_visual_inspection": "Both bars, all 11 groups, percent axis and development-selection caveat legible",
+  "run_id": "sweep-components-robust-20260925T052737642474",
+  "run_sha256": "a2f1b2089e01185f00ed2b32d00d8234646e42b41e083b5d961c403b18a9390a",
+  "scientific_support": "Unresolved; preserve negative development evidence",
+  "segment_cache_hashes_verified": 4648,
+  "segment_cache_hits": 4648,
+  "trial_cells": 2044
+}

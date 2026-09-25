@@ -255,3 +255,21 @@ missing explicit assignment constraint is not a confirmed metric bug here.
 Arbitrary overlapping/unmerged event lists and lower IoU thresholds are outside
 this claim. Preserve original metrics; label pooled-count sensitivities by their
 changed aggregation. The historical 100-clip negative audit remains intact.
+
+## Complete development selection, not held-out performance
+
+| Method/control | Family mean | Clean | Selected trial |
+| --- | ---: | ---: | --- |
+| A0-default | 26.89913 | 30.44216 | A0-default |
+| A0-segment | 43.92108 | 51.18275 | A0-selected |
+| A1 | 43.93247 | 50.96908 | A1-b0.50 |
+| A2 | 43.38940 | 50.68543 | A2-e0.50-d0.10 |
+| A3 | 43.45238 | 50.72595 | A3-b0.50-e0.10-d0.05 |
+| control_audio_only | 39.17099 | 45.75918 | control_audio_only |
+| control_hard_selection | 43.41346 | 50.86891 | control_hard_selection |
+| control_safeguarded_bbse | 43.92382 | 51.24494 | control_safeguarded_bbse |
+| control_static_threshold | 43.31788 | 50.45296 | static-a0.45-t0.65-r0.85 |
+| control_visual_only | 40.96225 | 46.88991 | control_visual_only |
+| engineering_candidate_normalization | 43.37938 | 51.31936 | A0-candidate |
+
+All values are original Type@segment F1 percentages on 166 development clips. The eight-family objective includes clean data. These data selected the scalars; their ranking is not confirmation. A1 is effectively tied with tuned A0, while A2/A3 are lower. A2 has no resolved advantage over tuned static thresholds. A3's fixed held-out comparator is A1. Retain every group for confirmation/test. The complete report is results/processed/selection/sweep-components-robust-20260925T052737642474-groups.json.

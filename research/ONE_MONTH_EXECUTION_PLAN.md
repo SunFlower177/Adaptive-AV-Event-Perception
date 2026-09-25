@@ -11,7 +11,7 @@ rules. The project does not count baseline corrections as research contributions
 | Due | Required outcome | Completion evidence | Current status |
 | --- | --- | --- | --- |
 | 30 Sep | Versioned source, isolated environment, dataset manifest, smoke tests, 100-clip pilot | Commit, environment lock, manifests, test/pilot logs and measured compute estimate | Versioned source/environment/manifests and smokes complete; 100-clip AVE and LLP hardware pilots complete; LLP frozen at 166 development, 340 confirmation and 950 test; AVE 402 |
-| 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | A1/A2/A3 and controls smoke-tested; 54-trial clean/robust baseline searches complete and frozen; 73-setting component robustness running |
+| 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | A1/A2/A3 and controls smoke-tested; 54-trial clean/robust baseline searches complete and frozen; 73-setting component robustness complete; component and causal scalars frozen |
 | 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | 100-clip real-burst mechanism completed; full held-out matrix pending |
 | 21 Oct | Strict A4/A5, suffix invariance, streaming and AVE transfer | Raw-observation causality tests, latency/memory logs, transfer results | Raw A4/A5 suffix checks pass; transfer quality and continuous streams pending |
 | 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | Pending |
@@ -71,7 +71,7 @@ The goal is complete only after every definition-of-done item in
 `goal_objective.md` is verified. Compilation, synthetic tests and plausible
 results are insufficient evidence of successful benchmark reproduction.
 
-## Latest execution checkpoint, 24 September
+## Historical execution checkpoint, 24 September
 
 - Confirmation media frozen at 340/449 with all categories; 1,200-ID test
   acquisition is now paused without replacements.
@@ -317,3 +317,50 @@ zero errors; the component sweep is the sole live experiment.
 Final P0 archival handoff must preserve raw source/config bytes, run archives,
 input identities and outputs; Git newline conversion is documented in
 reproducibility.md. This is additional to the final tables and thesis text.
+
+## 2026-09-25: complete component comparison and immutable scalar freeze
+
+The complete 73-setting, 28-cell development run is
+sweep-components-robust-20260925T052737642474: 2,044 trial-cell results on 166
+clips, including 84 copied baseline-control trials. All 4,648 segment cache
+records are hits and their recorded hashes pass verification. Runtime was
+5,005.254 seconds (1.390 hours); genuinely new verifier intervals were encoded.
+Global integrity now covers 75 terminal records and 8,656 indexed child files,
+with zero errors. The 66 legacy runs without original output hashes retain
+their documented provenance limit.
+
+The declared family-balanced settings are now frozen in
+configs/frozen/components.json, SHA-256
+e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997.
+A1 selects beta=0.5; A2 eta=0.5, Delta=0.1;
+A3 beta=0.5, eta=0.1, Delta=0.05. Shared alpha=0.45,
+tau1=0.65, tau2=0.85 remain unchanged. The tuned static-threshold control
+selects those same three base scalars. A3's predeclared best-component reference
+is A1. No confirmation/test output was consulted; supported_method remains null.
+
+A1 minus A0 family mean is +0.01139 pp, with exploratory paired 95% interval
+[-0.04681, 0.07027]; its clean difference is -0.21368 pp.
+A2 minus A0 is -0.53168 [-0.87346, -0.21830], and A2 minus safeguarded feedback
+is -0.53442 [-0.82094, -0.26854]. A2 minus tuned static thresholds is
++0.07152 [-0.10224, 0.23743]. A3 minus A1 is
+-0.48009 [-0.87144, -0.12310]. These are selected-on-development pointwise
+intervals, excluding selection uncertainty. They do not support an efficacy
+claim for A1/A2/A3; they are also not a final held-out verdict.
+
+Decision: preserve negative findings and continue the original confirmation
+protocol, without expanding the grid, changing the primary metric, or spending
+the optional method revision. Complete task/recovery evidence before choosing
+a supported method. Both clean-only alternatives and the 27 matched factorial
+comparisons remain available as descriptive analyses.
+
+The causal freeze uses A4 alpha=0.45, tau1=0.85 and transfers A3's beta/eta/Delta
+to A5 without another search. configs/frozen/causal.json SHA-256 is
+f5863cf91aa193ca113db91e0c9a8fdb947ddcb357150ac37fa45c422d220ec8.
+Metadata-only preflight passed for 340 confirmation clips, 11 methods and 28
+cells. CPU causal preflight passed for 166 clips/28 cells, reusing all 28
+selected A4 cells. Neither preflight performed encoder inference.
+
+Next: run the frozen LLP confirmation matrix and CPU A5 development replay;
+then review complete confirmation before the frozen 950-clip test, raw streaming,
+AVE transfer and representative LanguageBind work. The October 31 deadline
+and P0/P1/P2 policy remain unchanged.
