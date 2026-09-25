@@ -317,3 +317,77 @@ configs/ave_test_disjoint_llp.json only as a reporting sensitivity from the same
 saved outputs. Do not rerun encoders for that subset. Transfer is not a fully
 independent replication of LLP evaluation when overlapping sources are retained.
 Do not pool the two datasets as independent observations.
+
+## Continuous observation reuse and transition diagnostics, before GPU replay
+
+Confirmation stream groups are frozen in configs/streams_llp_confirmation.json:
+33 groups of ten complete 44.1 kHz clips; ten available clips omitted by the
+declared grouping contract. No model scores were used.
+
+Continuous replay now records prefix-local vectors with their original floating
+dtypes, masks and gates. Round-trip tests preserve causal decisions and state
+outputs exactly, allowing later controls to replay these true cross-splice
+inputs on CPU. Isolated-clip caches remain unsuitable at splice boundaries.
+Logging stays outside model state and its overhead is included in a separate
+four-model replay wall-time series. Per-model component timing, initialization,
+source-open timing and one-second observation accumulation remain separate.
+
+Annotation-bin transition diagnostics record candidate activation, first
+detection, missed events, preactivation, offset censoring and negative-bin false
+positives. A first-bin detection has zero extra bin delay but one second from
+the annotation onset to emission. Always-positive detectors are not credited
+as reactive detections when already active before onset. Conditional mean delay
+among detected events is never reported without misses and false positives;
+it is not a processing-latency measure or a Kaplan-Meier estimate.
+
+## Original-history structure, 25 September
+
+An algebraic check of the matched original ridge recurrence shows that a
+never-positive history column has zero fitted weight and an unchanged threshold.
+With fixed nonnegative repeated audio scores, fixed candidates and no cosine
+factor, its binary decisions remain constant by induction. Tested both
+properties without running a dataset experiment. These are implementation
+observations and basic linear algebra, not novelty claims or proof that history
+is harmful on varying segment inputs. See method.md for assumptions and derivation.
+
+## Matching-only audit of saved baseline outputs, 25 September
+
+The pure matching audit retains the original active-class macro and per-video
+aggregation, changing only event assignment to strict one-to-one matching.
+On the saved 100-clip A0-fixed pilot it finds no differences above 1e-10
+percentage points in any of the five event metrics. The report is
+results/processed/failures/a0-fixed-reexport-20260924T134526306346-matching-only.json.
+
+The earlier diagnostic's within-clip/dataset pooled-count scores are additional
+metrics with different aggregation. Their differences from original metrics
+must not be attributed solely to matching. Lack of a general one-to-one
+assignment constraint in code does not establish an empirical metric error on
+this observed binary-event population. Preserve both the implementation
+observation and this negative matching audit.
+
+## Completed test acquisition and analysis readiness, 25 September
+
+Pending-only acquisition finished all 996 remaining planned IDs: 800 completed,
+196 failed, none pending. Together with the preserved 204 earlier attempts,
+the final test population is **950/1,200** usable clips and **250 failures**.
+Every planned ID has exactly one recorded attempt across the two journals.
+No unavailable clip was replaced or retried. All 25 weak-label classes appear.
+
+Frozen LLP populations are development 166, confirmation 340 and test 950:
+**1,456 unique usable LLP clips**. AVE remains 402. Class availability does not
+remove availability bias. Source checks find no overlap among LLP splits.
+Seven available LLP evaluation sources also occur in AVE; the predeclared
+394-source AVE sensitivity still conservatively excludes all eight overlaps
+with declared LLP evaluation IDs, regardless of availability.
+
+The duration sensitivity (minimum extracted audio and probed video-stream
+duration >=9.85 seconds) contains development 157, confirmation 331 and test
+925 clips. It changes reporting populations only; reuse saved predictions.
+Frozen 100-second streams comprise 15 development, 33 confirmation and 91 test
+groups of ten clips at 44.1 kHz. Test grouping omits 40 available clips under
+the existing duration/rate/full-group contract. No quality scores informed
+population selection. No held-out inference has started.
+
+The expanded regression suite passed 83 tests with two known torchvision
+deprecation warnings. Evidence: results/processed/resumption/ready-tests-20260925.json.
+The baseline sweep and its waiting report/causal-CPU queue continue.

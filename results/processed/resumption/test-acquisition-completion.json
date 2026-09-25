@@ -1,0 +1,14 @@
+{
+  "timestamp_utc": "2026-09-25T03:17:09.531264+00:00",
+  "parent_journal_sha256": "1fe040e7ca67daddac42a2324253cec940fe9bae2431b7d3c631f929b558fb72",
+  "resumed_journal_sha256": "76fc39c97e1f1620eede6606df72f1772aa4f343b8df096bdb5b239b111ea2e4",
+  "attempts": 1200,
+  "unique_attempts": 1200,
+  "status_counts": {
+    "completed": 950,
+    "failed": 250
+  },
+  "frozen_population_equal_completed_receipts": true,
+  "old_attempts_retried": false,
+  "availability_does_not_establish_representativeness": true
+}

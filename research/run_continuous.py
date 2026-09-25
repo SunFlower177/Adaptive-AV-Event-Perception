@@ -15,6 +15,8 @@ from research.streaming import CausalAV2A
 from research.evaluate import llp_ground_truth,llp_clip_metrics
 from research.evaluate_ave import event_counts,f1_counts
 from research.runtime import configure
+from research.stream_records import pack_prefix
+from research.transition_metrics import transition_records,transition_summary
 
 def condition_for(profile,clip_index):
     if profile=="clean":return "clean"
@@ -72,7 +74,8 @@ def main():
             "order":args.order,"realization_seed":args.realization_seed,"limit_streams":args.limit_streams,
             "oracle_control":"reset threshold/candidate state at known splice boundaries; continuous audio features preserved",
             "vocabulary_note":"online activation in a supplied category catalogue, not discovery of new category names",
-            "latency_protocol":"serial live feature extraction shared by models; no cached clip features; source-open cost reported separately"}
+            "latency_protocol":"serial live feature extraction shared by models; no cached clip features; source-open cost reported separately",
+            "prefix_record_policy":"Per-observation arrays preserve dtype for later CPU-only controls; no isolated-clip cache substitution"}
     configure();lock=checkpoint_lock()
     run_id="continuous-"+args.purpose+"-"+dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%f")
     with RunRecord(run_id,config,population=population,checkpoints=lock,seed=42,kind="continuous_stream_"+args.purpose) as run:
@@ -82,7 +85,8 @@ def main():
         model_load=time.perf_counter()-started
         torch.cuda.reset_peak_memory_stats()
         process=psutil.Process()
-        results=[];clip_results=[];artifacts=[];runtime=[];open_times=[]
+        results=[];clip_results=[];artifacts=[];runtime=[];open_times=[];wall_times=[]
+        transitions=[];transition_summaries=[]
         for group in groups:
             ids=group["clip_ids"] if args.order=="forward" else list(reversed(group["clip_ids"]))
             features=CausalFeatureStream(encoder,spec["sample_rate"])
@@ -114,7 +118,8 @@ def main():
                             values=features.push(audio_chunk=chunk,frame=frame,observed_audio_end=clock,
                                 observed_visual_time=i*10+frame_time,emission_time=clock)
                             shared_seconds=time.perf_counter()-tick
-                            record={"emission_time":clock,"source_clip":clip_id,"source_bin":t,"models":{}}
+                            record={"emission_time":clock,"source_clip":clip_id,"source_bin":t,
+                                    "prefix_inputs":pack_prefix(values),"models":{}}
                             for name,model in models.items():
                                 step=time.perf_counter()
                                 result=model.step(**{key:values[key] for key in ("audio_scores","visual_scores",
@@ -125,11 +130,15 @@ def main():
                                 max_state[name]=max(max_state[name],state_bytes)
                                 record["models"][name]={"prediction":{h:y.astype(int).tolist() for h,y in result["prediction"].items()},
                                     "threshold":{h:x.tolist() for h,x in result["threshold"].items()},
+                                    "candidate_mask":{h:x.astype(int).tolist() for h,x in result["candidate_mask"].items()},
+                                    "gate":{h:x.tolist() for h,x in result["gate"].items()},
                                     "alpha":result["alpha"],"state_array_bytes":state_bytes}
                                 runtime.append({"stream_id":group["stream_id"],"emission_time":clock,"model":name,
                                     "encoder_decode_seconds":shared_seconds,"method_seconds":method_seconds,
                                     "serial_component_seconds":shared_seconds+method_seconds})
                             output.write(json.dumps(record,sort_keys=True,allow_nan=False)+"\n")
+                            wall_times.append({"stream_id":group["stream_id"],"emission_time":clock,
+                                               "four_model_replay_wall_seconds":time.perf_counter()-tick})
                             max_rss=max(max_rss,process.memory_info().rss)
                     finally:source.close()
             # Read recorded outputs only after live inference finishes; no growing model output buffer.
@@ -140,6 +149,12 @@ def main():
                                 for h in ("audio","video","combined"))
                 results.append({"stream_id":group["stream_id"],"model":name,"metrics":stream_metrics(predicted,truth),
                                 "max_algorithm_array_bytes":max_state[name],"max_sampled_process_rss":max_rss})
+                for head,predicted_head,true_head in zip(("audio","video","combined"),predicted,truth):
+                    candidates=np.asarray([row["models"][name]["candidate_mask"][head] for row in observations])
+                    event_rows=transition_records(predicted_head.T,true_head.T,candidates)
+                    prefix={"stream_id":group["stream_id"],"model":name,"head":head}
+                    transitions.extend(prefix|row for row in event_rows)
+                    transition_summaries.append(prefix|transition_summary(predicted_head.T,true_head.T,event_rows))
                 for i,clip_id in enumerate(ids):
                     clip_results.append({"stream_id":group["stream_id"],"clip_id":clip_id,"model":name,
                         "metrics":llp_clip_metrics(tuple(p[:,10*i:10*i+10] for p in predicted),gt[i])})
@@ -148,13 +163,15 @@ def main():
             print(json.dumps({"stream_id":group["stream_id"],"status":"completed","emissions":len(observations)}),flush=True)
             del observations,truth,predicted,gt
         run.finish(metrics={"per_stream":results,"per_clip":clip_results,
+            "transition_summaries":transition_summaries,"transition_events":transitions,
             "metric_note":"Original metrics on ten-bin clip slices of continuous outputs; strict event matching on complete synthetic streams",
             "n_streams":len(groups)},predictions={"stream_artifacts":artifacts},
-            diagnostics={"timings":runtime,"source_open_timings":open_times,"model_load_seconds":model_load,
+            diagnostics={"timings":runtime,"replay_wall_timings":wall_times,"source_open_timings":open_times,"model_load_seconds":model_load,
                 "peak_gpu_allocated_bytes":torch.cuda.max_memory_allocated(),
                 "peak_gpu_reserved_bytes":torch.cuda.max_memory_reserved(),
                 "encoder_spec":encoder.spec,"memory_note":"Array payload bound excludes Python/encoder/decoder overhead; RSS and GPU peaks are separate",
-                "latency_note":"One-second observation accumulation plus measured processing; transport/camera buffering excluded; corruption generation included in source-open timing",
+                 "latency_note":"One-second observation accumulation plus measured processing; transport/camera buffering excluded; corruption generation included in source-open timing",
+                "wall_time_note":"Replay wall timing includes all four model steps, dtype-preserving input/output logging and serialization; per-model components exclude the other models and logging",
                 "not_natural_long_video_benchmark":True})
         print(json.dumps({"run_id":run_id,"status":"completed","streams":len(groups)}),flush=True)
 

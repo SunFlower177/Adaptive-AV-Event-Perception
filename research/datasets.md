@@ -50,3 +50,30 @@ configs/ave_test_disjoint_llp.json only as a reporting sensitivity from the same
 saved outputs. Do not rerun encoders for that subset. Transfer is not a fully
 independent replication of LLP evaluation when overlapping sources are retained.
 Do not pool the two datasets as independent observations.
+
+## Completed test acquisition and analysis readiness, 25 September
+
+Pending-only acquisition finished all 996 remaining planned IDs: 800 completed,
+196 failed, none pending. Together with the preserved 204 earlier attempts,
+the final test population is **950/1,200** usable clips and **250 failures**.
+Every planned ID has exactly one recorded attempt across the two journals.
+No unavailable clip was replaced or retried. All 25 weak-label classes appear.
+
+Frozen LLP populations are development 166, confirmation 340 and test 950:
+**1,456 unique usable LLP clips**. AVE remains 402. Class availability does not
+remove availability bias. Source checks find no overlap among LLP splits.
+Seven available LLP evaluation sources also occur in AVE; the predeclared
+394-source AVE sensitivity still conservatively excludes all eight overlaps
+with declared LLP evaluation IDs, regardless of availability.
+
+The duration sensitivity (minimum extracted audio and probed video-stream
+duration >=9.85 seconds) contains development 157, confirmation 331 and test
+925 clips. It changes reporting populations only; reuse saved predictions.
+Frozen 100-second streams comprise 15 development, 33 confirmation and 91 test
+groups of ten clips at 44.1 kHz. Test grouping omits 40 available clips under
+the existing duration/rate/full-group contract. No quality scores informed
+population selection. No held-out inference has started.
+
+The expanded regression suite passed 83 tests with two known torchvision
+deprecation warnings. Evidence: results/processed/resumption/ready-tests-20260925.json.
+The baseline sweep and its waiting report/causal-CPU queue continue.

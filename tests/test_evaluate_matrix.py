@@ -26,13 +26,13 @@ def test_matrix_resume_copies_completed_cells_and_rejects_changed_cache_or_outpu
     config={"trials":[{"trial_id":"A0"}],"cells":[{"cell_id":"clean"}],"expected_missing_ids":["missing"]}
     population=[{"clip_id":"v"}];lock={"encoder":"frozen"}
     snapshot={}
-    for name in (*SEMANTIC_SOURCES,"research/evaluate_matrix.py","research/component_search.py",
-                 "research/evaluate_ave.py","research/encoder_factory.py"):
+    for name in matrix.RESUME_SOURCES:
         target=tmp_path/name;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(b"source")
         snapshot[name]=sha256(target)
+    (path/"source.zip").write_bytes(b"preserved source archive")
     record={"kind":"frozen_evaluation_matrix","status":"failed","process_id":999999999,
             "dataset_population":population,"checkpoints":lock,"config":config,
-            "source_snapshot":{"files":snapshot}}
+            "source_snapshot":{"files":snapshot,"archive_sha256":sha256(path/"source.zip")}}
     write_json(path/"run.json",record)
     entry={"cell_id":"clean","trial_id":"A0"}
     for kind in ("metrics","predictions"):

@@ -4,7 +4,7 @@ Updated 25 September 2026. This is an execution checkpoint, not a completed thes
 
 The original implementation remains unchanged on upstream-snapshot. Research
 changes are isolated on research/reliability-causal-av2a, with a pinned local
-CLIP+CLAP environment. The expanded research regression suite passes 75 tests. The archived
+CLIP+CLAP environment. The expanded research regression suite passes 83 tests. The archived
 test command, log hash and warning count are in results/processed/resumption/.
 
 Completed evidence:
@@ -24,9 +24,8 @@ Completed evidence:
 - Development population frozen at 166 verified clips from 200 predetermined
   IDs, all 25 weak-label categories represented. The missing 34 are disclosed.
   All 402 canonical AVE test clips are acquired. LLP confirmation is frozen at
-  340 of 449 predetermined IDs, with all categories represented; test acquisition
-  has resumed only the 996 previously unrecorded IDs; final test availability
-  is not frozen.
+  340 of 449 predetermined IDs, with all categories represented; test is now frozen at 950 of 1,200 clips, with 250 acquisition failures
+  disclosed without replacement. All 25 weak-label classes are represented.
 
 The main engineering finding is a large default-parameter difference between
 full-vocabulary and candidate-relative normalization. A diagnostic pooling-order

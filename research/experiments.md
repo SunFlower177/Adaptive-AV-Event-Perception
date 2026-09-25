@@ -282,3 +282,49 @@ configs/ave_test_disjoint_llp.json only as a reporting sensitivity from the same
 saved outputs. Do not rerun encoders for that subset. Transfer is not a fully
 independent replication of LLP evaluation when overlapping sources are retained.
 Do not pool the two datasets as independent observations.
+
+## Continuous observation reuse and transition diagnostics, before GPU replay
+
+Confirmation stream groups are frozen in configs/streams_llp_confirmation.json:
+33 groups of ten complete 44.1 kHz clips; ten available clips omitted by the
+declared grouping contract. No model scores were used.
+
+Continuous replay now records prefix-local vectors with their original floating
+dtypes, masks and gates. Round-trip tests preserve causal decisions and state
+outputs exactly, allowing later controls to replay these true cross-splice
+inputs on CPU. Isolated-clip caches remain unsuitable at splice boundaries.
+Logging stays outside model state and its overhead is included in a separate
+four-model replay wall-time series. Per-model component timing, initialization,
+source-open timing and one-second observation accumulation remain separate.
+
+Annotation-bin transition diagnostics record candidate activation, first
+detection, missed events, preactivation, offset censoring and negative-bin false
+positives. A first-bin detection has zero extra bin delay but one second from
+the annotation onset to emission. Always-positive detectors are not credited
+as reactive detections when already active before onset. Conditional mean delay
+among detected events is never reported without misses and false positives;
+it is not a processing-latency measure or a Kaplan-Meier estimate.
+
+## Matching-only audit of saved baseline outputs, 25 September
+
+The pure matching audit retains the original active-class macro and per-video
+aggregation, changing only event assignment to strict one-to-one matching.
+On the saved 100-clip A0-fixed pilot it finds no differences above 1e-10
+percentage points in any of the five event metrics. The report is
+results/processed/failures/a0-fixed-reexport-20260924T134526306346-matching-only.json.
+
+The earlier diagnostic's within-clip/dataset pooled-count scores are additional
+metrics with different aggregation. Their differences from original metrics
+must not be attributed solely to matching. Lack of a general one-to-one
+assignment constraint in code does not establish an empirical metric error on
+this observed binary-event population. Preserve both the implementation
+observation and this negative matching audit.
+
+## Population freeze before held-out evaluation, 25 September
+
+LLP test: 950/1,200 usable, 250 unavailable, all 25 weak labels represented.
+Primary development/confirmation/test populations: 166/340/950.
+Predeclared 9.85-second duration sensitivities: 157/331/925; compute these from
+saved predictions, not new model runs. Continuous complete-rate groups:
+15/33/91, ten clips per group, 100 seconds per stream. Omitted clips and selection
+rules are recorded in the frozen specs. No quality scores informed these choices.

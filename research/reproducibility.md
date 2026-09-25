@@ -203,3 +203,57 @@ A filter must already have been archived at the source run's start. Future
 source snapshots now include nested configs/frozen/ files. This corrects an
 omission in the old flat config glob; no frozen subdirectory existed in the
 old experiment snapshots. Prediction and feature-cache semantics are unchanged.
+
+## Continuous observation reuse and transition diagnostics, before GPU replay
+
+Confirmation stream groups are frozen in configs/streams_llp_confirmation.json:
+33 groups of ten complete 44.1 kHz clips; ten available clips omitted by the
+declared grouping contract. No model scores were used.
+
+Continuous replay now records prefix-local vectors with their original floating
+dtypes, masks and gates. Round-trip tests preserve causal decisions and state
+outputs exactly, allowing later controls to replay these true cross-splice
+inputs on CPU. Isolated-clip caches remain unsuitable at splice boundaries.
+Logging stays outside model state and its overhead is included in a separate
+four-model replay wall-time series. Per-model component timing, initialization,
+source-open timing and one-second observation accumulation remain separate.
+
+Annotation-bin transition diagnostics record candidate activation, first
+detection, missed events, preactivation, offset censoring and negative-bin false
+positives. A first-bin detection has zero extra bin delay but one second from
+the annotation onset to emission. Always-positive detectors are not credited
+as reactive detections when already active before onset. Conditional mean delay
+among detected events is never reported without misses and false positives;
+it is not a processing-latency measure or a Kaplan-Meier estimate.
+
+Matching-only analysis of completed predictions, with no encoder/prediction rerun:
+
+    python -m research.report_event_matching --run-id a0-fixed-reexport-20260924T134526306346
+
+## Frozen final LLP population and resumable component cells
+
+Completed metadata-only commands (do not reacquire the completed test set):
+
+    python -m research.freeze_population --split test
+    python -m research.freeze_duration_sensitivity --split test
+    python -m research.build_streams --split test
+    python -m research.source_overlap_audit
+
+Use configs/llp_test_available.json (950 clips) for the primary test.
+For saved matrix outputs, the already-archived duration sensitivity is:
+
+    python -m research.report_matrix --run-id TEST_MATRIX_RUN --population-filter configs/llp_test_duration985.json
+
+Equivalent confirmation/development filters contain 331/157 clips. All filters
+must be in the source experiment's starting snapshot. Primary populations remain
+unchanged. Duration eligibility is a tail sensitivity, not full-frame validation.
+
+If a future component sweep stops, verify and reuse its completed cells:
+
+    python -m research.component_search --baseline-freeze configs/frozen/static_baseline.json --condition-scope robust --resume-from STOPPED_COMPONENT_RUN --check-resume-only
+    python -m research.component_search --baseline-freeze configs/frozen/static_baseline.json --condition-scope robust --resume-from STOPPED_COMPONENT_RUN
+
+Resume requires a stopped producer, matching config/population/checkpoints and
+semantic sources, valid source archive, child output identities and feature
+cache hashes. Completed cells are copied without repeating their inference.
+The same validation helper serves frozen held-out matrices.

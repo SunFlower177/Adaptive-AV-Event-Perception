@@ -160,3 +160,35 @@ Training-free here means no fitted encoder, prompt or gating-network weights.
 The small declared scalar searches use labeled development evaluation; this
 project does not claim label-free hyperparameter selection. Transfer scalars
 are frozen before confirmation, test and AVE task results are inspected.
+
+## Two structural observations about the matched original recurrence
+
+These are elementary consequences of the implemented ridge system, not proposed
+novel theorems. They qualify the feedback interpretation.
+
+If a category has never received a positive stored binary decision, its column
+of C is zero. The corresponding row/column of C^T C is zero; adding I leaves an
+isolated diagonal one and the matching entry of C^T p is zero. Therefore w_c=0
+and that category's threshold remains at its initial value until history is
+seeded by a positive decision. A forced wrong positive can open this update
+path; a wrong negative can prevent or postpone it. This statement assumes the
+BBSE recurrence, fixed coordinates and no external history initialization.
+
+For a constant nonnegative score vector p, a fixed admissible set and the
+audio recurrence without the cosine factor, let y=1[p>tau_0] initially.
+If all previous decisions equal y, then C=p y^T and
+
+    w = (||p||^2 / (1 + ||p||^2 ||y||^2)) y.
+
+Weights are nonnegative on the initially positive support and zero elsewhere.
+Thresholds can decrease on that support and stay unchanged elsewhere; the
+decisions therefore remain y by induction. The same conclusion holds with a
+nonnegative temporal multiplier. It need not hold with changing scores,
+changing candidates, negative cosine multipliers or interventions.
+
+Thus the matched original audio recurrence cannot create temporal decision
+variation from a repeated whole-clip score vector. Segment-local audio supplies
+new information; it is an input change that must be separated from A1/A2 gains.
+Regression checks cover unseeded columns, a seeded wrong history entry, and
+constant-score decision invariance. This does not show that feedback is always
+harmful when real segment scores vary.

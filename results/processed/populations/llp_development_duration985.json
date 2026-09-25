@@ -1,0 +1,1020 @@
+{
+  "available": 166,
+  "criterion": "min(extracted PCM sample count/native rate, acquisition-probe video-stream duration) >= 9.85 seconds",
+  "excluded": [
+    "-14BFlDzjS4_6_16",
+    "-7yHd8yVL7o_10_20",
+    "0dVXlandefw_4_14",
+    "3-Zuj5gO60g_5_15",
+    "7OhK3f4X1VQ_7_17",
+    "FbJMtOawkAo_20_30",
+    "IvxMdjfSvQQ_12_22",
+    "J3MimBwsn_g_5_15",
+    "Lke5mGYGlNE_20_30"
+  ],
+  "included": 157,
+  "no_predictions_used": true,
+  "population_sha256": "d683e8a7c04aab30702b9a0a4170adac6a04c845ef633e9f3582444ce26949d5",
+  "primary_population_unchanged": true,
+  "records": [
+    {
+      "clip_id": "-0bNnlJmBM0_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "d70198c7cf158e60f24019af43e19feb5935ad6a534ee2f11f418b581cca4603"
+    },
+    {
+      "clip_id": "-14BFlDzjS4_6_16",
+      "eligible": false,
+      "minimum_seconds": 9.733333333333333,
+      "receipt_sha256": "25a990276db730d8ba8e98c8f1ce06d62844ec6a27efda9c76b1b03de5376f6a"
+    },
+    {
+      "clip_id": "-3G-bs5JaW8_100_110",
+      "eligible": true,
+      "minimum_seconds": 10.005333333333333,
+      "receipt_sha256": "96e41525b29ed3605806372d812aa3e8f3058f9ce9079399194bab86a2b4680b"
+    },
+    {
+      "clip_id": "-7yHd8yVL7o_10_20",
+      "eligible": false,
+      "minimum_seconds": 9.8,
+      "receipt_sha256": "86759ad4071303a9a225dadb599b8c294a224f38fd38659f6fe9cda4178afd2f"
+    },
+    {
+      "clip_id": "06xprMsre2M_80_90",
+      "eligible": true,
+      "minimum_seconds": 10.005333333333333,
+      "receipt_sha256": "72702894ab5cd388a000e431f0450aaddc7ffb66c251fd047f18e02072aa07a2"
+    },
+    {
+      "clip_id": "0dVXlandefw_4_14",
+      "eligible": false,
+      "minimum_seconds": 9.7097,
+      "receipt_sha256": "60869fa4f65b2106f5406933f60bc3d18c08aa8b214c187925699e89a6753406"
+    },
+    {
+      "clip_id": "0eAGbJEQhJ8_0_10",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "46b6a6b9abd0bcb1e5c416cb545af1b96b372c720690de459a9c793215efa100"
+    },
+    {
+      "clip_id": "0hE-lduyMng_150_160",
+      "eligible": true,
+      "minimum_seconds": 10.005333333333333,
+      "receipt_sha256": "7de3fb660468b77b39330633c389db66edd6de64aa38446990497fbec83a1e50"
+    },
+    {
+      "clip_id": "0ioAyzjtiZI_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "7895e5bfe489d179ecb1f5d2c67377339c4addfb2f5487fa2f91501efbc1c000"
+    },
+    {
+      "clip_id": "0qx_L11zBAY_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.005333333333333,
+      "receipt_sha256": "c6acdef59c1a204ddb80e60bc28980b437f150ac039a20db68f299bc3bb8c15c"
+    },
+    {
+      "clip_id": "0sqE1PT9w4E_0_10",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "a38ee351e67356ece6236a01fe7a2844114fc987baad716ed4c283922a0d579d"
+    },
+    {
+      "clip_id": "0zAFUHzL5kU_23_33",
+      "eligible": true,
+      "minimum_seconds": 9.866666666666667,
+      "receipt_sha256": "896e644d7050a2eda445e964b7381063c90bb4e47ac9109415a312dffd82f449"
+    },
+    {
+      "clip_id": "18eo1PeY1KM_0_10",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "8735d2703dfb8db54e6d20af21111658335388c7b9f782d2c057b689d74f4aa6"
+    },
+    {
+      "clip_id": "1NAoH6dROvo_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "949bb0d459565223d904e0833796deb31e41d6f0325e38b7c578444e47bb13af"
+    },
+    {
+      "clip_id": "1uy12CfHhDk_170_180",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "d3ebe59da25836e4b269958ee5268aa5c220049436be2de7f32761a825058304"
+    },
+    {
+      "clip_id": "2Lg4zowpNxE_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "56461f7baa199c70412ea878d4c591ca402b4a5f6855e3b89af8f9674bbe8af7"
+    },
+    {
+      "clip_id": "2QB4g9ZeJmw_60_70",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "fd3be86457583b5e008fb1a5a05b3014a83e2dc77c68bb2cf71969035380fc59"
+    },
+    {
+      "clip_id": "2UjAPgJudZU_100_110",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "90fb4ca2d7b983c07563a9edf3c17affccd6ceb437fdc314fd274dfedfce8c62"
+    },
+    {
+      "clip_id": "2i82jVZy1pk_100_110",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "e3fad2cf7def09b3690f19bdde7656c0ca638c260cfe2aedf96fb0edeae6f57f"
+    },
+    {
+      "clip_id": "2jzZGsHGIGg_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "ffa85d5907d0e28d22b6b568f7b6e8f0e2b5132ea036f1399fa0ccf7232cb4df"
+    },
+    {
+      "clip_id": "2vxm0s-RdOY_260_270",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "35b8d7daf738cbf752f51e434a024b7a165b3be3b536f049503ad77e7804a243"
+    },
+    {
+      "clip_id": "3-BAZ9IRM1s_530_540",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "2cb6f044ecff0399abe326568af35842f090205b9e4567af4d460376d2e7b2a7"
+    },
+    {
+      "clip_id": "3-Zuj5gO60g_5_15",
+      "eligible": false,
+      "minimum_seconds": 9.733333333333333,
+      "receipt_sha256": "c57379217759cf255914dc84f8b873e3f2d673e7b1735fc4a6292671200963f9"
+    },
+    {
+      "clip_id": "33SlPXN3NPk_0_10",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "82d5063f2a76e03cd7eed307532a08604d944c9b8025bd2485f647e879a37aae"
+    },
+    {
+      "clip_id": "3IVP5Gna8sI_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "ef79942555185db7d6ae157973488da161ba823cba5ffc255f9e39a70abdfc4d"
+    },
+    {
+      "clip_id": "3WETCdylMfY_300_310",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "5fa8c01a3fbaee1ce7db5b078a93379159e296d615a5113c88ce492ecfff4b3e"
+    },
+    {
+      "clip_id": "3xgysBvOy6s_280_290",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "15128e6bd4b73da52cc98ccaed39a00829e1884716b6de31fd72907fe24386a7"
+    },
+    {
+      "clip_id": "4-b0IdcVTqw_20_30",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "a12d0aa5587ba5fa498dd4c113b457c1b5165758723ebfd7c4b1ab37578baead"
+    },
+    {
+      "clip_id": "435H0Ai36E4_40_50",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "f6092a94b665e6566e8c7b84091f1e02d5ff6ce71b7f9e0b543a6f8f9c8b84f4"
+    },
+    {
+      "clip_id": "43JvH6ly2rc_240_250",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "a5d4680f61a635ec37706012e19cc94f6e9d383aa0fe3ee4a71cc7080e57a67e"
+    },
+    {
+      "clip_id": "4R29rXTkzOU_90_100",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "e9f41a9d040af06592f51722e491f137593c5b5b39c117c24f94b6be7a8b2f84"
+    },
+    {
+      "clip_id": "4bSKwakkWIE_0_10",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "70bd58cfb7120ea5136dc8fa8706d7d80ef5f9a838535c95a582caac95fd50b4"
+    },
+    {
+      "clip_id": "4nsff2073p4_80_90",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "6c45c830cd5cc09f979537855acc092119bc6b47329de3805a50dad85d1103a3"
+    },
+    {
+      "clip_id": "4sXCFq_FrPo_100_110",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "8adc0669973579e7657904829dd71bb75f83f4882b76ffe99ca1b3ea9999e309"
+    },
+    {
+      "clip_id": "4zPHNzZiZlU_280_290",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "2eaf1b7ddb82c3533223af80400bb8c8d73355c6c48e416c499f1c122c8532a0"
+    },
+    {
+      "clip_id": "5PRDmll4w5g_60_70",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "d3a2cfad4540256746883b0fed9305799f9f847eb5171b7221b730b14bda7e36"
+    },
+    {
+      "clip_id": "5TpfTyEWr3k_70_80",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "354d7796e976a3fca2eaeef536c88d3725d8c24d3b02b1343592565166faade0"
+    },
+    {
+      "clip_id": "5XPkYYaXgLc_230_240",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "591199577ac72a2d26c9fe4081e70cfbeff939a48a77bf9ee2bbb690cc2318ed"
+    },
+    {
+      "clip_id": "6TRJu1kHIJY_10_20",
+      "eligible": true,
+      "minimum_seconds": 9.987927565392354,
+      "receipt_sha256": "3b422e0edb561d9e1bc7132f935ea02e060fdbd4675f4af76d208c65dd1b028e"
+    },
+    {
+      "clip_id": "6TX5z51nhvQ_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "e46b3cb3c5ec74d1b27ed3d8a94bf2cc98893531922d2db0a468b6c22df8421e"
+    },
+    {
+      "clip_id": "6fgxUTmkGmA_90_100",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "aaac7742ee101a3e4c3cf0cf5d431fdfe9eee90e30c0f325dce71bbd888062bf"
+    },
+    {
+      "clip_id": "6puZFsJvC64_70_80",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "b22e4824e5223088ebb22cf213a63b67edf647561df7b594da8ae6b05be82f04"
+    },
+    {
+      "clip_id": "6pw5sDsjCio_100_110",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "191a5ae45ce837e82d53873b226b0e9987b76d7c7efa1d3350bb8a6dd7f680de"
+    },
+    {
+      "clip_id": "72xG8v65vOU_30_40",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "8292c7460135bf9f2514e99ee554217d656256aba07835d1f8195df092884c0e"
+    },
+    {
+      "clip_id": "7MXZvu6cjuU_90_100",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "d89414a18b35a79e310941938436ec0a73fb012799f2c4edf131ec51d9c2a3a5"
+    },
+    {
+      "clip_id": "7OhK3f4X1VQ_7_17",
+      "eligible": false,
+      "minimum_seconds": 9.542866666666667,
+      "receipt_sha256": "ebeeb477ae95187e8bb3fc00b4cd254f6f4a179418523d923de8381c5781152e"
+    },
+    {
+      "clip_id": "7YChvLYpyUk_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "310fe99299053388ff04bcaee514e439712d26e6cfc6e249f6e4bf7d3c07111e"
+    },
+    {
+      "clip_id": "7bPt8dhIAiU_120_130",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "ad680673bba86961d690893829b52c52188420b4977555134a1b8c0ac1c02888"
+    },
+    {
+      "clip_id": "7g3idUTE1KM_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "fb85b35b482596695969ab8709585c5c0c307b7e89e4eb2dd7306704b205f9ff"
+    },
+    {
+      "clip_id": "7yeWLEus7OI_80_90",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "ce66a0ffd85e2e3fafd26c510b981e875455ec0d6a7b4203b68b2318514ea30c"
+    },
+    {
+      "clip_id": "84vFdTtO2Vk_10_20",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "4be9494a570123a8078a23dcbcea996bceabf8d83660a847f2b1c65aaa49d5fe"
+    },
+    {
+      "clip_id": "8H9V40ek4q8_30_40",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "dcc8c9d58d32139216a82ceb0d8b83e9976848f9c4ef9e93eb019db275641f1d"
+    },
+    {
+      "clip_id": "8OHjU9PCt7Y_0_10",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "5ac78274aa1f46bc8b9d0931567d1c2532ecbedd464f7eb674c454b9a49f217f"
+    },
+    {
+      "clip_id": "8WLIDa9U9Ug_340_350",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "4dc04594bdbcf1b6a6b6c06af2061a6c3a2cde186bb3faa081cc9405075fa2e5"
+    },
+    {
+      "clip_id": "8aDEqlAiLoo_140_150",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "dc2d83c1b6afbbd52e163ce52357e307c91449741da9f0c418548a19a51646fb"
+    },
+    {
+      "clip_id": "8nfl_0VXMZs_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "964f6d6806a62c6d2d8b169d88f8a9085a0e4ebd500597d419283849c00553dc"
+    },
+    {
+      "clip_id": "9-grzj23Bos_0_10",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "e7eadeb07ce4659d70946bd93397bede034dca0b66cb55fde99d38cee4ff430f"
+    },
+    {
+      "clip_id": "9NolcbOJZQo_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "7194226ff64d0ab2a2aabb50877efc6e4ff1e949366b25c9322661b2c9a7a808"
+    },
+    {
+      "clip_id": "9WzF78LNQYQ_180_190",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "76bfcf067894544b33ae7a63375d9d84815e3fb195dcb9995a175fadf4d966ef"
+    },
+    {
+      "clip_id": "9cwBZS6IoQE_29_39",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "8bd041f6f17988d244c1ce32a6be99a011e38e2c2df389b823578e2f0255d903"
+    },
+    {
+      "clip_id": "9qeBzzC27PE_300_310",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "1915f85ac794732939418c1a8a6493e43a1094fcda3c8c953b63d71a154554d1"
+    },
+    {
+      "clip_id": "A-PigXQWChs_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "8e432d4694469d958f7dd26f7a8b2488d3cfdb453e5e5f06767e4e4c3f7eb79f"
+    },
+    {
+      "clip_id": "A2VKrhHv3R8_200_210",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "fc1470d2c322798bd895648adb3ea5250827e258655e4db3e237fb9fa9742aff"
+    },
+    {
+      "clip_id": "A2k8DsBeCvc_40_50",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "4804be0097f9e83c995cc669fb8365eefc5b55fae26f539acd9c4c1ab9d7f9f0"
+    },
+    {
+      "clip_id": "AEmpI-ntHpc_320_330",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "f0da7c2153fe80cb6fd42307390e4f98315fff2e006f3eefc680ce2400b8d388"
+    },
+    {
+      "clip_id": "AGdT1gXPouk_200_210",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "69befb2d1d8fc3831faad346a058dcde68662e8049693a50f7cf19e095c3060b"
+    },
+    {
+      "clip_id": "AIN9E2dwVtg_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "189a4a10a4d639ee75f567ce6448153efe340386b3600bf356e6b04cf8cbd187"
+    },
+    {
+      "clip_id": "AK9paigQCcA_70_80",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "d5e31c56b192a23c2d6eea9398752eec9e7ac3a627f52505e1d598836b3d958e"
+    },
+    {
+      "clip_id": "AO15xf8M-N0_20_30",
+      "eligible": true,
+      "minimum_seconds": 9.978689578188952,
+      "receipt_sha256": "328fa4edaaa267276e077cd415684a1aa5dbc0cc76cc940a9bb16f051919f19d"
+    },
+    {
+      "clip_id": "ATecKAA7Ydc_130_140",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "76e06bceb550ae7db7a5a5a874724f9df82cd1e33e148dca05ecdb71d616cd92"
+    },
+    {
+      "clip_id": "Ae6pZjdGfRY_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "6b7779a95cf218e3f6439c36182a85b6904c7ac48de94f4cc144dc68d0d15f11"
+    },
+    {
+      "clip_id": "AfBK1v5Llss_8_18",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "15261a80aa7b7f67686c7aae9dba9ebfcb8c4c3a3b39d833554a31f49bb95b42"
+    },
+    {
+      "clip_id": "An2wy6lxaVQ_290_300",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "6d88eeeca878243d0690263fc20f7188db72603be4fe2982319090b2107ace06"
+    },
+    {
+      "clip_id": "ArVDnCbQ6mU_30_40",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "593777aab68bda5252b5b96ba3ce649cd63001a58c684822ad9685f60573a1a1"
+    },
+    {
+      "clip_id": "AuM1rU__KQA_360_370",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "89bd5085f9344cb3e8d00d865114f70cd9edc8014a4360324f3e7bc30381a267"
+    },
+    {
+      "clip_id": "AuxLUHyzMoQ_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "ef44c17c27df2ed181255349f57f0f60b4cb34344b78cbbca8ec30ee5dd5afe2"
+    },
+    {
+      "clip_id": "B4FiW4xiK0Q_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "144e4c73c0a2a2ea0e88cc4a695a13b290a35f0c3c41f9359866a154910d2376"
+    },
+    {
+      "clip_id": "B6qzrmrFOms_100_110",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "c5fae47f679d55485e48f366c7fc6566a66084520c9c45f6cc456050d34bcd3d"
+    },
+    {
+      "clip_id": "BHLdOTsouJw_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "0d54b78bbdb0fd558fd64bd946ae1d852a728b131dca459e4d37a4f770364d43"
+    },
+    {
+      "clip_id": "BTrSKQ9EI4o_0_10",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "c679fa071ab5b0f67ed6cee964460becd957e5416b12f3b85c9f6a2467ce3604"
+    },
+    {
+      "clip_id": "B_xS6aJj_Jc_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "bd8531d01490a9ae151159164155d50cb1f1cf5e582d1801e0e417cf615ff463"
+    },
+    {
+      "clip_id": "BaUfQOf2U6w_110_120",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "eef6d629b584444d3d6222358680a6db367fabe7a40a6ca89d1ab26b575d1e2a"
+    },
+    {
+      "clip_id": "BbDf0ZKc4zA_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "470020fcac5a6141e16d2b89fec0e4c8970586869e19cd766aa786f6d9332510"
+    },
+    {
+      "clip_id": "BbiDC4kHcpY_0_10",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "77f8594c9580ebd266548b24aca34e2bb41691ade569386fb1aed21395b1e737"
+    },
+    {
+      "clip_id": "BzwjKmH0J-o_130_140",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "8cad2f53ff2bbc7955849e23cfb98d705bba29d5aa92f5f975061dd32b1974c3"
+    },
+    {
+      "clip_id": "C1Gy-TCPU1k_30_40",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "d0fbcf3231fd75386da20663b8883f8e1c39335cc22a72b624e427d782f164d7"
+    },
+    {
+      "clip_id": "CFODHCyurtc_140_150",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "1492ac020ae721cfe15f9be2c311de030e5bee26ce7a355c041f7041eb474da4"
+    },
+    {
+      "clip_id": "CJ81qB9p4UM_30_40",
+      "eligible": true,
+      "minimum_seconds": 9.97234233181411,
+      "receipt_sha256": "7b7f2db330430eefe844c75f38d05e3b668829a3cafbde308bf0ae63e34e45ea"
+    },
+    {
+      "clip_id": "CSuoHEFbWVs_100_110",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "6327dec18914761f781b64fe39e41f91021bf2bc3eeaa2bb21a1c0f97e7c4dbe"
+    },
+    {
+      "clip_id": "Cg6Rryw1zls_140_150",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "cec15390e5899d8f1b30df0a5e6546b8d073d2eff2c81e481bba6db4c8feb663"
+    },
+    {
+      "clip_id": "CmzO2WG_rK4_10_20",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "89532b6758bca67b78a4a44decfe730306f25f13d8a060d5572e8d64d260e35c"
+    },
+    {
+      "clip_id": "DD0iSzxHJ_Q_0_10",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "e76d2775cc99d30843eea94a3d9d9e550f9d28abac3c9891d25959a1b247a8e3"
+    },
+    {
+      "clip_id": "DG2eXe5Xrp0_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "ab837fda019928c7572e58a62065f29665d7c96a89f5b55f1e4f4892394cbc18"
+    },
+    {
+      "clip_id": "DR8HpVUhdbA_11_21",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "8ea13480efbf34e4013819e49db5538825a6939bb7d13a141e8e517d789fe108"
+    },
+    {
+      "clip_id": "DSwEi6cwPjM_170_180",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "e574a1e16dfabaca046a556d34ef163f3cbd72e04fe22e313a5987fa57d32685"
+    },
+    {
+      "clip_id": "DWV1qTrO7Bs_180_190",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "456e29f93e7bfcd4f245f1b0ba5f1c0664c595042e52730f56c4c0b419df1d81"
+    },
+    {
+      "clip_id": "DgElEEFPRaE_570_580",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "2236764ad856a913ef7d2b312887b3be5b9e36a8a577f5b64de58f4ce9bd48db"
+    },
+    {
+      "clip_id": "Dk4YYDzk6v4_140_150",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "054799bde90204f44559fcc7dc17103e243c26e43d58d51b80a8546d897c1693"
+    },
+    {
+      "clip_id": "Dk9Db7pUggU_120_130",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "45acb3e423e04c2f804cab34c567b1662648bb7361fa9774b801b73f37e22973"
+    },
+    {
+      "clip_id": "Dr4GrylmP9M_390_400",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "94126b1ecb2fcfb2003c563b00ec33a42d9b9b830763dc11e10551cfc26e39f0"
+    },
+    {
+      "clip_id": "DsBUJquZ6po_0_10",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "91c05421e12eef36e152a692a1b4d3d1bc5327bcc3fa6b9914961ef9c2b34fe0"
+    },
+    {
+      "clip_id": "DvgyFP7jxh4_70_80",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "ec2bb99d6d02c24b9014f0774e114d1396ae15c4ed09d1ad86f285283cd97867"
+    },
+    {
+      "clip_id": "DwUr_EwHswo_40_50",
+      "eligible": true,
+      "minimum_seconds": 9.99980603615486,
+      "receipt_sha256": "858a70d743de8d9ba49e22050af9ba8e42041404a0e29b8e0c1bb514afe58a31"
+    },
+    {
+      "clip_id": "E4ZkcNYUHfg_210_220",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "31b2ebbfd7c363fc9974ba5c3adee4b26f56ab8eac9b4bab6f1fc4506d16bc16"
+    },
+    {
+      "clip_id": "EI9OD8CKoYY_20_30",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "af7b5cc25db85d42e4a552d3b57e2756173acbf5eda4e0be91863b102898a419"
+    },
+    {
+      "clip_id": "EMsdkma5MU8_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "183e49652f4609d041c5429c29b6c956299eb8e9a76d70588eab79e8085bf491"
+    },
+    {
+      "clip_id": "EWA0puztuCE_50_60",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "d832fe503f4e5791d6fadbae831acd690c844c50663638c2f9505309b443a9a9"
+    },
+    {
+      "clip_id": "EuWGmg8MBxw_160_170",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "a33d3dc69b54e4c331ad27b868bf2e7a14be554ea39ee878a7db9d476e4aee7a"
+    },
+    {
+      "clip_id": "F-TRR1Qgo9g_90_100",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "37bde1ba14cd20306d045f0fdf814ff5bdc4221dceef0404219d1a2df577b70e"
+    },
+    {
+      "clip_id": "FE0C4xy3YRo_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "210cd00dd3dcd4e7968324e086dc289e6a861e22b0b49d008bfe076670a2e709"
+    },
+    {
+      "clip_id": "FGnW2s4nrYU_60_70",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "a070096e66e5631485ad2abace3c5cfc0309e04b40ffc39a8ed4de16efd36042"
+    },
+    {
+      "clip_id": "FHgIDw8rGtA_150_160",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "e800802f755b8e9560d1454ffcf643c49bc005e394d61070d5145be24968df0f"
+    },
+    {
+      "clip_id": "FbJMtOawkAo_20_30",
+      "eligible": false,
+      "minimum_seconds": 9.766666666666667,
+      "receipt_sha256": "2d86c81123d76007d19ca451702c9eaf245b00545bb07d29c0aed9c9101c2f5c"
+    },
+    {
+      "clip_id": "Fg765IwFFms_50_60",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "b3efa3a613c83dea6072c3f62f6dc3dd8a5077afa460a32ef3b89042a0e3c7bc"
+    },
+    {
+      "clip_id": "GG5XSsexHGk_370_380",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "aabad722c79634fd208b84af8c9fa969ac7ff8cf04af28cef467dc2b3b659d75"
+    },
+    {
+      "clip_id": "GJHdLtKI37w_10_20",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "b5154316c2fca5cd0d70d58fe6e6b93ca523dbc83ffd7ff332b1584cdac4d361"
+    },
+    {
+      "clip_id": "GKZvKWwrDcE_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "a317f6fd066c7d8d3ea2ca6914aee229e37ff1f456cdad25e75d33f4e63ea654"
+    },
+    {
+      "clip_id": "GOtmAPjCWRA_30_40",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "69d704df208a45aaa76e2e744d127677c9419a1dd5d1e193306537bd3f64d66c"
+    },
+    {
+      "clip_id": "GgiYd4ZgsQA_50_60",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "962adbe29da8a8703c1f3f60bd45d7572c0de5fcfe58ae634247e7157d9e4b7b"
+    },
+    {
+      "clip_id": "GkjMWXHp0Ek_150_160",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "59c3df62f3e7b687dff6586b8adb7862d0955355bfc8b8cf4f1eb129fd6bc5e3"
+    },
+    {
+      "clip_id": "GlBya1JAQCE_0_10",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "72dfe11037b2e2ddeb85c1905acd3e860b03c1d0e626d71c49c774e2faea96b0"
+    },
+    {
+      "clip_id": "Gtyp2DtLehs_10_20",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "66f6b7f31c4cdc5fb2936e1dfd38b07ce338628ef40eab75182463d0c383c9f3"
+    },
+    {
+      "clip_id": "GxBAyAeGJFk_40_50",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "d0caa04281a78f104bb7aa6be5c0b34a0038e17361f3ff0f8f85f294267a92bf"
+    },
+    {
+      "clip_id": "Hky1DDrf23A_30_40",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "23f8be86c4288e38be873a23975a8750c6a19078afce7af3fe972c7273dcee75"
+    },
+    {
+      "clip_id": "HlFvWY0asH4_40_50",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "716705e54231a980b7bb16e2381351c74ec079c53399fc07c4dd45956db1c104"
+    },
+    {
+      "clip_id": "Hn5l7jGoTuc_100_110",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "a71a5f8c53d62890230792c5dfd2dad2a23e68dc9fe3b132575ab99f32b558b6"
+    },
+    {
+      "clip_id": "I--0mnbN4JI_10_20",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "efbb1931caf71edc27d6f91281fbe681c7e7e27a616311ed7b98efc502ecd656"
+    },
+    {
+      "clip_id": "I3nMKP3u2Wc_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "88ee89a5b9ad414f325a1aa574149b51d65fb2b06af020fa01f028e99fd30581"
+    },
+    {
+      "clip_id": "ID7NdijmMvE_90_100",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "d7a52d36fe4054a0ce068b69f35244386b09854718a8fb39486a0e4643b7d644"
+    },
+    {
+      "clip_id": "ITP2x6GZGOw_180_190",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "d0ec4a782d34d0ac240b4f275fdbacf300d37c3b0dfe24d468a137fe6376cba9"
+    },
+    {
+      "clip_id": "IUuUEvOBMIs_140_150",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "492003825dc83e4bc3d56e6e71ce98b3f43e714d47e025a60ce5c6ab49f637ba"
+    },
+    {
+      "clip_id": "It4a2G-gbPQ_40_50",
+      "eligible": true,
+      "minimum_seconds": 9.964509964509965,
+      "receipt_sha256": "034d828d05dc40a245baa82a9e35d09769713af49fdfb574eb3ee51ff328468e"
+    },
+    {
+      "clip_id": "IvxMdjfSvQQ_12_22",
+      "eligible": false,
+      "minimum_seconds": 9.571428571428571,
+      "receipt_sha256": "4e6efc6e1abb47a1d2a15abbbd6116e7574f8dc43fd62fd9d9a6722bec047abf"
+    },
+    {
+      "clip_id": "J3MimBwsn_g_5_15",
+      "eligible": false,
+      "minimum_seconds": 9.6,
+      "receipt_sha256": "99273b26ed20198f1410a635332430752966f52d953faeafe174204bcb1d41b9"
+    },
+    {
+      "clip_id": "JCVDz4BeWTg_30_40",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "855b070ee79edf1423089b2db74c0625c5eaca73aea25ff29923704e61fb56e0"
+    },
+    {
+      "clip_id": "Jcn4AhTKLuk_120_130",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "9e8675c72e0c10a8e59cda0ebb0dfb1b8192314375106fda5023712ed3f8e748"
+    },
+    {
+      "clip_id": "Ju4o24LHKl0_30_40",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "15959801d09d7914b30468b66df7c129e5e11baec8a2972af51e0da8f91109e4"
+    },
+    {
+      "clip_id": "K-_lKMeitkU_200_210",
+      "eligible": true,
+      "minimum_seconds": 9.968291666666667,
+      "receipt_sha256": "7550803e0faf57e71f60e7afc106d9b2d51b14a4280ad95195c68bfe58e2bfdb"
+    },
+    {
+      "clip_id": "KFNee9YkgVI_17_27",
+      "eligible": true,
+      "minimum_seconds": 9.9099,
+      "receipt_sha256": "6381636c32bf650bc5da971fc3908b25c298dd0c21059a9af64dbf76c5645a6b"
+    },
+    {
+      "clip_id": "KMEisCK2xjQ_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "58f9b6d8be9f6c4bdf511c6d6a6afe351a71e933e0806fa6be211a4d7eae6ae9"
+    },
+    {
+      "clip_id": "KV4CpfKk7FY_30_40",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "ed9d421e5027d5bd126eaa7f2fd0b45f456477e19d576fad7d8a234071c7913e"
+    },
+    {
+      "clip_id": "KZhSh9lwAoI_20_30",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "b5cc05eb1948a00f8dd4d6cd0c39e74548c5672ab36826ac1a53c7fd828ae1ad"
+    },
+    {
+      "clip_id": "Kw-PLfbmjvQ_30_40",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "0e7eb11c535d92f36095f5c1ac94d2d0c9e5985bbda4a551fb7e22f49a6b3b3d"
+    },
+    {
+      "clip_id": "L2zidDxyBjw_220_230",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "f8fff0180df7d3a960e52d9bbb4149615891301c307e376f46f6b642e5c06cae"
+    },
+    {
+      "clip_id": "LE3ux-hbUEg_160_170",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "c3bc2859bd79fcf505d416648100dbcf201b00788dc89727d6b50a9c7dec51f7"
+    },
+    {
+      "clip_id": "LFW5265aG4w_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "bbe7c71e52e3ebfcb4446f3afa26c11adc89a2c77495544d6098c7154750ce65"
+    },
+    {
+      "clip_id": "LfJH5_vbZuk_170_180",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "5b46fea563a32da69360b23e7f504fbe89ca313f6492c8f36e7f3c44ac36f783"
+    },
+    {
+      "clip_id": "Lke5mGYGlNE_20_30",
+      "eligible": false,
+      "minimum_seconds": 9.776433333333333,
+      "receipt_sha256": "c04a81527fb7270924702df0d9499e2fedb943a10ec110a91f02a5227fc7bc45"
+    },
+    {
+      "clip_id": "MT0Bxc0nkLc_120_130",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "72bd72afd3a4dee098489542256e1fbe0f853e95ad1d3ed264f70c50fec6f1cf"
+    },
+    {
+      "clip_id": "MZVInVyY90o_20_30",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "76d57d218992a7edb5db435eb5a16ed9ed1cf241721acfea2248c8c4c3f7fe6b"
+    },
+    {
+      "clip_id": "Mj3zLi9jRjI_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "02efaa5c4c8683397fa6bdc2072bc307358cc8975d7b78776ed2242899d99857"
+    },
+    {
+      "clip_id": "Mo-Z_28McaI_90_100",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "b57040094f805e2a9aa8becff9337800397977e06e514572d0524c809de5af9d"
+    },
+    {
+      "clip_id": "Mte4VJKUkWQ_240_250",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "4c877d792cd0fc9e486d45f391142e505263c910c60aa3e97dd96e07808c39d0"
+    },
+    {
+      "clip_id": "NDcJ3G22W0w_60_70",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "3d9a8246b4c0e38741a1bbf2167c7a5dbbcf0fe08d53fb7597facbe490eb2906"
+    },
+    {
+      "clip_id": "NZVSQRzo48o_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "16d413d0255e4a920d41da95b63e5a79e7952f3caca86c6c27e83a29c0ea6849"
+    },
+    {
+      "clip_id": "Nh3YTYgtEJs_180_190",
+      "eligible": true,
+      "minimum_seconds": 10.00780045351474,
+      "receipt_sha256": "3c97666b2238fff98cff2bc099942b5007295e25070466c5cd46e5ac369e19f5"
+    },
+    {
+      "clip_id": "Njs1QZwQ5jM_21_31",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "937b9883376a7474be0a6ff028ce4412c9d30b58baed926eb2f95212d13b4d40"
+    },
+    {
+      "clip_id": "NmpQX6IohMY_140_150",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "7200740f38fbece69da25e56290610e255b597e114d41a03dae4901bdcfe77ca"
+    },
+    {
+      "clip_id": "Nox8PbNaydY_60_70",
+      "eligible": true,
+      "minimum_seconds": 9.976633333333334,
+      "receipt_sha256": "9250c46e3ac64232b2ddf5ad8483147847611889d7a20ae8e5a63ed9d89ca52b"
+    },
+    {
+      "clip_id": "O0tHJP8wnRc_70_80",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "9b98994b22cd5c2c8911a8d11cad4d5f661008140611e9cbab7f9a5f1e606190"
+    },
+    {
+      "clip_id": "OAzPNdL-wQI_480_490",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "69da37464094c4c4f50a8efa163ac90bc868821627746bbfd2f1c65634c6da3e"
+    },
+    {
+      "clip_id": "OFtExNYmSfM_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "e916a7cff78f2fbb73cb1fe564db7879921690e53c7328684a450fd2a48a29c6"
+    },
+    {
+      "clip_id": "OJjDafCVsP4_70_80",
+      "eligible": true,
+      "minimum_seconds": 9.988308000668114,
+      "receipt_sha256": "faf8b59e3fc359ae8cb57b6336c5f3719c19e795cb7c29f9e8baf3ef8b9a5e24"
+    },
+    {
+      "clip_id": "OOw5CoIgV00_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "4b07541f52f4527c46d30360367825e36f618b9941403a4a424ae6062ea3e826"
+    },
+    {
+      "clip_id": "OTattrwc_Qc_300_310",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "9cd10bfb93c1593a3d6bf84eeb15f7567e210df8b5b30ae0e0d4f40c44aac32a"
+    },
+    {
+      "clip_id": "OgMQvYOyH4s_30_40",
+      "eligible": true,
+      "minimum_seconds": 10.0,
+      "receipt_sha256": "179df0cc5fcb85ef06d0dfd2a8c9c9f9fd9887bf13543ac64ffe26eb255a4dab"
+    }
+  ],
+  "scope": "Tail-duration sensitivity, not proof that every media frame decodes; primary acquisition validates midpoint coverage",
+  "sensitivity_sha256": "90851d6f5cf53dae73045650055dbc67c2eb17fc1d3ac79079ccb72a38e6e767",
+  "split": "development"
+}

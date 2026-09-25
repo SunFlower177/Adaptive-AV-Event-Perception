@@ -47,6 +47,8 @@ def main():
     parser.add_argument("--baseline-freeze",type=Path,required=True)
     parser.add_argument("--condition-scope",choices=["clean","robust"],default="robust")
     parser.add_argument("--limit",type=int,help="New component integration only; never final selection")
+    parser.add_argument("--resume-from",help="Reuse completed cells from a stopped identical component search")
+    parser.add_argument("--check-resume-only",action="store_true")
     args=parser.parse_args()
     frozen=json.loads(args.baseline_freeze.read_text(encoding="utf-8"))
     parent,_,_,parent_path=read_run(frozen["parent_run"])
@@ -76,11 +78,33 @@ def main():
         "parent_run":frozen["parent_run"],"parent_run_sha256":frozen["parent_run_sha256"],
         "static_fusion_control":"A0-selected is the best tuned fixed gate; copied exactly, not rerun",
         "selection":"Same equal-family criterion; select within declared groups; no confirmation/test data"}
-    configure();lock=frozen["checkpoints"]
+    lock=frozen["checkpoints"];resume=None
+    if args.resume_from:
+        from research.cell_resume import prepare_cell_resume
+        resume=prepare_cell_resume(args.resume_from,config,population,lock,
+            expected_kind="component_validation_sweep",
+            semantic_sources=(*SEMANTIC_SOURCES,"research/component_search.py","research/component_trials.py","research/cell_resume.py"),
+            workspace=ROOT)
+        config["resume"]={key:resume[key] for key in ("parent_run","parent_run_sha256")}
+    if args.check_resume_only:
+        if resume is None:raise ValueError("Resume validation requires a stopped parent")
+        print(json.dumps({"valid":True,"completed_cells":len(resume["completed_cells"]),
+                          "remaining_cells":len(cells)-len(resume["completed_cells"]),"encoder_inference":False}),flush=True)
+        return
+    configure()
     run_id="sweep-components-"+args.condition_scope+"-"+dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%f")
     with RunRecord(run_id,config,population=population,checkpoints=lock,seed=42,kind="component_validation_sweep") as run:
         all_metrics=[];artifacts=[];feature_records=[];reference=None
+        if resume:
+            from research.sweep_resume import copy_completed
+            copy_completed(resume,run.path)
+            all_metrics=list(resume["progress"]["cell_metrics"])
+            artifacts=list(resume["progress"]["trial_artifacts"])
+            feature_records=list(resume["feature_records"])
+            write_json(run.path/"progress.json",resume["progress"])
+            write_json(run.path/"feature_records.json",feature_records)
         for cell in cells:
+            if resume and cell["cell_id"] in resume["completed_cells"]:continue
             spec=cell["corruption"];condition=spec["name"]
             extractor=FrozenFeatures(labels,lock,base["audio_window_seconds"]) if condition=="clean" else \
                 CorruptedFeatures(labels,lock,base["audio_window_seconds"],spec)

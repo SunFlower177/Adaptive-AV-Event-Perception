@@ -1,0 +1,49 @@
+{
+  "annotation_sha256": {
+    "audio": "d5435664668bec6e7eafb39059d2f424ed2682f6b55395262fc3cb691b7d0778",
+    "visual": "e2274af694f3f27e38b840e0cd91a9d8d9ac85280f193e90828d26b22db69abe"
+  },
+  "generator_sha256": "c79fcf5bb87b70f28549d233da736fdfc715faf954264a68df9733fc95023e9e",
+  "interpretation": "Only matching changed; original active-class macro and per-video aggregation retained",
+  "limit": "This audit does not establish identical matching on all possible event representations or populations",
+  "parent_run": "a0-fixed-reexport-20260924T134526306346",
+  "parent_run_sha256": "8a66a3a57ab67e40679ebf0303e071540cfb1634ae780f8ed4c386fdcc849604",
+  "predictions_sha256": "e0076622160e1fc0f150a49287e19d9315b6342662cea21e151fcfca84452a33",
+  "summary": [
+    {
+      "different_clips_above_1e_minus10_pp": 0,
+      "max_absolute_difference": 0.0,
+      "mean_difference": 0.0,
+      "metric": "F_event_a",
+      "n_clips": 100
+    },
+    {
+      "different_clips_above_1e_minus10_pp": 0,
+      "max_absolute_difference": 0.0,
+      "mean_difference": 0.0,
+      "metric": "F_event_av",
+      "n_clips": 100
+    },
+    {
+      "different_clips_above_1e_minus10_pp": 0,
+      "max_absolute_difference": 0.0,
+      "mean_difference": 0.0,
+      "metric": "F_event_v",
+      "n_clips": 100
+    },
+    {
+      "different_clips_above_1e_minus10_pp": 0,
+      "max_absolute_difference": 0.0,
+      "mean_difference": 0.0,
+      "metric": "avg_event_level",
+      "n_clips": 100
+    },
+    {
+      "different_clips_above_1e_minus10_pp": 0,
+      "max_absolute_difference": 7.105427357601002e-15,
+      "mean_difference": -7.105427357601002e-17,
+      "metric": "avg_type_event",
+      "n_clips": 100
+    }
+  ]
+}

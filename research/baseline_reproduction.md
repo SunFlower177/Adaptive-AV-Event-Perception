@@ -114,3 +114,18 @@ prior trial results byte-identically. Completed-cache recovery passed for all
 830 catalogued files. Seven of 28 cells are complete at this documentation
 update; the live progress.json, rather than this timestamped note, is authoritative.
 No final robust scalar setting is frozen before the full grid completes.
+
+## Matching-only audit of saved baseline outputs, 25 September
+
+The pure matching audit retains the original active-class macro and per-video
+aggregation, changing only event assignment to strict one-to-one matching.
+On the saved 100-clip A0-fixed pilot it finds no differences above 1e-10
+percentage points in any of the five event metrics. The report is
+results/processed/failures/a0-fixed-reexport-20260924T134526306346-matching-only.json.
+
+The earlier diagnostic's within-clip/dataset pooled-count scores are additional
+metrics with different aggregation. Their differences from original metrics
+must not be attributed solely to matching. Lack of a general one-to-one
+assignment constraint in code does not establish an empirical metric error on
+this observed binary-event population. Preserve both the implementation
+observation and this negative matching audit.

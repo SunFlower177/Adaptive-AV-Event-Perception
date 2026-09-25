@@ -1,0 +1,11 @@
+{
+  "command": ".venv/Scripts/python.exe -m pytest -q",
+  "log": "results/logs/resumption-ready-tests-20260925.log",
+  "sha256": "190ce366d726c9a053747dd4eb07fbcf42860acea4cedf5eb520610a4d375b9b",
+  "encoding": "utf-16",
+  "passed": 83,
+  "warnings": 2,
+  "seconds": 10.43,
+  "recorded_utc": "2026-09-25T03:15:43.035315+00:00",
+  "warnings_note": "Existing torchvision deprecated video transform modules"
+}
