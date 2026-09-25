@@ -437,3 +437,21 @@ bypasses its optional int16 quantization. This is controlled floating-waveform
 noise stress, not a simulation of ADC saturation. SNR is specified at native
 input rate, before resampling and the encoder frontend. No waveform, feature
 or prediction was regenerated.
+
+
+## Frozen-setting mechanism confirmation, declared before confirmation inference
+
+configs/mechanism_confirmation_protocol.json fixes the held-out joint-head
+diagnostic. Use all available confirmation clips and the frozen A2 settings;
+compare original, safeguarded, bounded, oracle-clean history and matched static.
+Two raw bursts (noise 0 dB and severe blur, bins 2-3, fixed seed 13) and the
+existing early history interventions retain the pilot's intervention design.
+The primary robustness matrix supplies three-realization evidence; this
+mechanism replication uses one fixed realization per clip.
+
+Hold clean candidates fixed and label that privileged condition explicitly.
+Start persistent-state attribution only after current and previous exogenous
+inputs match, with at least three remaining bins. Reuse clean parent caches;
+full-clip noisy caches cannot substitute for raw bursts. The frozen-setting
+execution runner remains to be completed after the main component selection;
+the earlier default-setting 100-clip results remain unchanged.
