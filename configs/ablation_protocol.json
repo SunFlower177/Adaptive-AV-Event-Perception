@@ -54,10 +54,10 @@
     },
     {
       "id": "matched_static_threshold",
-      "change": "delta=0 at the SAME base alpha/tau1/tau2; copy exact already-completed static-grid trial"
+      "change": "delta=0 at the SAME base alpha/tau1/tau2; reuse a prior static result only when configuration, population and condition all match"
     }
   ],
-  "existing_controls": "Fixed/dynamic fusion, hard/soft selection, original/static/safeguarded/bounded recurrence already covered by the core component matrix; reuse outputs",
+  "existing_controls": "Reuse prior control outputs only for identical configurations, populations and conditions; otherwise a matched-setting comparison is a new ablation, not a rerun",
   "streaming_population": "configs/streams_llp_confirmation.json",
   "streaming_factors": [
     {

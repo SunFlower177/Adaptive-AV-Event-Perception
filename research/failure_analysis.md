@@ -113,3 +113,18 @@ positive under the dataset labels. This is a selected failure, not an estimate
 of its prevalence or proof that reliability gating would fix it. The plot was
 visually checked. Its pooled diagnostic F1 values are not the headline original
 Type@segment metric. Final frozen held-out methods still need the same analysis.
+
+## Detection-stage attribution from saved clean results
+
+Generated [stage-attribution table](../results/processed/failures/sweep-static-clean-20260924T140255421225-clean-seed13-full_vocabulary-a0.45-t0.65-r0.85-stages.md)
+from cached arrays and unchanged final predictions. Candidate exclusion is a
+small source of joint missed bins in this clean-selected development sample.
+Verification accounts for most final joint misses while removing many more false
+positive bins. Thus the verifier's precision/recall tradeoff is central to final
+quality; this does not show that verification should be removed.
+
+Main offline A1/A2/A3 retain this same verification rule. Apparent threshold gains
+can also change proposal boundaries or trigger its single-event shortcut and
+all-rejected fallback. Interpret final metrics alongside stage-specific misses
+and false positives. The causal arms have no retrospective verifier, so their
+difference from offline AV2A is not an isolated change in temporal state.

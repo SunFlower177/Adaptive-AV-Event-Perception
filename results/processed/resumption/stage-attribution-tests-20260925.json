@@ -1,0 +1,10 @@
+{
+  "command": ".venv/Scripts/python.exe -m pytest -q",
+  "log": "results/logs/stage-attribution-tests-20260925.log",
+  "sha256": "d8355f619d0b15f68bcd0000fdd900810f0992ed51d9be423a5d98a3e78ac372",
+  "encoding": "utf-16",
+  "passed": 98,
+  "warnings": 16,
+  "seconds": 12.38,
+  "warnings_note": "Existing torchvision and Matplotlib/pyparsing deprecations; no environment changes"
+}

@@ -319,3 +319,13 @@ has completed, without rerunning that experiment:
     python -m research.diagnose_run --run-id sweep-static-clean-20260924T140255421225 --trial-id full_vocabulary-a0.45-t0.65-r0.85 --cell-id clean-seed13 --plot-cases 2
 
 This is clean-selected development evidence, not the pending robust final setting.
+
+Stage attribution from a saved offline matrix (no encoder inference):
+
+    python -m research.audit_detection_stages --run-id MATRIX_RUN --trial-id A0-segment --cell-id clean-seed13
+
+Use the actual stored trial ID. This reads final predictions, reconstructs only
+stage-1 decisions from verified feature arrays, and checks that verification did
+not introduce new bins. It separates known absence, candidate exclusion,
+threshold misses and verification removal. The oracle segment ceiling uses
+ground truth and is not a deployable method.

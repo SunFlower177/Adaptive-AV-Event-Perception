@@ -1,6 +1,6 @@
 # AV2A research execution plan: deadline 31 October 2026
 
-Status: execution started 24 September 2026; no benchmark result yet.
+Status: active execution resumed 25 September 2026; full held-out evaluation pending.
 
 The accepted thread plan defines the science. `goal_objective.md` is the
 deadline-specific scope and takes precedence on priorities, budget and stopping
@@ -10,8 +10,8 @@ rules. The project does not count baseline corrections as research contributions
 
 | Due | Required outcome | Completion evidence | Current status |
 | --- | --- | --- | --- |
-| 30 Sep | Versioned source, isolated environment, dataset manifest, smoke tests, 100-clip pilot | Commit, environment lock, manifests, test/pilot logs and measured compute estimate | Versioned source/environment/manifests and smokes complete; 100-clip AVE and LLP hardware pilots complete; development frozen at 166/200; confirmation acquisition ongoing |
-| 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | A1/A2/A3 and controls smoke-tested; 54-trial clean baseline screen complete; robust selection next |
+| 30 Sep | Versioned source, isolated environment, dataset manifest, smoke tests, 100-clip pilot | Commit, environment lock, manifests, test/pilot logs and measured compute estimate | Versioned source/environment/manifests and smokes complete; 100-clip AVE and LLP hardware pilots complete; LLP frozen at 166 development, 340 confirmation and 950 test; AVE 402 |
+| 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | A1/A2/A3 and controls smoke-tested; 54-trial clean baseline screen complete; full 28-cell robustness selection running |
 | 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | 100-clip real-burst mechanism completed; full held-out matrix pending |
 | 21 Oct | Strict A4/A5, suffix invariance, streaming and AVE transfer | Raw-observation causality tests, latency/memory logs, transfer results | Raw A4/A5 suffix checks pass; transfer quality and continuous streams pending |
 | 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | Pending |

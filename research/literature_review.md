@@ -1,6 +1,6 @@
 # Literature audit (living record)
 
-Last checked: 24 September 2026. Primary proceedings, author papers and official
+Last checked: 25 September 2026. Primary proceedings, author papers and official
 arXiv versions are preferred. Search results are not evidence of absence. This
 execution record carries forward the accepted planning audit; the priority
 papers below were revisited during implementation. This is not an exhaustive
@@ -60,3 +60,31 @@ The items above supersede their earlier review-queue entries. Search acronyms
 with care: TTSA was verified using its complete title in PMLR, not a generic
 acronym hit. Heterogeneous Label Shift still needs full optimization-protocol
 review. No absence-of-prior-work claim follows from this search.
+
+## Online label-shift qualification (25 September 2026)
+
+| Paper | Year / venue | Problem and method | Training required? | Overlap and remaining distinction |
+| --- | --- | --- | --- | --- |
+| [Calibration-Aware Online Adaptation under Label Shift](https://proceedings.mlr.press/v337/jeong26a.html), Jeong, An, Kim and Shin | 2026, UAI, PMLR 337:2480-2516 | Separates a calibrated auxiliary classifier for online prior estimation from the target predictor; decomposes tracking and calibration error | A calibrated auxiliary predictor is required; exact fitting/optimization details remain unverified because the linked primary PDF failed to open | Direct precedent for calibration-aware online prior tracking. The official abstract does not establish multi-label AVEP guarantees under changing sensor quality. Venue and abstract verified; not a full-text review. |
+| [Label Shift Meets Online Learning: Ensuring Consistent Adaptation with Universal Dynamic Regret](https://openaccess.thecvf.com/content/CVPR2025/html/Dai_Label_Shift_Meets_Online_Learning_Ensuring_Consistent_Adaptation_with_Universal_CVPR_2025_paper.html), Dai, Gu, Fan, Xu and Hou | 2025, CVPR, pp.15392-15401 | Convex risk estimation and optimistic online ensemble adaptation under drifting label priors | Uses labeled source data and online optimization; precise updated parameters still require full-text verification | Strong prior art for online adaptation guarantees. Its stated setting preserves class-conditional distributions; it does not directly establish guarantees for sensor-corrupted AVEP. Official indexed abstract/first page reviewed; direct CVF full-text access failed. |
+
+The UAI entry resolves the previously unspecified calibration-aware venue,
+but not the outstanding full-text protocol review. Neither title justifies
+claiming our uncertainty gate is new.
+
+A necessary older foundation is [Detecting and Correcting for Label Shift with
+Black Box Predictors](https://proceedings.mlr.press/v80/lipton18a/lipton18a.pdf)
+(Lipton, Wang and Smola, ICML 2018; primary PDF sections 3-4 reviewed).
+BBSE uses the **joint** source confusion matrix p(prediction, label), not
+necessarily column-normalized conditional confusion. It can use uncalibrated
+predictors under label-shift, label-support and invertibility assumptions.
+Consequently, dividing a confusion estimate by the number of observations is
+not itself a normalization bug, and lack of calibration alone does not refute
+BBSE.
+
+Our inference: AV2A's self-predicted multi-label history, changing threshold
+policy and corrupted class-conditional observations do not automatically meet
+those assumptions. This limits transfer of BBSE guarantees; it does not prove
+that AV2A's heuristic fails. The proposed bounded recurrence is a different
+decision-state heuristic, not a consistent label-prior estimator. Its usefulness
+must be determined by the matched static controls and held-out results.

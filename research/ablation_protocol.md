@@ -19,9 +19,12 @@ only the joint update. Visual-similarity substitution changes only the joint
 temporal factor. Candidate selection and verification are held fixed.
 
 Delta=0 at exactly the shared alpha/tau1/tau2 supplies a matched static readout.
-That fixed-fusion result already exists in the 27-trial static-threshold grid:
-copy its predictions and metrics rather than rerunning it. The independently
-tuned static threshold remains the stronger main comparator. Fixed/dynamic
+On development, that fixed-fusion result exists in the 27-trial static-threshold
+grid: copy its predictions and metrics. On confirmation/test, reuse it only
+if the same configuration was actually evaluated on that same population and
+condition; otherwise it is a new matched-static ablation. Development predictions
+must never substitute for held-out predictions. The independently tuned static
+threshold remains the stronger main comparator. Fixed/dynamic
 fusion, hard selection and original/safeguarded/bounded history comparisons
 also reuse the core matrix; do not create duplicate experiments for their names.
 

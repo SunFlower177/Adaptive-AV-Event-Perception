@@ -4,7 +4,7 @@ Updated 25 September 2026. This is an execution checkpoint, not a completed thes
 
 The original implementation remains unchanged on upstream-snapshot. Research
 changes are isolated on research/reliability-causal-av2a, with a pinned local
-CLIP+CLAP environment. The expanded research regression suite passes 95 tests. The archived
+CLIP+CLAP environment. The expanded research regression suite passes 98 tests. The archived
 test command, log hash and warning count are in results/processed/resumption/.
 
 Completed evidence:
@@ -52,8 +52,9 @@ Novelty remains provisional.
 The nine-setting A4 clean development screen also completed on all 166 clips.
 Causal robustness selection remains pending; no scalar settings are frozen yet.
 Continuous raw 100-second replay is implemented and has unit tests across splice
-boundaries; real-encoder integration runs have not started; the queue is stopped.
-The follow-up queue stopped before any stage started.
+boundaries; real-encoder integration runs have not started. The original paused queue remains
+unchanged; a new queue waits for the resumed static robustness sweep, then derives
+reports and the remaining causal CPU comparisons.
 
 Strict-event/per-class/duration diagnostics and reproducibly selected failure
 plots were generated from the earlier 100-clip baseline pilot. They are
@@ -99,3 +100,13 @@ finding therefore does not establish that A2's adaptation is useful. This is
 development/default-scalar oracle-candidate evidence, not a final rejection of
 every tuned A2 setting. Preserve the negative interpretation and complete the
 already-declared tuned static-threshold comparison; do not expand the search.
+
+## Detection-stage attribution (25 September)
+
+A saved-cache audit of the selected clean development A0 partitions 336 missed
+joint target bins into 7 excluded by candidates, 35 missed at the segment
+threshold, and 294 removed by verification. Verification also removes 6,435
+false-positive joint bins. This is a precision-recall tradeoff, not evidence
+that removing verification improves F1. Main offline arms keep that verifier;
+changes in proposed intervals can still affect its downstream behavior.
+See the stage table linked in failure_analysis.md. No encoders were rerun.
