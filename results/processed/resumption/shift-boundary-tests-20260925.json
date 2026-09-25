@@ -1,0 +1,10 @@
+{
+  "command": ".venv/Scripts/python.exe -m pytest -q",
+  "log": "results/logs/shift-boundary-tests-20260925.log",
+  "sha256": "5490ba343143ebf7d4922278fc05dc6c7e8f5dff4b6fc34989d9a8b254a7532f",
+  "encoding": "utf-16",
+  "passed": 107,
+  "warnings": 16,
+  "seconds": 14.81,
+  "warnings_note": "Existing torchvision and Matplotlib/pyparsing deprecations; no environment changes"
+}

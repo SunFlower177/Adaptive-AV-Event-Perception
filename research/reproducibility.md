@@ -343,3 +343,18 @@ Initialization time is summed across attempts and GPU peak is the maximum
 recorded attempt peak. These are explicitly separate from per-emission timing.
 No real continuous run has yet exercised this resume path; synthetic artifact
 tests verify copying and rejection of tampered, partial or duplicate records.
+
+
+The predeclared temporal-shift boundary sensitivity is available from saved
+outputs:
+
+    python -m research.report_shift_boundaries --run-id FROZEN_MATRIX --trials A0-segment A1 A2 A3 --reference A0-segment
+
+It separates zero-filled boundary-bin false positives from nine-bin interior
+segment F1. Audio/joint targets are empty in filled bins; visual targets retain
+their original labels. Excluding bins from scoring preserves model history,
+candidates and observations; it is not a counterfactual model rerun. The original
+event evaluator hard-codes ten bins, so no nine-bin event F1 is reported.
+Interior contrasts are descriptive, with a different target support from the
+primary full ten-bin scores. These diagnostics cannot replace the main metric
+after seeing a favorable result. The full regression suite passes 107 tests.

@@ -455,3 +455,18 @@ inputs match, with at least three remaining bins. Reuse clean parent caches;
 full-clip noisy caches cannot substitute for raw bursts. The frozen-setting
 execution runner remains to be completed after the main component selection;
 the earlier default-setting 100-clip results remain unchanged.
+
+
+The predeclared temporal-shift boundary sensitivity is available from saved
+outputs:
+
+    python -m research.report_shift_boundaries --run-id FROZEN_MATRIX --trials A0-segment A1 A2 A3 --reference A0-segment
+
+It separates zero-filled boundary-bin false positives from nine-bin interior
+segment F1. Audio/joint targets are empty in filled bins; visual targets retain
+their original labels. Excluding bins from scoring preserves model history,
+candidates and observations; it is not a counterfactual model rerun. The original
+event evaluator hard-codes ten bins, so no nine-bin event F1 is reported.
+Interior contrasts are descriptive, with a different target support from the
+primary full ten-bin scores. These diagnostics cannot replace the main metric
+after seeing a favorable result. The full regression suite passes 107 tests.
