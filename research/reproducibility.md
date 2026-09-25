@@ -257,3 +257,35 @@ Resume requires a stopped producer, matching config/population/checkpoints and
 semantic sources, valid source archive, child output identities and feature
 cache hashes. Completed cells are copied without repeating their inference.
 The same validation helper serves frozen held-out matrices.
+
+## Causal freeze, cache reuse and live stream reports
+
+After both development rankings are complete and reviewed:
+
+    python -m research.freeze_causal --parent-run CAUSAL_ROBUST_RUN --component-freeze configs/frozen/components.json
+
+This creates configs/frozen/causal.json and a4_frozen.yaml/a5_frozen.yaml.
+Run the new development A5 comparison while copying measured A4 outputs:
+
+    python -m research.causal_matrix --parent-run sweep-static-robust-20260925T013740189165 --causal-freeze configs/frozen/causal.json --check-only
+    python -m research.causal_matrix --parent-run sweep-static-robust-20260925T013740189165 --causal-freeze configs/frozen/causal.json
+
+For confirmation/test, substitute the corresponding completed frozen offline
+matrix ID as --parent-run. The causal command performs no encoder inference.
+Use --resume-from STOPPED_CAUSAL_MATRIX to preserve completed cells.
+
+    python -m research.report_causal_matrix --run-id CAUSAL_MATRIX_RUN
+
+Example live evaluation (after the raw integration smoke):
+
+    python -m research.run_continuous --streams configs/streams_llp_confirmation.json --a4-config configs/frozen/a4_frozen.yaml --a5-config configs/frozen/a5_frozen.yaml --causal-freeze configs/frozen/causal.json --purpose evaluation --profile clean --order forward --realization-seed 13
+
+Complete both clean orders at seed 13 and both staged_noise_blur orders at each
+seed 13/37/73. Preserve each distinct run; do not repeat successful replicates.
+
+    python -m research.report_continuous --runs RUN_1 RUN_2 RUN_3 RUN_4 RUN_5 RUN_6 RUN_7 RUN_8
+
+--allow-partial permits an explicitly labeled integration report only. Generated
+JSON/CSV/PNG/PDF summarize paired stream-group effects, processing/memory,
+transition behavior and clean-counterfactual recovery. These commands are
+prepared, not evidence that the experiments have completed.

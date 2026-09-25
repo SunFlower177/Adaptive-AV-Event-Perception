@@ -42,6 +42,7 @@ def main():
     parser.add_argument("--streams",type=Path,required=True)
     parser.add_argument("--a4-config",type=Path,default=ROOT/"configs/a4.yaml")
     parser.add_argument("--a5-config",type=Path,default=ROOT/"configs/a5.yaml")
+    parser.add_argument("--causal-freeze",type=Path,help="Required for evaluation; defaults allowed only for integration smoke")
     parser.add_argument("--profile",choices=["clean","staged_noise_blur"],default="clean")
     parser.add_argument("--order",choices=["forward","reverse"],default="forward")
     parser.add_argument("--realization-seed",type=int,default=13)
@@ -56,6 +57,16 @@ def main():
         groups=groups[:args.limit_streams]
     settings={key:yaml.safe_load(path.read_text(encoding="utf-8")) for key,path in
               (("A4",args.a4_config),("A5",args.a5_config))}
+    frozen=None
+    if args.causal_freeze:
+        frozen=json.loads(args.causal_freeze.read_text(encoding="utf-8"))
+        if settings!=frozen["configs"]:raise ValueError("Continuous settings differ from frozen causal choices")
+        from research.sweep_resume import SEMANTIC_SOURCES
+        for name in (*SEMANTIC_SOURCES,"research/streaming.py"):
+            if sha256(ROOT/name)!=frozen["source_semantic_hashes"][name]:
+                raise ValueError("Frozen streaming semantics changed: "+name)
+    elif args.purpose=="evaluation":
+        raise ValueError("Evaluation requires the development causal freeze")
     labels=labels_for("LLP")
     for name,config in settings.items():
         if config["variant"]!=name or config["dataset"]!="LLP":raise ValueError("Wrong causal config")
@@ -72,11 +83,13 @@ def main():
     config={"dataset":"LLP","split":spec["split"],"purpose":args.purpose,"stream_spec":spec,
             "stream_spec_sha256":sha256(args.streams),"model_configs":settings,"profile":args.profile,
             "order":args.order,"realization_seed":args.realization_seed,"limit_streams":args.limit_streams,
+            "causal_freeze_sha256":sha256(args.causal_freeze) if args.causal_freeze else None,
             "oracle_control":"reset threshold/candidate state at known splice boundaries; continuous audio features preserved",
             "vocabulary_note":"online activation in a supplied category catalogue, not discovery of new category names",
             "latency_protocol":"serial live feature extraction shared by models; no cached clip features; source-open cost reported separately",
             "prefix_record_policy":"Per-observation arrays preserve dtype for later CPU-only controls; no isolated-clip cache substitution"}
     configure();lock=checkpoint_lock()
+    if frozen and lock!=frozen["checkpoints"]:raise ValueError("Frozen encoder identity changed")
     run_id="continuous-"+args.purpose+"-"+dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%f")
     with RunRecord(run_id,config,population=population,checkpoints=lock,seed=42,kind="continuous_stream_"+args.purpose) as run:
         import torch
@@ -160,6 +173,11 @@ def main():
                         "metrics":llp_clip_metrics(tuple(p[:,10*i:10*i+10] for p in predicted),gt[i])})
             artifacts.append({"stream_id":group["stream_id"],"path":output_path.relative_to(run.path).as_posix(),
                               "sha256":sha256(output_path)})
+            write_json(run.path/"progress.json",{"completed_streams":len(artifacts),
+                "stream_artifacts":artifacts,"per_stream":results,"per_clip":clip_results,
+                "transition_summaries":transition_summaries,"transition_events":transitions,
+                "timings":runtime,"replay_wall_timings":wall_times,"source_open_timings":open_times,
+                "model_load_seconds":model_load})
             print(json.dumps({"stream_id":group["stream_id"],"status":"completed","emissions":len(observations)}),flush=True)
             del observations,truth,predicted,gt
         run.finish(metrics={"per_stream":results,"per_clip":clip_results,

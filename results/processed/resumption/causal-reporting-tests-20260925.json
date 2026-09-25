@@ -1,0 +1,10 @@
+{
+  "command": ".venv/Scripts/python.exe -m pytest -q",
+  "log": "results/logs/causal-reporting-tests-20260925.log",
+  "sha256": "da372f26d72f075079a0da5196e0a557ee74e00a0fe1ac8cf75716ff8301ca2b",
+  "encoding": "utf-16",
+  "passed": 92,
+  "warnings": 16,
+  "seconds": 10.6,
+  "warnings_note": "Two existing torchvision warnings plus fourteen Matplotlib/pyparsing deprecations exercised by the new report integration test"
+}

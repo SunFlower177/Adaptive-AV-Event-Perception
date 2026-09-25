@@ -328,3 +328,42 @@ Predeclared 9.85-second duration sensitivities: 157/331/925; compute these from
 saved predictions, not new model runs. Continuous complete-rate groups:
 15/33/91, ten clips per group, 100 seconds per stream. Omitted clips and selection
 rules are recorded in the frozen specs. No quality scores informed these choices.
+
+## Frozen causal evaluation and continuous analysis readiness, 25 September
+
+Prepared and tested the remaining P0 causal reporting path without starting a
+new GPU block. A4 is frozen only after its complete nine-setting, 28-cell
+development ranking; A5 inherits A4 alpha/stage-1 threshold and the joint A3
+development beta/eta/delta. There is no additional A5 scalar search.
+
+The causal matrix reads only existing prefix-local cache arrays. It copies
+already-completed selected A4 development outputs, computes the new A5 outputs,
+and evaluates both on held-out caches once those exist. It supports stopped-cell
+resume and explicitly records any legacy cache whose content hash was first
+recorded at replay rather than original creation. Cached replay is not latency.
+
+Continuous evaluation now requires frozen settings, writes durable progress
+after each complete stream, and records inputs for later CPU-only controls.
+The full report requires eight runs: clean in both orders with seed 13, and
+staged noise/blur in both orders with seeds 13/37/73. It averages replicates
+within stream groups before paired resampling. Missing/duplicate runs cannot
+silently receive the complete-protocol label.
+
+The primary continuous contrast is A5 minus A4 in staged-profile original
+Type@segment F1, with ten clip-slice scores averaged per stream. Full-stream
+strict event metrics, oracle resets, clean performance and transition summaries
+are additional analyses. Processing summaries distinguish measured component
+costs, four-model replay/logging, initialization/source opening, and simulated
+serial backlog after one-second accumulation. They do not measure camera delay.
+
+Recovery uses the matched clean counterfactual only after the final observation
+vectors become exactly identical. Require at least three remaining observed
+bins with no future mismatch; threshold recovery requires every class within
+0.001. Preserve finite-horizon censoring, changed decisions and threshold
+displacement together. Recovery-group exclusions and censored rates are explicit;
+low drift alone remains insufficient evidence for useful adaptation.
+
+Regression evidence: 92 tests passed. Sixteen dependency deprecation warnings
+are recorded (two torchvision; fourteen Matplotlib/pyparsing surfaced by the
+report integration fixture). No packages or main inference modules changed.
+Actual continuous quality/latency/recovery results remain pending.

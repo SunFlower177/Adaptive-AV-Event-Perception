@@ -4,7 +4,7 @@ Updated 25 September 2026. This is an execution checkpoint, not a completed thes
 
 The original implementation remains unchanged on upstream-snapshot. Research
 changes are isolated on research/reliability-causal-av2a, with a pinned local
-CLIP+CLAP environment. The expanded research regression suite passes 83 tests. The archived
+CLIP+CLAP environment. The expanded research regression suite passes 92 tests. The archived
 test command, log hash and warning count are in results/processed/resumption/.
 
 Completed evidence:

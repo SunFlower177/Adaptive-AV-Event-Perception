@@ -26,8 +26,10 @@ development IDs and 449 disjoint confirmation IDs using the recorded seed and
 label-coverage procedure. The frozen available sets contain 166 development
 and 340 confirmation clips, each covering all 25 weak-label categories.
 Acquisition failures and duration exclusions are recorded rather than replaced.
-The official 1,200-ID test list is separate; its availability acquisition has
-resumed and its final usable population is not frozen yet.
+The official 1,200-ID test list is separate. Acquisition is complete, with
+950 usable clips and 250 disclosed failures; no failed clip was replaced.
+The tail-duration sensitivities contain 157/331/925 development/confirmation/test
+clips with minimum probed audio/video duration of 9.85 seconds.
 
 All 402 canonical AVE test clips are available. No AVE result may select
 hyperparameters. Four local first-annotation targets disagree with canonical
@@ -177,9 +179,9 @@ and reverse orders and staged clean/noise/blur/recovery distributions. An oracle
 reset-at-splice control retains continuous audio context while resetting model
 state; it is explicitly privileged.
 
-The current development grouping contains 15 disjoint groups; 16 available
-development clips are omitted by complete-duration, native-rate and grouping
-requirements. Synthetic cuts are controlled stress tests, not natural
+Frozen development/confirmation/test groupings contain 15/33/91 disjoint
+100-second groups, omitting 16/10/40 available clips under complete-audio-duration,
+native-rate and full-group requirements. Synthetic cuts are controlled stress tests, not natural
 long-video generalization. Resample independent stream groups after averaging
 order/realization replicates. Use variable-length strict metrics for the full
 stream and the original LLP metrics only on ten-second summaries.
@@ -226,3 +228,18 @@ configs/ave_test_disjoint_llp.json only as a reporting sensitivity from the same
 saved outputs. Do not rerun encoders for that subset. Transfer is not a fully
 independent replication of LLP evaluation when overlapping sources are retained.
 Do not pool the two datasets as independent observations.
+
+## Preliminary diagnostic result, not held-out efficacy
+
+The saved-score static-control challenge finds the default bounded recurrence
+almost indistinguishable from static thresholds in the existing development
+oracle-candidate diagnostic. Consequently, reduced drift alone cannot support
+adaptive threshold usefulness. The full independently tuned static comparator
+remains necessary. All numerical tables are generated in the linked mechanism
+report; do not generalize this default-setting result to the full declared grid.
+
+The pure event-matching audit of the saved 100-clip corrected baseline changes
+only assignment while retaining original class/video aggregation. It finds no
+measurable metric difference on that sample. Earlier strict pooled-count
+diagnostics use different aggregation, so their differences cannot be attributed
+to event matching alone.
