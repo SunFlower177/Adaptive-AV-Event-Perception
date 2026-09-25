@@ -16,6 +16,7 @@ from research.sweep import condition_cells
 from research.sweep_resume import SEMANTIC_SOURCES,validate_cell_index,copy_completed
 from research.check_integrity import verify_child_artifacts
 from research.runtime import configure
+from research.annotation_eligibility import validate_population
 
 def matrix_cells(scope,dataset):
     cells=condition_cells("clean" if scope=="clean" else "robust")
@@ -38,7 +39,7 @@ def resolved_trials(frozen,dataset,split,backbone,groups=None):
             for group in names]
 
 RESUME_SOURCES=(*SEMANTIC_SOURCES,"research/evaluate_matrix.py","research/component_search.py",
-                "research/evaluate_ave.py","research/encoder_factory.py","research/cell_resume.py")
+                "research/evaluate_ave.py","research/encoder_factory.py","research/cell_resume.py","research/annotation_eligibility.py")
 
 def resume_cells(run_id,config,population,lock):
     from research.cell_resume import prepare_cell_resume
@@ -85,6 +86,7 @@ def main():
     if args.dataset=="LLP" and source_overlap:
         raise ValueError("Held-out source overlaps the development freeze")
     labels=labels_for(args.dataset)
+    annotation_check=validate_population(population,labels) if args.dataset=="LLP" else None
     lock,_=prepare_encoder(trials[0]["config"],labels,cells[0]["corruption"])
     if args.backbone=="clip_clap" and lock!=frozen["checkpoints"]:
         raise ValueError("Primary frozen encoder identity changed")
@@ -95,7 +97,7 @@ def main():
         "cells":cells,"condition_scope":args.condition_scope,"trials":trials,
         "selection":"None; all scalars transferred from frozen development choices",
         "a3_confirmatory_reference":frozen["a3_confirmatory_reference"],
-        "development_source_overlap":source_overlap}
+        "development_source_overlap":source_overlap,"annotation_preflight":annotation_check}
     resume=resume_cells(args.resume_from,config,population,lock) if args.resume_from else None
     if args.check_only:
         print(json.dumps({"valid":True,"clips":len(population),"trials":len(trials),"cells":len(cells),
@@ -106,7 +108,7 @@ def main():
     configure()
     run_id="matrix-"+args.dataset.lower()+"-"+args.split+"-"+dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%f")
     with RunRecord(run_id,config,population=population,checkpoints=lock,seed=42,kind="frozen_evaluation_matrix") as run:
-        rows=[];index=[];records=[];reference=None
+        rows=[];index=[];records=[];reference=None;encoded_index=[]
         if resume:
             copy_completed(resume,run.path)
             rows=list(resume["progress"]["cell_metrics"]);index=list(resume["progress"]["trial_artifacts"])
@@ -147,6 +149,13 @@ def main():
                 if i%10==0 or i==len(population)-1:
                     print(json.dumps({"cell":cell["cell_id"],"finished_clips":i+1,"total":len(population)}),flush=True)
             if extractor._model is not None:reference=extractor
+            # Preserve the completed encoding boundary even if scoring subsequently fails.
+            encoded=run.path/"encoded_cells"/cell["cell_id"]
+            write_json(encoded/"feature_records.json",[r for r in records if r["cell_id"]==cell["cell_id"]])
+            write_json(encoded/"predictions.json",predictions)
+            encoded_index.extend({"cell_id":cell["cell_id"],"path":(encoded/name).relative_to(run.path).as_posix(),
+                                  "sha256":sha256(encoded/name)} for name in ("feature_records.json","predictions.json"))
+            write_json(run.path/"encoded_cells.json",{"stream_artifacts":encoded_index,"artifact_unit":"Full encoded cell before scoring"})
             for trial in trials:
                 name=trial["trial_id"];directory=run.path/"trials"/cell["cell_id"]/name
                 metrics=(evaluate_llp(predictions[name],population,labels,truth_transform=lambda truth:transform_truth(truth,spec))

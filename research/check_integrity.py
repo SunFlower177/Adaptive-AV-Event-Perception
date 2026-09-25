@@ -50,6 +50,10 @@ def main():
                 count,child_errors=verify_child_artifacts(path,{"clip_artifacts":details["clip_artifacts"]})
                 child_files+=count
                 errors.extend({"run_id":run_id,"error":message} for message in child_errors)
+        if (path/"encoded_cells.json").is_file():
+            encoded=json.loads((path/"encoded_cells.json").read_text(encoding="utf-8"))
+            count,child_errors=verify_child_artifacts(path,encoded);child_files+=count
+            errors.extend({"run_id":run_id,"error":message} for message in child_errors)
         snapshot=record.get("source_snapshot")
         if snapshot and sha256(path/"source.zip")!=snapshot["archive_sha256"]:
             errors.append({"run_id":run_id,"error":"source archive identity mismatch"})

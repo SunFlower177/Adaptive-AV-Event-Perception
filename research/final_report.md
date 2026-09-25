@@ -12,9 +12,8 @@ match the official implementation; the supplied snapshot is not described as an
 exact byte copy of every official repository file. The pinned CLIP/CLAP environment
 works on the RTX 5070 Ti. No packages changed during this resumed phase.
 
-The latest full suite passed 123 tests with 16 dependency warnings in 15.05 seconds
-(results/logs/archive-paired-diagnostics-tests-20260925.log); one additional
-verification-trace unit test passed separately. Raw A4/A5
+The latest full suite passed 128 tests with 16 dependency warnings in 13.26 seconds
+(results/logs/annotation-eligibility-tests-20260925.log). Raw A4/A5
 future-suffix checks passed at 2, 4 and 8 seconds, including changed future
 availability, with earlier outputs bitwise identical. Hardware pilots, corruption
 smokes and LanguageBind CPU inference are implementation evidence, not efficacy.
@@ -122,7 +121,7 @@ joint-event prediction are different targets.
 
 ## Remaining P0 work and claims
 
-Run the frozen 340-clip confirmation matrix, then the frozen 950-clip test and
+Run the frozen 339-clip annotation-eligible confirmation matrix, then the 947-clip test and
 historical A0-release/A0-fixed test reproduction. Complete held-out A4/A5 cached-prefix
 comparisons, raw continuous integration and the eight-run confirmation protocol,
 latency/recovery, AVE transfer, representative LanguageBind, frozen mechanism
@@ -158,3 +157,27 @@ exactly. Across all 166 clean development clips, joint fallback occurs in 45
 clips for A0/A1/A2/static and 44 for A3. This motivates reporting the full pipeline,
 not claiming that the verifier should be removed. See failure_analysis.md and
 the generated verification-mode table and paired-case figures.
+
+## Annotation eligibility amendment before held-out scores
+
+The first confirmation attempt failed on a reversed supplied audio interval
+after encoding the clean inputs; no completed cell or inspected held-out score
+exists. Enforce the already implemented strict annotation rule uniformly:
+exclude clips containing any interval outside 0 <= onset < offset <= 10.
+Keep raw labels and available-media manifests unchanged. No inferred relabeling,
+clip replacement, hyperparameter change or metric change is made.
+
+Media availability remains 166/340/950 for LLP; research scoring eligibility is
+166/339/947. The excluded confirmation clip is 8DF2PxdT5tE_390_400.
+Test exclusions are Baue01N86wE_10_20, CaC2xvdLC34_250_260 and
+Gg3pK71kApY_30_40. All four are audio-annotation defects; AVE remains 402.
+The released evaluator's empty-slice treatment is disclosed as a historical
+convention, not used to invent intended ground truth.
+
+Duration-qualified eligible populations are 157/330/922. Original stream groups
+are kept intact only if every member is eligible, leaving 15/32/88 groups
+(150/320/880 clips), with no regrouping. Main continuous confirmation therefore
+uses 32 groups. Derived mechanism/ablation protocols retain all other rules.
+The failed run and its 340 segment/10,258 interval caches are preserved; the
+new run reuses compatible arrays. See annotation_eligibility-20260925.json and
+the latest decision-log entry for exact identities and commands.

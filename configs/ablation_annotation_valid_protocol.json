@@ -1,0 +1,86 @@
+{
+  "annotation_eligibility_amendment": {
+    "original_protocol_sha256": "4e0d9503553ef79b21e1100a8947b5bb33d5de069420865955e538b97e4cefe8",
+    "reason": "Uniform enforcement of the already implemented annotation validator; no scalar/factor/intervention changes",
+    "timing": "After a pre-metric scoring failure and before any completed held-out metric"
+  },
+  "existing_controls": "Reuse prior control outputs only for identical configurations, populations and conditions; otherwise a matched-setting comparison is a new ablation, not a rerun",
+  "interpretation": "Descriptive one-factor mechanism tests and paired intervals, not extra hyperparameter searches; no claim that every gate is necessary",
+  "offline_conditions": [
+    {
+      "name": "clean",
+      "seeds": [
+        13
+      ]
+    },
+    {
+      "name": "noise_0db",
+      "seeds": [
+        13,
+        37,
+        73
+      ]
+    },
+    {
+      "name": "blur_severe",
+      "seeds": [
+        13
+      ]
+    }
+  ],
+  "offline_parent": "A2 selected on complete development grid; A3 repeat only if its incremental benefit is supported",
+  "offline_population": "configs/llp_confirmation_annotation_valid.json",
+  "schema_version": 1,
+  "selection_policy": "Frozen development choices; no retuning or promoting ablation winners using confirmation/test",
+  "status": "predeclared_pending_main_selection",
+  "streaming_factors": [
+    {
+      "change": "Replay W=4 using recorded continuous prefix observations; no re-encoding",
+      "id": "candidate_window_4"
+    },
+    {
+      "change": "Replay W=16 using recorded continuous prefix observations; no re-encoding",
+      "id": "candidate_window_16"
+    },
+    {
+      "change": "beta=0 while retaining bounded state (mathematical fixed gate at selected alpha; record floating-point tolerance)",
+      "id": "a5_fixed_fusion"
+    },
+    {
+      "change": "delta=0 while retaining dynamic fusion; direct test of adaptation versus static readout at same anchor",
+      "id": "a5_static_threshold"
+    }
+  ],
+  "streaming_population": "configs/streams_llp_confirmation_annotation_valid.json",
+  "threshold_factors": [
+    {
+      "change": "Set u_a=u_v=1 in update gates; retain agreement and known availability",
+      "id": "without_uncertainty"
+    },
+    {
+      "change": "Joint update gate=min(u_a,u_v); retain unimodal gates and known availability",
+      "id": "without_agreement"
+    },
+    {
+      "change": "Use positive visual temporal similarity for the joint threshold; leave each unimodal recurrence unchanged",
+      "id": "visual_similarity"
+    },
+    {
+      "change": "Set k=1 in threshold readout and state retention; retain gates and known availability",
+      "id": "without_temporal_similarity"
+    },
+    {
+      "change": "eta=1, so m_t=g_t e_t; readout still uses previous state",
+      "id": "one_step_evidence"
+    },
+    {
+      "change": "Remove only the [0.05,0.95] readout clamp; preserve bounded fixed-anchor state",
+      "id": "without_outer_threshold_clip",
+      "skip_if": "Analytically identical when [tau0-delta,tau0+delta] lies inside [0.05,0.95]"
+    },
+    {
+      "change": "delta=0 at the SAME base alpha/tau1/tau2; reuse a prior static result only when configuration, population and condition all match",
+      "id": "matched_static_threshold"
+    }
+  ]
+}

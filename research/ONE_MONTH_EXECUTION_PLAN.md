@@ -1,6 +1,6 @@
 # AV2A research execution plan: deadline 31 October 2026
 
-Status: active execution resumed 25 September 2026; full held-out evaluation pending.
+Status: active execution; first confirmation scoring attempt failed on invalid supplied intervals. Resume on frozen annotation-eligible 339/947 held-out populations; see latest amendment below.
 
 The accepted thread plan defines the science. `goal_objective.md` is the
 deadline-specific scope and takes precedence on priorities, budget and stopping
@@ -380,3 +380,70 @@ archival preparation now has byte-preservation, changed-input and live-run
 guards; actual final inventory/bundle awaits a safe checkpoint. Main priorities
 remain complete frozen confirmation/test, streaming/AVE, representative
 LanguageBind, required mechanism/ablations and final statistical/thesis report.
+
+## 2026-09-25: confirmation scoring failure and annotation eligibility
+
+The first confirmation attempt, matrix-llp-confirmation-20260925T065616897176,
+encoded all 340 clean clips and then failed during scoring. Zero cells and zero
+complete held-out result tables were committed; no held-out score was inspected.
+The exception is preserved in its terminal record/logs. Per-clip partial metrics
+may have been computed internally before the exception, but were neither saved
+nor used for any decision. The original 270 trials and every completed
+development experiment remain unchanged.
+
+The source audio annotations contain one reversed interval on available
+confirmation media: 8DF2PxdT5tE_390_400, Cheering, [9,0).
+Available test media contain three zero-length rows: Baue01N86wE_10_20 (Dog,
+[1,1)), CaC2xvdLC34_250_260 (Speech, [9,9)), and Gg3pK71kApY_30_40
+(Speech, [10,10)). Two other invalid rows are on unavailable media.
+There are no invalid rows in the development population. The released NumPy
+slicing convention silently makes these intervals empty; their intended
+nonempty labels cannot be inferred reliably.
+
+Decision: enforce the pre-existing strict research validator uniformly, before
+reading held-out scores. Exclude an entire clip if either modality has any
+invalid annotation interval; do not guess labels, replace clips, or alter the
+original CSVs. This is materializing existing annotation eligibility, not
+changing the metric or tuning the model. Preserve the original available-media
+manifests and all raw annotations. The audit and new eligibility report are in
+results/processed/populations/.
+
+Media availability stays 166/340/950 LLP clips (1,456 unique), plus 402 AVE.
+Annotation-eligible research populations are 166/339/947 (1,452 unique).
+Duration-and-annotation sensitivities contain 157/330/922 clips. The new files
+are configs/llp_SPLIT_annotation_valid.json and
+configs/llp_SPLIT_annotation_valid_duration985.json.
+
+Continuous groups retain their existing members/order/IDs and drop entire
+groups containing an invalid clip; no regrouping or replacement.
+The eligible groups are 15/32/88, containing 150/320/880 clips.
+Use configs/streams_llp_SPLIT_annotation_valid.json. Derived mechanism and
+ablation protocol files change only population references and record the
+eligibility amendment; original protocol files remain intact. All factors,
+interventions, scoring rules and frozen scalars are unchanged.
+
+A cache-only recovery verified all 340 segment and 10,258 surviving interval
+caches. Missing in-memory final predictions, combined per-clip timings and
+attempt lists are explicitly unavailable; they are not reconstructed as original
+profiling. Starting a new eligible-population run is necessary because the
+failed attempt has zero complete cells and a different population. Its existing
+arrays are reused; this does not restart the completed development robustness
+sweep or invalidate its frozen choices.
+
+Added label preflight before encoder work to frozen matrices, historical runs
+and continuous streams. Future frozen matrix runs also flush and hash complete
+encoding outputs before scoring, so this failure cannot discard final encoded
+predictions again. All frozen inference/evaluation source hashes still match;
+research/evaluate.py and the original metric functions remain unchanged.
+The full suite passes 128 tests, 16 warnings, in 13.26 seconds. Metadata-only
+preflights pass for the new confirmation/test/stream populations.
+
+Exact next primary command:
+
+    .venv/Scripts/python.exe -m research.evaluate_matrix --component-freeze configs/frozen/components.json --split confirmation --population configs/llp_confirmation_annotation_valid.json --condition-scope robust
+
+Later mechanism/ablation commands must explicitly pass
+--protocol configs/mechanism_confirmation_annotation_valid_protocol.json or
+--protocol configs/ablation_annotation_valid_protocol.json, respectively.
+Historical test execution uses configs/llp_test_annotation_valid.json.
+Do not interpret the four annotation exclusions as acquisition failures.

@@ -140,7 +140,7 @@ class RunRecord:
         self.stdout_log.close();self.stderr_log.close()
         self.record["console_logs"]=["stdout.log","stderr.log"]
         self.record["output_sha256"]={name:sha256(self.path/name) for name in
-            ("metrics.json","predictions.json","diagnostics.json","config.json","population.json","stdout.log","stderr.log")
+            ("metrics.json","predictions.json","diagnostics.json","config.json","population.json","stdout.log","stderr.log","encoded_cells.json")
             if (self.path/name).is_file()}
         self.record["runtime_seconds"] = time.perf_counter() - self.started
         self.record["finished_utc"] = dt.datetime.now(dt.timezone.utc).isoformat()

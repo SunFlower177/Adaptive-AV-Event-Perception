@@ -1,0 +1,29 @@
+{
+  "completed_cells": 0,
+  "completed_heldout_scores_inspected": false,
+  "failed_run": "matrix-llp-confirmation-20260925T065616897176",
+  "failed_run_sha256": "43ae551e67d3cff91b3f4930eaec7ba043608555da225a1a18b27caf0d9a67ab",
+  "failed_runtime_seconds": 1668.423136100002,
+  "failure": "Existing strict annotation validator rejects reversed/zero-length supplied audio intervals",
+  "lost": "Unflushed combined per-clip timings, interval-attempt lists and in-memory final predictions from failed process",
+  "next_command": ".venv/Scripts/python.exe -m research.evaluate_matrix --component-freeze configs/frozen/components.json --split confirmation --population configs/llp_confirmation_annotation_valid.json --condition-scope robust",
+  "original_annotations_unchanged": true,
+  "parameter_freezes_unchanged": true,
+  "preflights": {
+    "confirmation_clips": 339,
+    "confirmation_stream_groups": 32,
+    "encoder_inference": false,
+    "test_clips": 947
+  },
+  "preserved": "Failed record/source archive/config/population/console logs; every surviving input cache",
+  "primary_semantic_sources_unchanged": true,
+  "recovered_interval_caches": 10258,
+  "recovered_segment_caches": 340,
+  "regression": {
+    "log": "results/logs/annotation-eligibility-tests-20260925.log",
+    "passed": 128,
+    "seconds": 13.26,
+    "sha256": "40c222e0cd9df71f88a7a78a1974aac5cd430e21a41ea6e1eae27d9d6d8f3429",
+    "warnings": 16
+  }
+}

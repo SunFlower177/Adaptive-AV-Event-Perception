@@ -21,7 +21,7 @@ and measure what is lost when the same system must emit causal predictions.
 A possible paper contribution would be a supported mechanism analysis plus a
 small effective replacement and a reproducible causal/robustness protocol.
 If A1 fails, remove fusion from the principal method. If A3 does not improve on
-A2, prefer A2. If neither improves task performance, present the negative result
+the best individually supported component, prefer that component. If neither improves task performance, present the negative result
 and reproduction/mechanism findings as the thesis outcome; do not invent an
 accuracy or novelty claim.
 
@@ -34,3 +34,20 @@ behaving almost statically. Online label-shift guarantees in ICML 2018, CVPR
 2025 and UAI 2026 provide relevant prior theory with different assumptions;
 see the qualified review rather than claiming AV2A uses an inherently invalid
 joint-confusion normalization.
+
+## Evidence-conditioned narrative after development selection
+
+The completed development comparisons do not currently justify a new effective
+fusion or threshold method: A1 is essentially tied with tuned A0, A2/A3 trail
+the original/safeguarded controls, and transferred A5 trails A4. This does not
+prove a universal impossibility or replace held-out tests.
+
+A defensible thesis can still ask when apparent confidence, stable threshold
+state and actual event quality disagree, and what the full offline pipeline
+loses under strict streaming constraints. The identified fallback ranking
+mechanism and near-static bounded decisions are empirical explanations to
+validate, not stand-alone novelty claims. A possible paper narrative is a
+reproducible robustness/causality audit with retained negative results; its
+publishability and contribution strength remain provisional. Baseline repairs,
+standard forgetting bounds and merely using dynamic weights do not become
+algorithmic contributions because an improvement claim failed.

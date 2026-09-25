@@ -16,7 +16,7 @@ systematic review or a novelty certification.
 | [DaWin: Training-free Dynamic Weight Interpolation for Robust Adaptation](https://proceedings.iclr.cc/paper_files/paper/2025/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html) | 2025, ICLR | Entropy-driven per-sample interpolation of model parameters | No training of interpolation rule; constituent models may be fine-tuned | Establishes entropy-dependent weighting as prior art. It interpolates models rather than AV event scores, and does not establish this project's threshold or streaming protocol. |
 | [AVTrustBench: Assessing and Enhancing Reliability and Robustness in Audio-Visual LLMs](https://openaccess.thecvf.com/content/ICCV2025/html/Chowdhury_AVTrustBench_Assessing_and_Enhancing_Reliability_and_Robustness_in_Audio-Visual_LLMs_ICCV_2025_paper.html) | 2025, ICCV | AVLLM robustness benchmark and calibrated preference optimization | Benchmark evaluation need not train; CAVPref does | Supports modality-dependency and perturbation evaluation. Its QA tasks and trained remedy differ from training-free segment/event parsing. |
 | [FluxMem: Adaptive Hierarchical Memory for Streaming Video Understanding](https://arxiv.org/abs/2603.02096) | 2026, CVPR acceptance stated on author arXiv record | Adaptive temporal/spatial visual-token compression | Training-free module | Training-free streaming memory is established. It targets video understanding rather than modality-specific AV event threshold feedback. Do not confuse it with other 2026 papers also named FluxMem. |
-| [Heterogeneous Label Shift: Theory and Algorithm](https://proceedings.mlr.press/v267/xu25ab.html) | 2025, ICML | Cross-modal feature heterogeneity and changed label distributions | Full training protocol still to be reviewed here | Relevant assumptions and cross-modal shift theory. The abstract does not establish that ordinary label shift holds under noise, blur or missed observations. |
+| [Heterogeneous Label Shift: Theory and Algorithm](https://proceedings.mlr.press/v267/xu25ab.html) | 2025, ICML | Cross-modal feature heterogeneity and changed label distributions | Yes: trained transformation/classifier/discriminator networks; appendix optimization reviewed | Relevant assumptions and cross-modal shift theory. The abstract does not establish that ordinary label shift holds under noise, blur or missed observations. |
 
 ## Access and review limits
 
@@ -58,8 +58,7 @@ Record newly accepted versions and rerun the audit before the October freeze.
 
 The items above supersede their earlier review-queue entries. Search acronyms
 with care: TTSA was verified using its complete title in PMLR, not a generic
-acronym hit. Heterogeneous Label Shift still needs full optimization-protocol
-review. No absence-of-prior-work claim follows from this search.
+acronym hit. Heterogeneous Label Shift's optimization protocol is qualified below. No absence-of-prior-work claim follows from this search.
 
 ## Online label-shift qualification (25 September 2026)
 
@@ -88,3 +87,16 @@ those assumptions. This limits transfer of BBSE guarantees; it does not prove
 that AV2A's heuristic fails. The proposed bounded recurrence is a different
 decision-state heuristic, not a consistent label-prior estimator. Its usefulness
 must be determined by the matched static controls and held-out results.
+
+## Heterogeneous label-shift optimization check, 25 September
+
+The publisher links OpenReview BY3SSEVcjV. The indexed primary
+[appendix B.1/B.2 and Algorithm 1](https://openreview.net/pdf?id=BY3SSEVcjV)
+explicitly alternate representation/classifier/discriminator optimization and
+regularized importance-weight estimation. The networks use SGD with momentum;
+the described schedule has 20 warm-up and 50 subsequent training epochs.
+This resolves the training-required field. Our inference: it is relevant
+shift/regularization theory, not an already training-free AVEP threshold
+algorithm. This was an indexed-appendix review; direct PDF retrieval encountered
+the same browser challenge, so it is not labeled a complete paper review.
+The UAI 2026 calibration paper's detailed fitting protocol remains unverified.

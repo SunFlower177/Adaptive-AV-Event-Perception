@@ -1,10 +1,11 @@
 # Current limitations
 
-No held-out LLP/AVE quality evaluation, final scalar freeze, representative
-LanguageBind comparison or final hypothesis test is complete. The full-development
-clean screen is complete, and the 28-cell real-media robustness selection sweep
-has resumed. Development searches and integration smokes do not establish
-held-out benchmark quality.
+Baseline/component/causal development selection is complete and immutable.
+The full frozen LLP confirmation matrix is running. Final held-out LLP/AVE
+quality, representative LanguageBind, continuous-stream latency/recovery and
+hypothesis adjudication remain incomplete. Development results do not support
+an efficacy claim for the proposed A1/A2/A3/A5 extensions; preserve the negative
+comparisons while collecting held-out evidence.
 
 The operational environment is a Blackwell-compatible port, not the original
 PyTorch/CUDA environment. Missing and changed YouTube media prevent assuming
@@ -59,3 +60,39 @@ classes contain only two or three usable clips. Scalar selection and fine-graine
 failure rates can be unstable on such support. Do not repair this by replacing
 unavailable clips or tuning on confirmation/test. The class rows overlap because
 clips are multi-label; they are not independent samples.
+
+The selected A5 recurrence needs 45 restored-input observations for its loose
+worst-case threshold-tolerance bound, while the declared stream has ten final
+clean seconds. This does not predict empirical failure to recover, but it
+limits what a censored short suffix can establish. Recovery horizons, valid
+paired groups and censoring must be reported alongside task metrics.
+
+The unchanged offline verifier can magnify proposal changes through its
+all-rejected fallback. Selected exact-cache traces establish examples; the
+clean development frequency is about 27% for the joint head. Removing the
+verifier or changing fallback would change the primary matched pipeline and
+has not been shown to improve its precision-recall tradeoff.
+
+## Annotation eligibility amendment before held-out scores
+
+The first confirmation attempt failed on a reversed supplied audio interval
+after encoding the clean inputs; no completed cell or inspected held-out score
+exists. Enforce the already implemented strict annotation rule uniformly:
+exclude clips containing any interval outside 0 <= onset < offset <= 10.
+Keep raw labels and available-media manifests unchanged. No inferred relabeling,
+clip replacement, hyperparameter change or metric change is made.
+
+Media availability remains 166/340/950 for LLP; research scoring eligibility is
+166/339/947. The excluded confirmation clip is 8DF2PxdT5tE_390_400.
+Test exclusions are Baue01N86wE_10_20, CaC2xvdLC34_250_260 and
+Gg3pK71kApY_30_40. All four are audio-annotation defects; AVE remains 402.
+The released evaluator's empty-slice treatment is disclosed as a historical
+convention, not used to invent intended ground truth.
+
+Duration-qualified eligible populations are 157/330/922. Original stream groups
+are kept intact only if every member is eligible, leaving 15/32/88 groups
+(150/320/880 clips), with no regrouping. Main continuous confirmation therefore
+uses 32 groups. Derived mechanism/ablation protocols retain all other rules.
+The failed run and its 340 segment/10,258 interval caches are preserved; the
+new run reuses compatible arrays. See annotation_eligibility-20260925.json and
+the latest decision-log entry for exact identities and commands.

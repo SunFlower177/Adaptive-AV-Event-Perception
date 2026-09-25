@@ -1,0 +1,21 @@
+{
+  "causal_freeze_sha256": "f5863cf91aa193ca113db91e0c9a8fdb947ddcb357150ac37fa45c422d220ec8",
+  "component_freeze_sha256": "e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997",
+  "interpretation": "Analytic sufficient worst-case horizon after complete current/previous input restoration, not empirical recovery or binary-decision guarantee",
+  "rows": [
+    {
+      "delta": 0.1,
+      "eta": 0.5,
+      "sufficient_worst_case_observed_bins": 9,
+      "threshold_tolerance": 0.001,
+      "variant": "A2"
+    },
+    {
+      "delta": 0.05,
+      "eta": 0.1,
+      "sufficient_worst_case_observed_bins": 45,
+      "threshold_tolerance": 0.001,
+      "variant": "A5"
+    }
+  ]
+}

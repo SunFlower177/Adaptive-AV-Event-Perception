@@ -14,6 +14,7 @@ from research.assets import checkpoint_lock
 from research.audit import llp_rows, llp_labels
 from research.evaluate import evaluate_llp, export_predictions
 from research.runtime import configure
+from research.annotation_eligibility import validate_population
 
 def available_population(split):
     rows = llp_rows("test" if split == "test" else "val")
@@ -67,7 +68,8 @@ def main():
         population = population[:args.limit]
     if not population:
         raise RuntimeError("No verified benchmark media available")
-    config |= {"purpose": args.purpose, "limit": args.limit, "expected_missing_ids": missing,
+    annotation_check=validate_population(population,llp_labels())
+    config |= {"annotation_preflight":annotation_check,"purpose": args.purpose, "limit": args.limit, "expected_missing_ids": missing,
                "expected_population_size":expected_count,"selected_population_size":len(population),
                "coverage_fraction":len(population)/expected_count,
                "frozen_population_file":str(args.population) if args.population else None,

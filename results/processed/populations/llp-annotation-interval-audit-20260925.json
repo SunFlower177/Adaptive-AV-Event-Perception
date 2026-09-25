@@ -1,0 +1,72 @@
+{
+  "issues": [
+    {
+      "available_splits": [
+        "test"
+      ],
+      "event_labels": "Speech",
+      "filename": "CaC2xvdLC34_250_260",
+      "line": 48,
+      "modality": "audio",
+      "offset": "9",
+      "onset": "9"
+    },
+    {
+      "available_splits": [],
+      "event_labels": "Basketball_bounce",
+      "filename": "CSWQ_HzQ_10_20",
+      "line": 66,
+      "modality": "audio",
+      "offset": "9",
+      "onset": "9"
+    },
+    {
+      "available_splits": [
+        "test"
+      ],
+      "event_labels": "Speech",
+      "filename": "Gg3pK71kApY_30_40",
+      "line": 100,
+      "modality": "audio",
+      "offset": "10",
+      "onset": "10"
+    },
+    {
+      "available_splits": [],
+      "event_labels": "Baby_cry_infant_cry",
+      "filename": "H5WcJwyjxIg_2_12",
+      "line": 129,
+      "modality": "audio",
+      "offset": "0",
+      "onset": "0"
+    },
+    {
+      "available_splits": [
+        "test"
+      ],
+      "event_labels": "Dog",
+      "filename": "Baue01N86wE_10_20",
+      "line": 137,
+      "modality": "audio",
+      "offset": "1",
+      "onset": "1"
+    },
+    {
+      "available_splits": [
+        "confirmation"
+      ],
+      "event_labels": "Cheering",
+      "filename": "8DF2PxdT5tE_390_400",
+      "line": 3770,
+      "modality": "audio",
+      "offset": "0",
+      "onset": "9"
+    }
+  ],
+  "no_model_metrics_inspected": true,
+  "reason": "Confirmation scoring failed; raw annotations unmodified",
+  "source_sha256": {
+    "audio": "d5435664668bec6e7eafb39059d2f424ed2682f6b55395262fc3cb691b7d0778",
+    "visual": "e2274af694f3f27e38b840e0cd91a9d8d9ac85280f193e90828d26b22db69abe"
+  }
+}

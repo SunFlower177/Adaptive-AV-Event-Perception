@@ -1,0 +1,221 @@
+{
+  "annotation_sha256": {
+    "audio": "d5435664668bec6e7eafb39059d2f424ed2682f6b55395262fc3cb691b7d0778",
+    "visual": "e2274af694f3f27e38b840e0cd91a9d8d9ac85280f193e90828d26b22db69abe"
+  },
+  "failure_parent": "matrix-llp-confirmation-20260925T065616897176",
+  "issues": [
+    {
+      "event_labels": "Speech",
+      "filename": "CaC2xvdLC34_250_260",
+      "line": 48,
+      "modality": "audio",
+      "offset": "9",
+      "onset": "9",
+      "reasons": [
+        "zero_length"
+      ]
+    },
+    {
+      "event_labels": "Basketball_bounce",
+      "filename": "CSWQ_HzQ_10_20",
+      "line": 66,
+      "modality": "audio",
+      "offset": "9",
+      "onset": "9",
+      "reasons": [
+        "zero_length"
+      ]
+    },
+    {
+      "event_labels": "Speech",
+      "filename": "Gg3pK71kApY_30_40",
+      "line": 100,
+      "modality": "audio",
+      "offset": "10",
+      "onset": "10",
+      "reasons": [
+        "zero_length"
+      ]
+    },
+    {
+      "event_labels": "Baby_cry_infant_cry",
+      "filename": "H5WcJwyjxIg_2_12",
+      "line": 129,
+      "modality": "audio",
+      "offset": "0",
+      "onset": "0",
+      "reasons": [
+        "zero_length"
+      ]
+    },
+    {
+      "event_labels": "Dog",
+      "filename": "Baue01N86wE_10_20",
+      "line": 137,
+      "modality": "audio",
+      "offset": "1",
+      "onset": "1",
+      "reasons": [
+        "zero_length"
+      ]
+    },
+    {
+      "event_labels": "Cheering",
+      "filename": "8DF2PxdT5tE_390_400",
+      "line": 3770,
+      "modality": "audio",
+      "offset": "0",
+      "onset": "9",
+      "reasons": [
+        "reversed"
+      ]
+    }
+  ],
+  "no_completed_heldout_metrics_inspected": true,
+  "original_evaluator_note": "NumPy reversed/empty slices silently label no bins; no intended nonempty duration is inferred",
+  "policy": "Exclude an entire clip if either modality contains any invalid annotation row; no relabeling or replacement",
+  "populations": {
+    "confirmation": {
+      "annotation_eligible": 339,
+      "available": 340,
+      "duration985_and_annotation_eligible": 330,
+      "eligible_population_sha256": "e035dbc1f9991482b5c3d5ae05226c4a954441878bfa03bd4dd71982777f6eed",
+      "excluded_ids": [
+        "8DF2PxdT5tE_390_400"
+      ],
+      "excluded_stream_groups": [
+        {
+          "all_group_clip_ids": [
+            "8DF2PxdT5tE_390_400",
+            "BAYF00tB5mA_0_10",
+            "Nszf2gBWruU_30_40",
+            "8hkevfLlY6U_70_80",
+            "I6Drk3QmQn8_60_70",
+            "3zZ5Tsskz5I_200_210",
+            "EMDr5DqtfwY_30_40",
+            "1ypY7k2Biao_90_100",
+            "NM6U_DyP_0o_30_40",
+            "FB5g9CP-M6w_30_40"
+          ],
+          "invalid_clip_ids": [
+            "8DF2PxdT5tE_390_400"
+          ],
+          "stream_id": "confirmation-032"
+        }
+      ],
+      "original_population_sha256": "ffa124e0aa17b52bacfc311f38dab0d61c3198e2153e28bacac51909e5e7dec3",
+      "preflight": {
+        "annotation_sha256": {
+          "audio": "d5435664668bec6e7eafb39059d2f424ed2682f6b55395262fc3cb691b7d0778",
+          "visual": "e2274af694f3f27e38b840e0cd91a9d8d9ac85280f193e90828d26b22db69abe"
+        },
+        "clips": 339,
+        "policy": "Existing strict 0 <= onset < offset <= 10; labels unchanged"
+      },
+      "stream_clips": 320,
+      "stream_groups": 32
+    },
+    "development": {
+      "annotation_eligible": 166,
+      "available": 166,
+      "duration985_and_annotation_eligible": 157,
+      "eligible_population_sha256": "d683e8a7c04aab30702b9a0a4170adac6a04c845ef633e9f3582444ce26949d5",
+      "excluded_ids": [],
+      "excluded_stream_groups": [],
+      "original_population_sha256": "d683e8a7c04aab30702b9a0a4170adac6a04c845ef633e9f3582444ce26949d5",
+      "preflight": {
+        "annotation_sha256": {
+          "audio": "d5435664668bec6e7eafb39059d2f424ed2682f6b55395262fc3cb691b7d0778",
+          "visual": "e2274af694f3f27e38b840e0cd91a9d8d9ac85280f193e90828d26b22db69abe"
+        },
+        "clips": 166,
+        "policy": "Existing strict 0 <= onset < offset <= 10; labels unchanged"
+      },
+      "stream_clips": 150,
+      "stream_groups": 15
+    },
+    "test": {
+      "annotation_eligible": 947,
+      "available": 950,
+      "duration985_and_annotation_eligible": 922,
+      "eligible_population_sha256": "a4654880bd69d142629152cb200e8948eaf810ff6eba8b1dfcb2d238d863aea3",
+      "excluded_ids": [
+        "Baue01N86wE_10_20",
+        "CaC2xvdLC34_250_260",
+        "Gg3pK71kApY_30_40"
+      ],
+      "excluded_stream_groups": [
+        {
+          "all_group_clip_ids": [
+            "E7FXBV0vbg8_90_100",
+            "NryAmlnxqB0_10_20",
+            "FdKtli_dAaM_20_30",
+            "Okt_lzkMWWU_30_40",
+            "Gg3pK71kApY_30_40",
+            "1easzswv0OM_130_140",
+            "IjgCZlauTl8_40_50",
+            "BJQf1e61WlQ_30_40",
+            "MK0VVTjYX40_190_200",
+            "ArfpBVgOf3o_300_310"
+          ],
+          "invalid_clip_ids": [
+            "Gg3pK71kApY_30_40"
+          ],
+          "stream_id": "test-042"
+        },
+        {
+          "all_group_clip_ids": [
+            "6agI5a-5TGY_270_280",
+            "KXQ0oFeq_8Q_10_20",
+            "Baue01N86wE_10_20",
+            "EjXZSqowaQ8_30_40",
+            "0ZAR-Tbrv3s_150_160",
+            "DOwB4BzrC-8_0_10",
+            "BxgvBWlycvs_30_40",
+            "JVnyQw8ORJQ_10_20",
+            "EmTtADpTbF4_40_50",
+            "2U6aYsjc1UM_130_140"
+          ],
+          "invalid_clip_ids": [
+            "Baue01N86wE_10_20"
+          ],
+          "stream_id": "test-049"
+        },
+        {
+          "all_group_clip_ids": [
+            "CBJX4okej6c_20_30",
+            "CBw20AYBM80_40_50",
+            "IkyrCy-ErUE_0_10",
+            "1H0fdBjsZHc_30_40",
+            "MY2PFDV_S2s_140_150",
+            "KcIu2WxoeiM_0_10",
+            "CDEInOD9GH0_20_30",
+            "D9AngpPyRRg_0_10",
+            "CaC2xvdLC34_250_260",
+            "18Upv_ZinJ0_90_100"
+          ],
+          "invalid_clip_ids": [
+            "CaC2xvdLC34_250_260"
+          ],
+          "stream_id": "test-074"
+        }
+      ],
+      "original_population_sha256": "0096c3ff547cb7845d0e4acab3ab6698c1fc1271dc31004507ae4d71a65ab4ba",
+      "preflight": {
+        "annotation_sha256": {
+          "audio": "d5435664668bec6e7eafb39059d2f424ed2682f6b55395262fc3cb691b7d0778",
+          "visual": "e2274af694f3f27e38b840e0cd91a9d8d9ac85280f193e90828d26b22db69abe"
+        },
+        "clips": 947,
+        "policy": "Existing strict 0 <= onset < offset <= 10; labels unchanged"
+      },
+      "stream_clips": 880,
+      "stream_groups": 88
+    }
+  },
+  "protocols": {
+    "configs/ablation_annotation_valid_protocol.json": "88e558a99beb7148d9cee9b3ffb160eac3383f136e3c07d0e53f403649bb6a44",
+    "configs/mechanism_confirmation_annotation_valid_protocol.json": "7637749fa5b7ef2c3a939b7d1ba3d962d6313171d65bba1bb731a482f4eae348"
+  }
+}

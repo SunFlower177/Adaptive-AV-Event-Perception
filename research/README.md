@@ -3,6 +3,11 @@
 This branch preserves the released AV2A source and adds a reproducible comparison
 of reliability fusion, bounded threshold state and causal observation processing.
 Research efficacy remains unresolved until the frozen held-out studies finish.
+Current LLP scoring populations are 166 development, 339 confirmation and 947
+test clips; media availability remains 166/340/950. Use the annotation_valid
+population/stream/protocol files described in the latest decision log. The first
+confirmation attempt failed on supplied invalid intervals before any completed
+cell; its caches and failure record are preserved.
 
 Start with [the approved objective](goal_objective.md),
 [the deadline and priorities](ONE_MONTH_EXECUTION_PLAN.md), and

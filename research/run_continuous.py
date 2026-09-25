@@ -15,6 +15,7 @@ from research.streaming import CausalAV2A
 from research.evaluate import llp_ground_truth,llp_clip_metrics
 from research.evaluate_ave import event_counts,f1_counts
 from research.runtime import configure
+from research.annotation_eligibility import validate_population
 from research.stream_records import pack_prefix
 from research.transition_metrics import transition_records,transition_summary
 
@@ -82,7 +83,9 @@ def main():
     population=[by_id[key] for key in sorted(used)]
     if len({row["source_id"] for row in population})!=len(population):
         raise ValueError("Repeated source videos need a different stream grouping and cluster protocol")
+    annotation_check=validate_population(population,labels)
     config={"dataset":"LLP","split":spec["split"],"purpose":args.purpose,"stream_spec":spec,
+            "annotation_preflight":annotation_check,
             "stream_spec_sha256":sha256(args.streams),"model_configs":settings,"profile":args.profile,
             "order":args.order,"realization_seed":args.realization_seed,"limit_streams":args.limit_streams,
             "causal_freeze_sha256":sha256(args.causal_freeze) if args.causal_freeze else None,

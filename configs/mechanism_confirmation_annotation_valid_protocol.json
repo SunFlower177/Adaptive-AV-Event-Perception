@@ -1,0 +1,50 @@
+{
+  "annotation_eligibility_amendment": {
+    "original_protocol_sha256": "658481a926cf340db3cec0a11e544d24c2e851ecba20599d3c4ed39fabb1508f",
+    "reason": "Uniform enforcement of the already implemented annotation validator; no scalar/factor/intervention changes",
+    "timing": "After a pre-metric scoring failure and before any completed held-out metric"
+  },
+  "candidate_policy": "Hold clean full-video candidates fixed for every rule; diagnostic oracle, not deployment",
+  "heads": [
+    "combined"
+  ],
+  "history_interventions": [
+    "false_positive_history",
+    "false_negative_history"
+  ],
+  "opportunity_policy": "First eligible time in zero-based bins 1..3, then first eligible category in locked label order, defined using clean original decisions and ground truth",
+  "population": "configs/llp_confirmation_annotation_valid.json",
+  "raw_bursts": [
+    {
+      "active_bins": [
+        2,
+        4
+      ],
+      "name": "noise_0db",
+      "seed": 13
+    },
+    {
+      "active_bins": [
+        2,
+        4
+      ],
+      "name": "blur_severe",
+      "seed": 13
+    }
+  ],
+  "recovery_policy": "Earliest suffix after raw burst where all current vectors and previous audio/visual embeddings match the clean counterfactual; at least three observed bins",
+  "reuse_policy": "Clean segment caches from the completed parent; raw burst caches only when source, corruption, windows and encoder identities match",
+  "rules": [
+    "original",
+    "safeguarded_bbse",
+    "bounded",
+    "oracle_clean_history",
+    "static"
+  ],
+  "scalar_policy": "Use frozen A2 alpha, stage-1 anchor, eta and delta; original/safeguarded/static share alpha and anchor; no retuning",
+  "schema_version": 1,
+  "scope": "Confirmation mechanism replication at frozen settings, not a new optimization block; one fixed raw corruption realization per clip, with realization robustness assessed in the primary three-seed matrix",
+  "source_requirement": "Completed frozen LLP confirmation matrix with the same A2 selection",
+  "static_control": "Same frozen anchor, no temporal state; report accuracy and recall alongside zero structural drift",
+  "status": "predeclared_before_frozen_confirmation"
+}

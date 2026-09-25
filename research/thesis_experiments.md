@@ -273,3 +273,27 @@ changed aggregation. The historical 100-clip negative audit remains intact.
 | engineering_candidate_normalization | 43.37938 | 51.31936 | A0-candidate |
 
 All values are original Type@segment F1 percentages on 166 development clips. The eight-family objective includes clean data. These data selected the scalars; their ranking is not confirmation. A1 is effectively tied with tuned A0, while A2/A3 are lower. A2 has no resolved advantage over tuned static thresholds. A3's fixed held-out comparator is A1. Retain every group for confirmation/test. The complete report is results/processed/selection/sweep-components-robust-20260925T052737642474-groups.json.
+
+## Annotation eligibility amendment before held-out scores
+
+The first confirmation attempt failed on a reversed supplied audio interval
+after encoding the clean inputs; no completed cell or inspected held-out score
+exists. Enforce the already implemented strict annotation rule uniformly:
+exclude clips containing any interval outside 0 <= onset < offset <= 10.
+Keep raw labels and available-media manifests unchanged. No inferred relabeling,
+clip replacement, hyperparameter change or metric change is made.
+
+Media availability remains 166/340/950 for LLP; research scoring eligibility is
+166/339/947. The excluded confirmation clip is 8DF2PxdT5tE_390_400.
+Test exclusions are Baue01N86wE_10_20, CaC2xvdLC34_250_260 and
+Gg3pK71kApY_30_40. All four are audio-annotation defects; AVE remains 402.
+The released evaluator's empty-slice treatment is disclosed as a historical
+convention, not used to invent intended ground truth.
+
+Duration-qualified eligible populations are 157/330/922. Original stream groups
+are kept intact only if every member is eligible, leaving 15/32/88 groups
+(150/320/880 clips), with no regrouping. Main continuous confirmation therefore
+uses 32 groups. Derived mechanism/ablation protocols retain all other rules.
+The failed run and its 340 segment/10,258 interval caches are preserved; the
+new run reuses compatible arrays. See annotation_eligibility-20260925.json and
+the latest decision-log entry for exact identities and commands.

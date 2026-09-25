@@ -260,3 +260,14 @@ call uses one target row, making its implemented ridge coefficient
 bound does not handle undefined normalization/NaNs and does not establish
 statistical validity of the fitted weights. It does rule out claiming an
 unregularized or necessarily singular inverse as the confirmed feedback defect.
+
+## Frozen-setting recovery qualification
+
+The complete development freeze selects A2 eta=0.5, Delta=0.1 and A5 eta=0.1,
+Delta=0.05. At threshold tolerance 0.001, the same sufficient worst-case formula
+gives 9 and 45 observed restored-input bins, respectively. These are bounds,
+not measured delays. The fixed 100-second staged profile has only ten final
+clean seconds, and pure state analysis can start later because the previous
+embedding must also recover. Its horizon cannot establish A5's worst-case
+guarantee. Keep finite-horizon censoring and measured accuracy; do not extend
+the declared protocol after inspecting recovery just to obtain a positive result.
