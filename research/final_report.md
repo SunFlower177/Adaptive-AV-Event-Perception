@@ -28,7 +28,7 @@ Checkpoint 731625a and tag phase-checkpoint-2026-09-24 are preserved. The exact
 resume procedure retained the old 270 trials (540 files) byte-identically and
 reused the original 830 feature caches. The completed baseline sweep contains
 1,512 trial-cell results; the component sweep contains 2,044. Global integrity
-passes 75 terminal records and 8,656 child files. Sixty-six legacy records lack
+passes 77 terminal records and 8,768 child files. Sixty-six legacy records lack
 original output hashes and retain that provenance limitation.
 
 ## Development comparison

@@ -1,5 +1,12 @@
 # AV2A research execution plan: deadline 31 October 2026
 
+## Current live status
+
+See [CURRENT_EXECUTION_STATUS.md](CURRENT_EXECUTION_STATUS.md) for active worker
+identities, guarded continuation and the latest eligible populations. Historical
+entries below preserve the sequence of decisions and may contain earlier counts.
+
+
 Status: active execution; first confirmation scoring attempt failed on invalid supplied intervals. Resume on frozen annotation-eligible 339/947 held-out populations; see latest amendment below.
 
 The accepted thread plan defines the science. `goal_objective.md` is the

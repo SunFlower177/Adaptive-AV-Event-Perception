@@ -71,5 +71,11 @@
     "sweep-static-clean-20260924T140255421225"
   ],
   "terminal_records": 77,
-  "unmanifested_runs": []
+  "unmanifested_runs": [
+    {
+      "process_alive_and_workspace": true,
+      "run_id": "matrix-llp-confirmation-20260925T073854199922",
+      "status": "running"
+    }
+  ]
 }

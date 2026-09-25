@@ -1,0 +1,35 @@
+{
+  "after_core_continuation": "Review final test evidence, then raw continuous smoke and fixed 8-run confirmation protocol",
+  "confirmation_completed_cells": 2,
+  "confirmation_saved_trial_artifacts": 22,
+  "confirmation_total_cells": 28,
+  "goal_metadata_state": "Platform tracker still says paused; explicit user resume authorizes the work. Available API cannot reactivate it.",
+  "indexed_children": 8768,
+  "integrity_errors": [],
+  "legacy_without_output_hashes": 66,
+  "next_major_block": "Frozen 947-clip test and CPU causal replay, automatically gated by complete confirmation reports/integrity",
+  "no_heldout_quality_metrics_inspected_by_agent": true,
+  "recorded_utc": "2026-09-25T08:14:23.614364+00:00",
+  "research_state": "executing; not paused or complete",
+  "terminal_integrity_records": 77,
+  "workers": [
+    {
+      "alive": true,
+      "path": "results/raw/matrix-llp-confirmation-20260925T073854199922/run.json",
+      "process_id": 17612,
+      "status": "running"
+    },
+    {
+      "alive": true,
+      "path": "results/processed/queues/queue-20260925T074833558437.json",
+      "process_id": 14248,
+      "status": "waiting"
+    },
+    {
+      "alive": true,
+      "path": "results/processed/queues/core-test-20260925T080504242528.json",
+      "process_id": 25668,
+      "status": "waiting"
+    }
+  ]
+}
