@@ -230,3 +230,38 @@ records. Prevalence does not show that removing fallback would improve F1.
 The current GPU job is matrix-llp-confirmation-20260925T065616897176 (340 clips,
 11 frozen groups, 28 cells). No partial held-out metric was read or used.
 Do not modify frozen inference semantics during execution.
+
+## 2026-09-25: background-only proxy explanation not supported
+
+Saved-feature stratification covers all 28 development cells at frozen A1 settings.
+Joint-positive and joint-negative equal-eligible-clip score errors both improve
+in 27 cells; known audio unavailability is exactly equal because the two gates
+use the same availability fallback. Their per-cell upper pointwise confidence
+limits are below zero in those same cells. These are exploratory, correlated
+cell diagnostics, not simultaneous evidence or independent replications.
+
+| Condition | Positive-target clips | Positive score-error difference [pointwise 95% CI] | Negative score-error difference [pointwise 95% CI] |
+| --- | ---: | --- | --- |
+| clean-seed13 | 144 | -0.00051868 [-0.00073451, -0.00031136] | -0.00022687 [-0.00027224, -0.00017984] |
+| noise_0db-seed13 | 144 | -0.00072337 [-0.00099396, -0.00046583] | -0.00025999 [-0.00030661, -0.00021311] |
+| blur_severe-seed13 | 144 | -0.00111802 [-0.00158461, -0.00063777] | -0.00028894 [-0.00034429, -0.00023195] |
+
+Negative difference favors A1. Positive strata omit clips without joint-positive
+targets. Pooled-bin means and equal-eligible-clip means are both saved and are
+not confused. All classes enter these raw-score diagnostics before candidate
+filtering, thresholding and verification. Scores remain uncalibrated.
+
+This refutes the specific explanation that overall score-error improvement
+comes only from background at the expense of event-positive targets. It does
+not establish improved task decisions. The observed small score changes and
+verifier-ranking examples remain consistent with score-to-decision mismatch;
+no claim that the verifier universally causes the aggregate result is made.
+No primary metric, model, scalar or held-out analysis changed.
+
+Commands:
+
+    .venv/Scripts/python.exe -m research.audit_reliability_strata --parent-run sweep-components-robust-20260925T052737642474 --trial-id A1-b0.50
+    .venv/Scripts/python.exe -m research.plot_reliability_strata --report results/processed/reliability/sweep-components-robust-20260925T052737642474-trial-A1-b0.50-strata.json
+
+The one targeted stratum-arithmetic test passes. The PNG/PDF figure was
+visually checked, and the plot manifest hashes its report and outputs.

@@ -119,6 +119,14 @@ assumptions, not an alleged unregularized inverse. Confidence scores are
 uncalibrated decisiveness proxies; own-modality correctness and usefulness for
 joint-event prediction are different targets.
 
+
+A saved-feature stratum audit further rules out a purely background-driven
+score-error improvement: A1 improves the equal-eligible-clip squared-score
+error on both joint-positive and joint-negative targets in all 27 nontrivial
+development cells; known audio absence is identical. This exploratory surrogate
+result does not reverse the negative/inconclusive final event-metric findings.
+See failure_analysis.md and the generated reliability-strata figure.
+
 ## Remaining P0 work and claims
 
 Run the frozen 339-clip annotation-eligible confirmation matrix, then the 947-clip test and

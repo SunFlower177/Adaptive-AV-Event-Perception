@@ -1,0 +1,15 @@
+{
+  "generator_sha256": "fb36755bc4b1e3510476d363b82774bc2170909814b9631744461b28ba396450",
+  "outputs": {
+    "results/figures/sweep-components-robust-20260925T052737642474-trial-A1-b0.50-strata.pdf": "ed897f826568eb95b31e041d550f1f3c0254cf9cdc1cffec705c8a97272a7e64",
+    "results/figures/sweep-components-robust-20260925T052737642474-trial-A1-b0.50-strata.png": "a65c10dbb9dbb1caac8df78f671b78e35021571147263ae3a9f07a7fb2616e7f"
+  },
+  "report": "results/processed/reliability/sweep-components-robust-20260925T052737642474-trial-A1-b0.50-strata.json",
+  "report_sha256": "8adc8a076fcb63a07948ad3afe6d1b8852f5ed78c40a8fda65008f7405dac67d",
+  "selected_conditions": [
+    "clean-seed13",
+    "noise_0db-seed13",
+    "blur_severe-seed13"
+  ],
+  "selection": "Same three representative diagnostics as preceding reliability analysis"
+}
