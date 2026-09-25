@@ -662,3 +662,41 @@ hashes retain that provenance limitation; no historical digest is invented.
 The test config keeps the released default scalar settings. Metadata-only
 preflight can run before the GPU becomes available; no test metric is used to
 select a setting. Actual full-population historical inference remains pending.
+
+## Exact archived bytes and Git line endings
+
+The source/config identity guards hash raw bytes. On this Windows workspace,
+research/features.py, research/temporal.py and the frozen baseline JSON have
+CRLF working-file bytes, while their Git blobs have LF bytes. The three pairs
+are text-identical after newline normalization, but their SHA-256 digests differ.
+This was verified read-only on 25 September; active source/cache identities
+remain unchanged.
+
+Historical identity verification requires the archived source/config bytes as
+well as the commit ID. Each completed run's source.zip records those bytes and
+its run.json records the archive digest. For an isolated reproduction, verify
+that digest, extract the archive into a new empty location, and supply the
+recorded media/checkpoints and required annotations at their declared relative
+paths. Evaluation snapshots include the frozen configuration files present
+when that run started. Preserve the original dataset receipts and cached-array
+metadata with any archival handoff.
+
+Do not normalize files in an active run or relax byte guards to reuse a cache
+under a different namespace. Fresh runs can record a new source identity, but
+a historical resume must use its archived bytes. The final P0 handoff still
+needs a complete input/output inventory and byte-preserving bundle; a Git commit
+alone does not preserve every locally ignored source archive, cache or raw run.
+
+## 2026-09-25: candidate-score ceiling hypothesis not supported as an explanation
+
+An exact sample-standardization bound gives maximum sigmoid score
+sigmoid((K-1)/sqrt(K)) for K>=2. An audited small eligible set could therefore
+prevent original-history seeding or force the verifier's best-event fallback.
+But across the selected/default candidate-relative settings, all 28 cells and
+166 clips, the minimum nonempty set is five classes. None of 27,888 recorded
+head/clip/cell/setting rows violates either threshold's theoretical ceiling.
+The impossible-threshold explanation is not supported on this population.
+See normalization_geometry.md and its generated JSON/CSV evidence. This does
+not rule out score-distribution effects or ordinary verifier rejection.
+The primary method and scalar search remain unchanged. Two new targeted
+geometry tests pass; the last full regression suite remains 116 passed.

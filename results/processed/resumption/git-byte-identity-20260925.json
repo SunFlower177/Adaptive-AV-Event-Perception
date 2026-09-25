@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "git_blob_sha256": "b32b571289caf8947ca441ea964a1e69e37a98b4a7f7b3a34b6839e18016bbff",
+      "identical_after_lf_normalization": true,
+      "path": "research/features.py",
+      "working_crlf": 234,
+      "working_sha256": "9955119d696614fcc0b8d9015fe4da5e55fde1db489bda5181dd7cef5917abf4"
+    },
+    {
+      "git_blob_sha256": "5c078b90ff7dd8922eb28adbc2c257bfc0434aa386216c68bb5dffcb4dbff022",
+      "identical_after_lf_normalization": true,
+      "path": "research/temporal.py",
+      "working_crlf": 178,
+      "working_sha256": "f519b7b22fc91e05f73db7addde05438d7f5bbdf759bdc6ce6cdbb43bceff5e7"
+    },
+    {
+      "git_blob_sha256": "499c31b8f917d8f2c52dc88fde5ee83c247ba6280e6f2685cee1e8ac8f748709",
+      "identical_after_lf_normalization": true,
+      "path": "configs/frozen/static_baseline.json",
+      "working_crlf": 3568,
+      "working_sha256": "9b88060149011a7c276e0ceb55e49f0a089d35305ac55c1e64ae45073d4c1c24"
+    }
+  ],
+  "scope": "Read-only newline audit; source/cache identities unchanged"
+}

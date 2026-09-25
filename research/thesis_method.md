@@ -248,3 +248,15 @@ candidate activity is identical on matched observations/settings. Any A5
 transition benefit must come from its decisions, not a claimed faster candidate
 activation rule. These are elementary implementation properties, not novelty
 claims; joint decision recovery still requires empirical evaluation.
+
+For finite scores in [0,1] and binary history, every entry of the averaged
+soft confusion matrix is in [0,1]. Thus ||C||_2 <= ||C||_F <= K and
+
+    condition_2(C^T C + I) <= 1 + K^2.
+
+With at most 25 LLP coordinates this upper bound is 626. The released sequential
+call uses one target row, making its implemented ridge coefficient
+1/min(n_source,n_target)=1, and already uses numpy.linalg.solve. This finite-input
+bound does not handle undefined normalization/NaNs and does not establish
+statistical validity of the fitted weights. It does rule out claiming an
+unregularized or necessarily singular inverse as the confirmed feedback defect.

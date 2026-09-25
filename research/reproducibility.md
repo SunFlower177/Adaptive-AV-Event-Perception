@@ -406,3 +406,27 @@ STOPPED_BASELINE_RUN --check-only, then remove --check-only. Completed raw
 parser clips and generator state are retained. The old 100-clip pilot has no
 per-clip checkpoint index and is not eligible for this new resume path; its
 successful results remain preserved. The test population is disjoint.
+
+## Exact archived bytes and Git line endings
+
+The source/config identity guards hash raw bytes. On this Windows workspace,
+research/features.py, research/temporal.py and the frozen baseline JSON have
+CRLF working-file bytes, while their Git blobs have LF bytes. The three pairs
+are text-identical after newline normalization, but their SHA-256 digests differ.
+This was verified read-only on 25 September; active source/cache identities
+remain unchanged.
+
+Historical identity verification requires the archived source/config bytes as
+well as the commit ID. Each completed run's source.zip records those bytes and
+its run.json records the archive digest. For an isolated reproduction, verify
+that digest, extract the archive into a new empty location, and supply the
+recorded media/checkpoints and required annotations at their declared relative
+paths. Evaluation snapshots include the frozen configuration files present
+when that run started. Preserve the original dataset receipts and cached-array
+metadata with any archival handoff.
+
+Do not normalize files in an active run or relax byte guards to reuse a cache
+under a different namespace. Fresh runs can record a new source identity, but
+a historical resume must use its archived bytes. The final P0 handoff still
+needs a complete input/output inventory and byte-preserving bundle; a Git commit
+alone does not preserve every locally ignored source archive, cache or raw run.

@@ -1,0 +1,11 @@
+{
+  "audit_command": "python -m research.audit_normalization_geometry --run-id sweep-static-robust-20260925T013740189165 --trials candidate_subset-a0.45-t0.65-r0.85 candidate_subset-a0.45-t0.75-r0.75",
+  "audit_exit_code": 0,
+  "completed_prediction_files_changed": false,
+  "encoder_inference": false,
+  "log": "results/logs/normalization-geometry-20260925.log",
+  "log_sha256": "9ba1c0ba59a2d177f8e5846ffcd648bbd4790942186f262ee92b8697d4e14385",
+  "recorded_utc": "2026-09-25T06:39:25.284045+00:00",
+  "targeted_test_command": "python -m pytest tests/test_normalization_geometry.py -q",
+  "targeted_test_evidence": "Exec output: 2 passed in 0.39s; exit code 0"
+}

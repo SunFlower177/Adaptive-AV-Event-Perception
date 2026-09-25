@@ -252,3 +252,17 @@ hashes retain that provenance limitation; no historical digest is invented.
 The test config keeps the released default scalar settings. Metadata-only
 preflight can run before the GPU becomes available; no test metric is used to
 select a setting. Actual full-population historical inference remains pending.
+
+## 2026-09-25: candidate-score ceiling hypothesis not supported as an explanation
+
+An exact sample-standardization bound gives maximum sigmoid score
+sigmoid((K-1)/sqrt(K)) for K>=2. An audited small eligible set could therefore
+prevent original-history seeding or force the verifier's best-event fallback.
+But across the selected/default candidate-relative settings, all 28 cells and
+166 clips, the minimum nonempty set is five classes. None of 27,888 recorded
+head/clip/cell/setting rows violates either threshold's theoretical ceiling.
+The impossible-threshold explanation is not supported on this population.
+See normalization_geometry.md and its generated JSON/CSV evidence. This does
+not rule out score-distribution effects or ordinary verifier rejection.
+The primary method and scalar search remain unchanged. Two new targeted
+geometry tests pass; the last full regression suite remains 116 passed.

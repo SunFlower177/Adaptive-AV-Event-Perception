@@ -313,3 +313,7 @@ snapshot. The historical runner's availability function is AST-identical to
 its archived version. These additions do not invalidate existing feature caches.
 The latest integrity audit checks 74 terminal records and 4,568 child files with
 zero errors; the component sweep is the sole live experiment.
+
+Final P0 archival handoff must preserve raw source/config bytes, run archives,
+input identities and outputs; Git newline conversion is documented in
+reproducibility.md. This is additional to the final tables and thesis text.

@@ -166,3 +166,17 @@ Commands use --run-id sweep-static-robust-20260925T013740189165,
 --trial-id full_vocabulary-a0.45-t0.65-r0.85, --plot-cases 2 and respectively
 --cell-id noise_0db-seed13 / --cell-id blur_severe-seed13 with
 python -m research.diagnose_run. No encoder or task prediction was rerun.
+
+## 2026-09-25: candidate-score ceiling hypothesis not supported as an explanation
+
+An exact sample-standardization bound gives maximum sigmoid score
+sigmoid((K-1)/sqrt(K)) for K>=2. An audited small eligible set could therefore
+prevent original-history seeding or force the verifier's best-event fallback.
+But across the selected/default candidate-relative settings, all 28 cells and
+166 clips, the minimum nonempty set is five classes. None of 27,888 recorded
+head/clip/cell/setting rows violates either threshold's theoretical ceiling.
+The impossible-threshold explanation is not supported on this population.
+See normalization_geometry.md and its generated JSON/CSV evidence. This does
+not rule out score-distribution effects or ordinary verifier rejection.
+The primary method and scalar search remain unchanged. Two new targeted
+geometry tests pass; the last full regression suite remains 116 passed.
