@@ -941,3 +941,33 @@ Commands:
 
 The one targeted stratum-arithmetic test passes. The PNG/PDF figure was
 visually checked, and the plot manifest hashes its report and outputs.
+
+## 2026-09-25: guarded continuation to the frozen test block
+
+configs/continue_frozen_llp_test.json and research/core_continuation.py queue the
+required 947-clip LLP test replication after the complete confirmation follow-up
+queue succeeds. The prerequisite is
+results/processed/queues/queue-20260925T074833558437.json, with exact spec identity.
+The driver verifies all prerequisite stages, frozen input hashes, complete
+primary confirmation report and its five predeclared simultaneous contrasts.
+It records interval signs and clean tradeoffs in its journal without declaring
+a supported method. Independent frozen test replication is required regardless
+of those signs, so no scalar choice depends on the held-out results.
+
+The test block retains all 11 groups and 28 cells. Its reports include the
+922-clip duration sensitivity, shift boundaries, reliability diagnostics and
+CPU-only A4/A5 replay. Existing complete matching runs are reused; a matching
+live run is awaited; stopped cells use the runner's strict --resume-from
+preflight. An OS file lock prevents two copies of this continuation driver.
+Any failed prerequisite, identity check or child stage stops the driver and
+preserves logs/journal state. There is no automatic retry loop, new acquisition,
+method revision, streaming or transfer block in this driver.
+
+Two focused tests pass for prerequisite completion/spec identity and cautious
+interval classification. No full-suite rerun is claimed. Launch command:
+
+    .venv/Scripts/python.exe -m research.core_continuation --spec configs/continue_frozen_llp_test.json
+
+After completion, read its exact test/causal run IDs and all resulting reports,
+update the hypothesis assessment, then continue with raw continuous smoke and
+the fixed eight-run confirmation protocol. The goal remains incomplete.

@@ -1,0 +1,13 @@
+{
+  "confirmation_run": "matrix-llp-confirmation-20260925T073854199922",
+  "input_sha256": {
+    "configs/frozen/causal.json": "f5863cf91aa193ca113db91e0c9a8fdb947ddcb357150ac37fa45c422d220ec8",
+    "configs/frozen/components.json": "e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997",
+    "configs/llp_test_annotation_valid.json": "a4654880bd69d142629152cb200e8948eaf810ff6eba8b1dfcb2d238d863aea3",
+    "configs/llp_test_annotation_valid_duration985.json": "2c992a530b9c6d1693d59623c8ee98c1480a8a99632f724f659fc015ae0c7563"
+  },
+  "max_wait_hours": 24,
+  "policy": "Required frozen test replication regardless of confirmation direction; reuse complete runs and resume stopped cells; never retune or launch streaming/transfer automatically",
+  "prerequisite_queue": "results/processed/queues/queue-20260925T074833558437.json",
+  "prerequisite_spec_sha256": "727c7ab816b23a6ecea9b1a0e090ed6101e86be52c061c6891a8438f0647949c"
+}
