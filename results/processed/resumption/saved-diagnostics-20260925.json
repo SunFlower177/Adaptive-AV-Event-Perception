@@ -1,0 +1,13 @@
+{
+  "active_confirmation_run": "matrix-llp-confirmation-20260925T065616897176",
+  "active_semantic_source_hashes_unchanged": true,
+  "archive_status": "Utility tested on synthetic byte-preservation and tampering fixtures; no final archive built",
+  "causal_completed_run": "matrix-causal-development-20260925T065628901706",
+  "clean_verifier_reconstruction": {
+    "clips": 166,
+    "encoder_inference": false,
+    "exact_final_output_match": true,
+    "methods": 5
+  },
+  "paired_figure_review": "Corrected the colorbar position; verified readable decline and improvement figures after regeneration"
+}

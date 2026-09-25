@@ -2,7 +2,7 @@
 
 Updated 25 September 2026 after complete development selection. This is not a
 completed thesis or a positive-method claim. A1/A2/A3 efficacy is currently
-unsupported by development results; held-out and streaming studies remain pending.
+unsupported by development results; held-out confirmation is active and streaming studies remain pending.
 
 ## Reproduction and evidence status
 
@@ -12,9 +12,9 @@ match the official implementation; the supplied snapshot is not described as an
 exact byte copy of every official repository file. The pinned CLIP/CLAP environment
 works on the RTX 5070 Ti. No packages changed during this resumed phase.
 
-The latest full suite passed 116 tests with 16 dependency warnings in 12.27 seconds
-(results/logs/historical-resume-tests-20260925.log); two additional score-geometry
-tests passed separately. Do not describe this as a full 118-test run. Raw A4/A5
+The latest full suite passed 123 tests with 16 dependency warnings in 15.05 seconds
+(results/logs/archive-paired-diagnostics-tests-20260925.log); one additional
+verification-trace unit test passed separately. Raw A4/A5
 future-suffix checks passed at 2, 4 and 8 seconds, including changed future
 availability, with earlier outputs bitwise identical. Hardware pilots, corruption
 smokes and LanguageBind CPU inference are implementation evidence, not efficacy.
@@ -77,7 +77,9 @@ results/tables/ and results/figures/ under the component run ID.
 
 A4's nine-setting development search selected alpha=0.45, tau1=0.85,
 family mean 33.52373 and clean 40.14530. A5 inherits these base scalars and
-offline A3's beta/eta/Delta without another search. The offline/causal difference
+offline A3's beta/eta/Delta without another search. Frozen cached-prefix A5
+replay now gives family mean 31.34645 and clean 37.61415: A5 minus A4 is
+-2.17728 pp, paired 95% interval [-2.77902, -1.58161], on development only. The offline/causal difference
 also changes candidate/verification policies and must not be called an isolated
 cost of future information.
 
@@ -121,7 +123,7 @@ joint-event prediction are different targets.
 ## Remaining P0 work and claims
 
 Run the frozen 340-clip confirmation matrix, then the frozen 950-clip test and
-historical A0-release/A0-fixed test reproduction. Complete A4/A5 cached-prefix
+historical A0-release/A0-fixed test reproduction. Complete held-out A4/A5 cached-prefix
 comparisons, raw continuous integration and the eight-run confirmation protocol,
 latency/recovery, AVE transfer, representative LanguageBind, frozen mechanism
 replication, required ablations, paired intervals and failure analyses.
@@ -139,3 +141,20 @@ first-of-kind or publication claim. Final handoff must preserve source/config
 bytes, raw run archives, caches and input identities; Git newline conversion
 means the commit alone is insufficient for historical byte-identity checks.
 See reproducibility.md for commands and goal_objective.md for all completion gates.
+
+## Paired failure trace update
+
+A1's proxy improves descriptive score error but changes only five clean clips'
+final joint outputs, with five lost true-positive bins and ten new false-positive
+bins. Audio and visual predictions remain identical to A0 across the entire
+development grid. A2 stays close to the tuned static detector; no resolved task
+benefit over that control follows.
+
+Selected-case reconstruction finds all-rejected-verifier fallback ranking changes.
+A1's extra one-second car interval outranks an unchanged true cheering proposal,
+removing five true-positive bins. A2's selected vacuum-cleaner loss and helicopter
+gain similarly pass through fallback. All cached traces reproduce saved outputs
+exactly. Across all 166 clean development clips, joint fallback occurs in 45
+clips for A0/A1/A2/static and 44 for A3. This motivates reporting the full pipeline,
+not claiming that the verifier should be removed. See failure_analysis.md and
+the generated verification-mode table and paired-case figures.

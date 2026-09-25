@@ -602,3 +602,53 @@ Next: run the frozen LLP confirmation matrix and CPU A5 development replay;
 then review complete confirmation before the frozen 950-clip test, raw streaming,
 AVE transfer and representative LanguageBind work. The October 31 deadline
 and P0/P1/P2 policy remain unchanged.
+
+## 2026-09-25: causal result and saved-output failure diagnosis
+
+The frozen CPU replay matrix-causal-development-20260925T065628901706 completed
+28 cells, copying all selected A4 results and encoding no new features.
+A4/A5 family means are 33.52373/31.34645; clean scores 40.14530/37.61415.
+A5 minus A4 is -2.17728 pp, paired 95% interval [-2.77902, -1.58161].
+This is negative exploratory development evidence, not live latency and not
+a reason to retune A5 after freezing its declared transfer settings.
+
+The selected A1 proxy correlates with joint-target squared-score preference:
+pooled Spearman 0.576 clean, 0.588 at 0 dB noise, 0.597 severe blur (seed 13).
+Mean alpha is 0.4450/0.4425/0.4529. Dynamic-minus-static mean squared-score errors
+are -0.000236/-0.000277/-0.000320. These descriptive surrogate improvements
+do not translate into a resolved final-F1 gain. Scores are not calibrated
+probabilities, and pooling mostly negative class bins can influence this
+surrogate; it is not an alternative primary outcome.
+
+Saved decisions show A1 audio/visual outputs exactly equal A0 in all 28 cells.
+On clean data, A1 changes 15 joint class-bins across five clips: five lost TPs
+and ten added FPs, no beneficial final changes. The all-cell comparison has
+903 changed joint bins, but these repeat the same videos across conditions.
+They must not be treated as 1,162,000 independent observations.
+
+Tuned A2 versus tuned static thresholds changes 45 audio, 17 visual and 12 joint
+bins on clean data, across 11/6/3 clips respectively. Across all repeated cells,
+joint decisions differ at 440 of 1,162,000 supplied-class bins. Background-heavy
+denominators alone do not establish equivalence; the declared paired task
+contrast remains inconclusive.
+
+The paired-case figures select the largest clean joint-F1 decline and gain
+among clips with joint targets, breaking ties by ID. A1 has no clean gain case.
+A cache-only reconstruction reproduces all selected final predictions exactly.
+In 1NAoH6dROvo_30_40, A1 adds car[3,4) at stage 1 while leaving the original
+cheering[0,5) proposal intact. Every interval fails tau2=0.85. The original
+fallback picks cheering (0.760989); the extra car interval scores 0.769031 and
+wins A1's fallback. Five TPs are lost and one FP added. This is a fallback
+ranking change, not a singleton-shortcut example.
+
+A2's selected vacuum-cleaner decline and helicopter improvement also use the
+all-rejected fallback. They demonstrate possible amplification through changed
+intervals, not the population frequency or sign of its effect. A separate
+complete clean audit reconstructs five methods x 166 clips with exact saved
+outputs. Joint fallback occurs in 45/166 clips for A0, A1, A2 and static, and
+44/166 for A3; no single/empty-event bypass occurs in these clean head/trial
+records. Prevalence does not show that removing fallback would improve F1.
+
+The current GPU job is matrix-llp-confirmation-20260925T065616897176 (340 clips,
+11 frozen groups, 28 cells). No partial held-out metric was read or used.
+Do not modify frozen inference semantics during execution.

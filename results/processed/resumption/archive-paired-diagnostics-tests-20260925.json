@@ -1,0 +1,11 @@
+{
+  "additional_trace_unit": "One targeted verification-mode/cache-key test subsequently passed in 0.35 seconds",
+  "command": ".venv/Scripts/python.exe -m pytest tests -q",
+  "log_path": "results/logs/archive-paired-diagnostics-tests-20260925.log",
+  "log_sha256": "a914c4c85813ef39998e049fe17f1f0179d0753f5f494bbdba3c92029af60b49",
+  "no_full_124_test_claim": true,
+  "passed": 123,
+  "real_data_reconstruction": "Five frozen methods x 166 clean development clips reproduce all saved final outputs exactly",
+  "runtime_seconds": 15.05,
+  "warnings": 16
+}

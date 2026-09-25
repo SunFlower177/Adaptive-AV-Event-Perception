@@ -364,3 +364,19 @@ Next: run the frozen LLP confirmation matrix and CPU A5 development replay;
 then review complete confirmation before the frozen 950-clip test, raw streaming,
 AVE transfer and representative LanguageBind work. The October 31 deadline
 and P0/P1/P2 policy remain unchanged.
+
+## Current execution, 25 September
+
+Component and causal scalars are frozen at commit 4e4182b. The confirmation
+matrix is active as matrix-llp-confirmation-20260925T065616897176.
+Frozen A5 development replay is complete and negative versus A4; no efficacy
+claim or post-freeze revision follows. New paired failure traces and the
+complete clean verifier-mode audit use saved arrays only. They identify
+fallback ranking changes as a concrete source of amplification, without
+establishing that removing fallback improves the task.
+
+The full suite passes 123 tests plus one later targeted trace test. Local
+archival preparation now has byte-preservation, changed-input and live-run
+guards; actual final inventory/bundle awaits a safe checkpoint. Main priorities
+remain complete frozen confirmation/test, streaming/AVE, representative
+LanguageBind, required mechanism/ablations and final statistical/thesis report.

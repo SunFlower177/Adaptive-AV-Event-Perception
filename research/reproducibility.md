@@ -430,3 +430,47 @@ under a different namespace. Fresh runs can record a new source identity, but
 a historical resume must use its archived bytes. The final P0 handoff still
 needs a complete input/output inventory and byte-preserving bundle; a Git commit
 alone does not preserve every locally ignored source archive, cache or raw run.
+
+## Local archival and saved-output diagnostics, 25 September
+
+A byte-preserving ZIP64 handoff utility is prepared. It selects source,
+annotations/configs, completed raw outputs, logs, generated reports and explicitly
+listed inputs. It excludes installed environments, package caches, unrelated
+Hugging Face state and incoming downloads. --include-inputs adds acquired media,
+noise, exact feature/corruption caches, pinned model files and required local
+model references. This is a local handoff; it does not authorize public media
+redistribution. Environment recreation still uses the pinned configs/scripts.
+
+At the final safe checkpoint, first pass the existing artifact integrity audit.
+Then inventory, build and independently verify:
+
+    python -m research.check_integrity
+    python -m research.archive_workspace plan --include-inputs --output results/processed/final-archive-inventory.json
+    python -m research.archive_workspace build --manifest results/processed/final-archive-inventory.json --output results/archives/av2a-final-local.zip
+    python -m research.archive_workspace verify --archive results/archives/av2a-final-local.zip
+
+The plan reports exact bytes before copying. Planning/building refuses a running
+experiment or changed terminal record. A changed input aborts publication and
+leaves a clearly named partial archive; completed files are never overwritten.
+Every ZIP member is read back and hashed before the final ZIP is published.
+Raw CRLF bytes are preserved. A core-only inventory without --include-inputs is
+an analysis/source handoff, not a self-contained inference input bundle.
+No final archive has been built yet because confirmation is active.
+
+Four targeted archive tests and the paired-output test pass; the full regression
+suite passes 123 tests with 16 warnings in 15.05 seconds. One additional trace
+unit test passed afterward. The real clean verifier audit also reproduces every
+saved final output for five methods on 166 clips, without encoder execution.
+
+Reproducible selected failure analysis:
+
+    python -m research.compare_saved_predictions --run-id sweep-components-robust-20260925T052737642474 --reference A0-selected --candidate A1-b0.50
+    python -m research.compare_saved_predictions --run-id sweep-components-robust-20260925T052737642474 --reference A0-selected --candidate A2-e0.50-d0.10
+    python -m research.compare_saved_predictions --run-id sweep-components-robust-20260925T052737642474 --reference static-a0.45-t0.65-r0.85 --candidate A2-e0.50-d0.10 --plot-per-direction 0
+    python -m research.trace_verification --comparison-report results/processed/failures/sweep-components-robust-20260925T052737642474-compare-A1-b0.50-vs-A0-selected.json
+    python -m research.trace_verification --comparison-report results/processed/failures/sweep-components-robust-20260925T052737642474-compare-A2-e0.50-d0.10-vs-A0-selected.json
+    python -m research.audit_verification_modes --run-id sweep-components-robust-20260925T052737642474 --trials A0-selected A1-b0.50 A2-e0.50-d0.10 A3-b0.50-e0.10-d0.05 static-a0.45-t0.65-r0.85 --cell clean-seed13
+
+Interval hashes are first durably catalogued by these traces/audits; recorded
+segment hashes are checked, and final predictions must match saved outputs
+exactly. Missing intervals cannot trigger new encoding.

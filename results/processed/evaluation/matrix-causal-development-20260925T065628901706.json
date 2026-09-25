@@ -1,0 +1,1446 @@
+{
+  "causal_freeze_sha256": "f5863cf91aa193ca113db91e0c9a8fdb947ddcb357150ac37fa45c422d220ec8",
+  "comparisons": [
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -3.2043925702811267,
+      "ci95_low": -8.050552208835342,
+      "family": "clean",
+      "mean_difference": -5.613119143239625,
+      "metric": "F_event_a",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -2.621882345851661,
+      "ci95_low": -5.855032730126855,
+      "family": "family_mean",
+      "mean_difference": -4.239770092273857,
+      "metric": "F_event_a",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -2.5232597054886226,
+      "ci95_low": -12.485860107095046,
+      "family": "clean",
+      "mean_difference": -7.526773761713521,
+      "metric": "F_event_av",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -4.62306141729617,
+      "ci95_low": -10.142964018773506,
+      "family": "family_mean",
+      "mean_difference": -7.354490382163575,
+      "metric": "F_event_av",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -0.9277885350927529,
+      "ci95_low": -4.099457353222413,
+      "family": "clean",
+      "mean_difference": -2.472509083954867,
+      "metric": "F_event_v",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.5379753886578065,
+      "ci95_low": -3.7933695346863647,
+      "family": "family_mean",
+      "mean_difference": -2.627418403773825,
+      "metric": "F_event_v",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.9910872732125044,
+      "ci95_low": -4.215092183697003,
+      "family": "clean",
+      "mean_difference": -3.06447778371153,
+      "metric": "F_seg_a",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.6350342180087702,
+      "ci95_low": -3.2251316679184097,
+      "family": "family_mean",
+      "mean_difference": -2.3863679018800834,
+      "metric": "F_seg_a",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.4910189835308267,
+      "ci95_low": -5.5963629357312445,
+      "family": "clean",
+      "mean_difference": -3.4984766753948744,
+      "metric": "F_seg_av",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.9085773522693166,
+      "ci95_low": -4.033492116855788,
+      "family": "family_mean",
+      "mean_difference": -2.9394315618556126,
+      "metric": "F_seg_av",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -0.07331799830966365,
+      "ci95_low": -1.901293914886682,
+      "family": "clean",
+      "mean_difference": -1.030487766253807,
+      "metric": "F_seg_v",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -0.5426566493908519,
+      "ci95_low": -1.8194670755951527,
+      "family": "family_mean",
+      "mean_difference": -1.206046270823132,
+      "metric": "F_seg_v",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.301208920706822,
+      "ci95_low": -2.6604561675706715,
+      "family": "clean",
+      "mean_difference": -1.9430289568637304,
+      "metric": "avg_event",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.2685825623263705,
+      "ci95_low": -2.2996187396674337,
+      "family": "family_mean",
+      "mean_difference": -1.7588617645602942,
+      "metric": "avg_event",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -2.177285239860542,
+      "ci95_low": -4.993868045879664,
+      "family": "clean",
+      "mean_difference": -3.5725848623869285,
+      "metric": "avg_event_level",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.9505643585606316,
+      "ci95_low": -3.8834002993139545,
+      "family": "family_mean",
+      "mean_difference": -2.908471147359737,
+      "metric": "avg_event_level",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.6205748899989247,
+      "ci95_low": -3.490572615912893,
+      "family": "clean",
+      "mean_difference": -2.5311474084534034,
+      "metric": "avg_type",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.6460280652374752,
+      "ci95_low": -3.284902017070976,
+      "family": "noise",
+      "mean_difference": -2.454604851900007,
+      "metric": "avg_type",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.083751431570071,
+      "ci95_low": -2.3024724845055418,
+      "family": "audio_dropout",
+      "mean_difference": -1.6851301245650532,
+      "metric": "avg_type",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -0.06994737713513449,
+      "ci95_low": -0.95890838773132,
+      "family": "audio_failure",
+      "mean_difference": -0.5174757290506888,
+      "metric": "avg_type",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -2.0251069906939914,
+      "ci95_low": -3.6587237264266395,
+      "family": "blur",
+      "mean_difference": -2.8190368758243984,
+      "metric": "avg_type",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -2.172123733356931,
+      "ci95_low": -3.7271046781474517,
+      "family": "occlusion",
+      "mean_difference": -2.935096759507683,
+      "metric": "avg_type",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.5190750533457869,
+      "ci95_low": -2.7459583965394487,
+      "family": "visual_dropout",
+      "mean_difference": -2.1149020344286966,
+      "metric": "avg_type",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.6571878954366057,
+      "ci95_low": -3.103061651074455,
+      "family": "shift",
+      "mean_difference": -2.360861508426947,
+      "metric": "avg_type",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -1.5816060786890676,
+      "ci95_low": -2.7790229005338194,
+      "family": "family_mean",
+      "mean_difference": -2.1772819115196094,
+      "metric": "avg_type",
+      "n_pairs": 166,
+      "primary": true,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -3.003216437177283,
+      "ci95_low": -7.505471489131128,
+      "family": "clean",
+      "mean_difference": -5.20413399630267,
+      "metric": "avg_type_event",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "ci95_high": -3.3767354595299204,
+      "ci95_low": -6.143916991544218,
+      "family": "family_mean",
+      "mean_difference": -4.740559626070419,
+      "metric": "avg_type_event",
+      "n_pairs": 166,
+      "primary": false,
+      "reference": "A4",
+      "seed": 42
+    }
+  ],
+  "interpretation": "One primary paired contrast; remaining intervals pointwise descriptive; development runs exploratory",
+  "n_clips": 166,
+  "parent_run": "matrix-causal-development-20260925T065628901706",
+  "parent_run_sha256": "a1642af8b06f030d684afa2c8217228bada11809189106987de75150d98856dd",
+  "primary_contrast": "A5 minus A4, equal-family Type@segment F1",
+  "purpose": "development_diagnostic",
+  "scores": [
+    {
+      "family": "clean",
+      "mean": 32.28557085484796,
+      "method": "A4",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "noise",
+      "mean": 28.457970771976793,
+      "method": "A4",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 5.329898960923057,
+      "method": "A4",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 2.0080321285140563,
+      "method": "A4",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "blur",
+      "mean": 32.28557085484796,
+      "method": "A4",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "occlusion",
+      "mean": 32.28557085484796,
+      "method": "A4",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 32.28557085484796,
+      "method": "A4",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "shift",
+      "mean": 32.96722604704532,
+      "method": "A4",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "family_mean",
+      "mean": 24.738176415981382,
+      "method": "A4",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "clean",
+      "mean": 43.45094664371772,
+      "method": "A4",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "noise",
+      "mean": 41.43877095684325,
+      "method": "A4",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 32.16612481672722,
+      "method": "A4",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 21.777586536622678,
+      "method": "A4",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "blur",
+      "mean": 36.66499330655957,
+      "method": "A4",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "occlusion",
+      "mean": 33.53580990629184,
+      "method": "A4",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 28.64754255115701,
+      "method": "A4",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "shift",
+      "mean": 35.21419009370817,
+      "method": "A4",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "family_mean",
+      "mean": 34.11199560145344,
+      "method": "A4",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "clean",
+      "mean": 33.45477146681966,
+      "method": "A4",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "noise",
+      "mean": 33.45477146681966,
+      "method": "A4",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 33.45477146681966,
+      "method": "A4",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 33.45477146681966,
+      "method": "A4",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "blur",
+      "mean": 26.608457640084147,
+      "method": "A4",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "occlusion",
+      "mean": 22.587676101230315,
+      "method": "A4",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 8.174061324663732,
+      "method": "A4",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "shift",
+      "mean": 33.45477146681966,
+      "method": "A4",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "family_mean",
+      "mean": 28.080506550009556,
+      "method": "A4",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "clean",
+      "mean": 35.90145240143841,
+      "method": "A4",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "noise",
+      "mean": 31.45632861611638,
+      "method": "A4",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 19.821087241607557,
+      "method": "A4",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 2.257339380833357,
+      "method": "A4",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "blur",
+      "mean": 35.90145240143841,
+      "method": "A4",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "occlusion",
+      "mean": 35.90145240143841,
+      "method": "A4",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 35.90145240143841,
+      "method": "A4",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "shift",
+      "mean": 35.43257027935447,
+      "method": "A4",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "family_mean",
+      "mean": 29.071641890458178,
+      "method": "A4",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "clean",
+      "mean": 48.23517166000101,
+      "method": "A4",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "noise",
+      "mean": 45.934644156828554,
+      "method": "A4",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 36.604524737883644,
+      "method": "A4",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 24.296869425009692,
+      "method": "A4",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "blur",
+      "mean": 39.563479360212725,
+      "method": "A4",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "occlusion",
+      "mean": 37.990900075189245,
+      "method": "A4",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 33.44186680472925,
+      "method": "A4",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "shift",
+      "mean": 38.14326110325821,
+      "method": "A4",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "family_mean",
+      "mean": 38.02633966538904,
+      "method": "A4",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "clean",
+      "mean": 36.29927975292405,
+      "method": "A4",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "noise",
+      "mean": 36.29927975292405,
+      "method": "A4",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 36.29927975292405,
+      "method": "A4",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 36.29927975292405,
+      "method": "A4",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "blur",
+      "mean": 29.333152477348456,
+      "method": "A4",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "occlusion",
+      "mean": 25.88493802149475,
+      "method": "A4",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 31.071198130818964,
+      "method": "A4",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "shift",
+      "mean": 36.29927975292405,
+      "method": "A4",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "family_mean",
+      "mean": 33.473210924285304,
+      "method": "A4",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "clean",
+      "mean": 29.147306361435373,
+      "method": "A4",
+      "metric": "avg_event"
+    },
+    {
+      "family": "noise",
+      "mean": 26.8165603347305,
+      "method": "A4",
+      "metric": "avg_event"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 24.623745577600204,
+      "method": "A4",
+      "metric": "avg_event"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 19.483350187153984,
+      "method": "A4",
+      "metric": "avg_event"
+    },
+    {
+      "family": "blur",
+      "mean": 25.740054344084434,
+      "method": "A4",
+      "metric": "avg_event"
+    },
+    {
+      "family": "occlusion",
+      "mean": 25.09773884897871,
+      "method": "A4",
+      "metric": "avg_event"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 27.995950577010667,
+      "method": "A4",
+      "metric": "avg_event"
+    },
+    {
+      "family": "shift",
+      "mean": 28.69032486533121,
+      "method": "A4",
+      "metric": "avg_event"
+    },
+    {
+      "family": "family_mean",
+      "mean": 25.949378887040638,
+      "method": "A4",
+      "metric": "avg_event"
+    },
+    {
+      "family": "clean",
+      "mean": 25.743070660454478,
+      "method": "A4",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "noise",
+      "mean": 23.908630729091144,
+      "method": "A4",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 14.959160943813842,
+      "method": "A4",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 17.488692866704913,
+      "method": "A4",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "blur",
+      "mean": 21.95196944239543,
+      "method": "A4",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "occlusion",
+      "mean": 21.373168323039238,
+      "method": "A4",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 16.884742241885096,
+      "method": "A4",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "shift",
+      "mean": 25.793766335181996,
+      "method": "A4",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "family_mean",
+      "mean": 21.01290019282077,
+      "method": "A4",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "clean",
+      "mean": 40.14530127145449,
+      "method": "A4",
+      "metric": "avg_type"
+    },
+    {
+      "family": "noise",
+      "mean": 37.89675084195633,
+      "method": "A4",
+      "metric": "avg_type"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 30.908297244138417,
+      "method": "A4",
+      "metric": "avg_type"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 20.951162852922366,
+      "method": "A4",
+      "metric": "avg_type"
+    },
+    {
+      "family": "blur",
+      "mean": 34.9326947463332,
+      "method": "A4",
+      "metric": "avg_type"
+    },
+    {
+      "family": "occlusion",
+      "mean": 33.25909683270747,
+      "method": "A4",
+      "metric": "avg_type"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 33.471505778995535,
+      "method": "A4",
+      "metric": "avg_type"
+    },
+    {
+      "family": "shift",
+      "mean": 36.62503704517891,
+      "method": "A4",
+      "metric": "avg_type"
+    },
+    {
+      "family": "family_mean",
+      "mean": 33.52373082671084,
+      "method": "A4",
+      "metric": "avg_type"
+    },
+    {
+      "family": "clean",
+      "mean": 36.39709632179512,
+      "method": "A4",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "noise",
+      "mean": 34.45050439854656,
+      "method": "A4",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 23.65026508148998,
+      "method": "A4",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 19.080130043985466,
+      "method": "A4",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "blur",
+      "mean": 31.853007267163896,
+      "method": "A4",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "occlusion",
+      "mean": 29.469685620790035,
+      "method": "A4",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 23.035724910222903,
+      "method": "A4",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "shift",
+      "mean": 33.87872920252438,
+      "method": "A4",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "family_mean",
+      "mean": 28.97689285581479,
+      "method": "A4",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "clean",
+      "mean": 26.67245171160834,
+      "method": "A5",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "noise",
+      "mean": 22.992445974373684,
+      "method": "A5",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 5.138331102186523,
+      "method": "A5",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 2.0080321285140563,
+      "method": "A5",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "blur",
+      "mean": 26.67245171160834,
+      "method": "A5",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "occlusion",
+      "mean": 26.67245171160834,
+      "method": "A5",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 26.67245171160834,
+      "method": "A5",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "shift",
+      "mean": 27.158634538152608,
+      "method": "A5",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "family_mean",
+      "mean": 20.498406323707524,
+      "method": "A5",
+      "metric": "F_event_a"
+    },
+    {
+      "family": "clean",
+      "mean": 35.92417288200421,
+      "method": "A5",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "noise",
+      "mean": 33.349748199145786,
+      "method": "A5",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 23.59569229298145,
+      "method": "A5",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 19.61763721552878,
+      "method": "A5",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "blur",
+      "mean": 26.420682730923694,
+      "method": "A5",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "occlusion",
+      "mean": 25.191360680818516,
+      "method": "A5",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 23.46643717728055,
+      "method": "A5",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "shift",
+      "mean": 26.494310575635872,
+      "method": "A5",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "family_mean",
+      "mean": 26.757505219289854,
+      "method": "A5",
+      "metric": "F_event_av"
+    },
+    {
+      "family": "clean",
+      "mean": 30.98226238286479,
+      "method": "A5",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "noise",
+      "mean": 30.98226238286479,
+      "method": "A5",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 30.98226238286479,
+      "method": "A5",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 30.98226238286479,
+      "method": "A5",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "blur",
+      "mean": 22.848560910307896,
+      "method": "A5",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "occlusion",
+      "mean": 18.26051029514885,
+      "method": "A5",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 7.604322050105182,
+      "method": "A5",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "shift",
+      "mean": 30.98226238286479,
+      "method": "A5",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "family_mean",
+      "mean": 25.453088146235736,
+      "method": "A5",
+      "metric": "F_event_v"
+    },
+    {
+      "family": "clean",
+      "mean": 32.83697461772688,
+      "method": "A5",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "noise",
+      "mean": 28.67747147160072,
+      "method": "A5",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 18.463199499225954,
+      "method": "A5",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 2.257339380833357,
+      "method": "A5",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "blur",
+      "mean": 32.83697461772688,
+      "method": "A5",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "occlusion",
+      "mean": 32.83697461772688,
+      "method": "A5",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 32.83697461772688,
+      "method": "A5",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "shift",
+      "mean": 32.73628308605718,
+      "method": "A5",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "family_mean",
+      "mean": 26.68527398857809,
+      "method": "A5",
+      "metric": "F_seg_a"
+    },
+    {
+      "family": "clean",
+      "mean": 44.736694984606125,
+      "method": "A5",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "noise",
+      "mean": 42.380174511898,
+      "method": "A5",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 33.937509872823874,
+      "method": "A5",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 23.774930004111432,
+      "method": "A5",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "blur",
+      "mean": 36.011581334187554,
+      "method": "A5",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "occlusion",
+      "mean": 34.10745322447084,
+      "method": "A5",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 30.959469358641126,
+      "method": "A5",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "shift",
+      "mean": 34.787451537528476,
+      "method": "A5",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "family_mean",
+      "mean": 35.086908103533425,
+      "method": "A5",
+      "metric": "F_seg_av"
+    },
+    {
+      "family": "clean",
+      "mean": 35.26879198667024,
+      "method": "A5",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "noise",
+      "mean": 35.26879198667024,
+      "method": "A5",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 35.26879198667024,
+      "method": "A5",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 35.26879198667024,
+      "method": "A5",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "blur",
+      "mean": 27.492417659611977,
+      "method": "A5",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "occlusion",
+      "mean": 24.027572377401643,
+      "method": "A5",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 30.273367257332527,
+      "method": "A5",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "shift",
+      "mean": 35.26879198667024,
+      "method": "A5",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "family_mean",
+      "mean": 32.26716465346217,
+      "method": "A5",
+      "metric": "F_seg_v"
+    },
+    {
+      "family": "clean",
+      "mean": 27.20427740457164,
+      "method": "A5",
+      "metric": "avg_event"
+    },
+    {
+      "family": "noise",
+      "mean": 24.95589335249155,
+      "method": "A5",
+      "metric": "avg_event"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 23.413200122939475,
+      "method": "A5",
+      "metric": "avg_event"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 18.591940399953327,
+      "method": "A5",
+      "metric": "avg_event"
+    },
+    {
+      "family": "blur",
+      "mean": 23.537807136803508,
+      "method": "A5",
+      "metric": "avg_event"
+    },
+    {
+      "family": "occlusion",
+      "mean": 22.923915450597676,
+      "method": "A5",
+      "metric": "avg_event"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 25.904966574238774,
+      "method": "A5",
+      "metric": "avg_event"
+    },
+    {
+      "family": "shift",
+      "mean": 26.992136538246772,
+      "method": "A5",
+      "metric": "avg_event"
+    },
+    {
+      "family": "family_mean",
+      "mean": 24.19051712248034,
+      "method": "A5",
+      "metric": "avg_event"
+    },
+    {
+      "family": "clean",
+      "mean": 22.170485798067553,
+      "method": "A5",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "noise",
+      "mean": 20.136571969869447,
+      "method": "A5",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 13.960730729556031,
+      "method": "A5",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 16.01188085676037,
+      "method": "A5",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "blur",
+      "mean": 18.252585739784532,
+      "method": "A5",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "occlusion",
+      "mean": 17.548592897667767,
+      "method": "A5",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 14.603466087258399,
+      "method": "A5",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "shift",
+      "mean": 22.151118284724134,
+      "method": "A5",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "family_mean",
+      "mean": 18.10442904546103,
+      "method": "A5",
+      "metric": "avg_event_level"
+    },
+    {
+      "family": "clean",
+      "mean": 37.61415386300109,
+      "method": "A5",
+      "metric": "avg_type"
+    },
+    {
+      "family": "noise",
+      "mean": 35.442145990056325,
+      "method": "A5",
+      "metric": "avg_type"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 29.223167119573354,
+      "method": "A5",
+      "metric": "avg_type"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 20.433687123871675,
+      "method": "A5",
+      "metric": "avg_type"
+    },
+    {
+      "family": "blur",
+      "mean": 32.1136578705088,
+      "method": "A5",
+      "metric": "avg_type"
+    },
+    {
+      "family": "occlusion",
+      "mean": 30.324000073199787,
+      "method": "A5",
+      "metric": "avg_type"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 31.356603744566847,
+      "method": "A5",
+      "metric": "avg_type"
+    },
+    {
+      "family": "shift",
+      "mean": 34.264175536751964,
+      "method": "A5",
+      "metric": "avg_type"
+    },
+    {
+      "family": "family_mean",
+      "mean": 31.34644891519123,
+      "method": "A5",
+      "metric": "avg_type"
+    },
+    {
+      "family": "clean",
+      "mean": 31.19296232549245,
+      "method": "A5",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "noise",
+      "mean": 29.10815218546142,
+      "method": "A5",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "audio_dropout",
+      "mean": 19.905428592677595,
+      "method": "A5",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "audio_failure",
+      "mean": 17.535977242302543,
+      "method": "A5",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "blur",
+      "mean": 25.313898450946645,
+      "method": "A5",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "occlusion",
+      "mean": 23.374774229191896,
+      "method": "A5",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "visual_dropout",
+      "mean": 19.24773697966469,
+      "method": "A5",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "shift",
+      "mean": 28.21173583221776,
+      "method": "A5",
+      "metric": "avg_type_event"
+    },
+    {
+      "family": "family_mean",
+      "mean": 24.23633322974437,
+      "method": "A5",
+      "metric": "avg_type_event"
+    }
+  ],
+  "split": "development",
+  "timing_note": "Cached prefix replay cannot establish live latency"
+}

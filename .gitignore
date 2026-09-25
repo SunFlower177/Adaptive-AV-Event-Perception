@@ -25,3 +25,4 @@ cropped_files/
 *.pyc
 *.npz
 *.npy
+/results/archives/
