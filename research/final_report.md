@@ -127,6 +127,14 @@ development cells; known audio absence is identical. This exploratory surrogate
 result does not reverse the negative/inconclusive final event-metric findings.
 See failure_analysis.md and the generated reliability-strata figure.
 
+
+The selected-A2 stage-1 audit likewise distinguishes small typical activity
+from exact equivalence to static thresholds. The clean joint median absolute
+threshold shift is 0.000388, with maximum 0.077744. Its 27 changed
+pre-verification joint bins include two gained true positives, twenty added
+false positives and five removed false positives. Full saved outputs, not these
+intermediate counts, determine the task comparison.
+
 ## Remaining P0 work and claims
 
 Run the frozen 339-clip annotation-eligible confirmation matrix, then the 947-clip test and

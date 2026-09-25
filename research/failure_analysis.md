@@ -265,3 +265,43 @@ Commands:
 
 The one targeted stratum-arithmetic test passes. The PNG/PDF figure was
 visually checked, and the plot manifest hashes its report and outputs.
+
+## 2026-09-25: selected A2 threshold activity
+
+Reconstructed stage-1 decisions from all 28 saved development feature cells at
+the selected A2 eta=0.5, Delta=0.1 and matched selected static settings.
+No encoder or interval verifier ran; no completed benchmark metric was replaced.
+Current semantic hashes match the experiment archive. Each reconstructed
+decision is checked against its score/threshold and candidate/availability
+support, and all threshold displacements satisfy the declared bound.
+
+| Clean head | Candidate/available bins | Changed bins | Median absolute shift | 95th percentile | Maximum | TP gained/lost | FP added/removed |
+| --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| audio | 18400 | 68 | 0.001351 | 0.031144 | 0.084594 | 10/0 | 54/4 |
+| video | 18880 | 77 | 0.000466 | 0.043071 | 0.080316 | 3/0 | 74/0 |
+| combined | 17600 | 27 | 0.000388 | 0.019613 | 0.077744 | 2/0 | 20/5 |
+
+Quantiles describe pooled admissible/available class bins, including the first
+zero-history bin. They are not confidence intervals or independent samples.
+The small median activity is compatible with the near-static final decisions,
+but the substantial upper tail rules out saying the selected method is exactly
+static. Most changed clean stage-1 bins add false positives; occasional gained
+true positives also occur. Verification changes the final tradeoff, so these
+counts cannot replace saved final F1 comparisons.
+
+For the joint head, the representative clean, 0 dB-noise and severe-blur
+conditions have the following descriptive shifts:
+
+| Condition | Median shift magnitude | 95th percentile | Gate median | Static score-margin median |
+| --- | ---: | ---: | ---: | ---: |
+| clean-seed13 | 0.000388 | 0.019613 | 0.023628 | 0.093828 |
+| noise_0db-seed13 | 0.000393 | 0.015751 | 0.023062 | 0.093507 |
+| blur_severe-seed13 | 0.000525 | 0.012689 | 0.027818 | 0.093672 |
+
+Marginal quantiles do not assert a per-coordinate causal relationship. The
+required one-factor ablations, frozen mechanism replication and held-out task
+comparisons remain necessary; this diagnostic does not authorize further tuning.
+
+Command:
+
+    .venv/Scripts/python.exe -m research.audit_threshold_activity --run-id sweep-components-robust-20260925T052737642474 --bounded-trial A2-e0.50-d0.10 --static-trial static-a0.45-t0.65-r0.85
