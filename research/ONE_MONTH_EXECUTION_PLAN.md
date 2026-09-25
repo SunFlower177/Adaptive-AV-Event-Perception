@@ -222,3 +222,22 @@ saved-prediction failure plots; documented original-history attenuation and the
 predeclared minimal ablations. Scalar/component freeze still waits for the
 complete robustness grid. No new large experiment or package installation was
 used for these analyses.
+
+
+## Latest P0 preparation, 25 September
+
+The resumed baseline sweep continues; no partial ranking has been used.
+The latest full suite passes 105 tests, with a separate additional stream
+collection-report integration test passing. Threshold ablation execution and
+CPU stream-ablation reporting are prepared. Complete continuous streams can be
+resumed without re-encoding their observations. No real ablation or continuous
+quality run has started.
+
+Saved-output audits now separate detection-stage losses from verification
+precision gains, and persistent threshold state from previous-embedding
+carryover. The matched static control remains a serious competing explanation
+for apparent bounded-state robustness. A generated PNG/PDF shows that distinction.
+All 996 stored development noise waveforms passed post-export SNR and identity
+checks. These findings do not change the declared search or P0 priority order.
+Next major action remains complete-grid review, immutable baseline freeze,
+then the component integration check and A1/A2/A3/strong-control search.

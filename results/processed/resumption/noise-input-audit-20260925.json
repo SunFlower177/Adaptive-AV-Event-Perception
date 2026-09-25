@@ -1,0 +1,11 @@
+{
+  "command": ".venv/Scripts/python.exe -m research.audit_noise_inputs --population-run sweep-static-clean-20260924T140255421225",
+  "log": "results/logs/noise-input-audit-20260925.log",
+  "log_sha256": "b6ca5863446455505a2787252ab4116fc80f2d8c7a804f46a3a4c89b440ceb49",
+  "encoding": "utf-16",
+  "status": "completed",
+  "report": "results/processed/populations/noise-input-audit-sweep-static-clean-20260924T140255421225.json",
+  "report_sha256": "8631d75d27fac39b9c0312efc12016c8cd6c5e34247c7a7879d54514a933fa34",
+  "encoder_inference": false,
+  "corruption_generation": false
+}

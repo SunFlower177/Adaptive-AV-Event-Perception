@@ -419,3 +419,21 @@ candidate-conditional suffix accuracy changes and explicitly retains the
 static counterexample. Continuous recovery now rejects input-restored horizons
 shorter than the declared three observed bins, rather than counting them as
 eligible recovery observations.
+
+
+## 2026-09-25: exported noise input audit
+
+Read-only QA verified all 996 completed development noise waveforms (166 clips,
+two SNRs, three realizations). They retain native rate, source duration and
+FLOAT waveform encoding. Maximum absolute post-export SNR error is below
+0.000001 dB for both requested levels; the silent-source absolute noise RMS
+fallback also passes. The generated audit records every waveform/receipt hash
+and noise-source selection.
+
+The synthetic additions intentionally do not clip or peak-normalize: 202 of
+498 zero-dB waveforms and 79 of 498 ten-dB waveforms contain samples outside
+[-1,1]. CLAP is called with use_tensor=True, whose pinned installed source
+bypasses its optional int16 quantization. This is controlled floating-waveform
+noise stress, not a simulation of ADC saturation. SNR is specified at native
+input rate, before resampling and the encoder frontend. No waveform, feature
+or prediction was regenerated.
