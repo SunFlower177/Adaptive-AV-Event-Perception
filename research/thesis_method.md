@@ -1,8 +1,8 @@
 # Method — thesis draft, 25 September 2026
 
 **Status.** This section specifies the implemented, preregistered comparison.
-It is not a claim that the proposed components improve accuracy. Scalar choices
-remain pending the completed development searches. Equations below describe
+It is not a claim that the proposed components improve accuracy. Shared baseline scalars are frozen; component scalars
+remain pending the completed development search. Equations below describe
 the current code; future changes must be versioned and justified.
 
 ## Task and matched inputs
@@ -209,3 +209,13 @@ BBSE assumptions also require care: joint-confusion normalization is legitimate
 in the original label-shift estimator, and calibration is not universally
 required. Its guarantees do not automatically transfer to adaptive multi-label
 pseudo-history under changing class-conditional sensor observations.
+
+
+With matched base scalars, A1 leaves audio and visual decisions unchanged,
+including their fixed candidate filter and verifier. Its original Type@segment
+F1 difference is therefore exactly one third of its joint-head F1 difference;
+the analogous identity holds for Type@event. Report both modality-specific and
+Type metrics, retaining the predeclared primary criterion. A2 changes all three
+heads, so a Type gain alone need not imply a joint-head improvement. Independently
+selected A2/A3 settings also require the declared matched-factorial diagnostic
+before attributing differences solely to the fusion component.

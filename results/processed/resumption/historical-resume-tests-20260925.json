@@ -1,0 +1,17 @@
+{
+  "active_inference_semantics_unchanged": true,
+  "availability_function_ast_unchanged": true,
+  "command": ".venv/Scripts/python.exe -m pytest tests -q",
+  "historical_test_preflight": {
+    "clips": 950,
+    "encoder_inference": false,
+    "valid": true
+  },
+  "log": "results/logs/historical-resume-tests-20260925.log",
+  "log_sha256": "f51cb2592529e2ca4638c8ea4032a8143775ef74a76c9e7e64c3b43880c60215",
+  "packages_changed": false,
+  "passed": 116,
+  "runtime_seconds": 12.27,
+  "utc": "2026-09-25T05:58:18.282013+00:00",
+  "warnings": 16
+}

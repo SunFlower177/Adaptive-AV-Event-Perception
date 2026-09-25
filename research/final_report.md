@@ -4,7 +4,7 @@ Updated 25 September 2026. This is an execution checkpoint, not a completed thes
 
 The original implementation remains unchanged on upstream-snapshot. Research
 changes are isolated on research/reliability-causal-av2a, with a pinned local
-CLIP+CLAP environment. The expanded research regression suite passes 113 tests. The archived
+CLIP+CLAP environment. The expanded research regression suite passes 116 tests. The archived
 test command, log hash and warning count are in results/processed/resumption/.
 
 Completed evidence:
@@ -173,7 +173,7 @@ The report retains candidate-conditional accuracy/recall alongside drift and
 pointwise paired intervals. The real experiment has not run; its required
 completed confirmation parent does not yet exist.
 
-The full regression suite passes 113 tests with 16 dependency warnings in
+The full regression suite passes 116 tests with 16 dependency warnings in
 12.14 seconds (results/logs/frozen-mechanism-tests-20260925.log). No packages or
 active inference semantics changed. Event matching is no longer listed as a
 confirmed binary-LLP metric defect; see event_matching_audit.md.

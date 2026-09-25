@@ -231,3 +231,24 @@ missing explicit assignment constraint is not a confirmed metric bug here.
 Arbitrary overlapping/unmerged event lists and lower IoU thresholds are outside
 this claim. Preserve original metrics; label pooled-count sensitivities by their
 changed aggregation. The historical 100-clip negative audit remains intact.
+
+## Historical reproduction durability, 25 September
+
+Before the full 950-clip test reproduction, the research historical runner now
+commits each clip's original parser outputs, measured clip timings and
+Python/NumPy/Torch CPU/CUDA random states. Resume validates the same settings,
+population, checkpoints and source files, copies completed clips byte for byte,
+and restores the last committed random state after constructing the model.
+The released root parser, transforms and metric files remain unchanged.
+Interrupted partial clips are not marked complete. Encoder initialization is
+outside the recorded per-clip compute timing; completed timings retain their
+original values. Global integrity checks now include indexed clip artifacts.
+
+A0-fixed continues to be derived from the same saved raw audio outputs, with
+no duplicate encoder run. The reexport checks the parent's recorded hashes
+and any available clip index. Legacy runs without originally recorded output
+hashes retain that provenance limitation; no historical digest is invented.
+
+The test config keeps the released default scalar settings. Metadata-only
+preflight can run before the GPU becomes available; no test metric is used to
+select a setting. Actual full-population historical inference remains pending.

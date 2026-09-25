@@ -380,3 +380,29 @@ completed clips. This repeats no completed clip, and verifies its cached inputs
 and trajectories. Whole-clip corruption caches are not equivalent to two-second
 raw bursts. This is an oracle-candidate mechanism diagnostic, not task accuracy.
 No real frozen mechanism result exists yet.
+
+## Streaming timing preflight, 25 September
+
+The raw feature encoder already synchronizes GPU work before returning NumPy
+outputs, so per-emission encoder/decode timing includes completed GPU execution.
+Added explicit synchronization around model initialization so outstanding text
+embedding work is assigned to initialization, not the first observation.
+No continuous quality experiment has run, and cached prediction semantics are
+unchanged. Source opening/corruption preparation, four-model replay logging,
+per-method components, and simulated one-second backlog remain separately named.
+RSS belongs to the measurement process (including reporting buffers and all four
+models), not an isolated deployment model. Bounded array-state claims refer to
+the push pipeline, not to the benchmark's accumulated timing/metric records.
+
+
+Full available-test historical reproduction, after the active GPU block:
+
+    python -m research.run_baseline --config configs/a0_release_test.yaml --population configs/llp_test_available.json --purpose evaluation --check-only
+    python -m research.run_baseline --config configs/a0_release_test.yaml --population configs/llp_test_available.json --purpose evaluation
+    python -m research.reexport_baseline --parent RELEASE_RUN
+
+If interrupted, repeat the identical baseline command with --resume-from
+STOPPED_BASELINE_RUN --check-only, then remove --check-only. Completed raw
+parser clips and generator state are retained. The old 100-clip pilot has no
+per-clip checkpoint index and is not eligible for this new resume path; its
+successful results remain preserved. The test population is disjoint.

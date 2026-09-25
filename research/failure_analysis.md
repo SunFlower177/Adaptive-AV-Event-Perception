@@ -149,3 +149,20 @@ the stem sweep-static-robust-20260925T013740189165-shift-boundaries-f0a0df3272.
 The original event matcher's missing explicit assignment constraint is not a
 confirmed defect under maximal binary runs at IoU >= 0.5. The proof and exhaustive
 representation audit are in event_matching_audit.md.
+
+
+Saved-output noise/blur cases (25 September): the same deterministic worst-joint
+event rule selects 6puZFsJvC64_70_80 and CFODHCyurtc_140_150 in clean, zero-dB
+noise seed 13 and severe blur. The latter retains missed joint accordion and
+guitar throughout; noise retains a joint singing false positive, while blur
+produces a short car false positive. The two new CFODHCyurtc figures were
+visually checked. These are persistent difficult cases selected by absolute
+error, not examples of the largest corruption-caused deterioration. Conditions
+are identified by their output directory and report; captions must state them.
+The report's pooled F1 is an additional aggregation, not the original LLP
+per-video class-macro headline metric.
+
+Commands use --run-id sweep-static-robust-20260925T013740189165,
+--trial-id full_vocabulary-a0.45-t0.65-r0.85, --plot-cases 2 and respectively
+--cell-id noise_0db-seed13 / --cell-id blur_severe-seed13 with
+python -m research.diagnose_run. No encoder or task prediction was rerun.

@@ -9,7 +9,7 @@ import time
 from unittest.mock import patch
 import numpy as np
 import yaml
-from research.artifacts import ROOT, RunRecord, sha256
+from research.artifacts import ROOT, RunRecord, sha256, write_json
 from research.assets import checkpoint_lock
 from research.audit import llp_rows, llp_labels
 from research.evaluate import evaluate_llp, export_predictions
@@ -42,6 +42,8 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", type=Path, required=True)
     parser.add_argument("--run-id")
+    parser.add_argument("--resume-from")
+    parser.add_argument("--check-only",action="store_true")
     parser.add_argument("--limit", type=int)
     parser.add_argument("--population",type=Path,help="Frozen JSON clip ID list within the selected split")
     parser.add_argument("--purpose", choices=["smoke", "pilot", "evaluation"], default="smoke")
@@ -68,9 +70,18 @@ def main():
     config |= {"purpose": args.purpose, "limit": args.limit, "expected_missing_ids": missing,
                "expected_population_size":expected_count,"selected_population_size":len(population),
                "coverage_fraction":len(population)/expected_count,
-               "frozen_population_file":str(args.population) if args.population else None}
+               "frozen_population_file":str(args.population) if args.population else None,
+               "frozen_population_sha256":sha256(args.population) if args.population else None,
+               "config_file_sha256":sha256(args.config),
+               "checkpoint_policy":"Per-clip raw parser outputs and Python/NumPy/Torch random states"}
     configure()
     lock = checkpoint_lock()
+    from research.baseline_resume import capture_rng,restore_rng,prepare_resume,copy_completed,validate_entries
+    resume=prepare_resume(args.resume_from,config,population,lock) if args.resume_from else None
+    if args.check_only:
+        print(json.dumps({"valid":True,"clips":len(population),"reused_clips":len(resume["entries"]) if resume else 0,
+                          "encoder_inference":False}),flush=True);return
+    if resume:config["resume"]={"parent_run":args.resume_from,"parent_run_sha256":resume["run_sha256"]}
     run_id = args.run_id or config["variant"].lower() + "-" + args.purpose + "-" + dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%f")
     with RunRecord(run_id, config, population=population, checkpoints=lock, seed=config["seed"],
                    kind="baseline_" + args.purpose) as run:
@@ -94,7 +105,18 @@ def main():
         dataset.videos_ids = [r["clip_id"] for r in population]
         torch.cuda.reset_peak_memory_stats()
         combined, visual, audio, times = [], [], [], []
+        entries=list(resume["entries"]) if resume else []
+        previous_peak=0
+        if resume:copy_completed(resume,run.path)
+        for entry in entries:
+            saved=json.loads((run.path/entry["path"]).read_text(encoding="utf-8"))
+            combined.append(saved["combined"]);visual.append(saved["video"]);audio.append(saved["audio"]);times.append(saved["timing"])
+            previous_peak=max(previous_peak,saved["cuda_peak_bytes"])
+        if entries:restore_rng(saved["rng_after"])
+        write_json(run.path/"progress.json",{"clip_artifacts":entries})
+        completed_count=len(entries)
         for idx, row in enumerate(population):
+            if idx<completed_count:continue
             start = time.perf_counter()
             video, waveform, _ = dataset[idx]
             decoded = time.perf_counter()
@@ -109,11 +131,21 @@ def main():
             audio.append(a)
             times.append({"clip_id": row["clip_id"], "decode_seconds": decoded-start,
                           "compute_seconds": end-compute_start, "end_to_end_seconds": end-start})
-            print(json.dumps({"clip": row["clip_id"], "compute_seconds": end-compute_start}), flush=True)
+            output=run.path/"clips"/(row["clip_id"]+".json")
+            write_json(output,{"clip_id":row["clip_id"],"source_id":row["source_id"],
+                "combined":av,"video":v,"audio":a,"timing":times[-1],"rng_after":capture_rng(),
+                "cuda_peak_bytes":torch.cuda.max_memory_allocated()})
+            entries.append({"clip_id":row["clip_id"],"path":output.relative_to(run.path).as_posix(),"sha256":sha256(output)})
+            write_json(run.path/"progress.json",{"clip_artifacts":entries})
+            print(json.dumps({"clip": row["clip_id"], "compute_seconds": end-compute_start,
+                              "completed_clips":len(entries)}), flush=True)
+        validate_entries(run.path,entries,population)
         predictions = export_predictions(combined, visual, audio, variant=config["variant"])
         metrics = evaluate_llp(predictions, population, labels)
         diagnostics = {"timings": times, "labels": labels, "audio_before_export": audio,
-                       "cuda_peak_bytes": torch.cuda.max_memory_allocated(),
+                       "cuda_peak_bytes": max(previous_peak,torch.cuda.max_memory_allocated()),
+                       "clip_artifacts":entries,"copied_clips":completed_count,
+                       "resume_note":"Exact raw outputs/timings reused; random state restored after model construction; initialization is excluded from clip timing",
                        "mean_compute_seconds": float(np.mean([r["compute_seconds"] for r in times])),
                        "mean_end_to_end_seconds": float(np.mean([r["end_to_end_seconds"] for r in times])),
                        "synthetic": False, "not_full_benchmark": args.purpose != "evaluation" or len(population) != expected_count}

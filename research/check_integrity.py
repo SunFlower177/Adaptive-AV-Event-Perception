@@ -7,7 +7,8 @@ def verify_child_artifacts(run_path,predictions):
     """Check explicitly indexed trial/stream files, including safe relative paths."""
     errors=[];checked=0
     groups=[(predictions.get("trial_artifacts",[]),("metrics","predictions")),
-            (predictions.get("stream_artifacts",[]),(None,))]
+            (predictions.get("stream_artifacts",[]),(None,)),
+            (predictions.get("clip_artifacts",[]),(None,))]
     for entries,kinds in groups:
         for entry in entries:
             for kind in kinds:
@@ -41,6 +42,12 @@ def main():
             predictions=json.loads((path/"predictions.json").read_text(encoding="utf-8"))
             if isinstance(predictions,dict):
                 count,child_errors=verify_child_artifacts(path,predictions)
+                child_files+=count
+                errors.extend({"run_id":run_id,"error":message} for message in child_errors)
+        if record["status"] in {"completed","paused_by_user"} and (path/"diagnostics.json").is_file():
+            details=json.loads((path/"diagnostics.json").read_text(encoding="utf-8"))
+            if isinstance(details,dict) and details.get("clip_artifacts"):
+                count,child_errors=verify_child_artifacts(path,{"clip_artifacts":details["clip_artifacts"]})
                 child_files+=count
                 errors.extend({"run_id":run_id,"error":message} for message in child_errors)
         snapshot=record.get("source_snapshot")

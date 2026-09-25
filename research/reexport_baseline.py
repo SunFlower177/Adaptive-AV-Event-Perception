@@ -12,8 +12,14 @@ def main():
     parent=json.loads((path/"run.json").read_text())
     if parent["status"]!="completed" or parent["config"]["variant"] not in {"A0-release","A0-fixed"}:
         raise ValueError("Expected a completed historical parser run")
+    for name,digest in parent.get("output_sha256",{}).items():
+        if sha256(path/name)!=digest:raise ValueError("Historical parent output changed")
     old=json.loads((path/"predictions.json").read_text())
     details=json.loads((path/"diagnostics.json").read_text())
+    if "audio_before_export" not in details:raise ValueError("Parent does not preserve raw parser audio outputs")
+    if details.get("clip_artifacts"):
+        from research.baseline_resume import validate_entries
+        validate_entries(path,details["clip_artifacts"],parent["dataset_population"])
     predictions=export_predictions(old["combined"],old["video"],details["audio_before_export"],variant="A0-fixed")
     config=parent["config"]|{"variant":"A0-fixed","parent_run":args.parent,
         "parent_run_sha256":sha256(path/"run.json"),

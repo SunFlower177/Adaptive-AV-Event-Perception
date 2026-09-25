@@ -105,7 +105,9 @@ def main():
     with RunRecord(run_id,config,population=population,checkpoints=lock,seed=42,kind="continuous_stream_"+args.purpose) as run:
         import torch
         encoder=FrozenFeatures(labels,lock,settings["A4"]["audio_window_seconds"])
+        torch.cuda.synchronize()
         started=time.perf_counter();_=encoder.model
+        torch.cuda.synchronize()
         model_load=time.perf_counter()-started
         torch.cuda.reset_peak_memory_stats()
         process=psutil.Process()

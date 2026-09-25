@@ -628,3 +628,37 @@ The full regression suite passes 113 tests with 16 dependency warnings in
 12.14 seconds (results/logs/frozen-mechanism-tests-20260925.log). No packages or
 active inference semantics changed. Event matching is no longer listed as a
 confirmed binary-LLP metric defect; see event_matching_audit.md.
+
+## Streaming timing preflight, 25 September
+
+The raw feature encoder already synchronizes GPU work before returning NumPy
+outputs, so per-emission encoder/decode timing includes completed GPU execution.
+Added explicit synchronization around model initialization so outstanding text
+embedding work is assigned to initialization, not the first observation.
+No continuous quality experiment has run, and cached prediction semantics are
+unchanged. Source opening/corruption preparation, four-model replay logging,
+per-method components, and simulated one-second backlog remain separately named.
+RSS belongs to the measurement process (including reporting buffers and all four
+models), not an isolated deployment model. Bounded array-state claims refer to
+the push pipeline, not to the benchmark's accumulated timing/metric records.
+
+## Historical reproduction durability, 25 September
+
+Before the full 950-clip test reproduction, the research historical runner now
+commits each clip's original parser outputs, measured clip timings and
+Python/NumPy/Torch CPU/CUDA random states. Resume validates the same settings,
+population, checkpoints and source files, copies completed clips byte for byte,
+and restores the last committed random state after constructing the model.
+The released root parser, transforms and metric files remain unchanged.
+Interrupted partial clips are not marked complete. Encoder initialization is
+outside the recorded per-clip compute timing; completed timings retain their
+original values. Global integrity checks now include indexed clip artifacts.
+
+A0-fixed continues to be derived from the same saved raw audio outputs, with
+no duplicate encoder run. The reexport checks the parent's recorded hashes
+and any available clip index. Legacy runs without originally recorded output
+hashes retain that provenance limitation; no historical digest is invented.
+
+The test config keeps the released default scalar settings. Metadata-only
+preflight can run before the GPU becomes available; no test metric is used to
+select a setting. Actual full-population historical inference remains pending.

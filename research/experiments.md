@@ -541,3 +541,17 @@ The full regression suite passes 113 tests with 16 dependency warnings in
 12.14 seconds (results/logs/frozen-mechanism-tests-20260925.log). No packages or
 active inference semantics changed. Event matching is no longer listed as a
 confirmed binary-LLP metric defect; see event_matching_audit.md.
+
+## 2026-09-25: durability and measurement checks
+
+The full regression suite passes 116 tests with 16 dependency warnings in
+12.27 seconds. Metadata-only historical preflight verifies all 950 frozen LLP
+test clips. No historical test inference has started. Per-clip baseline resume
+now preserves raw parser outputs and generator state; streaming initialization
+is explicitly GPU-synchronized before per-observation timing begins.
+
+All active component inference-source hashes still match the run's archived
+snapshot. The historical runner's availability function is AST-identical to
+its archived version. These additions do not invalidate existing feature caches.
+The latest integrity audit checks 74 terminal records and 4,568 child files with
+zero errors; the component sweep is the sole live experiment.
