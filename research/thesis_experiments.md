@@ -28,8 +28,16 @@ and 340 confirmation clips, each covering all 25 weak-label categories.
 Acquisition failures and duration exclusions are recorded rather than replaced.
 The official 1,200-ID test list is separate. Acquisition is complete, with
 950 usable clips and 250 disclosed failures; no failed clip was replaced.
-The tail-duration sensitivities contain 157/331/925 development/confirmation/test
-clips with minimum probed audio/video duration of 9.85 seconds.
+The scoring populations contain 166/339/947 development/confirmation/test clips.
+The strict existing annotation parser excludes one confirmation and three test
+clips with reversed or zero-length audio intervals. Raw CSVs and media manifests
+remain unchanged; no label is guessed and no clip is replaced. These exclusions
+were frozen after a scoring failure and before inspecting held-out quality metrics.
+The duration-and-annotation sensitivities contain 157/330/922 clips with minimum
+probed audio/video duration of 9.85 seconds. All 25 classes have audio, visual and
+joint positive labels in each eligible split; this does not imply representative
+availability. Per-class counts are generated in
+[the annotation-coverage table](../results/tables/llp-annotation-coverage.csv).
 
 All 402 canonical AVE test clips are available. No AVE result may select
 hyperparameters. Four local first-annotation targets disagree with canonical
@@ -61,8 +69,8 @@ Keep default-parameter results. The matched primary method uses fixed-vocabulary
 coordinates; always retain the independently tuned candidate-relative control,
 including when it performs better. Do not expand the grid at boundary optima.
 
-Freeze the primary baseline only after the full declared robustness search.
-Then search three A1 beta values {0.5,1,2}, nine A2 eta/Delta pairs with eta in
+The primary baseline was frozen after the full declared robustness search.
+The completed component search evaluated three A1 beta values {0.5,1,2}, nine A2 eta/Delta pairs with eta in
 {0.1,0.2,0.5} and Delta in {0.05,0.1,0.2}, and their 27 A3 combinations.
 These share the frozen baseline alpha and thresholds. A static-threshold
 control receives its own existing 27-point scalar grid. Audio-only, visual-only,
@@ -128,8 +136,8 @@ For each video, first average realization-specific metrics within condition,
 then conditions within family, then the eight families equally. Average these
 video values for the primary robustness criterion. Bootstrap the paired
 video/source units after this within-video aggregation: 2,000 draws, seed 42,
-95% percentile intervals. Frames, seeds and corruption cells are not
-independent samples. If multiple clips share a source, use source clustering;
+95% percentile intervals for pointwise descriptive contrasts. Frames, seeds and
+corruption cells are not independent samples. If multiple clips share a source, use source clustering;
 the current implementation rejects duplicates rather than silently treating
 them as independent.
 
@@ -137,9 +145,14 @@ Name primary contrasts before held-out analysis: A1 minus tuned static fusion;
 A2 minus original, static and safeguarded thresholds; A3 minus its
 development-selected best component; A5 minus A4. Report effect sizes, clean
 tradeoffs and uncertainty. Development-selected intervals omit selection
-uncertainty and remain exploratory. Pairwise 95% intervals do not provide
-simultaneous coverage. Apply Holm correction if reporting confirmatory
-p-values; do not manufacture p-values by counting bootstrap signs.
+uncertainty and remain exploratory. The five offline primary family-mean
+contrasts additionally use centered paired-bootstrap maximum-absolute-statistic
+intervals with fixed empirical standard errors, 2,000 draws and nominal 95%
+simultaneous coverage. This is approximate empirical-bootstrap coverage;
+constant observed differences do not establish population certainty. Clean,
+family-specific, modality-specific and sensitivity intervals remain pointwise
+unless explicitly labeled otherwise. The A5-versus-A4 causal contrast is a
+separate declared research question. No confirmatory p-values are reported.
 
 ## Mechanism and failure analysis
 
@@ -179,10 +192,17 @@ and reverse orders and staged clean/noise/blur/recovery distributions. An oracle
 reset-at-splice control retains continuous audio context while resetting model
 state; it is explicitly privileged.
 
-Frozen development/confirmation/test groupings contain 15/33/91 disjoint
-100-second groups, omitting 16/10/40 available clips under complete-audio-duration,
-native-rate and full-group requirements. Synthetic cuts are controlled stress tests, not natural
-long-video generalization. Resample independent stream groups after averaging
+Initial development/confirmation/test groupings contained 15/33/91 disjoint
+100-second groups under complete-audio-duration, common-native-rate and full-group
+requirements. Annotation eligibility retains 15/32/88 complete groups, containing
+150/320/880 clips. Entire affected groups are dropped without regrouping or
+replacement; nine valid companions of an invalid clip may therefore also be
+omitted from the continuous population. Original group IDs, membership and order
+are preserved. Synthetic cuts are controlled stress tests, not natural
+long-video generalization. An event continuing across a splice in binary labels
+is one run for whole-stream scoring; clip-slice metrics retain the original
+separate ten-second evaluation. Neither convention creates evidence of a
+physically continuous event across unrelated source recordings. Resample independent stream groups after averaging
 order/realization replicates. Use variable-length strict metrics for the full
 stream and the original LLP metrics only on ten-second summaries.
 

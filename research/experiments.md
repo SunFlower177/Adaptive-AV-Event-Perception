@@ -744,3 +744,20 @@ After reviewing this complete confirmation block, proceed with the frozen
 negative findings, the original failed 340-clip attempt and its recovered
 caches. Mechanism and ablation runners must use the annotation-valid derived
 protocols recorded above. The October 31 deadline and P0-first policy remain.
+
+## 2026-09-25: manuscript population and parameter tables
+
+Generated research/report_annotation_population.py without reading predictions.
+The 166/339/947 annotation-eligible LLP splits each retain all 25 classes in
+weak labels and in audio, visual and joint strong annotations. The CSV records
+per-class clip, bin and event coverage; coverage is not representativeness.
+research/report_method_settings.py produces the 13-arm parameter appendix
+directly from hash-matched complete development freezes, marking unused
+parameters explicitly. Neither script performs inference or selection.
+
+Updated thesis_method.md's obsolete pending-component status and reconciled
+the thesis_experiments.md main population, stream-group and interval descriptions
+with the already recorded eligibility amendment and simultaneous-interval
+protocol. The continuous text now distinguishes synthetic cross-splice binary
+event runs from physical continuity. No inference, metric or frozen source
+changed. The confirmation encoder matrix remains the sole GPU workload.

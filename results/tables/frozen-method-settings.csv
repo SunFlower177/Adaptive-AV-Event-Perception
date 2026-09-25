@@ -1,0 +1,14 @@
+method,selected_trial,alpha,threshold_stage1,threshold_stage2,beta,eta,delta,fusion_rule,threshold_rule,candidate_filter,candidate_window,verification
+A0-default,A0-default,0.45,0.75,0.75,,,,fixed,original,full_video,,offline
+A0-segment,A0-selected,0.45,0.65,0.85,,,,fixed,original,full_video,,offline
+A1,A1-b0.50,0.45,0.65,0.85,0.5,,,reliability,original,full_video,,offline
+A2,A2-e0.50-d0.10,0.45,0.65,0.85,,0.5,0.1,fixed,bounded,full_video,,offline
+A3,A3-b0.50-e0.10-d0.05,0.45,0.65,0.85,0.5,0.1,0.05,reliability,bounded,full_video,,offline
+control_audio_only,control_audio_only,0.45,0.65,0.85,,,,audio,original,full_video,,offline
+control_hard_selection,control_hard_selection,0.45,0.65,0.85,,,,hard,original,full_video,,offline
+control_safeguarded_bbse,control_safeguarded_bbse,0.45,0.65,0.85,,,,fixed,safeguarded_bbse,full_video,,offline
+control_static_threshold,static-a0.45-t0.65-r0.85,0.45,0.65,0.85,,,,fixed,static,full_video,,offline
+control_visual_only,control_visual_only,0.45,0.65,0.85,,,,visual,original,full_video,,offline
+engineering_candidate_normalization,A0-candidate,0.45,0.65,0.85,,,,fixed,original,full_video,,offline
+A4,A4 development grid,0.45,0.85,,,,,fixed,original,rolling,8,none
+A5,frozen causal transfer,0.45,0.85,,0.5,0.1,0.05,reliability,bounded,rolling,8,none

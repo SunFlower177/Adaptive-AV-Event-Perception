@@ -1,9 +1,11 @@
 # Method — thesis draft, 25 September 2026
 
 **Status.** This section specifies the implemented, predeclared comparison.
-It is not a claim that the proposed components improve accuracy. Shared baseline scalars are frozen; component scalars
-remain pending the completed development search. Equations below describe
-the current code; future changes must be versioned and justified.
+It is not a claim that the proposed components improve accuracy. Baseline,
+component and causal scalars are frozen after their complete development grids.
+The [generated parameter table](../results/tables/frozen-method-settings.md)
+reads those immutable freezes directly, including unused-parameter distinctions.
+Equations below describe the current code; future changes must be versioned and justified.
 
 ## Task and matched inputs
 
