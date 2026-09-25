@@ -11,7 +11,7 @@ rules. The project does not count baseline corrections as research contributions
 | Due | Required outcome | Completion evidence | Current status |
 | --- | --- | --- | --- |
 | 30 Sep | Versioned source, isolated environment, dataset manifest, smoke tests, 100-clip pilot | Commit, environment lock, manifests, test/pilot logs and measured compute estimate | Versioned source/environment/manifests and smokes complete; 100-clip AVE and LLP hardware pilots complete; LLP frozen at 166 development, 340 confirmation and 950 test; AVE 402 |
-| 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | A1/A2/A3 and controls smoke-tested; 54-trial clean baseline screen complete; full 28-cell robustness selection running |
+| 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | A1/A2/A3 and controls smoke-tested; 54-trial clean/robust baseline searches complete and frozen; 73-setting component robustness running |
 | 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | 100-clip real-burst mechanism completed; full held-out matrix pending |
 | 21 Oct | Strict A4/A5, suffix invariance, streaming and AVE transfer | Raw-observation causality tests, latency/memory logs, transfer results | Raw A4/A5 suffix checks pass; transfer quality and continuous streams pending |
 | 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | Pending |
@@ -278,3 +278,24 @@ sweep-components-clean-20260925T052330595024 passed all 70 new configurations;
 It supplies no efficacy evidence. Next is the 73-configuration, 28-cell
 component development comparison: 70 new settings plus three copied controls.
 Confirmation/test remain untouched.
+
+## 2026-09-25: frozen mechanism replication ready
+
+The live component run is sweep-components-robust-20260925T052737642474,
+with 73 settings and 28 cells. No partial ranking is used for selection.
+The baseline and A4 robustness searches are complete, with their original
+completed cells reused. Held-out task comparisons remain pending.
+
+The frozen mechanism runner now implements the predeclared confirmation
+protocol: all 340 clips, A2-selected scalars, shared clean oracle candidates,
+two raw-input bursts, wrong-positive/negative history interventions, five
+rules including static, and complete current/previous input restoration before
+persistent-state recovery. It copies completed clip artifacts on verified resume.
+The report retains candidate-conditional accuracy/recall alongside drift and
+pointwise paired intervals. The real experiment has not run; its required
+completed confirmation parent does not yet exist.
+
+The full regression suite passes 113 tests with 16 dependency warnings in
+12.14 seconds (results/logs/frozen-mechanism-tests-20260925.log). No packages or
+active inference semantics changed. Event matching is no longer listed as a
+confirmed binary-LLP metric defect; see event_matching_audit.md.

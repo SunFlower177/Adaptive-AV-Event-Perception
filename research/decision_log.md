@@ -595,3 +595,36 @@ sweep-components-clean-20260925T052330595024 passed all 70 new configurations;
 It supplies no efficacy evidence. Next is the 73-configuration, 28-cell
 component development comparison: 70 new settings plus three copied controls.
 Confirmation/test remain untouched.
+
+## 2026-09-25: event-matching concern resolved for binary LLP scoring
+
+The [representation audit](event_matching_audit.md) proves that maximal
+contiguous binary events separated by a negative bin have at most one valid
+IoU >= 0.5 match on either side. Exhaustive checks of all 1,024 ten-bin
+sequences and 55 intervals (56,320 degree checks) pass. Thus the original
+any-match and strict one-to-one counts agree for this representation. The
+missing explicit assignment constraint is not a confirmed metric bug here.
+Arbitrary overlapping/unmerged event lists and lower IoU thresholds are outside
+this claim. Preserve original metrics; label pooled-count sensitivities by their
+changed aggregation. The historical 100-clip negative audit remains intact.
+
+## 2026-09-25: frozen mechanism replication ready
+
+The live component run is sweep-components-robust-20260925T052737642474,
+with 73 settings and 28 cells. No partial ranking is used for selection.
+The baseline and A4 robustness searches are complete, with their original
+completed cells reused. Held-out task comparisons remain pending.
+
+The frozen mechanism runner now implements the predeclared confirmation
+protocol: all 340 clips, A2-selected scalars, shared clean oracle candidates,
+two raw-input bursts, wrong-positive/negative history interventions, five
+rules including static, and complete current/previous input restoration before
+persistent-state recovery. It copies completed clip artifacts on verified resume.
+The report retains candidate-conditional accuracy/recall alongside drift and
+pointwise paired intervals. The real experiment has not run; its required
+completed confirmation parent does not yet exist.
+
+The full regression suite passes 113 tests with 16 dependency warnings in
+12.14 seconds (results/logs/frozen-mechanism-tests-20260925.log). No packages or
+active inference semantics changed. Event matching is no longer listed as a
+confirmed binary-LLP metric defect; see event_matching_audit.md.

@@ -118,9 +118,9 @@ results so an aggregate cannot conceal a clean deficit or modality failure.
 ## Metrics and uncertainty
 
 Report all ten original LLP metrics, modality-specific segment and event
-results, and strict maximum-cardinality one-to-one event matching at IoU 0.5
-as a sensitivity analysis. Distinguish original event matching from the strict
-metric. Report per-class failures and duration-dependent recall. AVE uses
+results, and pooled-count metrics with their different aggregation explicitly
+identified. At IoU 0.5 maximal binary event runs force one-to-one counts;
+changing matching alone therefore does not change this metric. Report per-class failures and duration-dependent recall. AVE uses
 canonical one-second accuracy and explicit background handling with its
 joint-label limitation.
 
@@ -243,3 +243,15 @@ only assignment while retaining original class/video aggregation. It finds no
 measurable metric difference on that sample. Earlier strict pooled-count
 diagnostics use different aggregation, so their differences cannot be attributed
 to event matching alone.
+
+## 2026-09-25: event-matching concern resolved for binary LLP scoring
+
+The [representation audit](event_matching_audit.md) proves that maximal
+contiguous binary events separated by a negative bin have at most one valid
+IoU >= 0.5 match on either side. Exhaustive checks of all 1,024 ten-bin
+sequences and 55 intervals (56,320 degree checks) pass. Thus the original
+any-match and strict one-to-one counts agree for this representation. The
+missing explicit assignment constraint is not a confirmed metric bug here.
+Arbitrary overlapping/unmerged event lists and lower IoU thresholds are outside
+this claim. Preserve original metrics; label pooled-count sensitivities by their
+changed aggregation. The historical 100-clip negative audit remains intact.

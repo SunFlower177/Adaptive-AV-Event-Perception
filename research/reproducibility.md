@@ -358,3 +358,25 @@ event evaluator hard-codes ten bins, so no nine-bin event F1 is reported.
 Interior contrasts are descriptive, with a different target support from the
 primary full ten-bin scores. These diagnostics cannot replace the main metric
 after seeing a favorable result. The full regression suite passes 107 tests.
+
+
+Event-representation proof audit, with no model inference:
+
+    python -m research.audit_event_matching
+
+Baseline shift-boundary sensitivity from completed predictions:
+
+    python -m research.report_shift_boundaries --run-id sweep-static-robust-20260925T013740189165 --trials full_vocabulary-a0.45-t0.65-r0.85 candidate_subset-a0.45-t0.65-r0.85 --reference full_vocabulary-a0.45-t0.65-r0.85
+
+
+Frozen held-out mechanism replication (after completed LLP confirmation matrix):
+
+    python -m research.frozen_mechanism --parent-run CONFIRMATION_MATRIX --check-only
+    python -m research.frozen_mechanism --parent-run CONFIRMATION_MATRIX
+    python -m research.report_frozen_mechanism --run-id MECHANISM_RUN
+
+Use --resume-from STOPPED_MECHANISM with the identical parent/protocol to preserve
+completed clips. This repeats no completed clip, and verifies its cached inputs
+and trajectories. Whole-clip corruption caches are not equivalent to two-second
+raw bursts. This is an oracle-candidate mechanism diagnostic, not task accuracy.
+No real frozen mechanism result exists yet.

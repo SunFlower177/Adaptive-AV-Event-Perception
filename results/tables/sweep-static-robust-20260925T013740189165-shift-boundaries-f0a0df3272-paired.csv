@@ -1,0 +1,6 @@
+reference,candidate,metric,scope,mean_difference,ci95_low,ci95_high,n_pairs,bootstrap_samples,seed
+full_vocabulary-a0.45-t0.65-r0.85,candidate_subset-a0.45-t0.65-r0.85,F_seg_a,mean_shift_interior,-1.477649260338842,-4.658530038533138,1.9279014202373044,166,2000,42
+full_vocabulary-a0.45-t0.65-r0.85,candidate_subset-a0.45-t0.65-r0.85,F_seg_v,mean_shift_interior,3.5873845669646522,-0.12524591704362215,7.089072778671245,166,2000,42
+full_vocabulary-a0.45-t0.65-r0.85,candidate_subset-a0.45-t0.65-r0.85,F_seg_av,mean_shift_interior,-0.773576421609732,-3.691474039731039,2.3483366588378543,166,2000,42
+full_vocabulary-a0.45-t0.65-r0.85,candidate_subset-a0.45-t0.65-r0.85,avg_type,mean_shift_interior,0.4453862950053597,-1.6940165440261412,2.664706647095763,166,2000,42
+full_vocabulary-a0.45-t0.65-r0.85,candidate_subset-a0.45-t0.65-r0.85,avg_event,mean_shift_interior,0.979459303424518,-2.072973536011202,4.147397783955636,166,2000,42

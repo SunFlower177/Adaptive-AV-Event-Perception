@@ -128,3 +128,24 @@ can also change proposal boundaries or trigger its single-event shortcut and
 all-rejected fallback. Interpret final metrics alongside stage-specific misses
 and false positives. The causal arms have no retrospective verifier, so their
 difference from offline AV2A is not an isolated change in temporal state.
+
+
+## Shift boundary audit of tuned development baselines (25 September)
+
+The completed transformed-label shift analysis separates filled boundary bins
+from the nine interior bins. Audio false positives at these filled bins are zero
+in both selected baselines. Joint false-positive class-bins are 177/151 for full
+vocabulary and 146/121 for candidate-relative normalization in -1/+1 shifts
+(N=166 clips). The joint decision uses available-modality fallback, whereas the
+transformed joint target is empty there. These are delivered-boundary errors,
+not evidence of acoustic event recognition in absent audio.
+
+Candidate-minus-full interior Type@segment F1 is +0.44539 percentage points,
+with paired 95% CI [-1.69402, 2.66471]; this descriptive comparison is inconclusive.
+The full ten-bin primary metric remains unchanged. Do not choose a favorable
+scoring support after observing outcomes. Generated JSON and three tables use
+the stem sweep-static-robust-20260925T013740189165-shift-boundaries-f0a0df3272.
+
+The original event matcher's missing explicit assignment constraint is not a
+confirmed defect under maximal binary runs at IoU >= 0.5. The proof and exhaustive
+representation audit are in event_matching_audit.md.

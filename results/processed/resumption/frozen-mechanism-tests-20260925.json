@@ -1,0 +1,10 @@
+{
+  "utc": "2026-09-25T05:44:53.459834+00:00",
+  "command": ".venv/Scripts/python.exe -m pytest tests -q",
+  "passed": 113,
+  "warnings": 16,
+  "log": "results/logs/frozen-mechanism-tests-20260925.log",
+  "sha256": "61a1dd91fc5a29871b9dae422f851584cd470080ba06759f9560fdc29a3ea2e5",
+  "runtime_seconds": 12.14,
+  "environment_changed": false
+}

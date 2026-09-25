@@ -1,0 +1,16 @@
+{
+  "binary_prediction_target_pairs_covered": 1048576,
+  "binary_sequences": 1024,
+  "conclusion": "Every valid-matching graph has degree at most one, so original any-match and one-to-one counts agree",
+  "degree_violations": 0,
+  "encoder_inference": false,
+  "generator_sha256": "e82df217fd100a497ff6499e744360a3712f18baf43a9dc30a01c78109adb337",
+  "interval_sequence_degree_checks": 56320,
+  "length": 10,
+  "limits": "Does not apply to arbitrary overlapping or adjacent unmerged event lists, lower IoU thresholds, or changed score aggregation",
+  "maximum_matching_degree": 1,
+  "nonempty_intervals": 55,
+  "original_evaluator_sha256": "3d0771097e3e0e5c81e1bc1104d2fb902dd693b448128e0d15491acf96f06035",
+  "scope": "Class-conditional maximal contiguous binary events, IoU >= 0.5, equal bin widths",
+  "strict_evaluator_sha256": "791a7a202a884fa4c6400545f026097074f917cf4fee06739c0aa5aedea231ff"
+}

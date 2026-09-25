@@ -21,7 +21,7 @@ historical and canonical evaluations separately.
 | Block | Arms | Population | Conditions | Status |
 | --- | --- | --- | --- | --- |
 | Historical reproduction | A0-release, A0-fixed | Matched LLP | Clean | 100-clip development comparison complete; full population pending |
-| Primary offline | A0-segment, A1, A2, A3 | Frozen LLP development, confirmation, then test | Clean + compact corruptions | Two-clip smoke only |
+| Primary offline | A0-segment, A1, A2, A3 | Frozen LLP development, confirmation, then test | Clean + compact corruptions | Baseline robustness complete/frozen; component development running; held-out pending |
 | Causal | A4, A5 | Same LLP videos, then concatenated streams | Clean + compact corruptions | Two-clip smoke and raw causal integration |
 | Controls | Tuned static fusion, static threshold, audio-only, visual-only, hard selection, safeguarded BBSE | Same population and conditions | Paired comparisons | All controls implemented and smoke-tested; full runs pending |
 | Transfer | Frozen main configurations | AVE canonical 402 | Clean + representative conditions | Acquisition and runtime pilot complete; accuracy pending |
@@ -100,8 +100,9 @@ Measure future decision differences, threshold displacement, future FP/FN change
 and recovery with censoring at sequence end. An oracle-clean-history diagnostic
 may access clean counterfactual state; clearly separate it from deployable arms.
 
-Report the original ten LLP metrics, plus strict one-to-one event matching as a
-sensitivity analysis. Include modality-specific segment/event results, per-class
+Report the original ten LLP metrics, plus pooled-count sensitivities with
+explicit aggregation. One-to-one event counts agree under the original binary
+representation at IoU >= 0.5 (see event_matching_audit.md). Include modality-specific segment/event results, per-class
 and per-duration failures, calibration diagnostics, corruption curves and
 available-modality comparisons. Rank calibration confidence cautiously because
 the scores are not probabilities.
@@ -507,3 +508,36 @@ sweep-components-clean-20260925T052330595024 passed all 70 new configurations;
 It supplies no efficacy evidence. Next is the 73-configuration, 28-cell
 component development comparison: 70 new settings plus three copied controls.
 Confirmation/test remain untouched.
+
+## 2026-09-25: event-matching concern resolved for binary LLP scoring
+
+The [representation audit](event_matching_audit.md) proves that maximal
+contiguous binary events separated by a negative bin have at most one valid
+IoU >= 0.5 match on either side. Exhaustive checks of all 1,024 ten-bin
+sequences and 55 intervals (56,320 degree checks) pass. Thus the original
+any-match and strict one-to-one counts agree for this representation. The
+missing explicit assignment constraint is not a confirmed metric bug here.
+Arbitrary overlapping/unmerged event lists and lower IoU thresholds are outside
+this claim. Preserve original metrics; label pooled-count sensitivities by their
+changed aggregation. The historical 100-clip negative audit remains intact.
+
+## 2026-09-25: frozen mechanism replication ready
+
+The live component run is sweep-components-robust-20260925T052737642474,
+with 73 settings and 28 cells. No partial ranking is used for selection.
+The baseline and A4 robustness searches are complete, with their original
+completed cells reused. Held-out task comparisons remain pending.
+
+The frozen mechanism runner now implements the predeclared confirmation
+protocol: all 340 clips, A2-selected scalars, shared clean oracle candidates,
+two raw-input bursts, wrong-positive/negative history interventions, five
+rules including static, and complete current/previous input restoration before
+persistent-state recovery. It copies completed clip artifacts on verified resume.
+The report retains candidate-conditional accuracy/recall alongside drift and
+pointwise paired intervals. The real experiment has not run; its required
+completed confirmation parent does not yet exist.
+
+The full regression suite passes 113 tests with 16 dependency warnings in
+12.14 seconds (results/logs/frozen-mechanism-tests-20260925.log). No packages or
+active inference semantics changed. Event matching is no longer listed as a
+confirmed binary-LLP metric defect; see event_matching_audit.md.

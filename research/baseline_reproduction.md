@@ -23,7 +23,7 @@ Research runs use research/reliability-causal-av2a.
 - Duration, event extraction and evaluation assume ten one-second bins.
 - Executed original interval methods: singleton [2] disappears; [2,3] becomes
   [2,4); positive bins [0,1,3,4] become [0,5), bridging one negative bin.
-- LLP silently omits missing videos. Event matching is not one-to-one.
+- LLP silently omits missing videos. Its matcher lacks an explicit assignment constraint, but binary contiguous events at IoU >= 0.5 force one-to-one counts; see the representation audit below.
 - AVE accuracy uses only the first ground-truth and first predicted event.
   Eight local multi-annotation source IDs are confirmed in official annotations.
 - Local LLP annotation files exactly match official files after newline normalization.
@@ -219,3 +219,15 @@ sweep-components-clean-20260925T052330595024 passed all 70 new configurations;
 It supplies no efficacy evidence. Next is the 73-configuration, 28-cell
 component development comparison: 70 new settings plus three copied controls.
 Confirmation/test remain untouched.
+
+## 2026-09-25: event-matching concern resolved for binary LLP scoring
+
+The [representation audit](event_matching_audit.md) proves that maximal
+contiguous binary events separated by a negative bin have at most one valid
+IoU >= 0.5 match on either side. Exhaustive checks of all 1,024 ten-bin
+sequences and 55 intervals (56,320 degree checks) pass. Thus the original
+any-match and strict one-to-one counts agree for this representation. The
+missing explicit assignment constraint is not a confirmed metric bug here.
+Arbitrary overlapping/unmerged event lists and lower IoU thresholds are outside
+this claim. Preserve original metrics; label pooled-count sensitivities by their
+changed aggregation. The historical 100-clip negative audit remains intact.
