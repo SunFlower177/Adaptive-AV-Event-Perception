@@ -48,3 +48,14 @@ Training-free here means no fitted encoder, prompt or gating-network weights.
 The small declared scalar searches use labeled development evaluation; this
 project does not claim label-free hyperparameter selection. Transfer scalars
 are frozen before confirmation, test and AVE task results are inspected.
+
+## Frozen-population availability bias
+
+The generated availability audit (results/processed/populations/availability_bias.json
+and results/figures/llp-availability-by-class.png) shows substantial category-level
+missingness variation. All 25 weak labels being present does not imply adequate
+per-class support or representative acquisition. In particular, some development
+classes contain only two or three usable clips. Scalar selection and fine-grained
+failure rates can be unstable on such support. Do not repair this by replacing
+unavailable clips or tuning on confirmation/test. The class rows overlap because
+clips are multi-label; they are not independent samples.

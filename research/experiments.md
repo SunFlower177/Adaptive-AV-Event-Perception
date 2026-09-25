@@ -367,3 +367,13 @@ Regression evidence: 92 tests passed. Sixteen dependency deprecation warnings
 are recorded (two torchvision; fourteen Matplotlib/pyparsing surfaced by the
 report integration fixture). No packages or main inference modules changed.
 Actual continuous quality/latency/recovery results remain pending.
+
+Recovery suffixes also require the preceding audio/visual embeddings to match,
+because temporal similarity uses them. The first clean current observation can
+still carry one step of differing similarity. Candidate/history differences remain
+part of the measured state effect; they are not reset to manufacture recovery.
+
+Required one-factor ablations are now specified in
+[ablation_protocol.md](ablation_protocol.md) and configs/ablation_protocol.json.
+Main control outputs must be reused. These reduced-condition diagnostics do not
+replace the complete primary robustness comparisons or justify new searches.

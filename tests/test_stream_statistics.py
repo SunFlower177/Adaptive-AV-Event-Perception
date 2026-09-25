@@ -35,6 +35,7 @@ def test_counterfactual_recovery_waits_until_encoder_inputs_are_restored():
     clean=[row(i) for i in range(5)]
     shifted=[row(0,2),row(1,2,1),row(2,1,1),row(3),row(4)]
     result=paired_recovery(clean,shifted,start_bin=0,minimum_suffix=2)
-    assert result["restored_start_bin"]==2
-    assert result["records"][0]["decision_recovery"]["delay_bins"]==1
+    assert result["restored_start_bin"]==3
+    assert result["previous_embedding_carryover_bins"]==1
+    assert result["records"][0]["decision_recovery"]["delay_bins"]==0
     assert not paired_recovery(clean,[row(i,2) for i in range(5)],start_bin=0)["eligible"]

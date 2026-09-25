@@ -1,0 +1,72 @@
+# Required ablations: fixed protocol before main component results
+
+The executable specification is configs/ablation_protocol.json. No ablation
+quality experiment has started. Complete the original component and strong
+control comparisons first; do not expand the declared search based on outcomes.
+
+Use the frozen A2 development setting for the threshold ablations on the frozen
+confirmation population. Retain all main A1/A2/A3 results regardless of outcome.
+If A3 has credible incremental benefit, repeat the mechanism factors with A3;
+otherwise A2 is the cleaner threshold attribution study. No factor is retuned.
+The reduced condition set is clean, noise 0 dB at seeds 13/37/73, and severe
+blur. This diagnoses mechanisms; it does not replace the full robustness matrix.
+
+The factors remove uncertainty, remove agreement, replace joint cross-modal
+similarity by visual similarity, remove temporal-similarity attenuation, remove
+multi-step state retention (eta=1), and remove the outer threshold safety clip.
+Every factor preserves physical availability handling. Agreement removal changes
+only the joint update. Visual-similarity substitution changes only the joint
+temporal factor. Candidate selection and verification are held fixed.
+
+Delta=0 at exactly the shared alpha/tau1/tau2 supplies a matched static readout.
+That fixed-fusion result already exists in the 27-trial static-threshold grid:
+copy its predictions and metrics rather than rerunning it. The independently
+tuned static threshold remains the stronger main comparator. Fixed/dynamic
+fusion, hard selection and original/safeguarded/bounded history comparisons
+also reuse the core matrix; do not create duplicate experiments for their names.
+
+For anchors and displacements satisfying
+
+    [tau0-Delta, tau0+Delta] contained in [0.05,0.95],
+
+the outer clamp is mathematically inactive because |m|<=1 and 0<=k<=1.
+Mark the unclipped-readout ablation identical by proof in these configurations;
+do not waste inference on it or attribute a benefit to the clamp. Within the
+declared grid, only tau0=0.85 with Delta=0.2 can activate that outer clamp.
+Removing fixed-anchor boundedness itself would change the recurrence and is
+not represented by merely removing this often-redundant clamp.
+
+For continuous streams, replay the recorded true cross-splice inputs on CPU.
+Compare candidate windows 4/16 against the fixed primary window 8 and A5 with
+beta=0 or Delta=0 against full A5. These distinguish gating, state adaptation
+and candidate persistence at identical observations. They are sensitivities,
+not independently tuned causal controls. Repeated isolated-clip caches remain
+invalid substitutes for cross-splice audio windows.
+
+Report paired effects on task metrics, positive-bin recall, false positives,
+candidate activation, censored recovery and threshold/state displacement.
+A removed factor improving performance is evidence against that factor, not a
+reason to silently redefine the main method. Any actual method revision is
+limited to the one scientifically justified revision allowed by the goal.
+
+A useful analytical diagnostic is the stationary gain for constant scores,
+gate g and temporal factor k:
+
+    m* = eta g e / [1-(1-eta)k],
+    tau* - tau0 = -Delta k eta g e / [1-(1-eta)k],
+
+before any active outer clamp. For k<1, multiplying the retained state by k
+also shrinks its stationary magnitude; small uncertainty gates further suppress
+adaptation. This can explain near-static behavior without establishing whether
+that suppression helps or hurts task performance. At eta=0,k=1 the expression
+is indeterminate; the zero-initialized state stays zero. This elementary
+recurrence calculation is not a novelty claim.
+
+Independently tuned A1/A2 are appropriate strong comparators but may differ
+from A3 in beta/eta/Delta. Their differences are not automatically one-factor
+ablations. The component report now generates a matched-settings factorial table
+for all 27 A3 settings from existing development results. Its F1 interaction
+(s3-s2-s1+s0) is descriptive on a nonlinear score scale, not proof of causal
+synergy. If matching held-out component settings differ from the evaluated
+independent selections, compute only the missing frozen configurations in the
+later ablation block; do not relabel a mismatched comparison as a pure factor.

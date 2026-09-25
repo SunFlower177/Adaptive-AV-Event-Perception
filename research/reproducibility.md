@@ -289,3 +289,33 @@ seed 13/37/73. Preserve each distinct run; do not repeat successful replicates.
 JSON/CSV/PNG/PDF summarize paired stream-group effects, processing/memory,
 transition behavior and clean-counterfactual recovery. These commands are
 prepared, not evidence that the experiments have completed.
+
+Metadata-only availability tables and plots, with no model inference:
+
+    python -m research.report_availability
+
+The result describes the frozen declared populations; it is not a random-
+missingness assumption or proof of representativeness.
+
+Recovery suffixes also require the preceding audio/visual embeddings to match,
+because temporal similarity uses them. The first clean current observation can
+still carry one step of differing similarity. Candidate/history differences remain
+part of the measured state effect; they are not reset to manufacture recovery.
+
+Matrix-aware failure plots and recorded-scalar reliability analysis:
+
+    python -m research.diagnose_run --run-id MATRIX_RUN --trial-id A1 --cell-id noise_0db-seed13 --plot-cases 3
+    python -m research.reliability_audit --sweep-run MATRIX_RUN --trial-id A1
+
+The trial ID must identify an actual stored reliability-fusion configuration.
+The reliability report reads its alpha/beta instead of substituting defaults,
+checks feature identity/coverage, and writes a separate trial-specific report.
+It compares score error at the same alpha, not the independently tuned static
+task control. Neither report performs encoder inference.
+
+A new descriptive analysis of the saved 166-clip clean full-vocabulary selection
+has completed, without rerunning that experiment:
+
+    python -m research.diagnose_run --run-id sweep-static-clean-20260924T140255421225 --trial-id full_vocabulary-a0.45-t0.65-r0.85 --cell-id clean-seed13 --plot-cases 2
+
+This is clean-selected development evidence, not the pending robust final setting.

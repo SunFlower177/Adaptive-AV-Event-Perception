@@ -430,3 +430,57 @@ Regression evidence: 92 tests passed. Sixteen dependency deprecation warnings
 are recorded (two torchvision; fourteen Matplotlib/pyparsing surfaced by the
 report integration fixture). No packages or main inference modules changed.
 Actual continuous quality/latency/recovery results remain pending.
+
+## Cumulative-count attenuation in original AV2A
+
+For the implemented ridge-one solution w=(C^T C+I)^(-1) C^T p, the operator
+norm is at most 1/2, since each singular-value gain is sigma/(sigma^2+1).
+With K candidate coordinates, scores in [0,1], |k|<=1 and gamma>=0, every
+original threshold update satisfies
+
+    |tau_t(c)-tau_(t-1)(c)| <= (tau_0/2) sqrt(K) exp(-gamma N_(t-1)(c)).
+
+N is the cumulative number of earlier positive pseudo-labels and never decays.
+This is a bound on each update, not proof that the infinite future displacement
+is zero: a category count can stop growing while small updates continue.
+For frequently positive classes, however, the exponential count term can
+make later adaptation extremely small. Early history may thus remain influential
+through a nearly stationary threshold even when subsequent update magnitudes
+look stable. This is a competing explanation for low long-stream drift, not
+evidence that original feedback always amplifies errors.
+
+The argument uses the original ridge regularization already present in AV2A;
+it does not assume unregularized inversion or positive weights/cosines. A test
+covers correlated history and signed temporal similarities. Continuous logs
+now record original positive counts and bounded evidence states after each
+emission, outside the predictive state, so this hypothesis can be checked in
+the planned real streaming comparison. No large experiment was started.
+
+## Minimal ablation specification before component outcomes
+
+Added configs/ablation_protocol.json and research/ablation_protocol.md.
+The strong core controls will be reused, including the exact matched static
+grid trial, instead of rerun as nominal ablations. One-factor threshold diagnostics
+use frozen A2 settings and a fixed reduced confirmation condition set. Repeating
+them for A3 is conditional on evidence for A3's added value; no retuning on held-out
+data is allowed. Continuous candidate/method sensitivities reuse logged true
+prefix inputs. An outer-clamp ablation is skipped by proof when the state bound
+already places every possible threshold inside the safety interval.
+
+The availability table/figure is generated from declared IDs and frozen receipts.
+It establishes category-dependent acquisition differences, not random missingness.
+The plot was visually checked. Sparse development classes limit fine-grained
+inference even though every class is technically represented.
+
+## Matched reporting milestone
+
+All 95 tests passed with 16 dependency deprecation warnings; exact log identity
+is recorded in results/processed/resumption/matched-reporting-tests-20260925.json.
+Failure reporting now selects an existing matrix trial/cell, and reliability
+reporting uses the recorded alpha/beta with feature-identity checks. The new
+166-clip clean-selection failure report uses saved predictions only.
+
+The component report will produce all 27 matched-setting factorial comparisons.
+Independently optimized A1/A2 remain the strong main references; matching their
+settings to A3 is a separate descriptive attribution question. No factorial
+outcome or held-out score has been observed yet. No search range was expanded.

@@ -27,17 +27,35 @@ def diagnose_dense(predicted,truth):
 
 def main():
     parser=argparse.ArgumentParser();parser.add_argument("--run-id",required=True)
+    parser.add_argument("--trial-id",help="Select one saved trial from a completed matrix/search")
+    parser.add_argument("--cell-id",help="Select its exact saved corruption realization")
     parser.add_argument("--plot-cases",type=int,default=3)
     args=parser.parse_args()
     if not 0<=args.plot_cases<=10:raise ValueError("Expected at most ten diagnostic figures")
     record,_,_,path=read_run(args.run_id)
     if record["config"]["dataset"]!="LLP":raise ValueError("This diagnostic requires LLP unimodal annotations")
-    predictions=json.loads((path/"predictions.json").read_text(encoding="utf-8"))
-    if set(predictions)!=set(HEADS):raise ValueError("Expected a single matched/historical run, not a search container")
+    predictions_path=path/"predictions.json"
+    predictions=json.loads(predictions_path.read_text(encoding="utf-8"))
+    output_id=args.run_id;selection=None
+    if args.trial_id or args.cell_id:
+        if not args.trial_id or not args.cell_id:raise ValueError("Trial and cell must be specified together")
+        entries=[r for r in predictions["trial_artifacts"] if (r["trial_id"],r["cell_id"])==(args.trial_id,args.cell_id)]
+        if len(entries)!=1:raise ValueError("Missing or duplicate selected trial/cell")
+        entry=entries[0];predictions_path=(path/entry["predictions_path"]).resolve()
+        if not predictions_path.is_relative_to(path.resolve()) or sha256(predictions_path)!=entry["predictions_sha256"]:
+            raise ValueError("Selected prediction artifact identity changed")
+        trials=[r for r in record["config"]["trials"] if r["trial_id"]==args.trial_id]
+        cells=[r for r in record["config"]["cells"] if r["cell_id"]==args.cell_id]
+        if len(trials)!=1 or len(cells)!=1:raise ValueError("Missing trial/cell configuration")
+        record=dict(record)|{"config":record["config"]|trials[0]["config"]|{"corruption":cells[0]["corruption"]}}
+        predictions=json.loads(predictions_path.read_text(encoding="utf-8"))
+        selection={"trial_id":args.trial_id,"cell_id":args.cell_id}
+        output_id+="-"+args.cell_id+"-"+args.trial_id
+    if set(predictions)!=set(HEADS):raise ValueError("Select a single trial/cell for a matrix diagnostic")
     by_head={h:{k:v for item in predictions[h] for k,v in item.items()} for h in HEADS}
     population=record["dataset_population"];labels=labels_for("LLP")
     expected={r["source_id"] for r in population}
-    if any(set(predictions)!=expected for predictions in by_head.values()) or len(expected)!=len(population):
+    if any(set(values)!=expected or len(predictions[h])!=len(expected) for h,values in by_head.items()) or len(expected)!=len(population):
         raise ValueError("Source/population mismatch or repeated source IDs")
     spec=record["config"].get("corruption",specification("clean",13))
     total={h:{"segment":np.zeros((len(labels),3),dtype=int),"event":np.zeros((len(labels),3),dtype=int)} for h in HEADS}
@@ -80,9 +98,9 @@ def main():
     candidates.sort(key=lambda r:(r["strict_event_f1_micro_within_clip"],-r["false_negative_bins"],r["clip_id"]))
     selected=candidates[:args.plot_cases]
     directory=ROOT/"results/processed/failures";directory.mkdir(parents=True,exist_ok=True)
-    figures=ROOT/"results/figures/failures"/args.run_id;figures.mkdir(parents=True,exist_ok=True)
+    figures=ROOT/"results/figures/failures"/output_id;figures.mkdir(parents=True,exist_ok=True)
     report={"parent_run":args.run_id,"parent_run_sha256":sha256(path/"run.json"),
-        "predictions_sha256":sha256(path/"predictions.json"),"dataset":"LLP","split":record["config"].get("split"),
+        "predictions_sha256":sha256(predictions_path),"matrix_selection":selection,"dataset":"LLP","split":record["config"].get("split"),
         "purpose":record["config"].get("purpose"),"corruption":spec,"n_clips":len(population),
         "annotation_sha256":{h:sha256(ROOT/f"data/AVVP/AVVP_eval_{h}.csv") for h in ("audio","visual")},
         "definitions":{"segment":"Pooled binary counts; differs from original per-video class-macro LLP metrics",
@@ -118,10 +136,10 @@ def main():
             stem=figures/case["clip_id"]
             fig.savefig(stem.with_suffix(".png"),dpi=170);fig.savefig(stem.with_suffix(".pdf"));plt.close(fig)
     for name,rows in (("per_class",per_class),("per_clip",per_clip),("duration",duration_summary)):
-        target=ROOT/"results/tables"/(args.run_id+"-diagnostic-"+name+".csv")
+        target=ROOT/"results/tables"/(output_id+"-diagnostic-"+name+".csv")
         with target.open("w",newline="",encoding="utf-8") as output:
             writer=csv.DictWriter(output,fieldnames=list(rows[0]));writer.writeheader();writer.writerows(rows)
-    write_json(directory/(args.run_id+".json"),report)
+    write_json(directory/(output_id+".json"),report)
     print(json.dumps({"parent_run":args.run_id,"n_clips":len(population),"aggregate":aggregate,
                       "selected_cases":[row["clip_id"] for row in selected]}),flush=True)
 

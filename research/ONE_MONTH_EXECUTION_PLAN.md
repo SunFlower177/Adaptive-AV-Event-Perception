@@ -216,3 +216,9 @@ Regression evidence: 92 tests passed. Sixteen dependency deprecation warnings
 are recorded (two torchvision; fourteen Matplotlib/pyparsing surfaced by the
 report integration fixture). No packages or main inference modules changed.
 Actual continuous quality/latency/recovery results remain pending.
+
+Further P0 preparation: 95 tests pass. Generated availability-bias tables and
+saved-prediction failure plots; documented original-history attenuation and the
+predeclared minimal ablations. Scalar/component freeze still waits for the
+complete robustness grid. No new large experiment or package installation was
+used for these analyses.

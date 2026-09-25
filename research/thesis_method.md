@@ -176,3 +176,25 @@ projection with measured recovery and task tradeoffs. Whether any method
 component deserves a positive contribution claim remains unresolved.
 See literature_review.md and novelty_matrix.md for the current primary-source
 audit, including the close training-free AVEP overlap with SCoPE.
+
+## Structural qualifications for feedback and bounded state
+
+A class with no positive entry in the original pseudo-label history has a zero
+confusion-matrix column, hence zero fitted ridge weight and no corresponding
+threshold update until that history becomes nonzero. At the other extreme,
+the cumulative positive count exponentially attenuates later updates. The
+ridge-one operator has norm at most one half, giving the componentwise bound
+
+    |Delta tau_c| <= (tau0/2) sqrt(K) exp(-gamma N_c).
+
+Thus both sparse initial history and frequent positive history can suppress
+adaptation, for different reasons. This elementary analysis does not establish
+that feedback is uniformly harmful. The continuous logs retain counts and
+bounded evidence states so that observed drift can be interpreted alongside
+these mechanisms.
+
+For constant bounded-rule inputs, m* = eta g e / [1-(1-eta)k] when the denominator
+is nonzero. Temporal attenuation affects stationary gain as well as forgetting,
+and uncertainty gating can make the resulting detector nearly static. Default
+saved-score diagnostics show precisely that concern. A simpler static rule is
+therefore a substantive competing explanation, not a token baseline.

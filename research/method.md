@@ -192,3 +192,28 @@ new information; it is an input change that must be separated from A1/A2 gains.
 Regression checks cover unseeded columns, a seeded wrong history entry, and
 constant-score decision invariance. This does not show that feedback is always
 harmful when real segment scores vary.
+
+## Cumulative-count attenuation in original AV2A
+
+For the implemented ridge-one solution w=(C^T C+I)^(-1) C^T p, the operator
+norm is at most 1/2, since each singular-value gain is sigma/(sigma^2+1).
+With K candidate coordinates, scores in [0,1], |k|<=1 and gamma>=0, every
+original threshold update satisfies
+
+    |tau_t(c)-tau_(t-1)(c)| <= (tau_0/2) sqrt(K) exp(-gamma N_(t-1)(c)).
+
+N is the cumulative number of earlier positive pseudo-labels and never decays.
+This is a bound on each update, not proof that the infinite future displacement
+is zero: a category count can stop growing while small updates continue.
+For frequently positive classes, however, the exponential count term can
+make later adaptation extremely small. Early history may thus remain influential
+through a nearly stationary threshold even when subsequent update magnitudes
+look stable. This is a competing explanation for low long-stream drift, not
+evidence that original feedback always amplifies errors.
+
+The argument uses the original ridge regularization already present in AV2A;
+it does not assume unregularized inversion or positive weights/cosines. A test
+covers correlated history and signed temporal similarities. Continuous logs
+now record original positive counts and bounded evidence states after each
+emission, outside the predictive state, so this hypothesis can be checked in
+the planned real streaming comparison. No large experiment was started.

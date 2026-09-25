@@ -99,3 +99,17 @@ finding therefore does not establish that A2's adaptation is useful. This is
 development/default-scalar oracle-candidate evidence, not a final rejection of
 every tuned A2 setting. Preserve the negative interpretation and complete the
 already-declared tuned static-threshold comparison; do not expand the search.
+
+## Saved 166-clip clean selection
+
+The matrix-aware diagnostic now reads the previously completed full-vocabulary
+clean selection directly. Its report and two selected failure figures are under
+the sweep-static-clean-20260924T140255421225-clean-seed13-full_vocabulary-a0.45-t0.65-r0.85
+output stem. No encoder or prediction experiment was rerun.
+
+The CFODHCyurtc_140_150 visualization shows detected audio accordion alongside
+missed annotated joint accordion/guitar and a predicted joint singing false
+positive under the dataset labels. This is a selected failure, not an estimate
+of its prevalence or proof that reliability gating would fix it. The plot was
+visually checked. Its pooled diagnostic F1 values are not the headline original
+Type@segment metric. Final frozen held-out methods still need the same analysis.

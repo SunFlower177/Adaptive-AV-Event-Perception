@@ -145,7 +145,10 @@ def main():
                                     "threshold":{h:x.tolist() for h,x in result["threshold"].items()},
                                     "candidate_mask":{h:x.astype(int).tolist() for h,x in result["candidate_mask"].items()},
                                     "gate":{h:x.tolist() for h,x in result["gate"].items()},
-                                    "alpha":result["alpha"],"state_array_bytes":state_bytes}
+                                    "alpha":result["alpha"],"state_array_bytes":state_bytes,
+                                    "history_state":{head:({"positive_counts":state.counts.tolist()}
+                                        if hasattr(state,"counts") else {"bounded_evidence":state.state.tolist()})
+                                        for head,state in model.states.items()}}
                                 runtime.append({"stream_id":group["stream_id"],"emission_time":clock,"model":name,
                                     "encoder_decode_seconds":shared_seconds,"method_seconds":method_seconds,
                                     "serial_component_seconds":shared_seconds+method_seconds})

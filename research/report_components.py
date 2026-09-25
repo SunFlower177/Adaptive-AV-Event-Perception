@@ -61,6 +61,31 @@ def select_groups(record,metrics,frozen):
         selected[group]["robust"]["trial_id"]))
     return selected,best_individual
 
+def factorial_rows(config,metrics):
+    """Descriptive matched-scalar interaction on development F1, not causal synergy."""
+    trials=config["trials"];scores={r["trial_id"]:r for r in metrics["ranking"]}
+    base=[r for r in trials if r["group"]=="A0-segment"]
+    if len(base)!=1:raise ValueError("Expected one selected A0 reference")
+    output=[]
+    for joint in [r for r in trials if r["group"]=="A3"]:
+        setting=joint["config"]
+        a1=[r for r in trials if r["group"]=="A1" and r["config"]["beta"]==setting["beta"]]
+        a2=[r for r in trials if r["group"]=="A2" and all(r["config"][k]==setting[k] for k in ("eta","delta"))]
+        if len(a1)!=1 or len(a2)!=1:raise ValueError("Missing matched component factors")
+        for key in ("alpha","threshold_stage1","threshold_stage2","gamma","candidate_filter","verification","audio_window_seconds"):
+            if any(r["config"][key]!=setting[key] for r in (*a1,*a2,*base)):
+                raise ValueError("Unmatched base scalar/policy in component factorial")
+        for metric in ("family_mean_type_segment","clean_type_segment"):
+            score=lambda row:scores[row["trial_id"]][metric]
+            s0,s1,s2,s3=map(score,(base[0],a1[0],a2[0],joint))
+            output.append({"a3_trial":joint["trial_id"],"a1_matched_trial":a1[0]["trial_id"],
+                "a2_matched_trial":a2[0]["trial_id"],"metric":metric,
+                "beta":setting["beta"],"eta":setting["eta"],"delta":setting["delta"],
+                "a0_score":s0,"a1_score":s1,"a2_score":s2,"a3_score":s3,
+                "a3_minus_matched_a1":s3-s1,"a3_minus_matched_a2":s3-s2,
+                "f1_interaction":s3-s2-s1+s0})
+    return output
+
 def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--run-id",required=True)
@@ -87,14 +112,16 @@ def main():
     comparisons=[{"reference":reference,"candidate":candidate,**row}
         for reference,candidate in contrasts
         for row in paired_family_comparison(vectors[reference],vectors[candidate])]
+    factorial=factorial_rows(record["config"],metrics)
     report={"parent_run":args.run_id,"parent_run_sha256":sha256(path/"run.json"),
         "baseline_freeze_sha256":sha256(args.baseline_freeze),"selections":selections,
         "a3_confirmatory_reference":best_individual,"comparisons":comparisons,
         "interpretation":"Selected-on-development exploratory estimates; no selection uncertainty or simultaneous coverage",
         "hypotheses":"Unresolved until held-out task/recovery comparisons; boundedness and rankings do not establish efficacy",
-        "n_clips":len(record["dataset_population"])}
+        "n_clips":len(record["dataset_population"]),"matched_factorial":factorial,
+        "factorial_note":"Matched base scalars; descriptive F1 interaction, not evidence of causal synergy or held-out benefit"}
     write_json(ROOT/"results/processed/selection"/(args.run_id+"-groups.json"),report)
-    for suffix,rows in (("contrasts",comparisons),("ranking",[
+    for suffix,rows in (("contrasts",comparisons),("factorial",factorial),("ranking",[
         {"group":group,"criterion":criterion,"trial_id":choice["trial_id"],
          "family_mean_type_segment":choice["development_scores"]["family_mean_type_segment"],
          "clean_type_segment":choice["development_scores"]["clean_type_segment"]}

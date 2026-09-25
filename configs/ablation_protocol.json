@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "status": "predeclared_pending_main_selection",
+  "selection_policy": "Frozen development choices; no retuning or promoting ablation winners using confirmation/test",
+  "offline_population": "configs/llp_confirmation_available.json",
+  "offline_conditions": [
+    {
+      "name": "clean",
+      "seeds": [
+        13
+      ]
+    },
+    {
+      "name": "noise_0db",
+      "seeds": [
+        13,
+        37,
+        73
+      ]
+    },
+    {
+      "name": "blur_severe",
+      "seeds": [
+        13
+      ]
+    }
+  ],
+  "offline_parent": "A2 selected on complete development grid; A3 repeat only if its incremental benefit is supported",
+  "threshold_factors": [
+    {
+      "id": "without_uncertainty",
+      "change": "Set u_a=u_v=1 in update gates; retain agreement and known availability"
+    },
+    {
+      "id": "without_agreement",
+      "change": "Joint update gate=min(u_a,u_v); retain unimodal gates and known availability"
+    },
+    {
+      "id": "visual_similarity",
+      "change": "Use positive visual temporal similarity for the joint threshold; leave each unimodal recurrence unchanged"
+    },
+    {
+      "id": "without_temporal_similarity",
+      "change": "Set k=1 in threshold readout and state retention; retain gates and known availability"
+    },
+    {
+      "id": "one_step_evidence",
+      "change": "eta=1, so m_t=g_t e_t; readout still uses previous state"
+    },
+    {
+      "id": "without_outer_threshold_clip",
+      "change": "Remove only the [0.05,0.95] readout clamp; preserve bounded fixed-anchor state",
+      "skip_if": "Analytically identical when [tau0-delta,tau0+delta] lies inside [0.05,0.95]"
+    },
+    {
+      "id": "matched_static_threshold",
+      "change": "delta=0 at the SAME base alpha/tau1/tau2; copy exact already-completed static-grid trial"
+    }
+  ],
+  "existing_controls": "Fixed/dynamic fusion, hard/soft selection, original/static/safeguarded/bounded recurrence already covered by the core component matrix; reuse outputs",
+  "streaming_population": "configs/streams_llp_confirmation.json",
+  "streaming_factors": [
+    {
+      "id": "candidate_window_4",
+      "change": "Replay W=4 using recorded continuous prefix observations; no re-encoding"
+    },
+    {
+      "id": "candidate_window_16",
+      "change": "Replay W=16 using recorded continuous prefix observations; no re-encoding"
+    },
+    {
+      "id": "a5_fixed_fusion",
+      "change": "beta=0 while retaining bounded state (mathematical fixed gate at selected alpha; record floating-point tolerance)"
+    },
+    {
+      "id": "a5_static_threshold",
+      "change": "delta=0 while retaining dynamic fusion; direct test of adaptation versus static readout at same anchor"
+    }
+  ],
+  "interpretation": "Descriptive one-factor mechanism tests and paired intervals, not extra hyperparameter searches; no claim that every gate is necessary"
+}

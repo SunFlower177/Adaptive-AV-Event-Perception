@@ -65,9 +65,19 @@ def paired_recovery(clean,staged,*,start_bin=90,threshold_tolerance=1e-3,minimum
     for a,b in zip(clean[start_bin:],staged[start_bin:]):
         va,vb=unpack_prefix(a["prefix_inputs"]),unpack_prefix(b["prefix_inputs"])
         restored.append(all(np.array_equal(va[k],vb[k]) for k in va))
-    # Find the suffix of exact observations after all encoder-window carryover ends.
-    start=next((i for i in range(len(restored)) if all(restored[i:])),None)
-    if start is None:return {"eligible":False,"reason":"No exactly restored observation suffix","records":[]}
+    # Match current observations and the previous embeddings that determine k_t.
+    # Candidate/threshold history is deliberately NOT reset or matched.
+    observation_start=next((i for i in range(len(restored)) if all(restored[i:])),None)
+    if observation_start is None:return {"eligible":False,"reason":"No exactly restored observation suffix","records":[]}
+    start=None
+    for i in range(observation_start,len(restored)):
+        previous=start_bin+i-1
+        if previous<0:
+            start=i;break
+        va=unpack_prefix(clean[previous]["prefix_inputs"]);vb=unpack_prefix(staged[previous]["prefix_inputs"])
+        if all(np.array_equal(va[key],vb[key]) for key in ("audio_features","visual_features")):
+            start=i;break
+    if start is None:return {"eligible":False,"reason":"No restored current/previous embedding suffix","records":[]}
     rows=[]
     for model in clean[0]["models"]:
         for head in ("audio","video","combined"):
@@ -84,7 +94,7 @@ def paired_recovery(clean,staged,*,start_bin=90,threshold_tolerance=1e-3,minimum
                 "decision_recovery":sustained_recovery(decisions,minimum_suffix=minimum_suffix),
                 "threshold_recovery":sustained_recovery(np.asarray(max_displacement)>threshold_tolerance,
                                                        minimum_suffix=minimum_suffix)})
-    return {"eligible":True,"restored_start_bin":start_bin+start,"encoder_carryover_bins":start,
+    return {"eligible":True,"restored_start_bin":start_bin+start,"current_observation_carryover_bins":observation_start,"previous_embedding_carryover_bins":start-observation_start,
         "horizon_bins":len(clean)-start_bin-start,"threshold_tolerance":threshold_tolerance,
         "minimum_observed_suffix":minimum_suffix,"records":rows,
         "note":"Relative to clean counterfactual, not correctness; remaining finite suffix must stay recovered, with at least three observed bins"}
