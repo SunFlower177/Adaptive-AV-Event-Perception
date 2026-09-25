@@ -1,0 +1,10 @@
+{
+  "command": ".venv/Scripts/python.exe -m pytest -q",
+  "log": "results/logs/stream-resume-tests-20260925.log",
+  "sha256": "b8ad919ff0340de225364c422afae2a8795eeef25a8e3b9c9844cde43d0a0663",
+  "encoding": "utf-16",
+  "passed": 102,
+  "warnings": 16,
+  "seconds": 13.09,
+  "warnings_note": "Existing torchvision and Matplotlib/pyparsing deprecations; no environment changes"
+}

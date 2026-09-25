@@ -329,3 +329,17 @@ stage-1 decisions from verified feature arrays, and checks that verification did
 not introduce new bins. It separates known absence, candidate exclusion,
 threshold misses and verification removal. The oracle segment ceiling uses
 ground truth and is not a deployable method.
+
+
+### Completed-stream reuse
+
+Continuous replay now saves complete 100-second groups atomically. After a
+stopped run, repeat its exact command with --resume-from STOPPED_RUN --check-only,
+then remove --check-only. The runner validates source/config/population identity,
+all immutable stream hashes, complete clip metrics, transitions and timings,
+then copies completed groups byte for byte. A partial group is rerun because
+its observation/state boundary is not committed; completed groups are skipped.
+Initialization time is summed across attempts and GPU peak is the maximum
+recorded attempt peak. These are explicitly separate from per-emission timing.
+No real continuous run has yet exercised this resume path; synthetic artifact
+tests verify copying and rejection of tampered, partial or duplicate records.

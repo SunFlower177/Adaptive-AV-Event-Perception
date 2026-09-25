@@ -1,0 +1,10 @@
+{
+  "command": ".venv/Scripts/python.exe -m pytest -q",
+  "log": "results/logs/ablation-runner-tests-20260925.log",
+  "sha256": "b781f159687924edea3ce1c0203dbe22cae657b79d4a087682e7a5e7b8fdec3c",
+  "encoding": "utf-16",
+  "passed": 100,
+  "warnings": 16,
+  "seconds": 13.16,
+  "warnings_note": "Existing torchvision and Matplotlib/pyparsing deprecations; no environment changes"
+}

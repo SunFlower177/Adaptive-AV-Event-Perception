@@ -73,3 +73,20 @@ for all 27 A3 settings from existing development results. Its F1 interaction
 synergy. If matching held-out component settings differ from the evaluated
 independent selections, compute only the missing frozen configurations in the
 later ablation block; do not relabel a mismatched comparison as a pure factor.
+
+
+The executable fixed-setting workflow (after the complete frozen confirmation
+matrix exists) is:
+
+    python -m research.ablation_matrix --parent-run CONFIRMATION_MATRIX --group A2 --check-only
+    python -m research.ablation_matrix --parent-run CONFIRMATION_MATRIX --group A2
+    python -m research.report_ablations --run-id ABLATION_RUN
+
+The runner requires this protocol to be archived at the parent evaluation's
+start. It validates the frozen population, parent outputs, child files and
+segment cache hashes, copies completed anchors and mathematically equivalent
+controls, and permits --resume-from only for stopped runs with identical
+semantics. New verifier intervals can require inference; existing segments
+never do. A3 repeat requires --a3-rationale identifying the completed evidence
+for that conditional block. Pointwise intervals diagnose factor effects; they
+are not a new scalar search or multiplicity-adjusted efficacy claim.

@@ -47,6 +47,8 @@ def main():
     parser.add_argument("--order",choices=["forward","reverse"],default="forward")
     parser.add_argument("--realization-seed",type=int,default=13)
     parser.add_argument("--limit-streams",type=int)
+    parser.add_argument("--resume-from",help="Copy complete streams from a stopped identical run")
+    parser.add_argument("--check-only",action="store_true")
     parser.add_argument("--purpose",choices=["smoke","evaluation"],default="smoke")
     args=parser.parse_args()
     spec=json.loads(args.streams.read_text(encoding="utf-8"))
@@ -90,6 +92,15 @@ def main():
             "prefix_record_policy":"Per-observation arrays preserve dtype for later CPU-only controls; no isolated-clip cache substitution"}
     configure();lock=checkpoint_lock()
     if frozen and lock!=frozen["checkpoints"]:raise ValueError("Frozen encoder identity changed")
+    resume=None
+    if args.resume_from:
+        from research.continuous_resume import prepare_continuous_resume
+        resume=prepare_continuous_resume(args.resume_from,config,population,lock,groups,ROOT)
+    if args.check_only:
+        print(json.dumps({"valid":True,"streams":len(groups),"clips":len(population),
+            "copied_streams":len(resume["completed_streams"]) if resume else 0,"encoder_inference":False}),flush=True)
+        return
+    if resume:config["resume"]={k:resume[k] for k in ("parent_run","parent_run_sha256")}
     run_id="continuous-"+args.purpose+"-"+dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%S%f")
     with RunRecord(run_id,config,population=population,checkpoints=lock,seed=42,kind="continuous_stream_"+args.purpose) as run:
         import torch
@@ -100,7 +111,18 @@ def main():
         process=psutil.Process()
         results=[];clip_results=[];artifacts=[];runtime=[];open_times=[];wall_times=[]
         transitions=[];transition_summaries=[]
+        load_attempts=[{"run_id":run_id,"seconds":model_load}];previous_gpu_allocated=previous_gpu_reserved=0
+        if resume:
+            from research.continuous_resume import copy_streams
+            copy_streams(resume,run.path);saved=resume["progress"]
+            results=list(saved["per_stream"]);clip_results=list(saved["per_clip"]);artifacts=list(saved["stream_artifacts"])
+            runtime=list(saved["timings"]);open_times=list(saved["source_open_timings"]);wall_times=list(saved["replay_wall_timings"])
+            transitions=list(saved["transition_events"]);transition_summaries=list(saved["transition_summaries"])
+            load_attempts=list(saved["model_load_attempts"])+load_attempts
+            previous_gpu_allocated=saved["peak_gpu_allocated_bytes"];previous_gpu_reserved=saved["peak_gpu_reserved_bytes"]
+            write_json(run.path/"progress.json",saved)
         for group in groups:
+            if resume and group["stream_id"] in resume["completed_streams"]:continue
             ids=group["clip_ids"] if args.order=="forward" else list(reversed(group["clip_ids"]))
             features=CausalFeatureStream(encoder,spec["sample_rate"])
             models={name:CausalAV2A(labels,setting) for name,setting in settings.items()}
@@ -180,16 +202,20 @@ def main():
                 "stream_artifacts":artifacts,"per_stream":results,"per_clip":clip_results,
                 "transition_summaries":transition_summaries,"transition_events":transitions,
                 "timings":runtime,"replay_wall_timings":wall_times,"source_open_timings":open_times,
-                "model_load_seconds":model_load})
+                "model_load_seconds":sum(r["seconds"] for r in load_attempts),"model_load_attempts":load_attempts,
+                "peak_gpu_allocated_bytes":max(previous_gpu_allocated,torch.cuda.max_memory_allocated()),
+                "peak_gpu_reserved_bytes":max(previous_gpu_reserved,torch.cuda.max_memory_reserved())})
             print(json.dumps({"stream_id":group["stream_id"],"status":"completed","emissions":len(observations)}),flush=True)
             del observations,truth,predicted,gt
         run.finish(metrics={"per_stream":results,"per_clip":clip_results,
             "transition_summaries":transition_summaries,"transition_events":transitions,
             "metric_note":"Original metrics on ten-bin clip slices of continuous outputs; strict event matching on complete synthetic streams",
             "n_streams":len(groups)},predictions={"stream_artifacts":artifacts},
-            diagnostics={"timings":runtime,"replay_wall_timings":wall_times,"source_open_timings":open_times,"model_load_seconds":model_load,
-                "peak_gpu_allocated_bytes":torch.cuda.max_memory_allocated(),
-                "peak_gpu_reserved_bytes":torch.cuda.max_memory_reserved(),
+            diagnostics={"timings":runtime,"replay_wall_timings":wall_times,"source_open_timings":open_times,"model_load_seconds":sum(r["seconds"] for r in load_attempts),
+                "model_load_attempts":load_attempts,
+                "resume_note":"Completed stream records/timings copied verbatim; model initialization summed across attempts",
+                "peak_gpu_allocated_bytes":max(previous_gpu_allocated,torch.cuda.max_memory_allocated()),
+                "peak_gpu_reserved_bytes":max(previous_gpu_reserved,torch.cuda.max_memory_reserved()),
                 "encoder_spec":encoder.spec,"memory_note":"Array payload bound excludes Python/encoder/decoder overhead; RSS and GPU peaks are separate",
                  "latency_note":"One-second observation accumulation plus measured processing; transport/camera buffering excluded; corruption generation included in source-open timing",
                 "wall_time_note":"Replay wall timing includes all four model steps, dtype-preserving input/output logging and serialization; per-model components exclude the other models and logging",

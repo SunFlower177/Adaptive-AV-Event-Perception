@@ -508,3 +508,15 @@ AV2A bug. The relevant concern is transfer of assumptions to self-predicted
 multi-label history and sensor corruption; this is an inference, not a proof
 of failure. Added verified UAI 2026 and CVPR 2025 online-shift references with
 explicit full-text access limits in literature_review.md. No method changed.
+
+
+## 2026-09-25: required ablation and stream-recovery execution paths
+
+Prepared the fixed A2 mechanism runner and descriptive paired report, with
+pre-parent protocol freezing and exact static/anchor reuse. It uses existing
+segment caches; only new verifier intervals can invoke encoders. No ablation
+quality experiment has started. Continuous replay can now copy complete
+100-second groups from stopped runs, retaining prediction and timing bytes.
+Metadata preflight passed; real-encoder integration and actual interrupted-run
+recovery remain pending. The expanded suite passes 102 tests, with 16 existing
+dependency deprecation warnings and no environment change.
