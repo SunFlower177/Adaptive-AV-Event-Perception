@@ -217,3 +217,32 @@ covers correlated history and signed temporal similarities. Continuous logs
 now record original positive counts and bounded evidence states after each
 emission, outside the predictive state, so this hypothesis can be checked in
 the planned real streaming comparison. No large experiment was started.
+
+## Recovery horizons and candidate memory
+
+Under identical restored scores, gates and temporal factors, an A5 threshold
+difference at the h-th subsequent emission is bounded by
+2 Delta (1-eta)^h, with h=0 for the first restored-input emission. The safety
+clip is nonexpansive. For 0<eta<1 and tolerance epsilon_tau, a sufficient
+worst-case number of observed restored bins is
+
+    1 + max(0, ceil(log(epsilon_tau/(2 Delta)) / log(1-eta))).
+
+The formula assumes Delta>0; Delta=0 gives identical fixed thresholds.
+For eta=0.2, Delta=0.1 and epsilon_tau=0.001, this bound requires 25 observed
+bins. It is a loose worst-case guarantee, not a prediction of empirical
+recovery time. The short raw-burst suffixes and final clean part of the
+100-second staged stream need not be long enough to establish that guarantee.
+Keep censoring explicit; typical measured recovery may be faster.
+Threshold closeness also does not guarantee equal decisions near the boundary.
+
+A5 updates its full-vocabulary bounded evidence independently of candidate
+admissibility; candidates mask emitted decisions. After W identical current
+score/availability observations, the W-bin candidate deques contain identical
+entries, regardless of their earlier contents. With W=8 this supplies a separate
+finite candidate-memory washout bound. It does not reset threshold history.
+A4 and A5 share this candidate rule and fixed candidate-fusion alpha, so their
+candidate activity is identical on matched observations/settings. Any A5
+transition benefit must come from its decisions, not a claimed faster candidate
+activation rule. These are elementary implementation properties, not novelty
+claims; joint decision recovery still requires empirical evaluation.
