@@ -6,7 +6,8 @@ import psutil
 from research.artifacts import ROOT,sha256,write_json
 
 ALLOWED_MODULES={"research.report_sweep","research.report_robust_selection","research.reliability_audit","research.causal_sweep",
-                 "research.run_continuous","research.languagebind_smoke","research.check_integrity"}
+                 "research.run_continuous","research.languagebind_smoke","research.check_integrity",
+                 "research.report_matrix","research.report_shift_boundaries","research.causal_matrix","research.report_causal_matrix"}
 
 def validate_stage(stage):
     if stage["module"] not in ALLOWED_MODULES:raise ValueError("Unsupported queued research module")
@@ -14,6 +15,13 @@ def validate_stage(stage):
     if stage["expectation"] not in ("completed_run","command_success"):
         raise ValueError("Unknown completion expectation")
     return [sys.executable,"-m",stage["module"],*stage["args"]]
+
+def resolve_stage(stage,previous_runs):
+    resolved=dict(stage);resolved["args"]=list(stage["args"])
+    if "{previous_run_id}" in resolved["args"]:
+        if len(previous_runs)!=1:raise ValueError("Previous stage must have exactly one completed run")
+        resolved["args"]=[previous_runs[0]["run_id"] if arg=="{previous_run_id}" else arg for arg in resolved["args"]]
+    return resolved
 
 def completed_new_runs(before,after,module):
     found=[]
@@ -59,8 +67,9 @@ def main():
         record["parent_run_sha256"]=sha256(parent)
         record["status"]="running";write_json(path,record)
         env=dict(os.environ)|{"OPENBLAS_NUM_THREADS":"1","MKL_NUM_THREADS":"1","OMP_NUM_THREADS":"1"}
+        previous_runs=[]
         for index,stage in enumerate(spec["stages"]):
-            command=validate_stage(stage)
+            command=validate_stage(resolve_stage(stage,previous_runs))
             log=ROOT/"results/logs"/("queue-"+stamp+"-"+str(index)+".log")
             log.parent.mkdir(parents=True,exist_ok=True)
             before=list((ROOT/"results/raw").glob("*/run.json"))
@@ -77,6 +86,7 @@ def main():
             if code!=0:raise RuntimeError("Queued stage failed; inspect "+str(log))
             if stage["expectation"]=="completed_run":
                 entry["runs"]=completed_new_runs(before,list((ROOT/"results/raw").glob("*/run.json")),stage["module"])
+            previous_runs=entry.get("runs",[])
             entry["status"]="completed";write_json(path,record)
             print(json.dumps({"stage":index,"status":"completed","runtime_seconds":entry["runtime_seconds"]}),flush=True)
         record["status"]="completed"

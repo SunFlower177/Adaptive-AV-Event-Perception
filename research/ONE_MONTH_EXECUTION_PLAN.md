@@ -447,3 +447,28 @@ Later mechanism/ablation commands must explicitly pass
 --protocol configs/ablation_annotation_valid_protocol.json, respectively.
 Historical test execution uses configs/llp_test_annotation_valid.json.
 Do not interpret the four annotation exclusions as acquisition failures.
+
+## 2026-09-25: eligible confirmation running; gated CPU follow-ups
+
+The frozen 339-clip confirmation matrix is running as
+matrix-llp-confirmation-20260925T073854199922, started from clean commit e0875f7.
+Its clean cell completed with 339/339 segment-cache hits and 10,222/10,222
+interval-cache hits; subsequent robustness cells are in progress.
+No held-out quality result has been inspected or used for any choice.
+
+configs/after_eligible_confirmation.json schedules reports only after the full
+parent run completes successfully: the primary report, the predeclared
+330-clip duration sensitivity, shift-boundary and reliability diagnostics,
+then frozen CPU-only A4/A5 replay and its paired report, followed by integrity
+validation. It neither starts another GPU experiment nor changes a scalar.
+The queue journals each stage, command, output run identity and log hash, and
+fails closed on a failed parent/stage. A report's previous-run placeholder must
+resolve to exactly one completed immediately preceding experiment. Existing
+queue and dependency tests pass (2 tests); the last full suite remains 128
+passed, not a newly claimed full-suite count.
+
+After reviewing this complete confirmation block, proceed with the frozen
+947-clip test matrix using configs/llp_test_annotation_valid.json. Keep all
+negative findings, the original failed 340-clip attempt and its recovered
+caches. Mechanism and ablation runners must use the annotation-valid derived
+protocols recorded above. The October 31 deadline and P0-first policy remain.
