@@ -1,5 +1,5 @@
 {
-  "checked_child_files": 8768,
+  "checked_child_files": 9056,
   "errors": [],
   "legacy_limit": "Terminal record and available source archive checked; old output contents lack recorded hashes",
   "legacy_runs_without_output_hashes": [
@@ -70,12 +70,6 @@
     "sweep-static-clean-20260924T140210094570",
     "sweep-static-clean-20260924T140255421225"
   ],
-  "terminal_records": 77,
-  "unmanifested_runs": [
-    {
-      "process_alive_and_workspace": true,
-      "run_id": "matrix-llp-confirmation-20260925T073854199922",
-      "status": "running"
-    }
-  ]
+  "terminal_records": 78,
+  "unmanifested_runs": []
 }

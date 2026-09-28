@@ -50,6 +50,10 @@ def main():
                 count,child_errors=verify_child_artifacts(path,{"clip_artifacts":details["clip_artifacts"]})
                 child_files+=count
                 errors.extend({"run_id":run_id,"error":message} for message in child_errors)
+        if record["status"] in {"failed","interrupted","paused_by_user"} and not (path/"predictions.json").is_file() and (path/"progress.json").is_file():
+            progress=json.loads((path/"progress.json").read_text(encoding="utf-8"))
+            count,child_errors=verify_child_artifacts(path,progress);child_files+=count
+            errors.extend({"run_id":run_id,"error":message} for message in child_errors)
         if (path/"encoded_cells.json").is_file():
             encoded=json.loads((path/"encoded_cells.json").read_text(encoding="utf-8"))
             count,child_errors=verify_child_artifacts(path,encoded);child_files+=count

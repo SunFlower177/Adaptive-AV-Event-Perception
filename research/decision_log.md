@@ -1011,3 +1011,44 @@ comparisons remain necessary; this diagnostic does not authorize further tuning.
 Command:
 
     .venv/Scripts/python.exe -m research.audit_threshold_activity --run-id sweep-components-robust-20260925T052737642474 --bounded-trial A2-e0.50-d0.10 --static-trial static-a0.45-t0.65-r0.85
+
+## 2026-09-28: recover externally stopped confirmation, preserve completed cells
+
+The preceding goal turn made research progress. On this continuation the goal
+tracker is active. Its objective still contains the historical pause text,
+which is superseded by the user's explicit resume instruction.
+
+The recorded confirmation and both waiting queue PIDs (17612, 14248, 25668)
+are absent from the current process table. Their status files were stale;
+none was treated as live merely because it said running/waiting. The reason
+and actual termination time are unknown. Original records are copied and
+hashed under results/processed/resumption/orphan-20260928T024210920017/.
+The matrix and queues are now honestly marked interrupted. The matrix runtime
+remains unavailable; the discovery timestamp is not claimed as its stop time.
+
+Verified 12 complete cells, 132 trial-cell results, 288 indexed trial/encoded
+files, and 4,068 completed segment-cache records. Their outputs are unchanged.
+Strict resume preflight passes for 339 clips, 11 frozen groups and 28 cells,
+with 12 cells reusable and no encoder inference in the check.
+
+The interrupted audio_dropout_50-seed73 cell additionally retains 315 valid
+segment caches and 8,326 interval caches; 24 segment caches are absent.
+These were catalogued without an encoder. Only missing work will encode.
+Partial-cell final predictions and unflushed combined timings were never
+durably stored and are not reconstructed as historical measurements.
+
+Added an orphan-recovery utility that refuses a present PID and verifies
+completed artifacts before terminalizing a record. Extended cache cataloguing
+to explicitly partial interrupted cells. Global integrity now checks indexed
+progress children for interrupted/failed runs lacking final predictions.
+Two targeted recovery/integrity tests pass; the last full-suite result remains
+128 passed. No inference/metric/streaming source or frozen scalar changed.
+
+Exact resumption command:
+
+    .venv/Scripts/python.exe -m research.evaluate_matrix --component-freeze configs/frozen/components.json --split confirmation --population configs/llp_confirmation_annotation_valid.json --condition-scope robust --resume-from matrix-llp-confirmation-20260925T073854199922
+
+Create fresh dated follow-up specs pointing to the resumed run and new queue
+journal. Preserve the original interrupted queue specs and records. Continue
+to the frozen test block after the same full-confirmation report/integrity
+gates; no parameter selection, new grid or optional study is introduced.

@@ -1,0 +1,27 @@
+{
+  "completed_cells": 12,
+  "completed_trial_cells": 132,
+  "discovered_utc": "2026-09-28T02:42:10.920017+00:00",
+  "encoder_inference": false,
+  "generator_sha256": "daf35a009857765787478285233be5f12c24e9aabda68e53145e56fe58d77e4d",
+  "original_records": {
+    "results/processed/queues/core-test-20260925T080504242528.json": {
+      "copy": "results/processed/resumption/orphan-20260928T024210920017/queues-core-test-20260925T080504242528.json",
+      "sha256": "e3c2fb86a7ae22b53b23a7e50093de6adbe7bbdb5f15a3735733218c694dff0a"
+    },
+    "results/processed/queues/queue-20260925T074833558437.json": {
+      "copy": "results/processed/resumption/orphan-20260928T024210920017/queues-queue-20260925T074833558437.json",
+      "sha256": "36c655ff713f0ffbb9ebf9bfbb81ed120cebfb715834f1935b434915a36fb92e"
+    },
+    "results/raw/matrix-llp-confirmation-20260925T073854199922/run.json": {
+      "copy": "results/processed/resumption/orphan-20260928T024210920017/matrix-llp-confirmation-20260925T073854199922-run.json",
+      "sha256": "dfb5c68767bfd2dce62647d41f030b45722cbd45e03ef552521437057ae49be2"
+    }
+  },
+  "reason": "Original process ID is absent; producer terminated without a terminal record. Cause and actual stop time unknown.",
+  "run_id": "matrix-llp-confirmation-20260925T073854199922",
+  "runtime_seconds": null,
+  "scored_results_changed": false,
+  "verified_child_files": 288,
+  "verified_completed_segment_caches": 4068
+}

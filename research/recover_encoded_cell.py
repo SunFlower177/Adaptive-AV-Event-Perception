@@ -9,10 +9,12 @@ from research.trace_verification import interval_path
 
 def main():
     parser=argparse.ArgumentParser();parser.add_argument("--failed-run",required=True)
-    parser.add_argument("--cell",default="clean-seed13");args=parser.parse_args()
+    parser.add_argument("--cell",default="clean-seed13")
+    parser.add_argument("--allow-incomplete",action="store_true",help="Catalog present partial-cell caches and record missing IDs")
+    args=parser.parse_args()
     path=ROOT/"results/raw"/args.failed_run
     run=json.loads((path/"run.json").read_text(encoding="utf-8"))
-    if run["status"]!="failed" or run["kind"]!="frozen_evaluation_matrix":raise ValueError("Expected failed matrix")
+    if run["status"] not in {"failed","interrupted"} or run["kind"]!="frozen_evaluation_matrix":raise ValueError("Expected stopped incomplete matrix")
     for name,digest in run["output_sha256"].items():
         if sha256(path/name)!=digest:raise ValueError("Failed-run artifact changed")
     cells=[c for c in run["config"]["cells"] if c["cell_id"]==args.cell]
@@ -20,10 +22,12 @@ def main():
     labels=labels_for(run["config"]["dataset"])
     lock,extractor=prepare_encoder(run["config"]["trials"][0]["config"],labels,cells[0]["corruption"])
     if lock!=run["checkpoints"]:raise ValueError("Encoder identity changed")
-    records=[];intervals=[]
+    records=[];intervals=[];missing=[]
     for row in run["dataset_population"]:
         cache=extractor.cache_path(row,"segments_and_offline_global")
-        if not cache.is_file():raise ValueError("Incomplete surviving segment cache: "+row["clip_id"])
+        if not cache.is_file():
+            if not args.allow_incomplete:raise ValueError("Incomplete surviving segment cache: "+row["clip_id"])
+            missing.append(row["clip_id"]);continue
         with np.load(cache,allow_pickle=False) as saved:
             metadata=json.loads(str(saved["metadata"]))
             if metadata["clip_id"]!=row["clip_id"] or metadata["spec"]!=extractor.spec or metadata["spec_hash"]!=extractor.spec_hash:
@@ -43,13 +47,17 @@ def main():
                 intervals.append({"clip_id":row["clip_id"],"start":start,"end":end,
                     "path":target.relative_to(ROOT).as_posix(),"sha256":sha256(target)})
     assert extractor._model is None
-    output=ROOT/"results/processed/resumption"/(args.failed_run+"-cache-recovery.json")
+    suffix=("-"+args.cell+"-partial-cache-recovery.json") if args.allow_incomplete else "-cache-recovery.json"
+    output=ROOT/"results/processed/resumption"/(args.failed_run+suffix)
     report={"parent_run":args.failed_run,"parent_run_sha256":sha256(path/"run.json"),"cell":args.cell,
         "segment_records":records,"interval_records":intervals,"encoder_inference":False,
         "completed_scored_cells":0 if not (path/"progress.json").exists() else None,
         "integrity_note":"First durable cache content catalog after failure; fixed input/encoder namespace and stored metadata verified",
         "profiling_limit":"Unflushed combined per-clip timings and interval-attempt lists from the failed process are unavailable"}
+    if args.allow_incomplete:
+        report["missing_segment_clip_ids"]=missing
+        report["completed_scored_cells"]=json.loads((path/"progress.json").read_text())["completed_cells"] if (path/"progress.json").is_file() else 0
     if output.exists() and json.loads(output.read_text(encoding="utf-8"))!=report:raise ValueError("Recovery catalog changed")
     if not output.exists():write_json(output,report)
-    print(json.dumps({"catalog":str(output),"segment_caches":len(records),"interval_caches":len(intervals),"encoder_inference":False}),flush=True)
+    print(json.dumps({"catalog":str(output),"segment_caches":len(records),"interval_caches":len(intervals),"missing_segments":len(missing),"encoder_inference":False}),flush=True)
 if __name__=="__main__":main()

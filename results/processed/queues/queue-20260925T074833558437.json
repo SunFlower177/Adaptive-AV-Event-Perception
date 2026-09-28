@@ -1,4 +1,8 @@
 {
+  "error": "Original process ID is absent; producer terminated without a terminal record. Cause and actual stop time unknown.",
+  "finished_time_note": "Discovery time; no stages started",
+  "finished_utc": "2026-09-28T02:42:10.920017+00:00",
+  "original_record_sha256": "36c655ff713f0ffbb9ebf9bfbb81ed120cebfb715834f1935b434915a36fb92e",
   "process_id": 14248,
   "spec": {
     "max_wait_hours": 24,
@@ -76,5 +80,5 @@
   "spec_sha256": "727c7ab816b23a6ecea9b1a0e090ed6101e86be52c061c6891a8438f0647949c",
   "stages": [],
   "started_utc": "2026-09-25T07:48:33.559437+00:00",
-  "status": "waiting"
+  "status": "interrupted"
 }
