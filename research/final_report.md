@@ -222,3 +222,12 @@ and duration. See the [generated table](../results/tables/llp-strong-availabilit
 This documents a limitation of accessible-media evaluation, not an estimate of
 the missing videos' model performance. It introduces no new exclusion, replacement,
 weighting or test-based model choice.
+
+## Generated paired-effect figures
+
+The [primary-evidence table](../results/tables/primary-evidence.md) now links
+PNG and vector PDF figures for each complete source report. They show primary
+family-mean effects alongside clean tradeoffs, retain the reported interval
+types, and label development selection uncertainty. The current exports use
+only the completed development reports and were visually checked. They are
+interim figures; held-out confirmation/test and transfer sources remain pending.

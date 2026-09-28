@@ -1,4 +1,4 @@
-"""Generate a primary-comparison table from explicit, complete saved reports."""
+"""Generate primary-comparison tables and figures from complete saved reports."""
 from __future__ import annotations
 import argparse, csv, datetime as dt, json, math
 from pathlib import Path
@@ -113,6 +113,73 @@ def load_report(path):
     return identity, extract_rows(report, record)
 
 
+def render_figures(identities, rows):
+    """Plot saved interval endpoints directly; never recompute or select effects."""
+    import textwrap
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    directory = ROOT / "results/figures"
+    directory.mkdir(parents=True, exist_ok=True)
+    names = {"control_static_threshold": "Static threshold",
+             "control_safeguarded_bbse": "Safeguarded BBSE"}
+    artifacts = []
+    for identity in identities:
+        values = [r for r in rows if r["source_run"] == identity["source_run"]]
+        first = values[0]
+        labels = [names.get(r["candidate"], r["candidate"]) + " minus " +
+                  names.get(r["reference"], r["reference"]) for r in values]
+        metric = "Type@segment F1" if first["metric"] == "avg_type" else "Joint canonical accuracy"
+        backbone = {"clip_clap": "CLIP + CLAP", "languagebind": "LanguageBind"}.get(first["backbone"], first["backbone"])
+        primary_label = ("Approximate simultaneous 95% intervals" if "simultaneous" in first["interval_kind"]
+                         else "Pointwise 95% intervals")
+        lower = min(0., *[r[key] for r in values for key in ("effect_pp", "ci95_low_pp", "clean_effect_pp", "clean_ci95_low_pp")])
+        upper = max(0., *[r[key] for r in values for key in ("effect_pp", "ci95_high_pp", "clean_effect_pp", "clean_ci95_high_pp")])
+        padding = max(upper - lower, .1) * .12
+        note = ("Exploratory development estimates; selection uncertainty excluded." if first["split"] == "development"
+                else "Primary coverage is as labeled; clean intervals are pointwise. Interval sign alone does not establish support.")
+        if first["setting"] == "cached causal prefix":
+            note += " Cached prefix replay does not measure live latency."
+        if any(r["interval_sign"] == "empirically degenerate" for r in values):
+            note += " Zero-width empirical intervals do not establish population certainty."
+        with plt.rc_context({"pdf.fonttype": 42, "ps.fonttype": 42, "font.size": 10}):
+            fig, axes = plt.subplots(1, 2, sharey=True, figsize=(11.8, max(3.2, .5 * len(values) + 1.7)))
+            for ax, prefix, title, color in zip(axes, ("", "clean_"),
+                    ("Family mean change\n" + primary_label, "Clean change\nPointwise 95% intervals"),
+                    ("#285780", "#317870")):
+                for position, row in enumerate(values):
+                    lo, hi, effect = row[prefix + "ci95_low_pp"], row[prefix + "ci95_high_pp"], row[prefix + "effect_pp"]
+                    ax.hlines(position, lo, hi, color=color, linewidth=1.8)
+                    ax.vlines([lo, hi], position - .065, position + .065, color=color, linewidth=1.2)
+                    ax.plot(effect, position, "o", color=color, markersize=5)
+                ax.axvline(0, color="#777777", linewidth=1, linestyle="--", zorder=0)
+                ax.set_xlim(lower - padding, upper + padding)
+                ax.set_ylim(len(values) - .5, -.5)
+                ax.set_yticks(range(len(values)), labels)
+                ax.set_title(title, fontsize=10, pad=10)
+                ax.set_xlabel("Change in " + metric + " (percentage points)")
+                ax.grid(axis="x", color="#dddddd", linewidth=.6)
+                ax.set_axisbelow(True)
+                ax.spines[["top", "right"]].set_visible(False)
+            fig.suptitle(first["dataset"] + " / " + backbone + " / " + first["split"] +
+                         " (n=" + str(first["n_clips"]) + ")\n" + first["setting"].capitalize() +
+                         "; " + first["condition_scope"] + " condition scope", fontsize=12, y=.98)
+            fig.text(.02, .025, textwrap.fill(note, width=130), fontsize=9, va="bottom")
+            fig.subplots_adjust(left=.195 if len(values) > 1 else .105, right=.985,
+                                bottom=.23 if len(values) > 1 else .25,
+                                top=.77 if len(values) > 1 else .70, wspace=.08)
+            for extension in ("png", "pdf"):
+                path = directory / ("primary-evidence-" + identity["source_run"] + "." + extension)
+                metadata = ({"Creator": "AV2A research", "Title": identity["source_run"],
+                             "CreationDate": None, "ModDate": None} if extension == "pdf"
+                            else {"Software": "AV2A research", "Title": identity["source_run"]})
+                fig.savefig(path, dpi=180, metadata=metadata)
+                artifacts.append({"source_run": identity["source_run"], "path": path.relative_to(ROOT).as_posix(),
+                                  "sha256": sha256(path), "format": extension})
+            plt.close(fig)
+    return artifacts
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--reports", nargs="+", type=Path, required=True)
@@ -135,6 +202,7 @@ def main():
                   "Cached causal prefix comparisons do not measure live latency",
                   "Support also requires mechanism, static-control, transfer and streaming evidence as applicable",
                   "Missing experiments are absent, not assigned zero or inferred from available runs"]}
+    result["figures"] = render_figures(identities, rows)
     write_json(ROOT / "results/processed/primary-evidence.json", result)
     target = ROOT / "results/tables/primary-evidence.csv"
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -155,6 +223,9 @@ def main():
         for row in values:
             lines.append(f"| {row['candidate']} minus {row['reference']} | {row['effect_pp']:+.4f} [{row['ci95_low_pp']:+.4f}, {row['ci95_high_pp']:+.4f}] | {row['interval_sign']} | {row['clean_effect_pp']:+.4f} [{row['clean_ci95_low_pp']:+.4f}, {row['clean_ci95_high_pp']:+.4f}] |")
         lines += ["", "Source: " + identity["path"] + "; SHA-256 " + identity["sha256"] + ".", ""]
+        for figure in result["figures"]:
+            if figure["source_run"] == identity["source_run"]:
+                lines += ["[" + figure["format"].upper() + " figure](../figures/" + Path(figure["path"]).name + ")", ""]
     lines += ["## Interpretation limits", "", *["- " + item for item in result["limits"]], ""]
     (ROOT / "results/tables/primary-evidence.md").write_text("\n".join(lines), encoding="utf-8")
     print(json.dumps({"sources": len(identities), "comparisons": len(rows),

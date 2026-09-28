@@ -1,6 +1,32 @@
 {
-  "generated_utc": "2026-09-28T03:06:44.677039+00:00",
-  "generator_sha256": "af147bfa0fcf0896e2b3f87b7fe33353e6e6b5a7c7573b90c713e9326ca35299",
+  "figures": [
+    {
+      "format": "png",
+      "path": "results/figures/primary-evidence-sweep-components-robust-20260925T052737642474.png",
+      "sha256": "fe005e3ebfe46829341488b6edacaad115d012f2d941208691f3e4e67745d715",
+      "source_run": "sweep-components-robust-20260925T052737642474"
+    },
+    {
+      "format": "pdf",
+      "path": "results/figures/primary-evidence-sweep-components-robust-20260925T052737642474.pdf",
+      "sha256": "d933ac14be69d9c4790083338470125a340a1c5ef7f841a1a167f280db5b6749",
+      "source_run": "sweep-components-robust-20260925T052737642474"
+    },
+    {
+      "format": "png",
+      "path": "results/figures/primary-evidence-matrix-causal-development-20260925T065628901706.png",
+      "sha256": "7218f4e692dc459aebb2d833c8dd0666be343ac86edbbc454fd53abd6e5d49ec",
+      "source_run": "matrix-causal-development-20260925T065628901706"
+    },
+    {
+      "format": "pdf",
+      "path": "results/figures/primary-evidence-matrix-causal-development-20260925T065628901706.pdf",
+      "sha256": "c68711c0a1f3fa6bd72c528e817b5449aab4c2a48b70c64b44a087ae609595d8",
+      "source_run": "matrix-causal-development-20260925T065628901706"
+    }
+  ],
+  "generated_utc": "2026-09-28T05:22:24.694741+00:00",
+  "generator_sha256": "56081ab43d21d279629b8736368cc4def91c68c5fa744124c1e537948049ceb4",
   "interpretation": "Explicit completed sources only; no pooling across splits, no automatic method promotion",
   "limits": [
     "Development estimates exclude selection uncertainty",

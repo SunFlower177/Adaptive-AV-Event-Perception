@@ -1166,3 +1166,33 @@ separate clip event boundaries, duration/count consistency and empty-event
 versus empty-population behavior. Logs are
 results/logs/strong-annotation-availability-20260928.log and
 results/logs/strong-annotation-availability-tests-20260928.log.
+
+## 2026-09-28: publication figures from saved primary intervals
+
+The explicit-source evidence generator now exports one paired-effect PNG/PDF
+figure per source report. Each shows the declared family-mean effect alongside
+the clean-performance tradeoff on the same horizontal scale, with a visible
+zero reference. It draws the saved interval endpoints directly rather than
+re-estimating, selecting or changing a statistic.
+
+Development estimates are labeled exploratory with selection uncertainty
+excluded. Future complete offline held-out sources use their saved approximate
+simultaneous primary intervals; clean intervals stay pointwise. Cached causal
+figures explicitly distinguish prefix replay from live latency. No interval sign
+is converted into automatic method support.
+
+Generated both current development figures and visually inspected their PNGs,
+correcting excess whitespace and title spacing. Matching vector PDF exports and
+all four artifact hashes are indexed in results/processed/primary-evidence.json.
+Verified that all six comparison rows and both source-report identities equal
+the previously committed evidence exactly. Existing raw results, predictions,
+frozen parameters and inference sources remain unchanged. No inference or new
+bootstrap computation was performed.
+
+Command:
+
+    .venv/Scripts/python.exe -m research.report_primary_evidence --reports results/processed/selection/sweep-components-robust-20260925T052737642474-groups.json results/processed/evaluation/matrix-causal-development-20260925T065628901706.json
+
+Log: results/logs/primary-evidence-figures-20260928.log.
+Figure links are included in results/tables/primary-evidence.md.
+Do not treat these development-only figures as final held-out evidence.

@@ -17,6 +17,10 @@ Primary interval: exploratory pointwise; selection uncertainty excluded. Clean i
 
 Source: results/processed/selection/sweep-components-robust-20260925T052737642474-groups.json; SHA-256 152b48db2ff508053f340c78dd99eb5f9b8df5fdcfef2d8a9177b84113791a0e.
 
+[PNG figure](../figures/primary-evidence-sweep-components-robust-20260925T052737642474.png)
+
+[PDF figure](../figures/primary-evidence-sweep-components-robust-20260925T052737642474.pdf)
+
 ## LLP / clip_clap / development / cached causal prefix
 
 Scope: robust; n=166; metric=avg_type.
@@ -27,6 +31,10 @@ Primary interval: exploratory pointwise; selection uncertainty excluded. Clean i
 | A5 minus A4 | -2.1773 [-2.7790, -1.5816] | negative | -2.5311 [-3.4906, -1.6206] |
 
 Source: results/processed/evaluation/matrix-causal-development-20260925T065628901706.json; SHA-256 4069bdccdcaeabd15e48372edfcff331196ab6008fa918f1163a37fde23db93e.
+
+[PNG figure](../figures/primary-evidence-matrix-causal-development-20260925T065628901706.png)
+
+[PDF figure](../figures/primary-evidence-matrix-causal-development-20260925T065628901706.pdf)
 
 ## Interpretation limits
 
