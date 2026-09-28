@@ -1,0 +1,74 @@
+{
+  "max_wait_hours": 24,
+  "note": "Full-parent gate; reports and frozen CPU-only causal replay. No new GPU block, tuning, acquisition or optional experiment.",
+  "recovery_parent_run": "matrix-llp-confirmation-20260925T073854199922",
+  "stages": [
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-confirmation-20260928T024627560649"
+      ],
+      "expectation": "command_success",
+      "module": "research.report_matrix"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-confirmation-20260928T024627560649",
+        "--population-filter",
+        "configs/llp_confirmation_annotation_valid_duration985.json"
+      ],
+      "expectation": "command_success",
+      "module": "research.report_matrix"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-confirmation-20260928T024627560649",
+        "--trials",
+        "A0-segment",
+        "A1",
+        "A2",
+        "A3",
+        "--reference",
+        "A0-segment"
+      ],
+      "expectation": "command_success",
+      "module": "research.report_shift_boundaries"
+    },
+    {
+      "args": [
+        "--sweep-run",
+        "matrix-llp-confirmation-20260928T024627560649",
+        "--trial-id",
+        "A1"
+      ],
+      "expectation": "command_success",
+      "module": "research.reliability_audit"
+    },
+    {
+      "args": [
+        "--parent-run",
+        "matrix-llp-confirmation-20260928T024627560649",
+        "--causal-freeze",
+        "configs/frozen/causal.json"
+      ],
+      "expectation": "completed_run",
+      "module": "research.causal_matrix"
+    },
+    {
+      "args": [
+        "--run-id",
+        "{previous_run_id}"
+      ],
+      "expectation": "command_success",
+      "module": "research.report_causal_matrix"
+    },
+    {
+      "args": [],
+      "expectation": "command_success",
+      "module": "research.check_integrity"
+    }
+  ],
+  "wait_for_run": "matrix-llp-confirmation-20260928T024627560649"
+}
