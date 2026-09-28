@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T02:50:49.334147+00:00. Research and the platform goal tracker are
+Recorded 2026-09-28T03:10:14.889578+00:00. Research and the platform goal tracker are
 active. The historical pause text in the goal objective was superseded by the
 user's explicit resume. Do not pause or mark completion on that old text.
 
@@ -12,7 +12,7 @@ user's explicit resume. Do not pause or mark completion on that old text.
 | Post-confirmation CPU queue | waiting | 14064 | results/processed/queues/queue-20260928T024731318464.json |
 | Frozen test continuation | waiting | 1612 | results/processed/queues/core-test-20260928T024821574978.json |
 
-Current confirmation: 13/28 cells complete, 339 eligible clips and 11 groups.
+Current confirmation: 14/28 cells complete, 339 eligible clips and 11 groups.
 This is a point-in-time count; inspect progress.json and the live process
 before deciding whether to wait, resume or start another job.
 
@@ -82,3 +82,24 @@ After the complete test block:
 Checkpoint 731625a, its tag, the 270 original trials and the recovered initial
 830 feature caches remain preserved. The deadline is October 31. P0 precedes
 P1/P2; the goal is incomplete.
+
+## 28 September reporting follow-up
+
+At 2026-09-28T03:10:14.889578+00:00, the confirmation process and both waiting queue PIDs remain live.
+The current progress index has 14 completed cells;
+its 308 indexed child artifacts pass hash checks with no errors.
+No held-out quality value has been inspected. Frozen predictive sources
+(ten semantic sources plus streaming.py) retain their frozen byte hashes.
+
+Commit 2428ebd adds complete-stream report validation (nine targeted tests).
+Commit c042516 adds explicit-source primary evidence tables (four targeted
+tests), retaining development selection uncertainty, simultaneous versus
+pointwise intervals, and clean tradeoffs. The generated table currently
+contains only the two completed development reports. No experiment was
+rerun for these reporting changes, and no new GPU block was launched.
+
+The next action remains monitoring the live matrix and its guarded
+confirmation/report/causal/test continuation. Do not duplicate the workers.
+After the complete held-out block, append its explicit saved report paths
+to the report_primary_evidence command and review task-level evidence before
+starting the raw continuous protocol.

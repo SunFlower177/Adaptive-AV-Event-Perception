@@ -564,3 +564,20 @@ core-test-20260928T024821574978.json under results/processed/queues/.
 They use the dated 20260928 specs and retain the original scientific gates.
 The platform goal tracker is active. CURRENT_EXECUTION_STATUS.md is the
 authoritative operational handoff; old dated status records are historical.
+
+## 2026-09-28: reporting work while the frozen matrix runs
+
+The resumed confirmation worker has 14 completed cells as of 03:10 UTC;
+its current 308 indexed trial files pass hash verification. Both dependent
+queues remain live and waiting. No partial held-out scores were inspected.
+
+Complete-stream reporting now rejects missing groups, clip slices, model
+records, timing records and incomplete/misordered emissions. The explicit-source
+primary-evidence generator produces a compact comparison/clean-tradeoff table
+from saved completed reports. Nine and four targeted tests pass, respectively.
+Neither change alters predictions or launches another experiment.
+
+Keep the same next block and frozen settings. Add complete held-out reports to
+the evidence table when available; retain development uncertainty and negative
+findings. All remaining P0 tasks, the October 31 deadline and the existing
+guarded test continuation remain unchanged.
