@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T08:52:44.107918+00:00. The research goal is active and incomplete. The user's
+Recorded 2026-09-28T08:57:57.382405+00:00. The research goal is active and incomplete. The user's
 explicit resume supersedes the historical pause text in the platform objective.
 Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -14,7 +14,7 @@ Deadline: 31 October 2026. P0 first; no optional expansion.
 | Saved-output failure audit | completed | historical 5144 | results/processed/queues/queue-20260928T075329022649.json |
 
 The test has 1/28 completed cells, 947 clips and 11 frozen groups.
-Latest observed progress: {"cell": "noise_10db-seed13", "finished_clips": 481, "total": 947}.
+Latest observed progress: {"cell": "noise_10db-seed13", "finished_clips": 571, "total": 947}.
 This is a point-in-time observation; verify the process and current progress
 before taking action. No partial test quality has been inspected.
 
@@ -135,6 +135,14 @@ causal replay and known absence. The Experiments draft treats offline/causal
 differences as complete deployment comparisons, not isolated future-context
 effects. All 11 frozen predictive/evaluation source hashes still match.
 This is documentation work; it introduces no new run or method revision.
+
+## Transfer input readiness
+
+AVE representative preflight passes 402 clips / 11 groups / 3 cells.
+LanguageBind capability preflight passes 339 clips / 11 resolved groups /
+3 cells without changing its planned method subset. No models loaded; GPU
+compatibility and both task evaluations remain pending. Commands and hashes:
+results/processed/frozen-transfer-readiness-20260928.json.
 
 ## Exact next action
 

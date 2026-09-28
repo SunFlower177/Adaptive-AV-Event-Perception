@@ -1023,3 +1023,21 @@ Readiness results, commands and hashes:
 results/processed/frozen-followup-readiness-20260928.json. Logs:
 results/logs/frozen-mechanism-preflight-20260928.log and
 results/logs/frozen-ablations-preflight-20260928.log.
+
+
+## 28 September: representative transfer preflights
+
+AVE transfer preflight passes with 402 clips, 11 frozen groups and three
+representative cells (clean, 0 dB noise, severe blur; seed 13). The 394-clip
+source-disjoint sensitivity remains a saved-output report, not another run.
+
+LanguageBind runner preflight passes with 339 eligible confirmation clips,
+all 11 groups resolved and the same three cells. This is a capability check,
+not an expansion of the planned baseline/final-candidate confirmation scope.
+It verifies local checkpoints and population identity without loading models.
+GPU compatibility and task accuracy remain unmeasured. Neither transfer study
+has started. Keep the current GPU sequence and the one-working-day
+LanguageBind compatibility timebox.
+
+Exact commands, input/runner hashes and completed logs are indexed in
+results/processed/frozen-transfer-readiness-20260928.json.

@@ -1363,3 +1363,13 @@ of deployment configurations, not a single-factor future-context intervention.
 No source, scalar, protocol or completed result changed; no experiment reran.
 The frozen test remains the sole encoder workload, with quality review deferred
 until its entire block completes.
+
+
+## 2026-09-28: transfer inputs ready; execution order unchanged
+
+Read-only representative AVE and LanguageBind runner preflights passed.
+Do not infer GPU compatibility or quality from a --check-only result.
+All LanguageBind groups were resolved only to verify runner capability;
+the planned representative method comparison is not widened. The test remains
+the sole encoder workload; complete its existing block before raw streaming,
+then transfer. No new settings, downloads, package changes or experiments.

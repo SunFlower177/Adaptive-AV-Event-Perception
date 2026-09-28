@@ -1,0 +1,110 @@
+{
+  "ave_sensitivity": "394 source-disjoint clips from saved 402-clip predictions; no separate encoder run.",
+  "execution_order": "Frozen LLP test/report block, raw continuous smoke and declared protocol, AVE transfer, LanguageBind GPU smoke and representative confirmation, then required mechanism/ablations.",
+  "future_ave_command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.evaluate_matrix",
+    "--component-freeze",
+    "configs/frozen/components.json",
+    "--dataset",
+    "AVE",
+    "--split",
+    "test",
+    "--population",
+    "configs/ave_test_available.json",
+    "--condition-scope",
+    "representative"
+  ],
+  "future_languagebind_compatibility_command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.languagebind_smoke",
+    "--device",
+    "cuda"
+  ],
+  "input_sha256": {
+    "configs/ave_canonical_test.json": "61b0567293b179dc2622f9a83e81d43e6200263991b5c4c33c5cb0df1b7f9722",
+    "configs/ave_test_available.json": "c27fca921e348bd0a64b1b797adfc97f65bafb7352554dfb300f9bc85191284a",
+    "configs/ave_test_disjoint_llp.json": "d5362006c0b7108993f2152a46be72c8fc1166d0a4b40e4cffbf6356e9b19e2d",
+    "configs/checkpoints.lock.json": "1c6f818eb200df0bb3108eaff844e29b78dc596388a2bd4619e1528ad42b029b",
+    "configs/frozen/components.json": "e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997",
+    "configs/languagebind-checkpoints.lock.json": "5ead8d658f4772792be79c14085221dd4a5101986bdc876806decad3384a3149",
+    "configs/llp_confirmation_annotation_valid.json": "e035dbc1f9991482b5c3d5ae05226c4a954441878bfa03bd4dd71982777f6eed"
+  },
+  "languagebind_scope": "The check resolves all 11 frozen groups as a runner capability check. It does not expand the planned representative baseline/final-candidate accuracy comparison.",
+  "preflights": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.evaluate_matrix",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--dataset",
+        "AVE",
+        "--split",
+        "test",
+        "--population",
+        "configs/ave_test_available.json",
+        "--condition-scope",
+        "representative",
+        "--check-only"
+      ],
+      "exit_code": 0,
+      "expected_clips": 402,
+      "log": "results/logs/frozen-ave-preflight-20260928.log",
+      "log_sha256": "a94bbc05fc27b8d61631bc20917bff0a092bfa0151a991458618a44f3e720b5f",
+      "name": "AVE representative transfer",
+      "result": {
+        "cells": 3,
+        "clips": 402,
+        "encoder_inference": false,
+        "reused_cells": 0,
+        "trials": 11,
+        "valid": true
+      }
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.evaluate_matrix",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--split",
+        "confirmation",
+        "--population",
+        "configs/llp_confirmation_annotation_valid.json",
+        "--condition-scope",
+        "representative",
+        "--backbone",
+        "language_bind",
+        "--check-only"
+      ],
+      "exit_code": 0,
+      "expected_clips": 339,
+      "log": "results/logs/frozen-languagebind-preflight-20260928.log",
+      "log_sha256": "223753c9254d007acdb8e37f4fd812238a4304b0095ab7a36430b08b82314124",
+      "name": "LanguageBind runner capability",
+      "result": {
+        "cells": 3,
+        "clips": 339,
+        "encoder_inference": false,
+        "reused_cells": 0,
+        "trials": 11,
+        "valid": true
+      }
+    }
+  ],
+  "recorded_utc": "2026-09-28T08:57:57.382405+00:00",
+  "runner_source_sha256": {
+    "research/encoder_factory.py": "1781b1794b97ea78abf9110d8f16c388eb4294d3424c8a050f2ee569f4948620",
+    "research/evaluate_ave.py": "791a7a202a884fa4c6400545f026097074f917cf4fee06739c0aa5aedea231ff",
+    "research/evaluate_matrix.py": "827ba5326cb9062788aee0c4863acfa2059e0361c58c25940de002b738a40649",
+    "research/languagebind_assets.py": "c6cf2d7159e5ed3a781e4cb1e7f49d67715cf9db3bf7617cb60c24550c4e92b7",
+    "research/languagebind_features.py": "269682a24fb7c68b341b60bb318301013737478dcf2154ac6828304c508651a3",
+    "research/populations.py": "37be7b2ec3d6f3f589253caf5def6c201a33a1aa00c7f52970d6eb61e0f3a9a0"
+  },
+  "scope": "Read-only configuration, population/media identity and local checkpoint checks; no model load, accuracy, GPU compatibility or latency measurement."
+}
