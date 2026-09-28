@@ -142,12 +142,15 @@ def main():
                 if c["corruption"]["name"]==condition]) for condition in conditions]
             ax.plot(range(len(conditions)),values,marker="o",label=group)
         ax.set_xticks(range(len(conditions)),[c.replace("_","\n") for c in conditions],fontsize=8)
-        ax.set_title(family.replace("_"," "));ax.set_ylabel(primary+" (%)");ax.set_ylim(0,100);ax.grid(alpha=.2)
+        ax.set_title(family.replace("_"," "));ax.set_ylabel("Type@segment F1 (%)" if primary=="avg_type" else "Canonical accuracy (%)");ax.set_ylim(0,100);ax.grid(alpha=.2)
     for ax in list(axes.flat)[len(families):]:ax.set_visible(False)
     handles,labels=axes.flat[0].get_legend_handles_labels()
-    fig.legend(handles,labels,loc="upper center",ncol=min(len(labels),5),fontsize=8)
-    fig.suptitle(config["dataset"]+" "+config["split"]+": frozen development settings",y=1.01)
-    fig.tight_layout(rect=(0,0,1,.92))
+    labels=["Candidate normalization" if name=="engineering_candidate_normalization" else name for name in labels]
+    fig.legend(handles,labels,loc="upper center",bbox_to_anchor=(.5,.95),
+               ncol=min(len(labels),5),fontsize=9)
+    population_label=" (n="+str(len(ids))+("; frozen subset" if filter_record else "")+")"
+    fig.suptitle(config["dataset"]+" "+config["split"]+population_label+": frozen development settings",y=.995)
+    fig.tight_layout(rect=(0,0,1,.89))
     directory=ROOT/"results/figures";directory.mkdir(parents=True,exist_ok=True)
     for extension in ("png","pdf"):fig.savefig(directory/(output_id+"-conditions."+extension),dpi=180,bbox_inches="tight")
     plt.close(fig)

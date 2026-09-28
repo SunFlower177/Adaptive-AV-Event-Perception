@@ -1,8 +1,9 @@
 # Research report - IN PROGRESS
 
-Updated 28 September 2026 during resumed held-out confirmation. This is not a
-completed thesis or a positive-method claim. A1/A2/A3 efficacy is currently
-unsupported by development results; held-out confirmation is active and streaming studies remain pending.
+Updated 28 September 2026 after complete held-out confirmation. This is not a
+completed thesis or a positive-method claim. Confirmation does not establish
+A1/A2/A3 gains, and cached causal A5 underperforms A4. Frozen test replication
+is running; raw continuous streams and transfer studies remain pending.
 
 ## Reproduction and evidence status
 
@@ -228,6 +229,61 @@ weighting or test-based model choice.
 The [primary-evidence table](../results/tables/primary-evidence.md) now links
 PNG and vector PDF figures for each complete source report. They show primary
 family-mean effects alongside clean tradeoffs, retain the reported interval
-types, and label development selection uncertainty. The current exports use
-only the completed development reports and were visually checked. They are
-interim figures; held-out confirmation/test and transfer sources remain pending.
+types, and label development selection uncertainty. The current exports include
+completed development and confirmation reports and were visually checked.
+Independent test and transfer sources remain pending.
+
+## Held-out confirmation completed on 28 September
+
+The frozen offline matrix (matrix-llp-confirmation-20260928T024627560649) completed all 28 cells and
+11 groups on 339 annotation-eligible clips. Its 308 trial-cell
+results, 616 indexed trial files, final outputs and source archive passed
+identity checks before interpreting scores. The dependent cached causal
+matrix (matrix-causal-confirmation-20260928T072631160958) also completed all 28 cells on the same population.
+
+The following values are generated from the saved report, in Type@segment F1
+percentage points. The five offline intervals have approximate simultaneous
+coverage; clean intervals remain pointwise and are available in the
+[generated primary evidence table](../results/tables/primary-evidence.md).
+
+| Candidate minus reference | Family mean change (pp) | Simultaneous 95% interval | Clean change (pp) |
+| --- | ---: | --- | ---: |
+| A1 minus A0-segment | +0.00015 | [-0.07604, 0.07634] | +0.01452 |
+| A2 minus A0-segment | -0.17335 | [-0.55334, 0.20664] | -0.02752 |
+| A2 minus control_static_threshold | -0.03851 | [-0.26177, 0.18476] | -0.12890 |
+| A2 minus control_safeguarded_bbse | -0.17660 | [-0.53569, 0.18250] | -0.19810 |
+| A3 minus A1 | -0.12016 | [-0.54569, 0.30536] | +0.03787 |
+
+All five primary offline intervals include zero. These data do not establish
+A1/A2/A3 superiority. They also do not establish equivalence or noninferiority.
+A1 has a near-zero aggregate estimate; A2 and A3 have negative estimates whose
+signs remain unresolved in this confirmation sample. All corresponding clean
+pointwise intervals include zero. The 330-clip predeclared duration
+sensitivity leaves every primary sign unresolved. Shift-interior average-type
+contrasts also have pointwise intervals including zero; do not promote a
+selected modality-specific contrast over the declared primary question.
+
+Cached causal A5 minus A4 is -2.07652 pp
+[-2.46642, -1.70477] for the family
+mean and -2.14646 pp
+[-2.78110, -1.53800] on clean clips.
+These are paired pointwise 95% intervals for the separate causal comparison.
+A4 is currently the supported accuracy choice between these two arms.
+Cached-prefix results do not measure live latency or continuous recovery.
+
+The A1 score-stratum audit uses saved features and unchanged settings.
+In all 27 nontrivial cells, both joint-positive and joint-negative
+equal-eligible-clip squared-score differences favor dynamic fusion with
+pointwise intervals below zero. Known unavailable audio gives identical
+scores. This rejects a purely background-only account of the surrogate
+improvement, but does not demonstrate calibrated probabilities or detector
+efficacy. Candidate filtering and verification are absent from this diagnostic.
+
+Decision: no innovation is promoted, no scalar or population is changed, and
+the permitted method revision remains unused. The independent frozen test
+replication proceeds for all groups irrespective of the confirmation direction.
+Transfer, continuous streams, mechanism controls and ablations remain required.
+
+Sources: [offline report](../results/processed/evaluation/matrix-llp-confirmation-20260928T024627560649.json),
+[causal report](../results/processed/evaluation/matrix-causal-confirmation-20260928T072631160958.json), and
+[score-stratum diagnostic](../results/processed/reliability/matrix-llp-confirmation-20260928T024627560649-trial-A1-strata.json).

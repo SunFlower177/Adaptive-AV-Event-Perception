@@ -23,9 +23,33 @@
       "path": "results/figures/primary-evidence-matrix-causal-development-20260925T065628901706.pdf",
       "sha256": "c68711c0a1f3fa6bd72c528e817b5449aab4c2a48b70c64b44a087ae609595d8",
       "source_run": "matrix-causal-development-20260925T065628901706"
+    },
+    {
+      "format": "png",
+      "path": "results/figures/primary-evidence-matrix-llp-confirmation-20260928T024627560649.png",
+      "sha256": "f7fa0cc02cda52c3a7d2503b7bf1a5dafe05ab171a21eeb656dfa41dbebd820e",
+      "source_run": "matrix-llp-confirmation-20260928T024627560649"
+    },
+    {
+      "format": "pdf",
+      "path": "results/figures/primary-evidence-matrix-llp-confirmation-20260928T024627560649.pdf",
+      "sha256": "682ce11efc7091d377da10413a296c903cbfeebd4b8a359c9fae5524afe71098",
+      "source_run": "matrix-llp-confirmation-20260928T024627560649"
+    },
+    {
+      "format": "png",
+      "path": "results/figures/primary-evidence-matrix-causal-confirmation-20260928T072631160958.png",
+      "sha256": "f6428f19680e2771a6389a2cf6d7dc92c071c69f94d83bfe4e361ff43691c80f",
+      "source_run": "matrix-causal-confirmation-20260928T072631160958"
+    },
+    {
+      "format": "pdf",
+      "path": "results/figures/primary-evidence-matrix-causal-confirmation-20260928T072631160958.pdf",
+      "sha256": "119830c332904ffe437d66c2067783eb891ae8945bb7775945bb5da9a35843f4",
+      "source_run": "matrix-causal-confirmation-20260928T072631160958"
     }
   ],
-  "generated_utc": "2026-09-28T05:22:24.694741+00:00",
+  "generated_utc": "2026-09-28T07:30:15.038667+00:00",
   "generator_sha256": "56081ab43d21d279629b8736368cc4def91c68c5fa744124c1e537948049ceb4",
   "interpretation": "Explicit completed sources only; no pooling across splits, no automatic method promotion",
   "limits": [
@@ -163,6 +187,132 @@
       "source_run": "matrix-causal-development-20260925T065628901706",
       "split": "development",
       "support_decision": "not adjudicated by this table"
+    },
+    {
+      "backbone": "clip_clap",
+      "candidate": "A1",
+      "ci95_high_pp": 0.07634443939075583,
+      "ci95_low_pp": -0.07604481617258876,
+      "clean_ci95_high_pp": 0.289843895604784,
+      "clean_ci95_low_pp": -0.2359882005899705,
+      "clean_effect_pp": 0.014524328249818422,
+      "condition_scope": "robust",
+      "dataset": "LLP",
+      "effect_pp": 0.00014981160908353517,
+      "interval_kind": "approximate simultaneous 95%; declared offline contrast family",
+      "interval_sign": "unresolved",
+      "metric": "avg_type",
+      "n_clips": 339,
+      "reference": "A0-segment",
+      "setting": "offline",
+      "source_run": "matrix-llp-confirmation-20260928T024627560649",
+      "split": "confirmation",
+      "support_decision": "not adjudicated by this table"
+    },
+    {
+      "backbone": "clip_clap",
+      "candidate": "A2",
+      "ci95_high_pp": 0.20664265440021548,
+      "ci95_low_pp": -0.5533411752886306,
+      "clean_ci95_high_pp": 0.6288977656501797,
+      "clean_ci95_low_pp": -0.7420066309684101,
+      "clean_effect_pp": -0.027519327127992523,
+      "condition_scope": "robust",
+      "dataset": "LLP",
+      "effect_pp": -0.17334926044420754,
+      "interval_kind": "approximate simultaneous 95%; declared offline contrast family",
+      "interval_sign": "unresolved",
+      "metric": "avg_type",
+      "n_clips": 339,
+      "reference": "A0-segment",
+      "setting": "offline",
+      "source_run": "matrix-llp-confirmation-20260928T024627560649",
+      "split": "confirmation",
+      "support_decision": "not adjudicated by this table"
+    },
+    {
+      "backbone": "clip_clap",
+      "candidate": "A2",
+      "ci95_high_pp": 0.18476194419687017,
+      "ci95_low_pp": -0.26177349696392616,
+      "clean_ci95_high_pp": 0.18549029995015096,
+      "clean_ci95_low_pp": -0.47345374753184266,
+      "clean_effect_pp": -0.12889589459799922,
+      "condition_scope": "robust",
+      "dataset": "LLP",
+      "effect_pp": -0.03850577638352798,
+      "interval_kind": "approximate simultaneous 95%; declared offline contrast family",
+      "interval_sign": "unresolved",
+      "metric": "avg_type",
+      "n_clips": 339,
+      "reference": "control_static_threshold",
+      "setting": "offline",
+      "source_run": "matrix-llp-confirmation-20260928T024627560649",
+      "split": "confirmation",
+      "support_decision": "not adjudicated by this table"
+    },
+    {
+      "backbone": "clip_clap",
+      "candidate": "A2",
+      "ci95_high_pp": 0.18249882213436958,
+      "ci95_low_pp": -0.5356917261564345,
+      "clean_ci95_high_pp": 0.4497063838296738,
+      "clean_ci95_low_pp": -0.8740155033959889,
+      "clean_effect_pp": -0.19809990924191953,
+      "condition_scope": "robust",
+      "dataset": "LLP",
+      "effect_pp": -0.17659645201103247,
+      "interval_kind": "approximate simultaneous 95%; declared offline contrast family",
+      "interval_sign": "unresolved",
+      "metric": "avg_type",
+      "n_clips": 339,
+      "reference": "control_safeguarded_bbse",
+      "setting": "offline",
+      "source_run": "matrix-llp-confirmation-20260928T024627560649",
+      "split": "confirmation",
+      "support_decision": "not adjudicated by this table"
+    },
+    {
+      "backbone": "clip_clap",
+      "candidate": "A3",
+      "ci95_high_pp": 0.30536467888877494,
+      "ci95_low_pp": -0.5456930463035294,
+      "clean_ci95_high_pp": 0.6754782346059952,
+      "clean_ci95_low_pp": -0.6530342790522674,
+      "clean_effect_pp": 0.03786985671496935,
+      "condition_scope": "robust",
+      "dataset": "LLP",
+      "effect_pp": -0.12016418370737726,
+      "interval_kind": "approximate simultaneous 95%; declared offline contrast family",
+      "interval_sign": "unresolved",
+      "metric": "avg_type",
+      "n_clips": 339,
+      "reference": "A1",
+      "setting": "offline",
+      "source_run": "matrix-llp-confirmation-20260928T024627560649",
+      "split": "confirmation",
+      "support_decision": "not adjudicated by this table"
+    },
+    {
+      "backbone": "clip_clap",
+      "candidate": "A5",
+      "ci95_high_pp": -1.7047711937860315,
+      "ci95_low_pp": -2.4664243037590565,
+      "clean_ci95_high_pp": -1.5379951709292379,
+      "clean_ci95_low_pp": -2.781103563865104,
+      "clean_effect_pp": -2.146464348575615,
+      "condition_scope": "robust",
+      "dataset": "LLP",
+      "effect_pp": -2.076524892913131,
+      "interval_kind": "pointwise 95%; separate single causal contrast",
+      "interval_sign": "negative",
+      "metric": "avg_type",
+      "n_clips": 339,
+      "reference": "A4",
+      "setting": "cached causal prefix",
+      "source_run": "matrix-causal-confirmation-20260928T072631160958",
+      "split": "confirmation",
+      "support_decision": "not adjudicated by this table"
     }
   ],
   "sources": [
@@ -177,6 +327,18 @@
       "sha256": "4069bdccdcaeabd15e48372edfcff331196ab6008fa918f1163a37fde23db93e",
       "source_run": "matrix-causal-development-20260925T065628901706",
       "source_run_sha256": "a1642af8b06f030d684afa2c8217228bada11809189106987de75150d98856dd"
+    },
+    {
+      "path": "results/processed/evaluation/matrix-llp-confirmation-20260928T024627560649.json",
+      "sha256": "a05d9d1222d802e65aa5e71081b3b1a10d63a1f1f3583214b6c182011029fc9f",
+      "source_run": "matrix-llp-confirmation-20260928T024627560649",
+      "source_run_sha256": "b7289e808935d7a3eca1f93303cd4552113a51f11a4e2e1da0420f3ff8cc248d"
+    },
+    {
+      "path": "results/processed/evaluation/matrix-causal-confirmation-20260928T072631160958.json",
+      "sha256": "1ae56927d3f06014c83f5af5253ffd191ed8b4996208821abd0a22872af416ce",
+      "source_run": "matrix-causal-confirmation-20260928T072631160958",
+      "source_run_sha256": "41157d406900d3732263e209fa441abbc0ebbd3c39aa6a36c8b336eba36ce365"
     }
   ]
 }

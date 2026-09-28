@@ -352,3 +352,15 @@ state update. The four-model replay wall time also includes diagnostic
 serialization and logging. Source opening/corruption preparation and model
 initialization are separately recorded; neither component timing nor the
 simulated cadence measures camera/transport latency.
+
+## Frozen confirmation finding
+
+The full 339-clip offline confirmation and matched cached causal matrix are
+complete. The five primary simultaneous offline intervals include zero; no
+A1/A2/A3 gain, equivalence or noninferiority is established. The separate
+A5-minus-A4 causal comparison resolves an accuracy decrease. See the generated
+primary evidence table and final_report.md for source-derived effect sizes,
+interval types and clean tradeoffs. The 330-clip duration sensitivity preserves
+unresolved primary signs. No held-out result changes settings; the independent
+947-clip test is running. Raw continuous latency/recovery and transfer remain
+pending and cannot be inferred from these cached-prefix comparisons.

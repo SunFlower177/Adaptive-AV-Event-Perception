@@ -341,3 +341,21 @@ separate clip event boundaries, duration/count consistency and empty-event
 versus empty-population behavior. Logs are
 results/logs/strong-annotation-availability-20260928.log and
 results/logs/strong-annotation-availability-tests-20260928.log.
+
+## Confirmation: surrogate improvement without established detector benefit
+
+The existing score-stratum diagnostic was applied to all completed confirmation
+cells using saved features and the frozen A1 rule. Both joint-positive and
+joint-negative strata improve squared-score error in 27 nontrivial cells, with
+pointwise intervals below zero; known audio absence is unchanged. Thus a
+background-only explanation is insufficient on this population too. Positive
+strata condition on eligible clips containing positive targets. These scores
+are uncalibrated and omit candidate filtering/verification.
+
+The complete task comparison nevertheless leaves A1's aggregate effect near
+zero with an interval including zero. Do not infer detector success from the
+surrogate or attribute all held-out errors to the verifier without case-level
+evidence. The earlier exact-cache verifier examples remain development cases.
+The new confirmation diagnostic and its neutral, population-labeled plot are
+under results/processed/reliability and results/figures with the confirmation
+run ID. No encoder or final prediction was rerun.

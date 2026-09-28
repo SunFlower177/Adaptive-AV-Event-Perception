@@ -7,7 +7,7 @@ identities, guarded continuation and the latest eligible populations. Historical
 entries below preserve the sequence of decisions and may contain earlier counts.
 
 
-Status: active execution; first confirmation scoring attempt failed on invalid supplied intervals. Resume on frozen annotation-eligible 339/947 held-out populations; see latest amendment below.
+Status: active execution; complete 339-clip confirmation reviewed, with no A1/A2/A3 superiority established and a cached causal A5 deficit. Frozen 947-clip test replication is running; see CURRENT_EXECUTION_STATUS.md.
 
 The accepted thread plan defines the science. `goal_objective.md` is the
 deadline-specific scope and takes precedence on priorities, budget and stopping
@@ -19,7 +19,7 @@ rules. The project does not count baseline corrections as research contributions
 | --- | --- | --- | --- |
 | 30 Sep | Versioned source, isolated environment, dataset manifest, smoke tests, 100-clip pilot | Commit, environment lock, manifests, test/pilot logs and measured compute estimate | Versioned source/environment/manifests and smokes complete; 100-clip AVE and LLP hardware pilots complete; LLP frozen at 166 development, 340 confirmation and 950 test; AVE 402 |
 | 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | A1/A2/A3 and controls smoke-tested; 54-trial clean/robust baseline searches complete and frozen; 73-setting component robustness complete; component and causal scalars frozen |
-| 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | 100-clip real-burst mechanism completed; full held-out matrix pending |
+| 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | 100-clip real-burst mechanism and 339-clip confirmation complete; frozen 947-clip test running; frozen held-out mechanism pending |
 | 21 Oct | Strict A4/A5, suffix invariance, streaming and AVE transfer | Raw-observation causality tests, latency/memory logs, transfer results | Raw A4/A5 suffix checks pass; transfer quality and continuous streams pending |
 | 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | Pending |
 | 31 Oct | Frozen reproducible repository, final report, thesis sections, figures/tables | Requirement-by-requirement completion audit and rerun commands | Pending |
@@ -581,3 +581,13 @@ Keep the same next block and frozen settings. Add complete held-out reports to
 the evidence table when available; retain development uncertainty and negative
 findings. All remaining P0 tasks, the October 31 deadline and the existing
 guarded test continuation remain unchanged.
+
+## 28 September: confirmation completed; independent test running
+
+Offline and cached causal confirmation are complete with frozen settings. No
+method promotion or scalar revision follows the inconclusive offline contrasts
+and negative causal comparison. The original failed/interrupted histories and
+all inherited cells remain preserved. Complete frozen test replication before
+raw continuous replay; AVE, representative LanguageBind, frozen mechanism,
+required ablations and final reporting/archive remain P0. No P1/P2 expansion.
+See the generated primary evidence table and the current decision-log entry.

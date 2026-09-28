@@ -416,3 +416,17 @@ separate clip event boundaries, duration/count consistency and empty-event
 versus empty-population behavior. Logs are
 results/logs/strong-annotation-availability-20260928.log and
 results/logs/strong-annotation-availability-tests-20260928.log.
+
+## 28 September: frozen held-out matched baseline
+
+The 339-clip confirmation matrix completed all 28 cells. Tuned A0-segment
+Type@segment F1 is 51.00805% clean and
+44.07998% for the equal-family robustness mean.
+The matched default-parameter control is 32.05313%
+clean and 27.76247% for the family mean.
+These values are generated from matrix-llp-confirmation-20260928T024627560649.json.
+A0-default here is a matched segment-input control, not a claim to reproduce
+the original released execution or published population exactly. Full
+historical A0-release/A0-fixed test execution remains required.
+All original checkpoint caches/trials remain intact, and the independent
+frozen 947-clip matched test is running without retuning.

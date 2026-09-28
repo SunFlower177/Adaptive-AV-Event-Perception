@@ -1,0 +1,80 @@
+{
+  "artifact_sha256": {
+    "results/figures/matrix-llp-confirmation-20260928T024627560649-conditions.pdf": "21f0cdbab020b578adb5e23bc7fb2ae8ca4c3d4c14814ee498ca9a1078bcfcf9",
+    "results/figures/matrix-llp-confirmation-20260928T024627560649-conditions.png": "02e50c2c224d852da2c8fec8a9ebf81493c625d5e42f884e3c7449096a67ff10",
+    "results/figures/matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1-conditions.pdf": "9c742cf84ad11d21c80565efeb3dede8053904fce290a9b6de05f3c253912641",
+    "results/figures/matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1-conditions.png": "efa2f1ffd78667eed57ea660ee752727a62471199fbfba9e9550bc641e94e73d",
+    "results/figures/matrix-llp-confirmation-20260928T024627560649-trial-A1-strata.pdf": "e70aaf458e4939a150329344f969841ab9a93892e0d994e0a16c49ee5676648e",
+    "results/figures/matrix-llp-confirmation-20260928T024627560649-trial-A1-strata.png": "d1fe9b9b506c288630943f64f7f2c2b206fe09adf3554bfb5c146f4e75725ad2",
+    "results/figures/primary-evidence-matrix-causal-confirmation-20260928T072631160958.pdf": "119830c332904ffe437d66c2067783eb891ae8945bb7775945bb5da9a35843f4",
+    "results/figures/primary-evidence-matrix-causal-confirmation-20260928T072631160958.png": "f6428f19680e2771a6389a2cf6d7dc92c071c69f94d83bfe4e361ff43691c80f",
+    "results/figures/primary-evidence-matrix-llp-confirmation-20260928T024627560649.pdf": "682ce11efc7091d377da10413a296c903cbfeebd4b8a359c9fae5524afe71098",
+    "results/figures/primary-evidence-matrix-llp-confirmation-20260928T024627560649.png": "f7fa0cc02cda52c3a7d2503b7bf1a5dafe05ab171a21eeb656dfa41dbebd820e",
+    "results/processed/evaluation/matrix-causal-confirmation-20260928T072631160958.json": "1ae56927d3f06014c83f5af5253ffd191ed8b4996208821abd0a22872af416ce",
+    "results/processed/evaluation/matrix-llp-confirmation-20260928T024627560649-shift-boundaries-824d4d4a43.json": "7978543b99d754bc377507d5d5c60be3eec2d22b65daf0ae8d4abb968a42439f",
+    "results/processed/evaluation/matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1.json": "8f6ccd406ddeeb19f7c76cfb1d93e7f4335f8c5951cd7e50188270084d028c89",
+    "results/processed/evaluation/matrix-llp-confirmation-20260928T024627560649.json": "a05d9d1222d802e65aa5e71081b3b1a10d63a1f1f3583214b6c182011029fc9f",
+    "results/processed/primary-evidence.json": "62440a6c101029691f4aaddd2d327e9d877e208ac9997c3c97a59ae947116094",
+    "results/processed/reliability/matrix-llp-confirmation-20260928T024627560649-trial-A1-strata-plot.json": "a5ecc2749e7fee4724f6447aeee64babde160c1d91265107ff69b2b6c21b0b66",
+    "results/processed/reliability/matrix-llp-confirmation-20260928T024627560649-trial-A1-strata.json": "d4358ae2ae0f78553c80897f07b2f129ff4bd16fef4704c351de4f4dc7c3f28d",
+    "results/processed/reliability/matrix-llp-confirmation-20260928T024627560649-trial-A1.json": "f1817d4f9bd7b829a9c623fd20c72f44e75891c4fb5b36040c8073173c6e8fe4",
+    "results/tables/matrix-causal-confirmation-20260928T072631160958-paired.csv": "761e23466d437ddb9c0d9d95889c55356027912dd9aca823aae746b96fb879f6",
+    "results/tables/matrix-causal-confirmation-20260928T072631160958-scores.csv": "0aadf450665f16daade584c889265ebfc12f5f1394fa31e7ff82ddd036169e77",
+    "results/tables/matrix-llp-confirmation-20260928T024627560649-paired.csv": "6b87e28246a67b15013a37ee237d2c50b965a3cd21eec290dba8e5cddeacde2f",
+    "results/tables/matrix-llp-confirmation-20260928T024627560649-scores.csv": "bf8b59646ebd9ed594f7dedb1e816eb3454718573d530bbd0393fb1c554ff46b",
+    "results/tables/matrix-llp-confirmation-20260928T024627560649-shift-boundaries-824d4d4a43-counts.csv": "6f4362eac2b8543e3bfabbf6803237512aef2d67d543e1523614629725ef8535",
+    "results/tables/matrix-llp-confirmation-20260928T024627560649-shift-boundaries-824d4d4a43-interior.csv": "8153ef8615a92678cc835810d0839e1a7887820a4d02901298313417120178b7",
+    "results/tables/matrix-llp-confirmation-20260928T024627560649-shift-boundaries-824d4d4a43-paired.csv": "af985492ff9817a3fd2c004a1bc46664d9ed702cf70b5ba5c479555e9d2aad18",
+    "results/tables/matrix-llp-confirmation-20260928T024627560649-simultaneous.csv": "615c7b366aabe92b442cb6cf7d22cd76a8a069f2279ede8e3cef350d43622883",
+    "results/tables/matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1-paired.csv": "474d2f96de8a843a320c866ded9e462ed5aa646b5386c0fc7796932ef5f1384c",
+    "results/tables/matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1-scores.csv": "a0305c7ece32575874128fd07601e196b9b3945f62cd6394fdd9652bf20b68a4",
+    "results/tables/matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1-simultaneous.csv": "c09f256ed08f2beb06db30786b928ff8b36e27c5a97a69f2c095a58d0a73b298",
+    "results/tables/matrix-llp-confirmation-20260928T024627560649-trial-A1-reliability.csv": "1eddfe79236a1b9ef5ff6edcd57017368018c08611d34bf0f901480aac048a59",
+    "results/tables/matrix-llp-confirmation-20260928T024627560649-trial-A1-strata.csv": "7e117b06e7fa05b25c5ae1be58602d5a408a51b1f41485bc4cac0f89a7b1da38",
+    "results/tables/primary-evidence.csv": "7f7ae87b7a07853716303c583312809e908f159d66339fa5d1f81c32ac43d1d7",
+    "results/tables/primary-evidence.md": "4855fef2b9374a18ed7f9ae2929d497904edcff72bbb71270326d4cb97ecd337"
+  },
+  "created_utc": "2026-09-28T07:43:32.509677+00:00",
+  "inference_note": "Existing predictions/features only; no completed experiment was rerun for these analyses",
+  "scientific_decision": {
+    "A1": "Superiority not established; near-zero family-mean estimate",
+    "A2": "Superiority not established against original/static/safeguarded thresholds",
+    "A3": "Incremental superiority to frozen development-selected A1 not established",
+    "A5": "Accuracy decrease relative to A4 on cached-prefix confirmation; raw continuous claims pending",
+    "limits": "Unresolved signs do not establish equivalence or noninferiority; no test-based retuning",
+    "next": "Independent frozen 947-clip test irrespective of confirmation sign",
+    "supported_innovation": null
+  },
+  "scope": "Complete held-out confirmation; independent test ongoing; full research goal incomplete",
+  "source_generator_sha256": {
+    "research/audit_reliability_strata.py": "24744d688254970dd451871e8936ab885678e4ca90c9d65996f838693ddae76e",
+    "research/plot_reliability_strata.py": "fc091d0bb5260aa7d1bd86436a7ba2e03491295b5d5db51a6486333483a05779",
+    "research/report_matrix.py": "a5c1423aee4ec96460d40146cc4aea5ec891da8d7fbb62d000d4ab56b099b354",
+    "research/report_primary_evidence.py": "56081ab43d21d279629b8736368cc4def91c68c5fa744124c1e537948049ceb4"
+  },
+  "source_runs": {
+    "matrix-causal-confirmation-20260928T072631160958": "41157d406900d3732263e209fa441abbc0ebbd3c39aa6a36c8b336eba36ce365",
+    "matrix-llp-confirmation-20260928T024627560649": "b7289e808935d7a3eca1f93303cd4552113a51f11a4e2e1da0420f3ff8cc248d"
+  },
+  "unchanged_statistics_after_layout_sha256": {
+    "results\\processed\\evaluation\\matrix-llp-confirmation-20260928T024627560649-shift-boundaries-824d4d4a43.json": "7978543b99d754bc377507d5d5c60be3eec2d22b65daf0ae8d4abb968a42439f",
+    "results\\processed\\evaluation\\matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1.json": "8f6ccd406ddeeb19f7c76cfb1d93e7f4335f8c5951cd7e50188270084d028c89",
+    "results\\processed\\evaluation\\matrix-llp-confirmation-20260928T024627560649.json": "a05d9d1222d802e65aa5e71081b3b1a10d63a1f1f3583214b6c182011029fc9f",
+    "results\\tables\\matrix-llp-confirmation-20260928T024627560649-paired.csv": "6b87e28246a67b15013a37ee237d2c50b965a3cd21eec290dba8e5cddeacde2f",
+    "results\\tables\\matrix-llp-confirmation-20260928T024627560649-scores.csv": "bf8b59646ebd9ed594f7dedb1e816eb3454718573d530bbd0393fb1c554ff46b",
+    "results\\tables\\matrix-llp-confirmation-20260928T024627560649-shift-boundaries-824d4d4a43-counts.csv": "6f4362eac2b8543e3bfabbf6803237512aef2d67d543e1523614629725ef8535",
+    "results\\tables\\matrix-llp-confirmation-20260928T024627560649-shift-boundaries-824d4d4a43-interior.csv": "8153ef8615a92678cc835810d0839e1a7887820a4d02901298313417120178b7",
+    "results\\tables\\matrix-llp-confirmation-20260928T024627560649-shift-boundaries-824d4d4a43-paired.csv": "af985492ff9817a3fd2c004a1bc46664d9ed702cf70b5ba5c479555e9d2aad18",
+    "results\\tables\\matrix-llp-confirmation-20260928T024627560649-simultaneous.csv": "615c7b366aabe92b442cb6cf7d22cd76a8a069f2279ede8e3cef350d43622883",
+    "results\\tables\\matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1-paired.csv": "474d2f96de8a843a320c866ded9e462ed5aa646b5386c0fc7796932ef5f1384c",
+    "results\\tables\\matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1-scores.csv": "a0305c7ece32575874128fd07601e196b9b3945f62cd6394fdd9652bf20b68a4",
+    "results\\tables\\matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1-simultaneous.csv": "c09f256ed08f2beb06db30786b928ff8b36e27c5a97a69f2c095a58d0a73b298",
+    "results\\tables\\matrix-llp-confirmation-20260928T024627560649-trial-A1-reliability.csv": "1eddfe79236a1b9ef5ff6edcd57017368018c08611d34bf0f901480aac048a59",
+    "results\\tables\\matrix-llp-confirmation-20260928T024627560649-trial-A1-strata.csv": "7e117b06e7fa05b25c5ae1be58602d5a408a51b1f41485bc4cac0f89a7b1da38"
+  },
+  "visual_qa": {
+    "checked": "Offline/causal paired figures, score-stratum figure, full and duration-subset condition curves",
+    "corrections": "Separated title/legend; population labels; neutral actual-split strata title; direct interval endpoints",
+    "png_and_pdf_exports": true
+  }
+}

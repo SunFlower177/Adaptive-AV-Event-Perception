@@ -1,4 +1,6 @@
 {
+  "finished_utc": "2026-09-28T07:29:05.238590+00:00",
+  "parent_run_sha256": "b7289e808935d7a3eca1f93303cd4552113a51f11a4e2e1da0420f3ff8cc248d",
   "process_id": 14064,
   "spec": {
     "max_wait_hours": 24,
@@ -75,7 +77,196 @@
     "wait_for_run": "matrix-llp-confirmation-20260928T024627560649"
   },
   "spec_sha256": "02b740e2d4f586a7e2a76923b586c6dfd486dc00fd3fff3e07ac1ef695f89e27",
-  "stages": [],
+  "stages": [
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.report_matrix",
+        "--run-id",
+        "matrix-llp-confirmation-20260928T024627560649"
+      ],
+      "log": "results/logs/queue-20260928T024731318464-0.log",
+      "log_sha256": "8520f960bbce2f19c4c37f70a8956340d663de73ba5b6b3db0200e880a6580a8",
+      "process_id": 3012,
+      "returncode": 0,
+      "runtime_seconds": 5.868965000001481,
+      "stage": {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260928T024627560649"
+        ],
+        "expectation": "command_success",
+        "module": "research.report_matrix"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.report_matrix",
+        "--run-id",
+        "matrix-llp-confirmation-20260928T024627560649",
+        "--population-filter",
+        "configs/llp_confirmation_annotation_valid_duration985.json"
+      ],
+      "log": "results/logs/queue-20260928T024731318464-1.log",
+      "log_sha256": "4953274d3981a0e35dd2b030e481e7bbda899da4109cc9c19a5a628a755b2530",
+      "process_id": 18132,
+      "returncode": 0,
+      "runtime_seconds": 5.812699300000531,
+      "stage": {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260928T024627560649",
+          "--population-filter",
+          "configs/llp_confirmation_annotation_valid_duration985.json"
+        ],
+        "expectation": "command_success",
+        "module": "research.report_matrix"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.report_shift_boundaries",
+        "--run-id",
+        "matrix-llp-confirmation-20260928T024627560649",
+        "--trials",
+        "A0-segment",
+        "A1",
+        "A2",
+        "A3",
+        "--reference",
+        "A0-segment"
+      ],
+      "log": "results/logs/queue-20260928T024731318464-2.log",
+      "log_sha256": "f490a4fa079dcebedb818b387253742d70531749f845a7f6b85aee538552f1cc",
+      "process_id": 5640,
+      "returncode": 0,
+      "runtime_seconds": 3.012656300001254,
+      "stage": {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260928T024627560649",
+          "--trials",
+          "A0-segment",
+          "A1",
+          "A2",
+          "A3",
+          "--reference",
+          "A0-segment"
+        ],
+        "expectation": "command_success",
+        "module": "research.report_shift_boundaries"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.reliability_audit",
+        "--sweep-run",
+        "matrix-llp-confirmation-20260928T024627560649",
+        "--trial-id",
+        "A1"
+      ],
+      "log": "results/logs/queue-20260928T024731318464-3.log",
+      "log_sha256": "5adfc774228a1361106e673180d34a2a5908bb9e8ebeb24813fa8e9207c00226",
+      "process_id": 2852,
+      "returncode": 0,
+      "runtime_seconds": 32.001937900000485,
+      "stage": {
+        "args": [
+          "--sweep-run",
+          "matrix-llp-confirmation-20260928T024627560649",
+          "--trial-id",
+          "A1"
+        ],
+        "expectation": "command_success",
+        "module": "research.reliability_audit"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.causal_matrix",
+        "--parent-run",
+        "matrix-llp-confirmation-20260928T024627560649",
+        "--causal-freeze",
+        "configs/frozen/causal.json"
+      ],
+      "log": "results/logs/queue-20260928T024731318464-4.log",
+      "log_sha256": "dc187f97cf283226f39a506aed51581b17d6faaa029c467e4dc4023d7641cfe8",
+      "process_id": 16216,
+      "returncode": 0,
+      "runs": [
+        {
+          "run_id": "matrix-causal-confirmation-20260928T072631160958",
+          "run_sha256": "41157d406900d3732263e209fa441abbc0ebbd3c39aa6a36c8b336eba36ce365"
+        }
+      ],
+      "runtime_seconds": 139.40768730000127,
+      "stage": {
+        "args": [
+          "--parent-run",
+          "matrix-llp-confirmation-20260928T024627560649",
+          "--causal-freeze",
+          "configs/frozen/causal.json"
+        ],
+        "expectation": "completed_run",
+        "module": "research.causal_matrix"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.report_causal_matrix",
+        "--run-id",
+        "matrix-causal-confirmation-20260928T072631160958"
+      ],
+      "log": "results/logs/queue-20260928T024731318464-5.log",
+      "log_sha256": "97e31e2942d7bb1558bf3795d13d9335ce73175b6af9456e2f18f66787929d2c",
+      "process_id": 1992,
+      "returncode": 0,
+      "runtime_seconds": 1.1546904999995604,
+      "stage": {
+        "args": [
+          "--run-id",
+          "{previous_run_id}"
+        ],
+        "expectation": "command_success",
+        "module": "research.report_causal_matrix"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.check_integrity"
+      ],
+      "log": "results/logs/queue-20260928T024731318464-6.log",
+      "log_sha256": "7f5f888792533305a37cb39ea50a1b25a9d80f50a3dceb44828d6b037a3476af",
+      "process_id": 18516,
+      "returncode": 0,
+      "runtime_seconds": 15.704568400000426,
+      "stage": {
+        "args": [],
+        "expectation": "command_success",
+        "module": "research.check_integrity"
+      },
+      "status": "completed"
+    }
+  ],
   "started_utc": "2026-09-28T02:47:31.318464+00:00",
-  "status": "waiting"
+  "status": "completed"
 }

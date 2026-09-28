@@ -1,0 +1,15 @@
+{
+  "generator_sha256": "fc091d0bb5260aa7d1bd86436a7ba2e03491295b5d5db51a6486333483a05779",
+  "outputs": {
+    "results/figures/matrix-llp-confirmation-20260928T024627560649-trial-A1-strata.pdf": "e70aaf458e4939a150329344f969841ab9a93892e0d994e0a16c49ee5676648e",
+    "results/figures/matrix-llp-confirmation-20260928T024627560649-trial-A1-strata.png": "d1fe9b9b506c288630943f64f7f2c2b206fe09adf3554bfb5c146f4e75725ad2"
+  },
+  "report": "results/processed/reliability/matrix-llp-confirmation-20260928T024627560649-trial-A1-strata.json",
+  "report_sha256": "d4358ae2ae0f78553c80897f07b2f129ff4bd16fef4704c351de4f4dc7c3f28d",
+  "selected_conditions": [
+    "clean-seed13",
+    "noise_0db-seed13",
+    "blur_severe-seed13"
+  ],
+  "selection": "Same three representative diagnostics as preceding reliability analysis"
+}

@@ -1,11 +1,12 @@
 # Current limitations
 
 Baseline/component/causal development selection is complete and immutable.
-The full frozen LLP confirmation matrix is running. Final held-out LLP/AVE
-quality, representative LanguageBind, continuous-stream latency/recovery and
-hypothesis adjudication remain incomplete. Development results do not support
-an efficacy claim for the proposed A1/A2/A3/A5 extensions; preserve the negative
-comparisons while collecting held-out evidence.
+The full frozen LLP confirmation matrices are complete. Offline confirmation
+does not establish A1/A2/A3 gains, and cached causal A5 underperforms A4.
+Independent LLP test, AVE transfer, representative LanguageBind, continuous
+latency/recovery and final hypothesis adjudication remain incomplete. Preserve
+these negative/inconclusive findings without treating unresolved signs as
+equivalence or noninferiority.
 
 The operational environment is a Blackwell-compatible port, not the original
 PyTorch/CUDA environment. Missing and changed YouTube media prevent assuming

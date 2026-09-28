@@ -11,6 +11,7 @@ def main():
     report=json.loads(args.report.read_text(encoding="utf-8"))
     run=ROOT/"results/raw"/report["parent_run"]/"run.json"
     if sha256(run)!=report["parent_run_sha256"]:raise ValueError("Parent identity changed")
+    record=json.loads(run.read_text(encoding="utf-8"))
     chosen=[("clean-seed13","Clean"),("noise_0db-seed13","Noise: 0 dB"),("blur_severe-seed13","Severe blur")]
     strata=[("all","All class bins"),("joint_positive","Joint positive"),("joint_negative","Joint negative")]
     fig,axes=plt.subplots(1,3,figsize=(11,3.8),sharey=True)
@@ -19,14 +20,14 @@ def main():
         for i,((name,label),color) in enumerate(zip(strata,("#53687e","#b45334","#277f75"))):
             row=next(r for r in report["summaries"] if (r["cell"],r["stratum"])==(cell,name))
             mean=row["mean_difference"]*1000
-            ax.errorbar(i,mean,yerr=[[mean-row["ci95_low"]*1000],[row["ci95_high"]*1000-mean]],
-                        fmt="o",color=color,capsize=4)
+            ax.vlines(i,row["ci95_low"]*1000,row["ci95_high"]*1000,color=color,linewidth=1.5)
+            ax.plot(i,mean,"o",color=color)
             tick_labels.append(label.replace(" ","\n")+"\n(n="+str(row["eligible_clips"])+")")
         ax.axhline(0,color="grey",lw=1)
         ax.set_xticks(range(3),tick_labels);ax.set_xlim(-.4,2.4)
         ax.set_title(title);ax.grid(axis="y",alpha=.2)
     axes[0].set_ylabel("Dynamic - static squared score error (x 0.001)")
-    fig.suptitle("A1 development diagnostic: lower error within both target strata")
+    fig.suptitle(report["trial_id"]+" "+record["config"]["split"]+": dynamic versus static score error")
     fig.text(.5,.005,"Equal eligible-clip means; pointwise 95% paired bootstrap intervals. Not final detection accuracy.",
              ha="center",fontsize=9)
     fig.tight_layout(rect=(0,.05,1,.96))

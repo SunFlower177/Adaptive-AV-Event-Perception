@@ -1,6 +1,6 @@
 # Experiment protocol and completion gates
 
-Status: engineering tests and a hardware pilot exist; no full benchmark claim.
+Status: frozen development selection and full offline/cached-causal confirmation are complete; independent 947-clip test is running. Raw streaming, transfer, required ablations and final reproduction remain incomplete.
 
 ## Populations and selection
 
@@ -21,9 +21,9 @@ historical and canonical evaluations separately.
 | Block | Arms | Population | Conditions | Status |
 | --- | --- | --- | --- | --- |
 | Historical reproduction | A0-release, A0-fixed | Matched LLP | Clean | 100-clip development comparison complete; full population pending |
-| Primary offline | A0-segment, A1, A2, A3 | Frozen LLP development, confirmation, then test | Clean + compact corruptions | Baseline robustness complete/frozen; component development running; held-out pending |
-| Causal | A4, A5 | Same LLP videos, then concatenated streams | Clean + compact corruptions | Two-clip smoke and raw causal integration |
-| Controls | Tuned static fusion, static threshold, audio-only, visual-only, hard selection, safeguarded BBSE | Same population and conditions | Paired comparisons | All controls implemented and smoke-tested; full runs pending |
+| Primary offline | A0-segment, A1, A2, A3 | Frozen LLP development, confirmation, then test | Clean + compact corruptions | Development and 339-clip confirmation complete; frozen 947-clip test running |
+| Causal | A4, A5 | Same LLP videos, then concatenated streams | Clean + compact corruptions | Raw suffix checks and cached development/confirmation complete; continuous latency/recovery pending |
+| Controls | Tuned static fusion, static threshold, audio-only, visual-only, hard selection, safeguarded BBSE | Same population and conditions | Paired comparisons | All controls included in full development/confirmation; frozen test running |
 | Transfer | Frozen main configurations | AVE canonical 402 | Clean + representative conditions | Acquisition and runtime pilot complete; accuracy pending |
 | Backbone confirmation | A0-segment and preferred method | Matched representative subset | Clean + selected corruptions | CPU checkpoint/inference compatibility passed; task confirmation pending |
 | Mechanism | Original, safeguarded, bounded, oracle-clean history | Fixed score sequences and real corruption pairs | Wrong history entries and score bursts | Synthetic and 100-clip real-burst diagnostics complete; held-out confirmation pending |
@@ -976,3 +976,14 @@ Command:
 Log: results/logs/primary-evidence-figures-20260928.log.
 Figure links are included in results/tables/primary-evidence.md.
 Do not treat these development-only figures as final held-out evidence.
+
+## Completed confirmation and analysis boundary
+
+The 28-cell offline confirmation has 339 clips and 11 frozen groups; all five
+primary simultaneous intervals include zero. The matched cached A4/A5 matrix
+is also complete, with an A5 accuracy deficit. No parameter revision follows.
+Primary evidence, duration sensitivity, shifted-boundary counts and A1 score
+reliability/strata reports are generated from the complete records. See
+results/tables/primary-evidence.md and final_report.md for generated values.
+The independent 947-clip test is running under the original guarded driver.
+No raw continuous, AVE transfer, LanguageBind GPU or ablation block has started.

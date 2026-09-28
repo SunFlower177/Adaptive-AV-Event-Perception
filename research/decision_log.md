@@ -1222,3 +1222,48 @@ results/logs/continuous-report-timing-check-20260928.log. The last full-suite
 count remains 128. All ten semantic source files plus research/streaming.py
 still match the frozen hashes; no live runner, parameter, metric calculation,
 source population or experiment output changed.
+
+## 2026-09-28: full confirmation reviewed; no method promotion
+
+Both the frozen offline and cached causal confirmation matrices are complete:
+matrix-llp-confirmation-20260928T024627560649 and matrix-causal-confirmation-20260928T072631160958.
+No partial held-out quality was inspected before offline completion.
+The 339-clip offline report retains all five predeclared primary contrasts;
+every simultaneous interval includes zero. The 330-clip duration sensitivity
+has the same unresolved signs. Do not call this equivalence, noninferiority,
+or a demonstrated improvement. A2/A3 negative estimates are preserved without
+claiming resolved harm on this confirmation population.
+
+A5 minus A4 on the cached causal family mean is
+-2.07652 pp
+[-2.46642, -1.70477], with a clean
+deficit as well. Prefer A4 for current cached-prefix accuracy evidence, while
+retaining both arms for required raw streaming latency/recovery and test runs.
+The offline/causal accuracy gap still mixes candidate/context/verifier changes.
+
+The existing guarded driver passed all seven prerequisite stages, including
+integrity (80 terminal records, 9,816 indexed child files, zero errors; 66 legacy
+records lack original output hashes). It passed the 947-clip, 11-group, 28-cell
+test preflight without inference and launched matrix-llp-test-20260928T072948119542.
+This is the predeclared replication regardless of sign, not result-dependent
+selection. No frozen setting, threshold, population or predictive code changes.
+The permitted one method revision remains unused.
+
+The held-out A1 surrogate audit was extended with the existing CPU-only
+score-stratum reporter. Positive and negative target strata both improve in
+27 nontrivial cells; known audio absence is exactly unchanged. These are
+pointwise exploratory diagnostics on uncalibrated scores, not final F1.
+They preserve the distinction between surrogate improvement and task benefit.
+
+Generated four-source primary tables and figures (12 contrasts) directly from
+completed reports. Visual QA found and corrected a curve title/legend overlap;
+main/subset curves now name their populations. All 14 saved statistical JSON/CSV
+files checked before and after the layout change are byte-identical.
+The strata plot now reads the actual split and uses a neutral title, rather
+than hardcoding a development improvement claim. Saved endpoints are plotted
+directly. No encoder inference or original trial was rerun.
+
+Continue P0: finish frozen test/reports, then raw continuous smoke and the
+declared 8-run confirmation protocol, AVE transfer, representative LanguageBind,
+frozen mechanism and required ablations, final statistics/report/archive.
+October 31 and the P0/P1/P2 stop-loss policy remain unchanged.

@@ -676,3 +676,21 @@ Command:
 Log: results/logs/primary-evidence-figures-20260928.log.
 Figure links are included in results/tables/primary-evidence.md.
 Do not treat these development-only figures as final held-out evidence.
+
+## Confirmation reports and figures, 28 September
+
+Complete source matrices: matrix-llp-confirmation-20260928T024627560649
+and matrix-causal-confirmation-20260928T072631160958. Reports verify the complete
+population and source/output identities before analysis. Reproduce the current
+primary evidence with:
+
+    .venv/Scripts/python.exe -m research.report_primary_evidence --reports results/processed/selection/sweep-components-robust-20260925T052737642474-groups.json results/processed/evaluation/matrix-causal-development-20260925T065628901706.json results/processed/evaluation/matrix-llp-confirmation-20260928T024627560649.json results/processed/evaluation/matrix-causal-confirmation-20260928T072631160958.json
+    .venv/Scripts/python.exe -m research.audit_reliability_strata --parent-run matrix-llp-confirmation-20260928T024627560649 --trial-id A1
+    .venv/Scripts/python.exe -m research.plot_reliability_strata --report results/processed/reliability/matrix-llp-confirmation-20260928T024627560649-trial-A1-strata.json
+
+These are saved-artifact analyses, not new encoder experiments. Figure QA covers
+offline/causal paired effects, representative score strata, full robustness
+curves and the frozen duration subset. Correcting curve layout left all
+14 checked statistical JSON/CSV files byte-identical. First-use transients
+remain in future continuous timing records; no separate encoder warm-up is
+implied. See decision_log.md and the dated reporting/test logs.
