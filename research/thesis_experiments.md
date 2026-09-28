@@ -317,3 +317,14 @@ uses 32 groups. Derived mechanism/ablation protocols retain all other rules.
 The failed run and its 340 segment/10,258 interval caches are preserved; the
 new run reuses compatible arrays. See annotation_eligibility-20260925.json and
 the latest decision-log entry for exact identities and commands.
+
+## Recovery estimand distinction
+
+Short-clip mechanism recovery is the first index after the final joint
+decision/threshold mismatch in the finite observed suffix; one matching end
+bin can make it uncensored. Burst eligibility requires at least three fully
+input-restored observations, including previous embeddings, rather than three
+recovered model-state observations. Continuous-stream recovery uses a stricter
+three-observation recovered suffix, no subsequent mismatch, and separate
+decision and threshold measures. Report these separately. Neither is a
+guarantee beyond the observed horizon.

@@ -1,6 +1,6 @@
 # Research report - IN PROGRESS
 
-Updated 25 September 2026 after complete development selection. This is not a
+Updated 28 September 2026 during resumed held-out confirmation. This is not a
 completed thesis or a positive-method claim. A1/A2/A3 efficacy is currently
 unsupported by development results; held-out confirmation is active and streaming studies remain pending.
 
@@ -28,7 +28,7 @@ Checkpoint 731625a and tag phase-checkpoint-2026-09-24 are preserved. The exact
 resume procedure retained the old 270 trials (540 files) byte-identically and
 reused the original 830 feature caches. The completed baseline sweep contains
 1,512 trial-cell results; the component sweep contains 2,044. Global integrity
-passes 77 terminal records and 8,768 child files. Sixty-six legacy records lack
+passes 78 terminal records and 9,056 child files (28 September recovery audit). Sixty-six legacy records lack
 original output hashes and retain that provenance limitation.
 
 ## Development comparison
@@ -197,3 +197,19 @@ uses 32 groups. Derived mechanism/ablation protocols retain all other rules.
 The failed run and its 340 segment/10,258 interval caches are preserved; the
 new run reuses compatible arrays. See annotation_eligibility-20260925.json and
 the latest decision-log entry for exact identities and commands.
+
+## Generated primary-comparison table
+
+The [primary-evidence table](../results/tables/primary-evidence.md) is generated
+directly from the complete saved development reports by
+research/report_primary_evidence.py. It presents the five offline primary
+contrasts and separate A5-minus-A4 contrast with clean-performance tradeoffs.
+No held-out result is included while its matrix is incomplete. Future complete
+reports can be added explicitly without re-running inference. Source/run hashes
+and full-precision CSV values accompany the table.
+
+A resolved interval sign is only one part of the research decision. Intervals
+containing zero do not prove equivalence or noninferiority. In particular,
+structural boundedness, proxy-score improvements or uncertain clean harm alone
+cannot establish that an adaptive method is preferable. Mechanism, static
+controls, frozen transfer and the required streaming evidence remain necessary.

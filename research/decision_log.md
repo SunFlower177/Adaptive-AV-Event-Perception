@@ -1099,3 +1099,34 @@ model-state bins. Continuous paired_recovery separately reports decision and
 threshold recovery and requires at least three remaining recovered bins with
 no later mismatch. Neither finite horizon proves permanent recovery. Preserve
 the short-clip rule and its earlier results; do not silently pool these measures.
+
+## 2026-09-28: generated primary-evidence table
+
+research/report_primary_evidence.py combines explicitly named completed reports
+into results/tables/primary-evidence.md and CSV, with source/run hashes in
+results/processed/primary-evidence.json. It reads saved estimates; it performs
+no new prediction, encoder inference, bootstrap selection or cross-split pooling.
+It rejects incomplete runs, changed source identities/outputs, sensitivity
+subsets, missing/duplicate contrasts and inconsistent populations.
+
+The table preserves all five offline primary contrasts and the separate A5-A4
+contrast, shows clean pointwise tradeoffs alongside the primary family mean,
+and distinguishes exploratory development intervals from held-out simultaneous
+intervals. Interval sign is never an automatic support decision. An interval
+containing zero does not demonstrate equivalence or noninferiority; no numerical
+noninferiority margin is invented after seeing results. Representative transfer
+conditions and cached causal replay retain their narrower scopes.
+
+Four targeted tests pass (0.18 seconds), including a fixture in which pointwise
+intervals are positive but simultaneous intervals include zero, changed-artifact
+rejection, and degenerate-variance labeling. Log:
+results/logs/primary-evidence-tests-20260928.log.
+
+Only the two complete development reports are included so far (six contrasts).
+Held-out confirmation remains in progress and is not partially summarized.
+Regenerate with additional explicit complete reports after the main block:
+
+    .venv/Scripts/python.exe -m research.report_primary_evidence --reports results/processed/selection/sweep-components-robust-20260925T052737642474-groups.json results/processed/evaluation/matrix-causal-development-20260925T065628901706.json
+
+The generated development table confirms the existing negative/inconclusive
+findings without changing frozen settings or the next experiment.
