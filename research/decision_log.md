@@ -1196,3 +1196,29 @@ Command:
 Log: results/logs/primary-evidence-figures-20260928.log.
 Figure links are included in results/tables/primary-evidence.md.
 Do not treat these development-only figures as final held-out evidence.
+
+## 2026-09-28: continuous latency labels and saved interval rendering
+
+Read-only timing review found that run_continuous loads the encoders and text
+embeddings before observation timing but performs no separate audio/image
+inference warm-up. The reporting label now states preloaded-model processing
+including first-use transients. All emissions remain included. Source opening,
+corruption preparation and initialization remain separately reported. Encoder
+execution synchronizes CUDA before returning CPU arrays; per-model component
+costs combine shared decoding/encoding and that model's state update, while
+the four-model wall measurements also include serialization/logging.
+
+The continuous quality plot now draws the saved interval endpoints directly.
+The previous nonnegative error-length representation could fail when a
+percentile interval excluded the point estimate. Numerical estimates and
+intervals are unchanged. A deliberately artificial off-center interval fixture
+rendered successfully and its PNG was visually checked; it is under .cache/
+continuous-report-offcenter-fixture-20260928, not benchmark evidence. No raw
+continuous evaluation or new encoder inference was launched.
+
+Nine existing report/resume/stream-statistics checks pass in 1.38 seconds with
+14 existing Matplotlib/pyparsing warnings. Log:
+results/logs/continuous-report-timing-check-20260928.log. The last full-suite
+count remains 128. All ten semantic source files plus research/streaming.py
+still match the frozen hashes; no live runner, parameter, metric calculation,
+source population or experiment output changed.

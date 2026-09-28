@@ -339,3 +339,16 @@ and duration can remain similar while particular classes become underrepresented
 These finite-population summaries neither establish random missingness nor
 identify model-performance bias on unavailable videos. No reweighting, replacement,
 selection or additional exclusion follows from this descriptive audit.
+
+## Continuous processing measurement scope
+
+The raw runner loads model weights and text embeddings before per-emission
+timing, but performs no separate audio/image inference warm-up. Retain all
+emissions, including first-use transients; describe these as preloaded-model
+processing costs, not warmed-up steady-state latency. Encoder execution is
+CUDA-synchronized and returned as CPU arrays before the component timer ends.
+The per-method value combines shared decoding/encoding with that method's
+state update. The four-model replay wall time also includes diagnostic
+serialization and logging. Source opening/corruption preparation and model
+initialization are separately recorded; neither component timing nor the
+simulated cadence measures camera/transport latency.

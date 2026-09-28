@@ -163,7 +163,7 @@ def main():
         "recovery_excluded_groups_missing_restored_replicates":recovery_excluded,
         "primary":"A5 minus A4, staged-profile original clip Type@segment F1, stream-group bootstrap",
         "intervals":"Pointwise stream-cluster intervals; order and seed replicates averaged before resampling",
-        "latency":"Warm component processing and simulated one-second cadence; source opening and initialization separate; no camera/transport measurement",
+        "latency":"Preloaded-model component processing including first-use transients; no separate encoder warm-up; simulated one-second cadence; source opening and initialization separate; no camera/transport measurement",
         "memory":"Sampled process RSS includes four models, record/log buffers and prior postprocessing; not isolated model RSS",
         "recovery_note":"Clean counterfactual, not correctness; threshold recovery requires maximum class displacement <=0.001",
         "scope":"Synthetic 100-second concatenations; no natural long-video or new category-name discovery claim"}
@@ -182,7 +182,8 @@ def main():
         selected=[r for r in comparisons if r["scope"]=="mean_original_clip" and r["profile"]==profile
                   and r["reference"]=="A4" and r["candidate"]=="A5" and r["metric"]=="avg_type"][0]
         mean=selected["mean_difference"]
-        axes[0].errorbar([i],[mean],yerr=[[mean-selected["ci95_low"]],[selected["ci95_high"]-mean]],fmt="o")
+        axes[0].vlines(i,selected["ci95_low"],selected["ci95_high"],color="C0",linewidth=1.5)
+        axes[0].plot(i,mean,"o",color="C0")
     axes[0].set_xticks(range(len(quality)),[key.replace("_","\n") for key in quality])
     axes[0].axhline(0,color="grey",lw=1);axes[0].set_ylabel("A5 - A4 Type@segment F1 (pp)")
     for model in ("A4","A5"):
