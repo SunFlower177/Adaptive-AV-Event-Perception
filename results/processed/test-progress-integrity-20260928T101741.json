@@ -1,0 +1,360 @@
+{
+  "completed_cells": [
+    "clean-seed13",
+    "noise_10db-seed13",
+    "noise_10db-seed37"
+  ],
+  "confirmed_live_pid": 12904,
+  "encoded_artifacts": {
+    "stream_artifacts": [
+      {
+        "cell_id": "clean-seed13",
+        "path": "encoded_cells/clean-seed13/feature_records.json",
+        "sha256": "c6526066678769bb1dd568acc422fb0a720e1aaf619b6cfef2ddde0bfbb2318c"
+      },
+      {
+        "cell_id": "clean-seed13",
+        "path": "encoded_cells/clean-seed13/predictions.json",
+        "sha256": "f8f1f7f44248161032a5b2f49d961f1d67cb89b9487163e9f212a0f422529f9b"
+      },
+      {
+        "cell_id": "noise_10db-seed13",
+        "path": "encoded_cells/noise_10db-seed13/feature_records.json",
+        "sha256": "404feadd74ed84bb867339533ddea97c6b12e4b6c5e256aa7eb73dedde20e318"
+      },
+      {
+        "cell_id": "noise_10db-seed13",
+        "path": "encoded_cells/noise_10db-seed13/predictions.json",
+        "sha256": "89cf6dd6b9c4ee5af51dd7a33ccae35c6b41ef4b5836ee9587eca6172e576a00"
+      },
+      {
+        "cell_id": "noise_10db-seed37",
+        "path": "encoded_cells/noise_10db-seed37/feature_records.json",
+        "sha256": "fa6108021f59172e509eed0a5b4b720ccc8627f95f210e6af6caa5c4ddc8a375"
+      },
+      {
+        "cell_id": "noise_10db-seed37",
+        "path": "encoded_cells/noise_10db-seed37/predictions.json",
+        "sha256": "29ceb479f9ba4d7d6e336ba9922b80eeda785efa32f7169ad96dd5bfc70faa8e"
+      }
+    ]
+  },
+  "errors": [],
+  "newly_completed_cells": [
+    "noise_10db-seed37"
+  ],
+  "planned_cells": 28,
+  "previous_audit": "results/processed/test-progress-integrity-20260928T092039.json",
+  "previous_audit_sha256": "5d8b0a58428d16e7fdaa02f81a80415f1a9517c4395776b0fa943ffbc61156a7",
+  "prior_completed_entries_unchanged": true,
+  "progress_sha256_at_observation": "1f2ffafd16f42539b42628a8f017267d9213ece53fe42461bf19d083a83ba074",
+  "recorded_utc": "2026-09-28T10:17:41.673958+00:00",
+  "run_id": "matrix-llp-test-20260928T072948119542",
+  "run_status": "running",
+  "running_record_sha256_at_observation": "39b8660b07f2fa4604141ed23cefa8d1e1ca0be93fa798e5c1be54a650de8a72",
+  "scope": "Read-only live audit of completed identities/hashes; no partial quality review. Running metadata/progress will advance.",
+  "source_archive_verified": true,
+  "trial_artifacts": [
+    {
+      "cell_id": "clean-seed13",
+      "metrics_path": "trials/clean-seed13/A0-default/metrics.json",
+      "metrics_sha256": "a5e0f888ee8d7229c0dd7c1475d936bdb01b3e1430802d9881940e6f074581c6",
+      "predictions_path": "trials/clean-seed13/A0-default/predictions.json",
+      "predictions_sha256": "46f0b66b574494ae6e9356c817d5e859b042513055bfbb822073a40ae9416884",
+      "status": "completed",
+      "trial_id": "A0-default"
+    },
+    {
+      "cell_id": "clean-seed13",
+      "metrics_path": "trials/clean-seed13/A0-segment/metrics.json",
+      "metrics_sha256": "c83af8b2cfe78aafda80397a2489f61a88c878819ffea06babffb45a24d4f2f0",
+      "predictions_path": "trials/clean-seed13/A0-segment/predictions.json",
+      "predictions_sha256": "fcf0b07c653e98e493f00cc462853d7fffe2dba7779acea32d28373d6d576d33",
+      "status": "completed",
+      "trial_id": "A0-segment"
+    },
+    {
+      "cell_id": "clean-seed13",
+      "metrics_path": "trials/clean-seed13/A1/metrics.json",
+      "metrics_sha256": "20e0650f9406569cf8446398bdf770491ec454c471cedfd8f171cb9f92de5db6",
+      "predictions_path": "trials/clean-seed13/A1/predictions.json",
+      "predictions_sha256": "4755c22ecf70dc63a55bd691fffc2988e92898b0fc23593ed956a51aadaca79c",
+      "status": "completed",
+      "trial_id": "A1"
+    },
+    {
+      "cell_id": "clean-seed13",
+      "metrics_path": "trials/clean-seed13/A2/metrics.json",
+      "metrics_sha256": "7ca1f4966546e91f91cd239436f19ff7dc816513c47852e4d0032f18728b6bfa",
+      "predictions_path": "trials/clean-seed13/A2/predictions.json",
+      "predictions_sha256": "b16b31e3be43b9f8db513e91ff1bce1ee9b805b61836c39a8a552bf3da9b902e",
+      "status": "completed",
+      "trial_id": "A2"
+    },
+    {
+      "cell_id": "clean-seed13",
+      "metrics_path": "trials/clean-seed13/A3/metrics.json",
+      "metrics_sha256": "f790a8bcd8ff69d99aa761bb1330b5031cea975b2a147077dbb14f0a227e3d32",
+      "predictions_path": "trials/clean-seed13/A3/predictions.json",
+      "predictions_sha256": "f8ab839af30a51d84e67dfd44cb9ecb546c3690a368a0ea23ba8c0e605dfb125",
+      "status": "completed",
+      "trial_id": "A3"
+    },
+    {
+      "cell_id": "clean-seed13",
+      "metrics_path": "trials/clean-seed13/control_audio_only/metrics.json",
+      "metrics_sha256": "1ec6f8acce36ac584cce596ffca9a4241f9858eff022cfd7ec3858a503ac8d8a",
+      "predictions_path": "trials/clean-seed13/control_audio_only/predictions.json",
+      "predictions_sha256": "e84f87fa368a29343d0f1691a91114ce162cb9ba7e72f34180b23400eb30286c",
+      "status": "completed",
+      "trial_id": "control_audio_only"
+    },
+    {
+      "cell_id": "clean-seed13",
+      "metrics_path": "trials/clean-seed13/control_hard_selection/metrics.json",
+      "metrics_sha256": "b373b18c7d28eb82a5f0e5b62fe460620344b15ca5fc414369f7ebf02f04b16e",
+      "predictions_path": "trials/clean-seed13/control_hard_selection/predictions.json",
+      "predictions_sha256": "8389f5dad2cc63209321a507c6d8cb2be0c02c54e591ee54d3ce847d701bf29b",
+      "status": "completed",
+      "trial_id": "control_hard_selection"
+    },
+    {
+      "cell_id": "clean-seed13",
+      "metrics_path": "trials/clean-seed13/control_safeguarded_bbse/metrics.json",
+      "metrics_sha256": "1ea3979fc4d309d08ba6312ed3be40bee35ac11ec8739c7f9ec390f25d03c6a5",
+      "predictions_path": "trials/clean-seed13/control_safeguarded_bbse/predictions.json",
+      "predictions_sha256": "5b06a569bd663dc8a0aa8a6ea81351387a181985f1963f573dc8070331318e5c",
+      "status": "completed",
+      "trial_id": "control_safeguarded_bbse"
+    },
+    {
+      "cell_id": "clean-seed13",
+      "metrics_path": "trials/clean-seed13/control_static_threshold/metrics.json",
+      "metrics_sha256": "63e12c9edbc73eaab9bcf851ccea6e7f737df442894d7051d9fa0168f82507e8",
+      "predictions_path": "trials/clean-seed13/control_static_threshold/predictions.json",
+      "predictions_sha256": "012fc51c0e59675ab7a651d765ed21d96a3981ebc826f91180cb82dcb128b13c",
+      "status": "completed",
+      "trial_id": "control_static_threshold"
+    },
+    {
+      "cell_id": "clean-seed13",
+      "metrics_path": "trials/clean-seed13/control_visual_only/metrics.json",
+      "metrics_sha256": "35200e01bfb072d0d3cd6b95cdb1f58541fb1242105be4cce2531436cf6a22e4",
+      "predictions_path": "trials/clean-seed13/control_visual_only/predictions.json",
+      "predictions_sha256": "2972a7c381f6bfb2e201c28f122f304d17a06a3fc4371c5dead1fb88644dadbb",
+      "status": "completed",
+      "trial_id": "control_visual_only"
+    },
+    {
+      "cell_id": "clean-seed13",
+      "metrics_path": "trials/clean-seed13/engineering_candidate_normalization/metrics.json",
+      "metrics_sha256": "61a70363514b8efcce01039d5a5eac7d55e92764cb02055e820cad2bfd2f0ecb",
+      "predictions_path": "trials/clean-seed13/engineering_candidate_normalization/predictions.json",
+      "predictions_sha256": "b5849b4773a4aa53a15bd47cd7927cb0e10f79a2e43881344a03a2adb50c0487",
+      "status": "completed",
+      "trial_id": "engineering_candidate_normalization"
+    },
+    {
+      "cell_id": "noise_10db-seed13",
+      "metrics_path": "trials/noise_10db-seed13/A0-default/metrics.json",
+      "metrics_sha256": "5f2a262a8448fc3b085ebf2903130667119c420f39eace23f2ff931ccac13bd1",
+      "predictions_path": "trials/noise_10db-seed13/A0-default/predictions.json",
+      "predictions_sha256": "f6d0f4a31d912184168528836ad877d61260e9f826a822fb1e83cb00c247ed98",
+      "status": "completed",
+      "trial_id": "A0-default"
+    },
+    {
+      "cell_id": "noise_10db-seed13",
+      "metrics_path": "trials/noise_10db-seed13/A0-segment/metrics.json",
+      "metrics_sha256": "ae0c196ed2f6a9bd099f07d7399a9be51c73a901ac6608a8747d04663a918ff0",
+      "predictions_path": "trials/noise_10db-seed13/A0-segment/predictions.json",
+      "predictions_sha256": "94e7fd2b2814db869c308fb092338634e488bc6334c24a49e8e6385efd4fd803",
+      "status": "completed",
+      "trial_id": "A0-segment"
+    },
+    {
+      "cell_id": "noise_10db-seed13",
+      "metrics_path": "trials/noise_10db-seed13/A1/metrics.json",
+      "metrics_sha256": "9811aacd621c4421170471759d69d8167736caf4a481769885ae064c042edb43",
+      "predictions_path": "trials/noise_10db-seed13/A1/predictions.json",
+      "predictions_sha256": "816a0ea92ab424a75224b18c0ac82c061e4761edca380d7102b4f200dc1d7289",
+      "status": "completed",
+      "trial_id": "A1"
+    },
+    {
+      "cell_id": "noise_10db-seed13",
+      "metrics_path": "trials/noise_10db-seed13/A2/metrics.json",
+      "metrics_sha256": "432dd4ba6a2f1b8e96cbe49653a6278a0074f867ce7bba0905540c2f23d637f7",
+      "predictions_path": "trials/noise_10db-seed13/A2/predictions.json",
+      "predictions_sha256": "3fb64bb7ebc9c3e318e992cede0db9f4ac3935dda525ac77fc1dbf179d711e37",
+      "status": "completed",
+      "trial_id": "A2"
+    },
+    {
+      "cell_id": "noise_10db-seed13",
+      "metrics_path": "trials/noise_10db-seed13/A3/metrics.json",
+      "metrics_sha256": "a6055aae6279d1d36348872ea860d56ce8ae56f03a6ee769c878b75139a88385",
+      "predictions_path": "trials/noise_10db-seed13/A3/predictions.json",
+      "predictions_sha256": "938daecbf40b26ae2ea98e3282f43ba65842884207f0d6f131c0127182b77df9",
+      "status": "completed",
+      "trial_id": "A3"
+    },
+    {
+      "cell_id": "noise_10db-seed13",
+      "metrics_path": "trials/noise_10db-seed13/control_audio_only/metrics.json",
+      "metrics_sha256": "0d94c901c81871cd4dc7d1484f48e3cea0ccee0e20c19eb8eaaf28bebc2c2cfa",
+      "predictions_path": "trials/noise_10db-seed13/control_audio_only/predictions.json",
+      "predictions_sha256": "c5f272fc4bd4bb3afff3e028fff50d694bd1cbb11aaf26740ab7415ce3881399",
+      "status": "completed",
+      "trial_id": "control_audio_only"
+    },
+    {
+      "cell_id": "noise_10db-seed13",
+      "metrics_path": "trials/noise_10db-seed13/control_hard_selection/metrics.json",
+      "metrics_sha256": "1d26a68102ae25f92432d1e3e66d07d0556cdd563751fe1ddb54b440c3ab97c3",
+      "predictions_path": "trials/noise_10db-seed13/control_hard_selection/predictions.json",
+      "predictions_sha256": "808ad15c51b72c2f384efbeccb5e706cd07e051060c3c270abc5f6335f417b7f",
+      "status": "completed",
+      "trial_id": "control_hard_selection"
+    },
+    {
+      "cell_id": "noise_10db-seed13",
+      "metrics_path": "trials/noise_10db-seed13/control_safeguarded_bbse/metrics.json",
+      "metrics_sha256": "d5c988aae4c8e327f5dd0b44d8c6fd15b6143c9370830ae912c482ef0a23c78a",
+      "predictions_path": "trials/noise_10db-seed13/control_safeguarded_bbse/predictions.json",
+      "predictions_sha256": "a6430f74e28b03a3a576b7c372753e6096f5760c364f18398c2eaa68887d18a7",
+      "status": "completed",
+      "trial_id": "control_safeguarded_bbse"
+    },
+    {
+      "cell_id": "noise_10db-seed13",
+      "metrics_path": "trials/noise_10db-seed13/control_static_threshold/metrics.json",
+      "metrics_sha256": "35576a55f7e1069e1908d02226aa5efca942f5fdfe00d2b3979709d501adb3a6",
+      "predictions_path": "trials/noise_10db-seed13/control_static_threshold/predictions.json",
+      "predictions_sha256": "fe2188306572d08898cfae6ed25a149d935aae2f2366bec7300b05c47d07f000",
+      "status": "completed",
+      "trial_id": "control_static_threshold"
+    },
+    {
+      "cell_id": "noise_10db-seed13",
+      "metrics_path": "trials/noise_10db-seed13/control_visual_only/metrics.json",
+      "metrics_sha256": "9407662997ddd8b1934ddcef4c219067616436494e672cd80c6000968023e5b7",
+      "predictions_path": "trials/noise_10db-seed13/control_visual_only/predictions.json",
+      "predictions_sha256": "9c2be9e29d0c26789410b48ec3cb22aafbc0942dbd9006a0e78f41337ca763a9",
+      "status": "completed",
+      "trial_id": "control_visual_only"
+    },
+    {
+      "cell_id": "noise_10db-seed13",
+      "metrics_path": "trials/noise_10db-seed13/engineering_candidate_normalization/metrics.json",
+      "metrics_sha256": "bee7f6c3b087f95a27c52196d6b7146f5290325448dd5533c71d667079855834",
+      "predictions_path": "trials/noise_10db-seed13/engineering_candidate_normalization/predictions.json",
+      "predictions_sha256": "975abca705cfda6636ef755a80306ef4e73a3cf03bd1c7b5093978c56c8824e2",
+      "status": "completed",
+      "trial_id": "engineering_candidate_normalization"
+    },
+    {
+      "cell_id": "noise_10db-seed37",
+      "metrics_path": "trials/noise_10db-seed37/A0-default/metrics.json",
+      "metrics_sha256": "852cc4bc8b4df85ec6b0e277ce2e75be4952ffd00b6d3254f349c62a918b8e58",
+      "predictions_path": "trials/noise_10db-seed37/A0-default/predictions.json",
+      "predictions_sha256": "a48f26174df7106cb6acfd00a669c294b0de49476caf412c1b66c4c38b49a44d",
+      "status": "completed",
+      "trial_id": "A0-default"
+    },
+    {
+      "cell_id": "noise_10db-seed37",
+      "metrics_path": "trials/noise_10db-seed37/A0-segment/metrics.json",
+      "metrics_sha256": "cc8a1a321180d5687ee9081add9f149167ecca07e918c187dde2d381cb6b548b",
+      "predictions_path": "trials/noise_10db-seed37/A0-segment/predictions.json",
+      "predictions_sha256": "cfe8e6bbdb9196d12183575fb840e2c625bc6ec71fd904649c6b4597bca4d30b",
+      "status": "completed",
+      "trial_id": "A0-segment"
+    },
+    {
+      "cell_id": "noise_10db-seed37",
+      "metrics_path": "trials/noise_10db-seed37/A1/metrics.json",
+      "metrics_sha256": "5037159da6e6ba67aca5dfd9e3f36a2e7c87c7686b37be7607477d6227bbf39c",
+      "predictions_path": "trials/noise_10db-seed37/A1/predictions.json",
+      "predictions_sha256": "bcd6bc60bbd98c6a998f9f8bf7c0c87e5e0dfd0d76dea545f88115e026057e58",
+      "status": "completed",
+      "trial_id": "A1"
+    },
+    {
+      "cell_id": "noise_10db-seed37",
+      "metrics_path": "trials/noise_10db-seed37/A2/metrics.json",
+      "metrics_sha256": "e36b2ae72ba650ab982c88ce880c61df583db3a71b4711e408eca81a0397088e",
+      "predictions_path": "trials/noise_10db-seed37/A2/predictions.json",
+      "predictions_sha256": "adf70247e2d2793f8d9666384f5f06a586a83659474bf04ba9d326c34959e7b0",
+      "status": "completed",
+      "trial_id": "A2"
+    },
+    {
+      "cell_id": "noise_10db-seed37",
+      "metrics_path": "trials/noise_10db-seed37/A3/metrics.json",
+      "metrics_sha256": "b3f5f4d4673889fff7852b27d44dc089b6ed399a06a9d05373f04713b0689b4c",
+      "predictions_path": "trials/noise_10db-seed37/A3/predictions.json",
+      "predictions_sha256": "f904ece3c12c927f5651e7634009cd21eaeb8fe10d56bd9e1a8918e4e6526461",
+      "status": "completed",
+      "trial_id": "A3"
+    },
+    {
+      "cell_id": "noise_10db-seed37",
+      "metrics_path": "trials/noise_10db-seed37/control_audio_only/metrics.json",
+      "metrics_sha256": "0b0b3f330c4c4389ed41397e6cf40a43666b75121ed1992edad3fc226d09f094",
+      "predictions_path": "trials/noise_10db-seed37/control_audio_only/predictions.json",
+      "predictions_sha256": "b95d5453ace8c3630fc21c7ad146ee26d7dee237288a81acbbac61fe40659585",
+      "status": "completed",
+      "trial_id": "control_audio_only"
+    },
+    {
+      "cell_id": "noise_10db-seed37",
+      "metrics_path": "trials/noise_10db-seed37/control_hard_selection/metrics.json",
+      "metrics_sha256": "3208c4605311f907b4f1ed477b386c945eb52f49e198f2747872f8d7852a1bd2",
+      "predictions_path": "trials/noise_10db-seed37/control_hard_selection/predictions.json",
+      "predictions_sha256": "34f6b722e9954ae38c2f84313dee5ca1ae43fd55d06a197d4c0c1578fd47357d",
+      "status": "completed",
+      "trial_id": "control_hard_selection"
+    },
+    {
+      "cell_id": "noise_10db-seed37",
+      "metrics_path": "trials/noise_10db-seed37/control_safeguarded_bbse/metrics.json",
+      "metrics_sha256": "ce7583f048fcc3e7ab910e6d0db139bf502ab3ab51bfc6cfec130277a32f424f",
+      "predictions_path": "trials/noise_10db-seed37/control_safeguarded_bbse/predictions.json",
+      "predictions_sha256": "cd09c707e7e8405775743edf47402eb349afebe12bfe51b139545980d4b73ab8",
+      "status": "completed",
+      "trial_id": "control_safeguarded_bbse"
+    },
+    {
+      "cell_id": "noise_10db-seed37",
+      "metrics_path": "trials/noise_10db-seed37/control_static_threshold/metrics.json",
+      "metrics_sha256": "1a30e7e77031bf76e4d381ce0ae1ff490bbfb730e599b69595374ef61b1913f9",
+      "predictions_path": "trials/noise_10db-seed37/control_static_threshold/predictions.json",
+      "predictions_sha256": "baf6fbe70569120d631f05748eeae7bc05cb18638a8df1d4163a236918276fa7",
+      "status": "completed",
+      "trial_id": "control_static_threshold"
+    },
+    {
+      "cell_id": "noise_10db-seed37",
+      "metrics_path": "trials/noise_10db-seed37/control_visual_only/metrics.json",
+      "metrics_sha256": "e5479a3b1ee6dd8d5b72fa56921fe194147fd0091d8e000d83c60d5e5f952154",
+      "predictions_path": "trials/noise_10db-seed37/control_visual_only/predictions.json",
+      "predictions_sha256": "76283727feddfed98453695cb313d8972776aab1bb254dc2cfbfe25479b26946",
+      "status": "completed",
+      "trial_id": "control_visual_only"
+    },
+    {
+      "cell_id": "noise_10db-seed37",
+      "metrics_path": "trials/noise_10db-seed37/engineering_candidate_normalization/metrics.json",
+      "metrics_sha256": "40b1d14aaaf58d3618784c4e5fe07fa60057be38c1465733d2476c41ee99267e",
+      "predictions_path": "trials/noise_10db-seed37/engineering_candidate_normalization/predictions.json",
+      "predictions_sha256": "92c7bba48d40f7902b3dc6566a920a43f6b294100e558e0aab6eeb5069dd2918",
+      "status": "completed",
+      "trial_id": "engineering_candidate_normalization"
+    }
+  ],
+  "trial_results": 33,
+  "verified_completed_segment_caches": 2841,
+  "verified_encoded_files": 6,
+  "verified_trial_files": 66
+}
