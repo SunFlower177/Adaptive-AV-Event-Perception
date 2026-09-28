@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T04:11:19.666847+00:00. Research and the platform goal tracker are
+Recorded 2026-09-28T04:49:40.462376+00:00. Research and the platform goal tracker are
 active. The historical pause text in the goal objective was superseded by the
 user's explicit resume. Do not pause or mark completion on that old text.
 
@@ -12,7 +12,7 @@ user's explicit resume. Do not pause or mark completion on that old text.
 | Post-confirmation CPU queue | waiting | 14064 | results/processed/queues/queue-20260928T024731318464.json |
 | Frozen test continuation | waiting | 1612 | results/processed/queues/core-test-20260928T024821574978.json |
 
-Current confirmation: 18/28 cells complete, 339 eligible clips and 11 groups.
+Current confirmation: 20/28 cells complete, 339 eligible clips and 11 groups.
 This is a point-in-time count; inspect progress.json and the live process
 before deciding whether to wait, resume or start another job.
 
@@ -142,3 +142,22 @@ Continue monitoring the same handles. Let the existing queues execute the
 full confirmation reports/causal replay and required frozen test replication.
 Do not duplicate them. The remaining P0 sequence and October 31 deadline are
 unchanged; the research goal remains active and incomplete.
+
+## Verified wait through 20 completed cells
+
+At 2026-09-28T04:49:40.462376+00:00 the same confirmation process (PID 9044,
+session 53110) is live with its expected command. It has 20/28 completed cells,
+220 trial-cell results and 440 indexed trial files. All 440 file hashes pass.
+The remaining two 30% occlusion realizations completed during this monitored
+wait; occlusion_50-seed13 is now running.
+
+The post-confirmation queue (PID 14064) and guarded test continuation (PID 1612)
+are both live with their expected module commands, waiting with zero stages
+started. No worker or completed experiment was restarted. No parameter, frozen
+population, predictive code or environment package changed. No partial held-out
+quality result was inspected.
+
+This remains a verified wait, not a blocker. Continue the same live handles
+and existing guarded queues. Eight confirmation cells remain before the full
+report/causal/test sequence. The goal is active and all outstanding P0 tasks
+remain required.
