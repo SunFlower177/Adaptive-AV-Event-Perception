@@ -1267,3 +1267,29 @@ Continue P0: finish frozen test/reports, then raw continuous smoke and the
 declared 8-run confirmation protocol, AVE transfer, representative LanguageBind,
 frozen mechanism and required ablations, final statistics/report/archive.
 October 31 and the P0/P1/P2 stop-loss policy remain unchanged.
+
+## 2026-09-28: advance CPU-only required failure analysis during frozen test
+
+The frozen test is live. Inspection confirms the later threshold ablation
+runner can encode newly requested verification intervals; it is not guaranteed
+CPU-only even when segment arrays are cached, so that GPU block remains deferred.
+
+The completed confirmation permits independent saved-output analysis now.
+Queue configs/confirmation_failure_audit_20260928.json specifies 14 bounded
+CPU reporting stages: paired final changes for A1/A0, A2/static and A5/A4 across
+all cells; clean per-class/event-duration diagnostics for A0/A1/A2/A3; clean
+miss attribution for A0/A1/A2/static; verifier-mode frequencies; and exact-cache
+traces of deterministic largest positive and negative clean joint-F1 changes.
+Only the existing report modules are added to the queue allowlist.
+
+The questions are whether surrogate gains survive final decoding, whether
+bounded state changes outcomes relative to static thresholds, and what the
+cached causal deficit looks like. Stage counts also expose candidate-limited
+recall and the verifier's removal of both true and false positives. Selected
+examples are descriptive, not prevalence estimates or confirmatory tests.
+
+These scripts either read saved predictions or reconstruct small detector
+traces from exact arrays with encoders explicitly forbidden. No test quality
+is read, no new hyperparameters are evaluated, and no predictive source changes.
+This advances required P0 failure analysis while retaining the existing GPU
+sequence and the no-competing-workload rule for future live latency measurements.

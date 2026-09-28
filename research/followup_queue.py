@@ -7,7 +7,9 @@ from research.artifacts import ROOT,sha256,write_json
 
 ALLOWED_MODULES={"research.report_sweep","research.report_robust_selection","research.reliability_audit","research.causal_sweep",
                  "research.run_continuous","research.languagebind_smoke","research.check_integrity",
-                 "research.report_matrix","research.report_shift_boundaries","research.causal_matrix","research.report_causal_matrix"}
+                 "research.report_matrix","research.report_shift_boundaries","research.causal_matrix","research.report_causal_matrix",
+                 "research.compare_saved_predictions","research.diagnose_run","research.audit_detection_stages",
+                 "research.audit_verification_modes","research.trace_verification"}
 
 def validate_stage(stage):
     if stage["module"] not in ALLOWED_MODULES:raise ValueError("Unsupported queued research module")
