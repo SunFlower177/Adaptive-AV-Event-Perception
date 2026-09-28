@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T08:19:22.371536+00:00. The research goal is active and incomplete. The user's
+Recorded 2026-09-28T08:24:33.966757+00:00. The research goal is active and incomplete. The user's
 explicit resume supersedes the historical pause text in the platform objective.
 Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -13,8 +13,8 @@ Deadline: 31 October 2026. P0 first; no optional expansion.
 | Post-confirmation queue | completed | historical 14064 | results/processed/queues/queue-20260928T024731318464.json |
 | Saved-output failure audit | completed | historical 5144 | results/processed/queues/queue-20260928T075329022649.json |
 
-The test has 0/28 completed cells, 947 clips and 11 frozen groups.
-Latest observed progress: {"cell": "clean-seed13", "finished_clips": 871, "total": 947}.
+The test has 1/28 completed cells, 947 clips and 11 frozen groups.
+Latest observed progress: {"cell": "noise_10db-seed13", "finished_clips": 11, "total": 947}.
 This is a point-in-time observation; verify the process and current progress
 before taking action. No partial test quality has been inspected.
 
@@ -104,6 +104,10 @@ audit. Its report and preflight logs are hashed in
 results/processed/confirmation-threshold-review-20260928.json. The one-stream
 raw development smoke preflight passed without inference; the actual raw run
 remains pending until the test/report block finishes.
+
+The first completed test cell passes a read-only integrity audit: 22
+trial files, 2 encoded-cell files and 947 segment-cache hashes verified.
+No quality values were inspected. Snapshot: results/processed/test-progress-integrity-20260928T0825.json.
 
 ## Exact next action
 
