@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T04:49:40.462376+00:00. Research and the platform goal tracker are
+Recorded 2026-09-28T05:28:56.227447+00:00. Research and the platform goal tracker are
 active. The historical pause text in the goal objective was superseded by the
 user's explicit resume. Do not pause or mark completion on that old text.
 
@@ -12,7 +12,7 @@ user's explicit resume. Do not pause or mark completion on that old text.
 | Post-confirmation CPU queue | waiting | 14064 | results/processed/queues/queue-20260928T024731318464.json |
 | Frozen test continuation | waiting | 1612 | results/processed/queues/core-test-20260928T024821574978.json |
 
-Current confirmation: 20/28 cells complete, 339 eligible clips and 11 groups.
+Current confirmation: 22/28 cells complete, 339 eligible clips and 11 groups.
 This is a point-in-time count; inspect progress.json and the live process
 before deciding whether to wait, resume or start another job.
 
@@ -161,3 +161,28 @@ This remains a verified wait, not a blocker. Continue the same live handles
 and existing guarded queues. Eight confirmation cells remain before the full
 report/causal/test sequence. The goal is active and all outstanding P0 tasks
 remain required.
+
+## Verified 22-cell state and paired-effect figures
+
+At 2026-09-28T05:28:56.227447+00:00 the confirmation worker remains live with
+the expected command (PID 9044, session 53110). It has 22/28 cells, 242 trial-cell
+results and 484 indexed trial files; every indexed file hash passes.
+All ten frozen semantic sources plus research/streaming.py retain their frozen
+byte hashes. The current cell is occlusion_50-seed73.
+
+Both existing queue processes remain live with the expected commands and zero
+stages started: PID 14064 (post-confirmation queue) and PID 1612 (guarded test
+continuation). Six confirmation cells remain before the complete report/causal/
+test sequence. No partial held-out quality result has been inspected.
+
+Commit 2c9ba39 adds paired-effect PNG/PDF figures to report_primary_evidence.
+The two development figures were visually checked; all six comparison rows
+and both source-report identities equal the prior evidence exactly. Four
+figure-file hashes are indexed in the evidence JSON. The generator labels
+development uncertainty, interval types and cached-prefix timing limits.
+No inference, bootstrap recomputation or new experiment accompanied this change.
+
+This goal turn made reporting progress while conducting a verified wait.
+Continue the same worker and guarded queues; do not duplicate them.
+The goal remains active and incomplete, with the same remaining P0 scope and
+October 31 deadline.
