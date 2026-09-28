@@ -1350,3 +1350,16 @@ parent. No need to split or modify the registered mechanism study to fill
 GPU wait time. Three of eight A2 ablation arms reuse identical parent results;
 new verifier intervals remain possible for other arms. Preserve protocol,
 scalar settings, eligible population and P0 order. Actual runs are pending.
+
+
+## 2026-09-28: align thesis Method with frozen decoding and state semantics
+
+Code review clarified the unchanged offline candidate evidence, singleton
+verification bypass, all-rejected fallback, and exact original threshold
+recurrence. The thesis now specifies emission-bin averaging under absence
+and the distinction between A4 masked sufficient-statistic updates and A5
+full-vocabulary bounded updates. Offline-versus-causal accuracy is a comparison
+of deployment configurations, not a single-factor future-context intervention.
+No source, scalar, protocol or completed result changed; no experiment reran.
+The frozen test remains the sole encoder workload, with quality review deferred
+until its entire block completes.

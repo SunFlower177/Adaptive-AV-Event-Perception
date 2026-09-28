@@ -183,6 +183,17 @@ Label worst-case selection as such; it is not a prevalence estimate.
 
 ## Strict causal and continuous-stream evaluation
 
+Offline-versus-causal results compare complete deployment configurations.
+A4 replaces whole-clip candidates by rolling candidates, changes temporal
+state from fixed eligible coordinates to an evolving full-vocabulary state,
+and removes retrospective interval verification. Its initial threshold is
+also selected in the declared causal development grid. Therefore an offline
+accuracy gap is not an isolated estimate of the cost of future context.
+A4-versus-A5 is the matched causal component comparison; both share inputs,
+candidate rules, vocabulary and absence of interval verification. Report
+candidate masks and pre-verification diagnostics to qualify cross-setting
+differences, without attributing an unmeasured factor to a single mechanism.
+
 A4/A5 must pass future-suffix intervention tests on raw inputs and availability
 metadata, including multiple cutoffs. Report isolated-clip performance and
 continuous replay separately. For continuous replay, concatenate ten complete,

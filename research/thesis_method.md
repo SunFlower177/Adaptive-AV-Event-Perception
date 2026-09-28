@@ -1,4 +1,4 @@
-# Method — thesis draft, 25 September 2026
+# Method — thesis draft, updated 28 September 2026
 
 **Status.** This section specifies the implemented, predeclared comparison.
 It is not a claim that the proposed components improve accuracy. Baseline,
@@ -42,6 +42,35 @@ A0-segment introduces the shared segment inputs, deterministic sampling,
 fixed-vocabulary score coordinates and contiguous one-second decoding.
 A1, A2 and A3 are compared against A0-segment. The engineering changes are
 reported separately and are not attributed to the research components.
+
+## Offline candidates and interval verification
+
+For the matched offline arms, candidate scores are computed separately from
+segment scores. One whole-clip audio embedding and eight frames, evenly
+spaced in decoded frame-index order, provide the candidate evidence. Visual
+scores are normalized per frame before averaging. A class is eligible for
+a head when its candidate score exceeds 0.5; the joint head uses fixed
+alpha_0. Each head's temporal state is instantiated only on its fixed eligible
+coordinates. Scores on those coordinates retain full-vocabulary normalization
+in the primary arms. A head with no eligible class emits no event.
+
+Contiguous positive bins form class-specific half-open intervals [start,end).
+The shared verifier preserves two release behaviors. A head with zero or one
+proposed event bypasses verification. With multiple events, each interval is
+re-encoded from its audio and eight sampled frames. LLP accepts an interval
+only when its class score exceeds tau_2. AVE instead requires its class to be
+the highest-scoring eligible category. Joint verification always uses fixed
+alpha_0 in A0/A1/A2/A3.
+
+If every interval is rejected, the verifier retains the proposal with the
+largest class score, with the first proposal retained on an exact tie.
+It does not force an event when stage 1 proposed none. These rules make the
+final prediction a function of the whole proposal set: a small segment-level
+change can alter interval boundaries, re-encoded scores, and which fallback
+event survives. They are held fixed across the matched methods; they are not
+contributions of A1 or A2. Stage-1 and final-output diagnostics distinguish
+their effects. Implementation: [offline engine](engine.py) and
+[feature extraction](features.py).
 
 ## A1: segment reliability fusion
 
@@ -87,9 +116,15 @@ score p_i and stored binary decision y_i,
     n_(t-1) = sum_{i<t} y_i,
     w_t = (C_(t-1)^T C_(t-1) + I)^(-1) C_(t-1)^T p_t.
 
-The threshold increment uses w_t, p_t, an exponentially decaying function of
-n_(t-1), and temporal visual similarity where applicable. The implementation
-solves the regularized system; it does not explicitly invert a matrix.
+After initialization at tau_1=tau_0, the exact update for t>1 is
+
+    tau_t = tau_(t-1) - tau_0 exp(-gamma n_(t-1)) k_t (w_t * p_t),
+
+where products are elementwise, gamma=1 in the frozen main arms, k_t=1 for
+audio, and k_t is the signed adjacent visual cosine for visual and joint heads.
+Current predictions are recorded only after this update. The original rule
+has no outer threshold clip. The implementation solves the regularized
+system; it does not explicitly invert a matrix.
 The original already uses ridge regularization of one. A mistaken decision can
 alter subsequent counts and the soft confusion matrix, but the existence of
 that pathway alone does not show that it harms task accuracy. Neither fitted
@@ -145,11 +180,26 @@ Its safeguards are fixed before evaluation, rather than individually tuned.
 
 A4 uses the original recurrence with strictly causal inputs. A5 uses A1 and A2
 with the same causal candidate policy. For each head, candidate activity is
-the mean score over at most the eight most recent observed bins exceeding the
-shared filter threshold. Joint candidate activity uses the shared fixed fusion
-rule in both arms. Categories can enter and leave the active set. All category
+the mean score over at most the eight most recent emission bins exceeding the
+shared filter threshold. The current bin is appended before its candidate
+decision. Known absence contributes a zero score to that modality's candidate
+history; the bin remains in the averaging denominator. The joint candidate
+score uses the available modality when only one is present, and zero when both
+are absent. Otherwise it uses the shared fixed fusion rule in both arms.
+Categories can enter and leave the active set. All category
 names are supplied initially: this is online vocabulary activation, not
 unrestricted discovery of previously unnamed event categories.
+
+Both streaming states use all C coordinates, because the active set can change.
+A4 masks current scores and stored decisions by current candidate admissibility
+when updating its original sufficient statistics. Past counts, confusion
+statistics and thresholds are retained when a category leaves the active set;
+reactivation does not reset them. A5 updates its bounded evidence on all
+coordinates, including currently inadmissible classes, and applies candidate
+masks to emitted decisions. Availability still gates input evidence as defined
+above. Thus equal candidate policies do not imply equal internal history
+policies. This is the frozen implementation, not an additional ablation.
+Implementation: [causal model](streaming.py) and [temporal rules](temporal.py).
 
 The deployed push interface accepts only the current native one-second audio
 chunk, an observed timestamped frame and availability metadata. It retains a
