@@ -730,3 +730,21 @@ No parameter revision follows this post-hoc diagnostic.
 
 The raw continuous development smoke preflight passed on one 10-clip group
 without encoder inference; its log is continuous-development-preflight-20260928.log.
+
+## Optional isolated PDF-reading utilities
+
+Paper inspection uses pypdf/pypdfium2 from .tools/pdf-review only; Pillow is
+reused from the locked research runtime. No runtime PATH/PYTHONPATH variable
+is changed. Install and reproduce the selected-page extraction/rendering with:
+
+    .bootstrap/Scripts/uv.exe --cache-dir .cache/uv pip install --python .venv/Scripts/python.exe --target .tools/pdf-review --no-deps -r configs/requirements-pdf-review.txt
+    .venv/Scripts/python.exe scripts/read_paper_pdf.py --pdf .cache/literature/jeong26a.pdf --render-pages 5 36 --output .cache/literature/jeong26a-review
+    .venv/Scripts/python.exe scripts/read_paper_pdf.py --pdf .cache/literature/dai25-label-shift.pdf --render-pages 2 4 5 --output .cache/literature/dai25-review
+
+The source URLs and exact downloaded SHA-256 identities are in
+results/processed/literature-review-20260928.json. The reader records source,
+script, package versions and generated artifacts. It does not claim that
+successful extraction constitutes a scientific review. The five generated
+page PNGs match the visually inspected images byte-for-byte. Original PDFs
+and extracted text stay in ignored local cache; they are not redistributed
+as project-authored output. All 101 experiment packages were verified unchanged.

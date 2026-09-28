@@ -310,3 +310,12 @@ matrix cell. It is stored only by separate count diagnostics. Original report
 bytes/hashes and all numbers are preserved:
 [erratum](../results/processed/reporting-errata-20260928.json).
 No new method revision, held-out tuning or experiment rerun occurred.
+
+## Literature protocol qualification, 28 September
+
+The targeted primary-source review now resolves two outstanding online
+label-shift fitting procedures and AVReCAP's revised version/venue.
+See literature_review.md for training requirements, data access, temporal
+granularity and review limits. These comparisons constrain the provisional
+contribution statement; they do not establish a novelty or efficacy claim.
+All frozen settings and outstanding P0 experiments remain unchanged.

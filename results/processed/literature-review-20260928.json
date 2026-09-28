@@ -1,0 +1,129 @@
+{
+  "access_notes": [
+    "Web text reader rejected UAI PDF content-type; publisher-linked public raw PDF retrieved by requests",
+    "CVF web text request returned 403; direct public HTTP GET returned 200",
+    "No credentials, account acceptance or access-control bypass used",
+    "First text-display attempt raised cp932 UnicodeEncodeError; UTF-8 stdout resolved it before successful extraction/rendering"
+  ],
+  "artifact_sha256": {
+    ".cache/literature/dai25-review/dai25-label-shift-read.json": "b167608a7f6784bce0d13e5424efb814e88e6d065c739d20b9593144668338d3",
+    ".cache/literature/jeong26a-review/jeong26a-read.json": "3a38725fc00624dace19cacc315f29865bae0a960d3c83c4919fdeab5dc0200f",
+    "configs/requirements-pdf-review.txt": "1ce969789875c8a9238735f1ab71e1d6e0acd00fcc93490902f7c7e7dae4e4f8",
+    "results/logs/paper-review-dai25-20260928.log": "f008d3a60c58e463b6989f15c06884aac5869f0d12d0d853403de92fecd2d2fc",
+    "results/logs/paper-review-jeong26a-20260928.log": "af90c37a0a3516910667a32cc6ee94fd5f5855dd59122991271ac7207af7e400",
+    "results/logs/pdf-review-tools-20260928.log": "2470bcbc0dfb6f9165540d9e87d9dd71720536a69b491d7b4acfe32b65cc02e5",
+    "scripts/read_paper_pdf.py": "46227b19c97397e839317b3bdfc3741bb67dc5f53d26277f0eeed0ff446fb50d"
+  },
+  "experiment_environment_check": {
+    "pdf_tools_absent_from_normal_import_path": true,
+    "same_package_name_version_entries": 101,
+    "source_record": "results/raw/matrix-llp-test-20260928T072948119542/run.json",
+    "source_record_sha256_at_observation": "39b8660b07f2fa4604141ed23cefa8d1e1ca0be93fa798e5c1be54a650de8a72",
+    "unchanged_frozen_semantic_files": 11
+  },
+  "optional_utilities": {
+    "installation_result": "exit 0; normal uv stderr shown by PowerShell as NativeCommandError; hardlink fallback to copy was nonfatal",
+    "pypdf": "5.9.0",
+    "pypdfium2": "5.13.0",
+    "target": ".tools/pdf-review"
+  },
+  "recorded_utc": "2026-09-28T08:37:55.591775+00:00",
+  "rendered_pages_matching_visual_inspection": [
+    {
+      "path": ".cache/literature/jeong26a-review/jeong26a-page5.png",
+      "sha256": "7efa566d6d33df968b6ae4075a1f71ed2d4b975d2050ed00c61b5e35a22c1854"
+    },
+    {
+      "path": ".cache/literature/jeong26a-review/jeong26a-page36.png",
+      "sha256": "852c5784f50b270966c9612333ea9a8b846e59354f5b7ddf65446e8be6478993"
+    },
+    {
+      "path": ".cache/literature/dai25-review/dai25-label-shift-page2.png",
+      "sha256": "5656527f59a4f1cde6b1b35859d6a430952629d32d436481210ab22b60cd8107"
+    },
+    {
+      "path": ".cache/literature/dai25-review/dai25-label-shift-page4.png",
+      "sha256": "ed4ae7b35811ccffd7b16c779d66b4d4821d60cfbd6254451fa27b0d11b34007"
+    },
+    {
+      "path": ".cache/literature/dai25-review/dai25-label-shift-page5.png",
+      "sha256": "4815b25208b579f1bb2924c3526eb83c7559e2f4acc23a35d766a5b934aa5d88"
+    }
+  ],
+  "review_kind": "Targeted primary method/protocol review; not a proof audit or code reproduction",
+  "scientific_action": "Update qualified literature/novelty descriptions only; no frozen inference change or additional experiment arm",
+  "sources": [
+    {
+      "bytes": 1489625,
+      "id": "jeong26a",
+      "pages": 37,
+      "path": ".cache/literature/jeong26a.pdf",
+      "publisher_record": "https://proceedings.mlr.press/v337/jeong26a.html",
+      "sha256": "e4cc9352e0ded3a862e67845b85427758e5f29ba3fa4dec316e36f4d7c0fe277",
+      "text_review_pages_1based": [
+        4,
+        5,
+        6,
+        8,
+        36
+      ],
+      "url": "https://raw.githubusercontent.com/mlresearch/v337/main/assets/jeong26a/jeong26a.pdf",
+      "visually_inspected_pages_1based": [
+        5,
+        36
+      ]
+    },
+    {
+      "bytes": 4166043,
+      "id": "dai25",
+      "pages": 10,
+      "path": ".cache/literature/dai25-label-shift.pdf",
+      "sha256": "afddbf63577c7ffc67c1b6d61bdaee64900cfb213272e9257d66be68bcef7bb5",
+      "text_review_pages_1based": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Dai_Label_Shift_Meets_Online_Learning_Ensuring_Consistent_Adaptation_with_Universal_CVPR_2025_paper.pdf",
+      "visually_inspected_pages_1based": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "bytes": 750969,
+      "id": "avrecap-v4",
+      "note": "Method review uses explicitly versioned arXiv text; not the unretrieved final proceedings PDF",
+      "path": ".cache/literature/avrecap-v4.html",
+      "review_sections": [
+        "3",
+        "4",
+        "5 implementation",
+        "Algorithm 1",
+        "8.2",
+        "8.4"
+      ],
+      "sha256": "071a61709eae05f2eef4d1e008b60ee620f573fb6059c938ab0161b46ab455a7",
+      "url": "https://arxiv.org/html/2602.18528v4"
+    },
+    {
+      "bytes": 43714,
+      "id": "avrecap-version-record",
+      "note": "Version/date/venue metadata only",
+      "path": ".cache/literature/avrecap-abstract-20260928.html",
+      "sha256": "e47e3a32a51b3c44469c05f26fa75da24476aa90cd5b2b910749abeb29eb0b4a",
+      "url": "https://arxiv.org/abs/2602.18528"
+    },
+    {
+      "bytes": 763589,
+      "id": "eccv-list",
+      "note": "Official paper-title listing confirms conference attribution; poster page not retrieved",
+      "path": ".cache/literature/eccv-video-list-20260928.html",
+      "sha256": "a126d1d3a4a07fc9e63f7f45d366c6819cfc9b6a7c16bc0bfb5ec5f1b2c8d387",
+      "url": "https://eccv.ecva.net/Conferences/2026/Videos"
+    }
+  ]
+}

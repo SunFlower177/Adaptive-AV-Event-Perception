@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T08:24:33.966757+00:00. The research goal is active and incomplete. The user's
+Recorded 2026-09-28T08:37:55.591775+00:00. The research goal is active and incomplete. The user's
 explicit resume supersedes the historical pause text in the platform objective.
 Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -14,7 +14,7 @@ Deadline: 31 October 2026. P0 first; no optional expansion.
 | Saved-output failure audit | completed | historical 5144 | results/processed/queues/queue-20260928T075329022649.json |
 
 The test has 1/28 completed cells, 947 clips and 11 frozen groups.
-Latest observed progress: {"cell": "noise_10db-seed13", "finished_clips": 11, "total": 947}.
+Latest observed progress: {"cell": "noise_10db-seed13", "finished_clips": 221, "total": 947}.
 This is a point-in-time observation; verify the process and current progress
 before taking action. No partial test quality has been inspected.
 
@@ -108,6 +108,15 @@ remains pending until the test/report block finishes.
 The first completed test cell passes a read-only integrity audit: 22
 trial files, 2 encoded-cell files and 947 segment-cache hashes verified.
 No quality values were inspected. Snapshot: results/processed/test-progress-integrity-20260928T0825.json.
+
+## Additional literature qualification
+
+Primary method/protocol checks resolve the MALO/LASU fitting requirements
+and AVReCAP v4 naming, venue and temporal granularity. No new method claim
+or experiment follows. Sources, hashes and selected-page visual QA are recorded
+in results/processed/literature-review-20260928.json. Optional PDF readers
+reside only in .tools/pdf-review; all 101 experiment packages and 11 frozen
+semantic sources are unchanged.
 
 ## Exact next action
 

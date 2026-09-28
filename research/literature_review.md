@@ -100,3 +100,35 @@ shift/regularization theory, not an already training-free AVEP threshold
 algorithm. This was an indexed-appendix review; direct PDF retrieval encountered
 the same browser challenge, so it is not labeled a complete paper review.
 The UAI 2026 calibration paper's detailed fitting protocol remains unverified.
+
+## Primary method/protocol checks, 28 September 2026
+
+This section supersedes the unresolved training fields and AVReCAP version
+qualification above. It is a targeted method/experimental-protocol review,
+not an independent proof audit or a code reproduction.
+
+| Paper / verified version | Method and data requirements | What the comparison establishes |
+| --- | --- | --- |
+| [Calibration-Aware Online Adaptation under Label Shift](https://proceedings.mlr.press/v337/jeong26a.html), Jeong et al., UAI 2026, MALO | Stationary target prior; source-labeled histogram calibration; Soft-Bayes prior estimates; online predictor gradients on labeled source batches. **Training required.** PDF pp.4-6,8,36; Algorithm 1 and sections 4.2/4.4/F reviewed. | Calibration and regularity assumptions matter. This is not a training-free method or a guarantee for drifting sensor corruption. The earlier abstract-only description did not establish these restrictions. |
+| [Label Shift Meets Online Learning: Ensuring Consistent Adaptation with Universal Dynamic Regret](https://openaccess.thecvf.com/content/CVPR2025/papers/Dai_Label_Shift_Meets_Online_Learning_Ensuring_Consistent_Adaptation_with_Universal_CVPR_2025_paper.pdf), Dai et al., CVPR 2025, LASU | Labeled source training/validation; frozen online feature extractor but updated linear predictors. OSCM-L estimates priors by simplex-constrained likelihood optimization; optimistic mirror-descent learners are ensembled. **Training and online optimization required.** Figure 1, sections 3/5.1 and Algorithm 1 reviewed. | Fixed features do not imply a training-free complete system. Its label-shift and convex-risk setting does not justify guarantees for our multi-label threshold feedback. |
+| [Audio-Visual Continual Test-Time Adaptation without Forgetting](https://arxiv.org/html/2602.18528v4), Maharana et al., AVReCAP, arXiv v4 dated 19 July 2026; [official ECCV 2026 listing](https://eccv.ecva.net/Conferences/2026/Videos) | Source-free online adaptation of fusion Q/K/V weights with Adam, batch 32, learning rate 0.0001. Input-statistic retrieval and bounded parameter memory; frozen modality encoders. **Online gradients required.** Sections 3-5, Algorithm 1 and appendix 8 reviewed. | Its benchmark processes clip-level ten-second audio and a sampled frame. Batchwise continual classification is distinct from our per-second raw-prefix constraint and modality-specific AV event localization. Strong prior art for corruption, forgetting and bounded memory remains. |
+
+AVReCAP v4 resolves the earlier AV-CTTA versus AVReCAP naming uncertainty;
+the conference listing independently supports ECCV attribution. The exact
+proceedings PDF was not retrieved, so the inspected method is explicitly v4.
+Do not describe it as violating its own online protocol: the granularity of
+its task differs from ours.
+
+Our inference: these distinctions delimit assumptions and computation, not
+novelty or superiority. We do not inherit the papers' guarantees, and frozen
+encoders alone are insufficient for a training-free claim. Our validation
+uses labels to select scalar settings; that selection must remain disclosed
+even though inference changes no learned network parameters. No new experiment
+arm or hyperparameter revision follows this review.
+
+Primary PDFs are cached locally with hashes in
+results/processed/literature-review-20260928.json. UAI pp.5/36 and CVPR
+pp.2/4/5 were visually inspected to confirm algorithm/data-flow details.
+The publisher-hosted bytes were accessible through a direct HTTP reader when
+the web text tool rejected the content type or returned HTTP 403. No access
+control, credential or paywall was bypassed.

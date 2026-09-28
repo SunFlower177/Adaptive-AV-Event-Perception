@@ -1,0 +1,4 @@
+# Optional paper-reading tools; install only into .tools/pdf-review, not .venv.
+pypdf==5.9.0
+pypdfium2==5.13.0
+# Rendering reuses Pillow from the locked research runtime.

@@ -1325,3 +1325,20 @@ See failure_analysis.md and the full-precision activity CSV.
 The next raw continuous development smoke passes --check-only for one stream
 and ten clips. No raw stream ran and no latency was measured. Actual streaming
 remains after the frozen test/report block with exclusive encoder workload.
+
+## 2026-09-28: close targeted literature protocol gaps
+
+Read primary method/protocol sections for UAI 2026 MALO, CVPR 2025 LASU,
+and AVReCAP arXiv v4; confirm the latter's ECCV listing. Updated the literature
+and novelty comparison boundaries, retaining explicit proof/code-review limits.
+No algorithmic novelty or superiority follows from a different deployment
+constraint. No frozen experiment or priority changed.
+
+The goal's ordinary-dependency authorization permits a separate workspace
+PDF utility target. Announced and installed pypdf 5.9.0 and pypdfium2 5.13.0
+into .tools/pdf-review only. All 101 experiment-package name/version entries
+remain identical to the live test's environment snapshot, and the utilities
+are absent from its normal import path. A local UTF-8 stdout setting resolved
+the first PDF text-display attempt's cp932 UnicodeEncodeError. No research
+experiment failed or was restarted. Dependency pins, reader command, completed
+logs and primary-source hashes are recorded.

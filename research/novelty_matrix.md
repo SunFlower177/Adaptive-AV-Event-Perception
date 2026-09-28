@@ -6,7 +6,7 @@
 | Entropy, disagreement and temporal similarity | Established tools | Uncertainty fusion, AV2A and cross-modal consistency methods | Their constrained role in modality-specific threshold evidence | Component ablations; confident-error cases |
 | Bounded leaky state and forgetting | Established control/online-learning principles | DynaPrompt, AVReCAP/AV-CTTA, temporal adaptation and filtering | Replacing AV2A adaptive-binary feedback with fixed-anchor evidence and an explicit displacement bound | Real corruption interventions, useful accuracy tradeoff, safeguarded comparator |
 | Cross-modal training-free AV event decisions | Already addressed directly | AV2A, SCoPE, OV-AVEL; Cue2Rule uses a trained policy | Reliability under missing/degraded sensors with causal state | Matched populations, fair preprocessing and current closest-work comparisons |
-| Streaming AV parsing | Established task | PreFM, MiDl, AVReCAP/AV-CTTA, LSA (image streams) | Frozen-encoder causal projection of AV2A with executable raw-prefix tests | Long-stream drift, transitions, bounded memory and end-to-end latency |
+| Streaming/online multimodal processing | Established task family; granularity varies | PreFM, MiDl, AVReCAP/AV-CTTA, LSA (image streams) | Frozen-encoder causal projection of AV2A with executable raw-prefix tests | Long-stream drift, transitions, bounded memory and end-to-end latency |
 | Correct export, stable order, duration checks, metric fixes | Engineering/reproduction | Original repository audit | Reproducible foundation | Regression tests and explicit historical-versus-fixed reports; no novelty claim |
 | Robustness and intervention protocol | Potential empirical contribution | AVTrustBench and robustness literature | Label-valid modality-specific event evaluation plus counterfactual threshold history | Representative conditions, paired statistics and retained negative results |
 
@@ -51,3 +51,20 @@ reproducible robustness/causality audit with retained negative results; its
 publishability and contribution strength remain provisional. Baseline repairs,
 standard forgetting bounds and merely using dynamic weights do not become
 algorithmic contributions because an improvement claim failed.
+
+## 28 September: sharper comparison boundaries
+
+The current primary-source review resolves MALO's and LASU's training status
+and AVReCAP's revised method/venue. See literature_review.md for exact sources,
+versions and inspected sections. Prior online adaptation and bounded-memory
+ideas remain established. The target distinction is the task/protocol:
+fixed-parameter AVEP decisions with explicit raw-prefix timing and feedback
+interventions. This distinction alone is not a contribution claim.
+
+Complete confirmation still does not establish an A1/A2/A3 gain. Preserve
+the A5 primary-metric deficit alongside its clean pooled-segment tradeoff.
+The provisional narrative therefore remains a reproducible mechanism,
+robustness and causality study unless independent evidence supports an
+effective replacement. Do not present standard calibration, forgetting,
+dynamic fusion, frozen encoders or the absence of a matched prior paper as
+novel algorithmic contributions.
