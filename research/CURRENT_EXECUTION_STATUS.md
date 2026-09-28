@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T06:07:27.322632+00:00. Research and the platform goal tracker are
+Recorded 2026-09-28T06:26:39.344527+00:00. Research and the platform goal tracker are
 active. The historical pause text in the goal objective was superseded by the
 user's explicit resume. Do not pause or mark completion on that old text.
 
@@ -12,9 +12,19 @@ user's explicit resume. Do not pause or mark completion on that old text.
 | Post-confirmation CPU queue | waiting | 14064 | results/processed/queues/queue-20260928T024731318464.json |
 | Frozen test continuation | waiting | 1612 | results/processed/queues/core-test-20260928T024821574978.json |
 
-Current confirmation: 24/28 cells complete, 339 eligible clips and 11 groups.
+Current confirmation: 25/28 cells complete, 339 eligible clips and 11 groups.
 This is a point-in-time count; inspect progress.json and the live process
 before deciding whether to wait, resume or start another job.
+
+At this verification, all 550 indexed trial files for 275 trial-cell results
+pass their recorded hashes. All three workers above have live processes with
+the expected commands. The current cell is visual_dropout_30-seed73; both
+temporal-shift cells remain. No partial held-out quality result was inspected.
+
+The original paused sweep was separately rechecked on 28 September: all 830
+feature-cache records and all 540 files for its 270 trial-cell results match
+their saved hashes. The branch, checkpoint commit/tag and clean working tree
+were also reverified. No completed experiment was restarted.
 
 The prior producer and both waiting queues had absent PIDs and stale status
 records. Their cause and actual termination time are unknown. Original records
