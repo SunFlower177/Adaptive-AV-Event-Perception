@@ -1312,3 +1312,16 @@ The original 14-statistic/33-artifact confirmation review remains unchanged.
 No scalar/population/revision is changed, and no optional experiment is added.
 The live test remains the sole encoder workload. See failure_analysis.md,
 the generated confirmation-failure-evidence table and its source-hash index.
+
+## 2026-09-28: confirmation bounded-state activity and streaming preflight
+
+The saved-array A2 activity diagnostic completed all 28 confirmation cells,
+339 clips each, with no encoder or interval verifier. Its clean net changes
+match independent stage-count reports. Stage-1 true-positive gains can reverse
+after verification, so activity and structural bounds are not efficacy claims.
+Keep all frozen settings and the required mechanism/ablation work unchanged.
+See failure_analysis.md and the full-precision activity CSV.
+
+The next raw continuous development smoke passes --check-only for one stream
+and ten clips. No raw stream ran and no latency was measured. Actual streaming
+remains after the frozen test/report block with exclusive encoder workload.

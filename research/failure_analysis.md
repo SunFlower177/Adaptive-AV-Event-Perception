@@ -462,3 +462,44 @@ original LLP video-averaged metrics; dataset-pooled counts/F1 are separate
 diagnose_run outputs. The [erratum](../results/processed/reporting-errata-20260928.json)
 records the exact affected paths, hashes and field. Completed report bytes and
 all numerical results are unchanged. Future report-generator wording is fixed.
+
+## 28 September: confirmation threshold activity
+
+Applied the existing A2 activity diagnostic to all 9,492 saved confirmation
+feature records (339 clips x 28 cells). No encoder or interval verification
+ran, and no saved final predictions changed. All feature coverage, bounded
+displacements, decision identities and matched static-control inputs pass.
+The three clean-head net changes also agree with independent stage-count
+reports. Frozen eta=0.5 and Delta=0.1 remain unchanged.
+
+| Clean head | Admissible/available bins | Changed bins | Changed clips | Median absolute shift | 95th percentile | Maximum | TP gained/lost | FP added/removed |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| audio | 36910 | 114 | 94 | 0.001409 | 0.032552 | 0.077726 | 9/1 | 91/13 |
+| video | 39440 | 144 | 118 | 0.000463 | 0.041289 | 0.080784 | 12/0 | 130/2 |
+| combined | 35560 | 64 | 53 | 0.000387 | 0.019401 | 0.071627 | 3/0 | 46/15 |
+
+Quantiles pool eligible class bins, including the initial zero-history bin;
+they are descriptive rather than independent-sample confidence intervals.
+Small median displacement does not mean all updates are zero.
+
+| Joint condition | Changed bins | Median absolute shift | 95th percentile | Median gate | TP gained/lost | FP added/removed |
+| --- | ---: | ---: | ---: | ---: | --- | --- |
+| clean-seed13 | 64 | 0.000387 | 0.019401 | 0.024044 | 3/0 | 46/15 |
+| noise_0db-seed13 | 66 | 0.000420 | 0.016823 | 0.024267 | 4/2 | 44/16 |
+| blur_severe-seed13 | 65 | 0.000502 | 0.012712 | 0.026973 | 2/2 | 48/13 |
+
+For clean joint predictions, stage 1 gains three true bins and adds a net
+31 false bins relative to static thresholds. Final verified predictions have
+three fewer true bins and five more false bins. The six-bin increase in
+verification-removed targets accounts for the reversal in net true-positive
+counts. This arithmetic describes the two complete pipelines; it does not
+isolate every changed event's cause or establish history-error propagation.
+The frozen mechanism experiment and one-factor ablations remain required.
+
+Command:
+
+    .venv/Scripts/python.exe -m research.audit_threshold_activity --run-id matrix-llp-confirmation-20260928T024627560649 --bounded-trial A2 --static-trial control_static_threshold
+
+The JSON and full-precision CSV share the run ID plus A2-threshold-activity;
+the completed log is results/logs/confirmation-threshold-activity-20260928.log.
+No parameter revision follows this post-hoc diagnostic.

@@ -720,3 +720,13 @@ notes that incorrectly claimed per-cell pooled metrics. Their bytes, hashes
 and numeric results are preserved, including the prior confirmation review
 index. The future generator now describes the separate diagnose_run outputs
 correctly. No frozen semantic source or running experiment setting changed.
+Command:
+
+    .venv/Scripts/python.exe -m research.audit_threshold_activity --run-id matrix-llp-confirmation-20260928T024627560649 --bounded-trial A2 --static-trial control_static_threshold
+
+The JSON and full-precision CSV share the run ID plus A2-threshold-activity;
+the completed log is results/logs/confirmation-threshold-activity-20260928.log.
+No parameter revision follows this post-hoc diagnostic.
+
+The raw continuous development smoke preflight passed on one 10-clip group
+without encoder inference; its log is continuous-development-preflight-20260928.log.

@@ -1,0 +1,22 @@
+{
+  "artifact_sha256": {
+    "results/logs/confirmation-threshold-activity-20260928.log": "52a1f09d94837048343f4317d1ef575641a62dd2ed5358ad9a16dfcd6dbee767",
+    "results/logs/continuous-development-preflight-20260928.log": "d9322a49c226a3f68c073ef0aa8b19fce3d972847647a72866aae245ab4eb41f",
+    "results/processed/failures/matrix-llp-confirmation-20260928T024627560649-A2-threshold-activity.json": "761d7c6bbde15d9c3c1cb82b92f978c90fff2dc0f0f42cb526915604b23f405e",
+    "results/tables/matrix-llp-confirmation-20260928T024627560649-A2-threshold-activity.csv": "a5a4dba4e2b208e6c46b30ba32dcf3fbb975cf3c5edd3b73dacfd62d972c4744"
+  },
+  "cell_head_summaries": 84,
+  "clean_stage_count_consistency": "all three heads passed",
+  "feature_records": 9492,
+  "generator_sha256": "5abba90a0dd437fbc9b6a59771f46a9d26fa4abc6a501e30a327a70fd9775eca",
+  "inference": "Stage-1 reconstruction from saved arrays only; no encoder or interval verifier",
+  "recorded_utc": "2026-09-28T08:19:22.344017+00:00",
+  "source_run": "matrix-llp-confirmation-20260928T024627560649",
+  "source_run_sha256": "b7289e808935d7a3eca1f93303cd4552113a51f11a4e2e1da0420f3ff8cc248d",
+  "streaming_preflight": {
+    "clips": 10,
+    "encoder_inference": false,
+    "streams": 1,
+    "valid": true
+  }
+}

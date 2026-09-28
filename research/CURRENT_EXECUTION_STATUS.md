@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T08:14:17.504389+00:00. The research goal is active and incomplete. The user's
+Recorded 2026-09-28T08:19:22.371536+00:00. The research goal is active and incomplete. The user's
 explicit resume supersedes the historical pause text in the platform objective.
 Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -14,7 +14,7 @@ Deadline: 31 October 2026. P0 first; no optional expansion.
 | Saved-output failure audit | completed | historical 5144 | results/processed/queues/queue-20260928T075329022649.json |
 
 The test has 0/28 completed cells, 947 clips and 11 frozen groups.
-Latest observed progress: {"cell": "clean-seed13", "finished_clips": 781, "total": 947}.
+Latest observed progress: {"cell": "clean-seed13", "finished_clips": 871, "total": 947}.
 This is a point-in-time observation; verify the process and current progress
 before taking action. No partial test quality has been inspected.
 
@@ -97,6 +97,13 @@ error-history mechanism experiment. No settings were changed.
 An explicit metadata erratum preserves two original report JSONs while
 correcting their claim about storage of pooled metrics; future wording is fixed.
 No completed prediction or statistical result was regenerated.
+
+The additional A2 threshold-activity diagnostic completed all 28 cells using
+9,492 saved segment arrays, with clean counts matching the independent stage
+audit. Its report and preflight logs are hashed in
+results/processed/confirmation-threshold-review-20260928.json. The one-stream
+raw development smoke preflight passed without inference; the actual raw run
+remains pending until the test/report block finishes.
 
 ## Exact next action
 
