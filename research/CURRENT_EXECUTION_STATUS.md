@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T06:26:39.344527+00:00. Research and the platform goal tracker are
+Recorded 2026-09-28T07:09:56.873851+00:00. Research and the platform goal tracker are
 active. The historical pause text in the goal objective was superseded by the
 user's explicit resume. Do not pause or mark completion on that old text.
 
@@ -12,14 +12,14 @@ user's explicit resume. Do not pause or mark completion on that old text.
 | Post-confirmation CPU queue | waiting | 14064 | results/processed/queues/queue-20260928T024731318464.json |
 | Frozen test continuation | waiting | 1612 | results/processed/queues/core-test-20260928T024821574978.json |
 
-Current confirmation: 25/28 cells complete, 339 eligible clips and 11 groups.
+Current confirmation: 27/28 cells complete, 339 eligible clips and 11 groups.
 This is a point-in-time count; inspect progress.json and the live process
 before deciding whether to wait, resume or start another job.
 
-At this verification, all 550 indexed trial files for 275 trial-cell results
+At this verification, all 594 indexed trial files for 297 trial-cell results
 pass their recorded hashes. All three workers above have live processes with
-the expected commands. The current cell is visual_dropout_30-seed73; both
-temporal-shift cells remain. No partial held-out quality result was inspected.
+the expected commands. The current cell is audio_shift_plus1-seed13, the final
+confirmation cell. No partial held-out quality result was inspected.
 
 The original paused sweep was separately rechecked on 28 September: all 830
 feature-cache records and all 540 files for its 270 trial-cell results match
@@ -214,3 +214,23 @@ The working tree was clean before this status-only documentation update.
 This is a verified wait on an advancing experiment, not a blocker.
 Continue the existing worker and guarded report/causal/test queues without
 duplication. All remaining P0 tasks and the October 31 deadline remain in force.
+
+## Continuous report correction during the verified wait
+
+Commit 60db8b4 corrects the continuous report's latency label: encoders are
+preloaded, but no separate audio/image inference warm-up occurs, so first-use
+transients remain in the measurements. It also draws saved percentile interval
+endpoints directly, without requiring the point estimate to lie inside them.
+The thesis measurement description and decision log document both changes.
+
+Nine existing report/resume/statistics checks passed in 1.38 seconds with
+14 known deprecation warnings. An artificial off-center interval fixture
+rendered correctly and its PNG was visually checked; it is not experiment
+evidence. All 11 frozen prediction-source hashes still match. No runner,
+parameter, input, metric calculation or completed result changed.
+
+During this verified wait, the final dropped-frame realization and first
+temporal-shift cell completed. The final shift cell is live, with both existing
+queues still waiting and no partial held-out quality inspected. Continue the
+same experiment and queues, then review the full reports. The goal remains
+active and incomplete with the same P0 scope and October 31 deadline.
