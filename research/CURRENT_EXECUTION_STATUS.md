@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T03:18:39.340059+00:00. Research and the platform goal tracker are
+Recorded 2026-09-28T04:11:19.666847+00:00. Research and the platform goal tracker are
 active. The historical pause text in the goal objective was superseded by the
 user's explicit resume. Do not pause or mark completion on that old text.
 
@@ -12,7 +12,7 @@ user's explicit resume. Do not pause or mark completion on that old text.
 | Post-confirmation CPU queue | waiting | 14064 | results/processed/queues/queue-20260928T024731318464.json |
 | Frozen test continuation | waiting | 1612 | results/processed/queues/core-test-20260928T024821574978.json |
 
-Current confirmation: 15/28 cells complete, 339 eligible clips and 11 groups.
+Current confirmation: 18/28 cells complete, 339 eligible clips and 11 groups.
 This is a point-in-time count; inspect progress.json and the live process
 before deciding whether to wait, resume or start another job.
 
@@ -122,3 +122,23 @@ the next P0 execution remains waiting on the confirmed-live main worker.
 
 No raw continuous, AVE transfer, LanguageBind GPU, frozen mechanism or ablation
 block has started. Do not launch competing GPU work during the current matrix.
+
+## Verified wait through 18 completed cells
+
+At 2026-09-28T04:11:19.666847+00:00 the same confirmation process (PID 9044,
+session 53110) is verified live with the expected command. It has 18/28 cells,
+198 trial-cell results and 396 indexed trial files; all those file hashes pass.
+Severe blur and occlusion_30-seed13 completed during the monitored wait.
+The worker is now processing occlusion_30-seed37.
+
+Both existing queue processes remain live and waiting with zero stages started:
+PID 14064 (post-confirmation reports/causal replay) and PID 1612 (guarded frozen
+test continuation). No worker was restarted, no additional experiment was
+launched, no frozen setting changed and no partial held-out metric was inspected.
+The working tree was clean before this status-only documentation update.
+
+This goal turn is a verified wait on a live experiment, not a blocker.
+Continue monitoring the same handles. Let the existing queues execute the
+full confirmation reports/causal replay and required frozen test replication.
+Do not duplicate them. The remaining P0 sequence and October 31 deadline are
+unchanged; the research goal remains active and incomplete.
