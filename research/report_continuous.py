@@ -28,6 +28,43 @@ def validate_collection(records,allow_partial=False):
     if not complete and not allow_partial:raise ValueError("Full report requires both orders and all declared profile seeds")
     return complete
 
+def validate_payload(record,metrics,diagnostics,predictions):
+    """Require all declared groups, heads, clip slices and timing records."""
+    from research.continuous_resume import validate_progress
+    config=record["config"];spec=config["stream_spec"]
+    groups=spec["streams"][:config["limit_streams"]] if config.get("limit_streams") else spec["streams"]
+    ids=[g["stream_id"] for g in groups]
+    clips=[clip for g in groups for clip in g["clip_ids"]]
+    if not groups or len(ids)!=len(set(ids)) or len(clips)!=len(set(clips)) or any(len(g["clip_ids"])!=10 for g in groups):
+        raise ValueError("Invalid declared stream grouping")
+    population=record["dataset_population"]
+    if len(population)!=len(clips) or {r["clip_id"] for r in population}!=set(clips):
+        raise ValueError("Stream groups do not match the recorded population")
+    if len({r["source_id"] for r in population})!=len(population):
+        raise ValueError("Repeated sources need a different stream-cluster protocol")
+    progress={"completed_streams":len(predictions["stream_artifacts"]),
+        "stream_artifacts":predictions["stream_artifacts"],
+        **{k:metrics[k] for k in ("per_stream","per_clip","transition_events","transition_summaries")},
+        **{k:diagnostics[k] for k in ("timings","replay_wall_timings","source_open_timings")}}
+    completed=validate_progress(progress,groups,config["order"])
+    if completed!=set(ids) or metrics["n_streams"]!=len(groups):
+        raise ValueError("Completed report is missing a declared stream group")
+    return {g["stream_id"]:(g["clip_ids"] if config["order"]=="forward" else list(reversed(g["clip_ids"]))) for g in groups}
+
+
+def validate_observations(rows,clips):
+    from research.stream_records import unpack_prefix
+    models={"A4","A5","A4_oracle_reset","A5_oracle_reset"}
+    if len(rows)!=100:raise ValueError("Incomplete immutable stream emission log")
+    for t,row in enumerate(rows):
+        if (row["emission_time"],row["source_clip"],row["source_bin"])!=(t+1,clips[t//10],t%10):
+            raise ValueError("Misordered immutable stream emissions")
+        if set(row["models"])!=models:raise ValueError("Missing or unexpected stream model output")
+        observation=unpack_prefix(row["prefix_inputs"])
+        if observation["emission_time"]!=row["emission_time"]:
+            raise ValueError("Prefix and output emission timestamps differ")
+
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument("--runs",nargs="+",required=True)
     parser.add_argument("--allow-partial",action="store_true",help="Label incomplete integration reports explicitly")
@@ -44,7 +81,9 @@ def main():
         predictions=json.loads((path/"predictions.json").read_text(encoding="utf-8"))
         _,errors=verify_child_artifacts(path,predictions)
         if errors:raise ValueError(errors)
-        identity={"run_id":record["run_id"],"sha256":sha256(path/"run.json"),"profile":profile,"order":order,"seed":seed}
+        expected_streams=validate_payload(record,metrics,diagnostics,predictions)
+        identity={"run_id":record["run_id"],"sha256":sha256(path/"run.json"),"profile":profile,"order":order,"seed":seed,
+                  "verified_stream_groups":sorted(expected_streams)}
         identities.append(identity)
         for row in metrics["per_stream"]:
             quality[profile].append(row|{"replicate":replicate})
@@ -72,6 +111,7 @@ def main():
         for item in predictions["stream_artifacts"]:
             key=(profile,order,seed,item["stream_id"])
             observations[key]=[json.loads(line) for line in (path/item["path"]).read_text(encoding="utf-8").splitlines()]
+            validate_observations(observations[key],expected_streams[item["stream_id"]])
         identity["model_load_seconds"]=diagnostics["model_load_seconds"]
         identity["source_open_total_seconds"]=sum(r["seconds"] for r in diagnostics["source_open_timings"])
         identity["peak_gpu_allocated_bytes"]=diagnostics["peak_gpu_allocated_bytes"]
@@ -116,6 +156,8 @@ def main():
                     rows,"A4","A5",metric,sorted(expected_staged))})
     report_id="continuous-"+hashlib.sha256(json.dumps(sorted((r["run_id"],r["sha256"]) for r in identities)).encode()).hexdigest()[:16]
     report={"source_runs":identities,"complete_declared_protocol":complete,"split":loaded[0][0]["config"]["split"],
+        "generator_sha256":sha256(__file__),
+        "payload_validation":"Declared complete groups, four models, ten clip slices, 100 ordered emissions and complete timing/transition indices verified for every run",
         "quality_comparisons":comparisons,"timing_per_stream":timing,"memory_per_stream":memory,
         "transition_summaries":transition,"recovery":recovery,"recovery_comparisons":recovery_comparisons,
         "recovery_excluded_groups_missing_restored_replicates":recovery_excluded,

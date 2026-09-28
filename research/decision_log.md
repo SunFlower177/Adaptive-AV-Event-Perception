@@ -1066,3 +1066,36 @@ core-test-20260928T024821574978.json under results/processed/queues/.
 They use the dated 20260928 specs and retain the original scientific gates.
 The platform goal tracker is active. CURRENT_EXECUTION_STATUS.md is the
 authoritative operational handoff; old dated status records are historical.
+
+## 2026-09-28: complete-stream reporting validation and recovery definitions
+
+Before any raw continuous evaluation, report_continuous now verifies every
+declared stream group, exact clip/source coverage, all four model records,
+ten clip slices, 100 ordered emissions, component/wall/source-open timings
+and transition-head summaries. It also validates packed prefix causality and
+matching input/output emission timestamps. A complete set of eight run headers
+alone is insufficient evidence of complete evaluation. Reports record the
+generator hash and verified groups. No predictive source, frozen scalar,
+runner or completed experiment changed.
+
+Nine targeted continuous-report/resume/statistics tests pass in 1.40 seconds
+(14 existing Matplotlib/pyparsing deprecation warnings), including rejection
+of missing groups/timings/head records and truncated/reordered emission logs.
+Log: results/logs/stream-report-validation-tests-20260928.log.
+The last full-suite count remains 128; this is a targeted follow-up.
+
+Audited frozen mechanism channels against the deployed A2 path: reliability
+and temporal similarity are computed over full-vocabulary scores before the
+fixed clean candidate mask. No mismatch was found. This protocol uses only
+clean/noise/blur observations with both modalities physically available;
+it does not establish equivalence for missing-modality mechanism interventions.
+
+Recovery estimands differ deliberately and must be labeled. The inherited
+short-clip effect_metrics reports joint decision/threshold recovery after the
+last mismatch, censored if no recovered end bin is observed. Real bursts are
+eligible only with at least three fully input-restored bins, including the
+previous embeddings. That eligibility rule does not require three recovered
+model-state bins. Continuous paired_recovery separately reports decision and
+threshold recovery and requires at least three remaining recovered bins with
+no later mismatch. Neither finite horizon proves permanent recovery. Preserve
+the short-clip rule and its earlier results; do not silently pool these measures.
