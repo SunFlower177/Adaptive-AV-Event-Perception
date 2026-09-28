@@ -1052,3 +1052,17 @@ Create fresh dated follow-up specs pointing to the resumed run and new queue
 journal. Preserve the original interrupted queue specs and records. Continue
 to the frozen test block after the same full-confirmation report/integrity
 gates; no parameter selection, new grid or optional study is introduced.
+
+## 2026-09-28: verified resumption is executing
+
+Resumed run matrix-llp-confirmation-20260928T024627560649 is live and has
+13/28 confirmation cells complete. All 132 inherited trial-cell entries and
+264 copied files match the interrupted parent. The recovered thirteenth cell
+used 315 segment-cache hits and encoded only
+24 missing segments.
+
+Fresh live follow-up records are queue-20260928T024731318464.json and
+core-test-20260928T024821574978.json under results/processed/queues/.
+They use the dated 20260928 specs and retain the original scientific gates.
+The platform goal tracker is active. CURRENT_EXECUTION_STATUS.md is the
+authoritative operational handoff; old dated status records are historical.

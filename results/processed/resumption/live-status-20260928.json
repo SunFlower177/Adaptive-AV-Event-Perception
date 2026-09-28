@@ -1,0 +1,44 @@
+{
+  "completed_confirmation_cells": 13,
+  "completion": false,
+  "copied_complete_cells": 12,
+  "copied_trial_cells": 132,
+  "copied_trial_files_verified": 264,
+  "goal_tracker_status": "active",
+  "interrupted_parent": "matrix-llp-confirmation-20260925T073854199922",
+  "last_terminal_integrity": {
+    "errors": 0,
+    "indexed_children": 9056,
+    "legacy_without_original_output_hashes": 66,
+    "records": 78
+  },
+  "next_block": "Full confirmation reports and causal replay, then frozen 947-clip test via guarded continuation",
+  "no_completed_experiment_rerun": true,
+  "no_heldout_quality_metrics_inspected_by_agent": true,
+  "recorded_utc": "2026-09-28T02:50:49.334147+00:00",
+  "recovered_cell_new_segment_encodings": 24,
+  "recovered_cell_segment_cache_hits": 315,
+  "research_state": "executing",
+  "resumed_run": "matrix-llp-confirmation-20260928T024627560649",
+  "total_cells": 28,
+  "workers": [
+    {
+      "alive": true,
+      "path": "results/raw/matrix-llp-confirmation-20260928T024627560649/run.json",
+      "process_id": 9044,
+      "status": "running"
+    },
+    {
+      "alive": true,
+      "path": "results/processed/queues/queue-20260928T024731318464.json",
+      "process_id": 14064,
+      "status": "waiting"
+    },
+    {
+      "alive": true,
+      "path": "results/processed/queues/core-test-20260928T024821574978.json",
+      "process_id": 1612,
+      "status": "waiting"
+    }
+  ]
+}

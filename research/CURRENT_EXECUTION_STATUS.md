@@ -1,80 +1,84 @@
-# Current execution status: 25 September 2026
+# Current execution status: 28 September 2026
 
-Recorded 2026-09-25T08:14:23.614364+00:00. This is a live handoff, not a pause or completion checkpoint.
+Recorded 2026-09-28T02:50:49.334147+00:00. Research and the platform goal tracker are
+active. The historical pause text in the goal objective was superseded by the
+user's explicit resume. Do not pause or mark completion on that old text.
 
-The original checkpoint 731625a, its tag and 270 legacy trials remain preserved.
-The original 830 feature caches passed resumption checks and were reused.
-The baseline and component development robustness matrices are complete.
-All scalar choices are frozen; development evidence does not support promoting
-A1/A2/A3 or A5 over their strongest applicable controls. Held-out quality
-conclusions remain pending. Do not retune from confirmation or test results.
+## Current workers
 
-## Running and queued work
-
-Confirmation run: matrix-llp-confirmation-20260925T073854199922, 2/28 cells complete,
-22 saved method/cell artifacts, 339 eligible clips.
-Only this worker uses the GPU. Read its current progress/log rather than
-treating the point-in-time counts in this document as a live dashboard.
-
-| Worker | Recorded state | PID | Artifact |
+| Worker | State | PID | Record |
 | --- | --- | ---: | --- |
-| Confirmation encoder matrix | running | 17612 | results/raw/matrix-llp-confirmation-20260925T073854199922/run.json |
-| Post-confirmation CPU reports/replay | waiting | 14248 | results/processed/queues/queue-20260925T074833558437.json |
-| Frozen test continuation | waiting | 25668 | results/processed/queues/core-test-20260925T080504242528.json |
+| Resumed confirmation matrix | running | 9044 | results/raw/matrix-llp-confirmation-20260928T024627560649/run.json |
+| Post-confirmation CPU queue | waiting | 14064 | results/processed/queues/queue-20260928T024731318464.json |
+| Frozen test continuation | waiting | 1612 | results/processed/queues/core-test-20260928T024821574978.json |
 
-The CPU queue waits for the entire confirmation matrix, then produces main,
-duration, shift-boundary and reliability reports, frozen causal replay/report
-and integrity checks. The second queue waits for all of those stages and
-records the primary interval signs and clean tradeoffs without automatic
-method promotion. It then runs the fixed 947-clip test matrix, its reports and
-CPU-only causal comparison. Failure stops a queue with logs preserved.
+Current confirmation: 13/28 cells complete, 339 eligible clips and 11 groups.
+This is a point-in-time count; inspect progress.json and the live process
+before deciding whether to wait, resume or start another job.
 
-Do not launch another copy while these processes are alive. The test driver
-uses an OS lock and checks for matching complete/live/stopped runs. Existing
-complete runs are reused, and stopped cells pass strict resume checks.
-Its completion journal records the exact new test and causal run IDs.
+The prior producer and both waiting queues had absent PIDs and stale status
+records. Their cause and actual termination time are unknown. Original records
+are copied and hashed under results/processed/resumption/orphan-20260928T024210920017/.
+They are marked interrupted with discovery time distinguished from stop time.
+
+Twelve completed cells were verified and copied, preserving 132 trial cells
+and 264 trial files byte-for-byte. The recovered thirteenth cell completed
+with 315/339 segment-cache hits and only
+24 missing segment encodings. Its 8,326 previously catalogued
+interval caches remain available. No completed benchmark was rerun.
+
+## Commands and logs
+
+Do not run these launch commands while their workers are alive.
+
+    .venv/Scripts/python.exe -m research.evaluate_matrix --component-freeze configs/frozen/components.json --split confirmation --population configs/llp_confirmation_annotation_valid.json --condition-scope robust --resume-from matrix-llp-confirmation-20260925T073854199922
+    .venv/Scripts/python.exe -m research.followup_queue --spec configs/after_resumed_confirmation_20260928.json
+    .venv/Scripts/python.exe -m research.core_continuation --spec configs/continue_frozen_llp_test_20260928.json
 
 Logs:
 
-- results/logs/frozen-confirmation-eligible-matrix-20260925.log
-- results/logs/after-eligible-confirmation-queue-20260925.log
-- results/logs/core-test-continuation-20260925.log
+- results/logs/frozen-confirmation-resumed-20260928.log
+- results/logs/after-resumed-confirmation-queue-20260928.log
+- results/logs/core-test-continuation-20260928.log
 
-The original failed 340-clip confirmation is retained. The eligible clean
-cell used 339/339 segment-cache hits and 10,222/10,222 interval-cache hits.
-Do not re-encode these arrays or discard the earlier failed run.
+The CPU queue waits for the entire confirmation matrix, then produces primary,
+duration, shift-boundary and reliability reports, frozen causal replay/report
+and integrity checks. The test driver waits for that full queue, records the
+primary interval signs and clean tradeoffs without automatic method promotion,
+and runs the frozen 947-clip test matrix and its reports/causal comparison.
+It reuses completed matching runs and resumes stopped cells through strict checks.
+Failures preserve their logs and halt dependent stages.
 
-## Data, reproducibility and outstanding work
+## Evidence and remaining work
 
-LLP media availability: 166/340/950 development/confirmation/test clips.
-Scoring eligibility: 166/339/947, after the already documented strict-label
-validation amendment. All 25 classes have strong audio/visual/joint coverage
-in each eligible split. Duration-and-annotation sensitivities: 157/330/922.
-Continuous complete groups: 15/32/88, without regrouping or replacements.
-AVE: 402 canonical test clips, with the frozen 394-clip overlap sensitivity.
+Baseline/component development robustness matrices are complete. Current
+development evidence does not support promoting A1/A2/A3 or A5 over the strongest
+applicable controls. No held-out quality result has yet been inspected by the
+agent. Do not change scalars from confirmation/test results.
 
-Latest integrity check: 77 terminal records, 8,768 indexed children,
-zero errors. Sixty-six legacy records lack original output hashes. Frozen
-inference/evaluation/streaming source bytes still match their freezes.
-Last full suite: 128 passed. Subsequent targeted queue, stratum and continuation
-checks passed; no newer full-suite count is asserted.
+LLP media availability is 166/340/950 development/confirmation/test clips.
+Scoring eligibility is 166/339/947; all 25 classes have strong audio/visual/joint
+coverage in each eligible split. Duration-and-annotation sensitivities contain
+157/330/922 clips. Continuous complete groups are 15/32/88, with no regrouping
+or replacements. AVE has 402 canonical clips and a 394-clip overlap sensitivity.
 
-After the core test block, proceed in P0 order:
+Latest terminal integrity audit: 78 records, 9,056 indexed artifacts, zero
+errors. Sixty-six legacy records lack original output hashes. Frozen predictive
+source bytes remain unchanged. Last full suite: 128 passed; subsequent targeted
+checks passed. No newer full-suite count is claimed. No environment packages,
+GPU driver or CUDA installation changed.
 
-1. Review complete confirmation/test/causal reports and clean tradeoffs.
-2. Run raw continuous development smoke, then the declared eight-run 32-group
-   confirmation protocol with frozen A4/A5 settings and annotation-valid groups.
-3. Complete 402-clip representative AVE and time-boxed LanguageBind confirmation.
-4. Complete frozen 339-clip mechanism replication and required ablations using
-   the annotation-valid derived protocol files. Preserve negative outcomes.
-5. Complete historical 947-clip A0-release/A0-fixed reporting, final intervals,
-   tables/figures, hypothesis audit, thesis/report and exact-byte local archive.
+After the complete test block:
 
-The goal's platform metadata still reports paused. A prior asynchronous
-request asks for the user/system Resume control because the available goal
-API has no reactivation operation. The explicit user resume authorizes this
-work and no workers have been paused. Automatic agent turns after the current
-turn require the platform control; the journaled processes are already running.
+1. Review confirmation/test/causal evidence and clean tradeoffs.
+2. Run raw continuous development smoke, then the fixed eight-run 32-group
+   confirmation protocol; measure latency, bounded memory and censored recovery.
+3. Complete representative AVE and time-boxed LanguageBind confirmation.
+4. Run frozen mechanism replication and required ablations using the
+   annotation-valid derived protocols.
+5. Complete historical A0-release/A0-fixed test reporting, final tables/figures,
+   hypothesis audit, thesis/report and exact-byte local archive.
 
-October 31 remains the deadline. P0 precedes P1/P2. No new grid, learned gate,
-OV-AVEBench acquisition or publication/novelty claim has been introduced.
+Checkpoint 731625a, its tag, the 270 original trials and the recovered initial
+830 feature caches remain preserved. The deadline is October 31. P0 precedes
+P1/P2; the goal is incomplete.
