@@ -910,3 +910,39 @@ Regenerate with additional explicit complete reports after the main block:
 
 The generated development table confirms the existing negative/inconclusive
 findings without changing frozen settings or the next experiment.
+
+## 2026-09-28: strong-label availability sensitivity
+
+Completed a label-only audit comparing the declared and acquired LLP populations
+under the same strict interval eligibility. No predictions, feature extraction,
+acquisition, reweighting or model selection were used. Existing weak-label
+availability and eligible-population coverage reports remain unchanged.
+
+- development: 200 declared eligible, 166 acquired eligible; largest absolute class/head prevalence shift is audio Baby_cry_infant_cry, -2.693 percentage points.
+- confirmation: 448 declared eligible, 339 acquired eligible; largest absolute class/head prevalence shift is audio Speech, -2.276 percentage points.
+- test: 1196 declared eligible, 947 acquired eligible; largest absolute class/head prevalence shift is visual Chicken_rooster, -1.026 percentage points.
+
+See the generated [strong-availability table](../results/tables/llp-strong-availability.md),
+full-precision JSON and class CSVs. It also reports positive class-bins per clip,
+positive clip prevalence and maximal within-clip event-duration distributions
+for audio, visual and joint annotations. Event duration weights events; other
+means weight clips. Metadata for unavailable clips enables this descriptive
+comparison but does not identify their unobserved model performance.
+
+The planned test reference has 1,196 annotation-eligible clips rather than
+1,200: four declared clips contain invalid intervals, including one unavailable
+clip. This does not change the acquisition count of 950/1,200, the 250 failed
+acquisitions, or the scored 947 clips. No declared ID or frozen population changed.
+All classes remaining represented is insufficient to claim representative
+sampling; similar aggregate occupancy does not remove class-specific shifts.
+No random-missingness assumption or population-performance correction follows.
+
+Command:
+
+    .venv/Scripts/python.exe -m research.audit_annotation_availability
+
+Two targeted tests pass, covering multimodal intersection,
+separate clip event boundaries, duration/count consistency and empty-event
+versus empty-population behavior. Logs are
+results/logs/strong-annotation-availability-20260928.log and
+results/logs/strong-annotation-availability-tests-20260928.log.

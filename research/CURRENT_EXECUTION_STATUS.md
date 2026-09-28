@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T03:10:14.889578+00:00. Research and the platform goal tracker are
+Recorded 2026-09-28T03:18:39.340059+00:00. Research and the platform goal tracker are
 active. The historical pause text in the goal objective was superseded by the
 user's explicit resume. Do not pause or mark completion on that old text.
 
@@ -12,7 +12,7 @@ user's explicit resume. Do not pause or mark completion on that old text.
 | Post-confirmation CPU queue | waiting | 14064 | results/processed/queues/queue-20260928T024731318464.json |
 | Frozen test continuation | waiting | 1612 | results/processed/queues/core-test-20260928T024821574978.json |
 
-Current confirmation: 14/28 cells complete, 339 eligible clips and 11 groups.
+Current confirmation: 15/28 cells complete, 339 eligible clips and 11 groups.
 This is a point-in-time count; inspect progress.json and the live process
 before deciding whether to wait, resume or start another job.
 
@@ -103,3 +103,22 @@ confirmation/report/causal/test continuation. Do not duplicate the workers.
 After the complete held-out block, append its explicit saved report paths
 to the report_primary_evidence command and review task-level evidence before
 starting the raw continuous protocol.
+
+## Annotation-only progress, 28 September
+
+At 2026-09-28T03:18:39.340059+00:00, the confirmation worker is verified live and has
+15/28 cells complete. The 330 indexed trial files pass
+hash checks. The worker has entered visual blur after completing silence.
+Dependent confirmation/causal/test queues retain the same specs and order.
+
+A separate label-only audit now compares declared versus acquired populations
+under common strict annotation eligibility. Generated results:
+results/tables/llp-strong-availability.md and
+results/processed/populations/strong-annotation-availability.json.
+Two targeted tests pass. It documents class-specific availability shifts without
+estimating missing-video performance, rerunning inference, changing populations
+or selecting a method. The latest goal turn therefore made research progress;
+the next P0 execution remains waiting on the confirmed-live main worker.
+
+No raw continuous, AVE transfer, LanguageBind GPU, frozen mechanism or ablation
+block has started. Do not launch competing GPU work during the current matrix.

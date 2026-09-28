@@ -328,3 +328,14 @@ recovered model-state observations. Continuous-stream recovery uses a stricter
 three-observation recovered suffix, no subsequent mismatch, and separate
 decision and threshold measures. Report these separately. Neither is a
 guarantee beyond the observed horizon.
+
+## Availability sensitivity beyond weak labels
+
+The [generated strong-label audit](../results/tables/llp-strong-availability.md)
+compares the declared and acquired populations using the same strict annotation
+eligibility. It reports event occupancy, within-clip run duration and per-class
+modality prevalence, including metadata for unavailable media. Overall occupancy
+and duration can remain similar while particular classes become underrepresented.
+These finite-population summaries neither establish random missingness nor
+identify model-performance bias on unavailable videos. No reweighting, replacement,
+selection or additional exclusion follows from this descriptive audit.

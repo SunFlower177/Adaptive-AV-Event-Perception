@@ -213,3 +213,12 @@ containing zero do not prove equivalence or noninferiority. In particular,
 structural boundedness, proxy-score improvements or uncertain clean harm alone
 cannot establish that an adaptive method is preferable. Mechanism, static
 controls, frozen transfer and the required streaming evidence remain necessary.
+
+## Strong-label availability sensitivity
+
+A further annotation-only comparison reports class-specific prevalence shifts
+between declared and acquired eligible populations, alongside event occupancy
+and duration. See the [generated table](../results/tables/llp-strong-availability.md).
+This documents a limitation of accessible-media evaluation, not an estimate of
+the missing videos' model performance. It introduces no new exclusion, replacement,
+weighting or test-based model choice.
