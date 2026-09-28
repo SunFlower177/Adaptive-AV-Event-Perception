@@ -748,3 +748,28 @@ successful extraction constitutes a scientific review. The five generated
 page PNGs match the visually inspected images byte-for-byte. Original PDFs
 and extracted text stay in ignored local cache; they are not redistributed
 as project-authored output. All 101 experiment packages were verified unchanged.
+
+## 28 September: frozen mechanism and ablation readiness verified
+
+Both --check-only commands passed against the completed 339-clip confirmation
+parent. The frozen mechanism validates five rules and two raw bursts. The
+required A2 ablation validates five condition/seed cells and eight trials;
+anchor, analytically inactive outer threshold clipping, and matched static
+threshold results will be copied from the parent. The other five factors
+reuse segment arrays but may require previously unseen verifier intervals.
+
+    .venv/Scripts/python.exe -m research.frozen_mechanism --parent-run matrix-llp-confirmation-20260928T024627560649 --protocol configs/mechanism_confirmation_annotation_valid_protocol.json --check-only
+    .venv/Scripts/python.exe -m research.ablation_matrix --parent-run matrix-llp-confirmation-20260928T024627560649 --group A2 --protocol configs/ablation_annotation_valid_protocol.json --check-only
+
+Protocols match the versions archived before confirmation. Source outputs,
+population, checkpoints and required saved arrays validate. No encoder was
+called and neither experiment has started. Preserve the integrated mechanism
+runner rather than create a separate synthetic-only experiment while waiting.
+The existing test/report block retains the GPU; subsequent P0 order is unchanged.
+A3's conditional ablation repeat is not triggered by current incremental
+evidence; its primary test comparisons still run.
+
+Readiness results, commands and hashes:
+results/processed/frozen-followup-readiness-20260928.json. Logs:
+results/logs/frozen-mechanism-preflight-20260928.log and
+results/logs/frozen-ablations-preflight-20260928.log.

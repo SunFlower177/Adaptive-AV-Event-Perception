@@ -1,0 +1,69 @@
+{
+  "a3_ablation_decision": "Conditional repeat not triggered by current incremental evidence; main A3 comparisons retained",
+  "execution_order": "Existing frozen test/report block, raw continuous protocol, AVE, representative LanguageBind, then mechanism/required ablations",
+  "parent_run": "matrix-llp-confirmation-20260928T024627560649",
+  "parent_run_sha256": "b7289e808935d7a3eca1f93303cd4552113a51f11a4e2e1da0420f3ff8cc248d",
+  "preflights": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.frozen_mechanism",
+        "--parent-run",
+        "matrix-llp-confirmation-20260928T024627560649",
+        "--protocol",
+        "configs/mechanism_confirmation_annotation_valid_protocol.json",
+        "--check-only"
+      ],
+      "log": "results/logs/frozen-mechanism-preflight-20260928.log",
+      "log_sha256": "62e957ff11efcf1cc583ef4b21bec577133cf79b99dd340e514ed27824059350",
+      "name": "mechanism",
+      "protocol": "configs/mechanism_confirmation_annotation_valid_protocol.json",
+      "protocol_sha256": "7637749fa5b7ef2c3a939b7d1ba3d962d6313171d65bba1bb731a482f4eae348",
+      "result": {
+        "bursts": 2,
+        "clips": 339,
+        "encoder_inference": false,
+        "reused_clips": 0,
+        "rules": 5,
+        "valid": true
+      },
+      "source_sha256": "dd655f5848c8203bf8013f3783dd0015a8b4dfb05f9b8ac4c4e0de90a4b6956f"
+    },
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.ablation_matrix",
+        "--parent-run",
+        "matrix-llp-confirmation-20260928T024627560649",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json",
+        "--group",
+        "A2",
+        "--check-only"
+      ],
+      "log": "results/logs/frozen-ablations-preflight-20260928.log",
+      "log_sha256": "53f65970a9c995692b8442107e573165f41a47aeb10b808c6072a0cca0204807",
+      "name": "A2 ablations",
+      "protocol": "configs/ablation_annotation_valid_protocol.json",
+      "protocol_sha256": "88e558a99beb7148d9cee9b3ffb160eac3383f136e3c07d0e53f403649bb6a44",
+      "result": {
+        "cells": 5,
+        "clips": 339,
+        "copied_trials": [
+          "anchor",
+          "without_outer_threshold_clip",
+          "matched_static_threshold"
+        ],
+        "encoder_inference": false,
+        "reused_cells": 0,
+        "trials": 8,
+        "valid": true
+      },
+      "source_sha256": "f9ad328f3158274330aae81958748a51f2fcf6543a8ee39aa0a008bf2626f83f"
+    }
+  ],
+  "recorded_utc": "2026-09-28T08:42:53.456710+00:00",
+  "scope": "Input/protocol/identity checks only; neither experiment launched; no benchmark score analysis"
+}

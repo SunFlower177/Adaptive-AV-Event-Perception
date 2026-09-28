@@ -1342,3 +1342,11 @@ are absent from its normal import path. A local UTF-8 stdout setting resolved
 the first PDF text-display attempt's cp932 UnicodeEncodeError. No research
 experiment failed or was restarted. Dependency pins, reader command, completed
 logs and primary-source hashes are recorded.
+
+## 2026-09-28: keep the integrated mechanism protocol
+
+Both held-out follow-up preflights pass against the completed confirmation
+parent. No need to split or modify the registered mechanism study to fill
+GPU wait time. Three of eight A2 ablation arms reuse identical parent results;
+new verifier intervals remain possible for other arms. Preserve protocol,
+scalar settings, eligible population and P0 order. Actual runs are pending.

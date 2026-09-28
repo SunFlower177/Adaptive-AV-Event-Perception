@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T08:37:55.591775+00:00. The research goal is active and incomplete. The user's
+Recorded 2026-09-28T08:42:53.456710+00:00. The research goal is active and incomplete. The user's
 explicit resume supersedes the historical pause text in the platform objective.
 Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -14,7 +14,7 @@ Deadline: 31 October 2026. P0 first; no optional expansion.
 | Saved-output failure audit | completed | historical 5144 | results/processed/queues/queue-20260928T075329022649.json |
 
 The test has 1/28 completed cells, 947 clips and 11 frozen groups.
-Latest observed progress: {"cell": "noise_10db-seed13", "finished_clips": 221, "total": 947}.
+Latest observed progress: {"cell": "noise_10db-seed13", "finished_clips": 311, "total": 947}.
 This is a point-in-time observation; verify the process and current progress
 before taking action. No partial test quality has been inspected.
 
@@ -117,6 +117,15 @@ or experiment follows. Sources, hashes and selected-page visual QA are recorded
 in results/processed/literature-review-20260928.json. Optional PDF readers
 reside only in .tools/pdf-review; all 101 experiment packages and 11 frozen
 semantic sources are unchanged.
+
+## Frozen follow-up readiness
+
+Mechanism preflight passes 339 clips, five rules and two bursts. Required A2
+ablation preflight passes 339 clips, five cells and eight trials, including
+three arms that copy identical parent results. No encoder ran; neither study
+has started. Exact commands/hashes are in
+results/processed/frozen-followup-readiness-20260928.json. No synthetic-only
+protocol split or conditional A3 ablation is introduced.
 
 ## Exact next action
 
