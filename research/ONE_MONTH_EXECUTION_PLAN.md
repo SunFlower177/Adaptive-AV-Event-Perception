@@ -591,3 +591,13 @@ all inherited cells remain preserved. Complete frozen test replication before
 raw continuous replay; AVE, representative LanguageBind, frozen mechanism,
 required ablations and final reporting/archive remain P0. No P1/P2 expansion.
 See the generated primary evidence table and the current decision-log entry.
+
+## 28 September: P0 failure analysis advanced during independent test
+
+Completed saved-output confirmation comparisons, clean stage attribution,
+verifier-mode reconstruction, per-class/duration diagnostics and selected
+positive/negative figures. Preserve the causal aggregation tradeoff and the
+explicit report-metadata erratum. This advances P0 analysis without competing
+GPU inference or inspecting partial test quality. Remaining task order and
+the 31 October deadline are unchanged; raw continuous work follows the frozen
+test/report block. No innovation is promoted.

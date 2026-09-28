@@ -1,0 +1,25 @@
+{
+  "actual_storage": "LLP matrix trial metrics.json contains ten original per-video-averaged metrics; pooled class-bin/event counts and F1 are separate diagnose_run outputs",
+  "affected_reports": [
+    {
+      "corrected": "Original per-video metrics are averaged per cell; dataset-pooled counts and metrics require separate saved-prediction diagnostics",
+      "field": "notes[3]",
+      "original": "Dataset-micro F1 is stored per cell but is not falsely inferred from mean per-video F1",
+      "path": "results/processed/evaluation/matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1.json",
+      "sha256": "8f6ccd406ddeeb19f7c76cfb1d93e7f4335f8c5951cd7e50188270084d028c89"
+    },
+    {
+      "corrected": "Original per-video metrics are averaged per cell; dataset-pooled counts and metrics require separate saved-prediction diagnostics",
+      "field": "notes[3]",
+      "original": "Dataset-micro F1 is stored per cell but is not falsely inferred from mean per-video F1",
+      "path": "results/processed/evaluation/matrix-llp-confirmation-20260928T024627560649.json",
+      "sha256": "a05d9d1222d802e65aa5e71081b3b1a10d63a1f1f3583214b6c182011029fc9f"
+    }
+  ],
+  "future_generator_corrected": true,
+  "generator_after_sha256": "93d4e023ea04c31783f953c7a9a6b580ec2f4384dffebba1c0da5aa0806411a6",
+  "generator_before_sha256": "a5c1423aee4ec96460d40146cc4aea5ec891da8d7fbb62d000d4ab56b099b354",
+  "recorded_utc": "2026-09-28T08:10:30.183474+00:00",
+  "retuning": false,
+  "scope": "Metadata wording only; original source reports and numeric results remain byte-identical"
+}

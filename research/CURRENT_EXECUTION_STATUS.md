@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T07:40:12.574803+00:00. The research goal is active and incomplete. The user's
+Recorded 2026-09-28T08:14:17.504389+00:00. The research goal is active and incomplete. The user's
 explicit resume supersedes the historical pause text in the platform objective.
 Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -11,9 +11,10 @@ Deadline: 31 October 2026. P0 first; no optional expansion.
 | Frozen LLP test matrix | running | 12904 | results/raw/matrix-llp-test-20260928T072948119542/run.json |
 | Guarded test continuation | running | 1612 | results/processed/queues/core-test-20260928T024821574978.json |
 | Post-confirmation queue | completed | historical 14064 | results/processed/queues/queue-20260928T024731318464.json |
+| Saved-output failure audit | completed | historical 5144 | results/processed/queues/queue-20260928T075329022649.json |
 
 The test has 0/28 completed cells, 947 clips and 11 frozen groups.
-Latest observed progress: {"cell": "clean-seed13", "finished_clips": 171, "total": 947}.
+Latest observed progress: {"cell": "clean-seed13", "finished_clips": 781, "total": 947}.
 This is a point-in-time observation; verify the process and current progress
 before taking action. No partial test quality has been inspected.
 
@@ -76,6 +77,26 @@ results/processed/resumption/orphan-20260928T024210920017/.
 The interrupted confirmation's 12 cells were copied byte-identically; the
 partial thirteenth cell reused 315 segment caches and encoded only 24 missing.
 See the September 24 checkpoint and dated decision log for the full lineage.
+
+## Additional completed P0 failure analysis
+
+The 14-stage confirmation failure audit and clean A4/A5 supplementary diagnostics
+are complete. The consolidated source-derived table reports all three heads,
+original/pooled segment/event metrics, paired changes and selected gains/losses.
+All seven failure PNGs were inspected. Independent count identities and all
+14 queue log hashes pass; the prior 33-artifact confirmation review remains
+byte-identical. The new artifact index is
+results/processed/confirmation-failure-review-20260928.json.
+
+A5 improves clean pooled segment F1 but lowers the frozen original metric
+and pooled event F1. This post-hoc aggregation tradeoff does not change the
+primary outcome or A4 preference. Exact saved-array traces show proposal and
+verifier fallback sensitivity with both signs. They do not replace the frozen
+error-history mechanism experiment. No settings were changed.
+
+An explicit metadata erratum preserves two original report JSONs while
+correcting their claim about storage of pooled metrics; future wording is fixed.
+No completed prediction or statistical result was regenerated.
 
 ## Exact next action
 

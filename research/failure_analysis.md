@@ -359,3 +359,106 @@ evidence. The earlier exact-cache verifier examples remain development cases.
 The new confirmation diagnostic and its neutral, population-labeled plot are
 under results/processed/reliability and results/figures with the confirmation
 run ID. No encoder or final prediction was rerun.
+
+## 28 September: held-out saved-output failures and metric tradeoffs
+
+Completed a 14-stage CPU audit of the full confirmation matrices, followed by
+clean A4/A5 count/duration diagnostics. No encoder or new benchmark prediction
+ran. The paired-change reports cover all 28 conditions, retaining each
+condition separately; stage attribution, verifier mode counts and pooled
+diagnostics below are clean-only on 339 clips. These post-hoc analyses
+do not introduce a new confirmatory hypothesis or change frozen settings.
+The [generated evidence table](../results/tables/confirmation-failure-evidence-20260928.md)
+and JSON provide source hashes, full precision, all heads, selected traces and
+count consistency checks.
+
+A1 changes only 53 clean joint class-bins in 9 clips; audio and visual outputs
+are identical. It gains 10 true-positive bins and loses 2, adds 9 false-positive
+bins and removes 32. Across the repeated 28 cells, the joint gain/loss counts
+are 192/191. This is consistent with the near-zero primary family-mean effect,
+despite a favorable uncalibrated score surrogate. Repeated condition counts
+are descriptive and are not independent videos or additional sample size.
+
+For A0's joint head, candidate exclusion accounts for 30 target bins,
+stage-1 thresholds for 114, and verification removes 583
+additional target bins, yielding 727 final misses among 2695 targets.
+Verification also reduces false-positive bins from 14632 to
+1456 (removing 13176). This attribution does not establish that
+removing verification helps. A privileged candidate-mask oracle is a segment
+ceiling only, not a deployable method or event-F1 ceiling.
+
+All saved final outputs were reproduced exactly for 339 clips, five offline
+arms and three heads using existing arrays. Joint all-rejected fallback occurs
+in 92 clips for A0/A1/A3 and 93 for A2/static. No singleton/empty bypass occurs
+in any clean arm/head. Interval hashes were first durably catalogued during
+these audits; metadata/path checks and exact saved-output reconstruction do
+not retroactively create acquisition-time interval-hash provenance.
+
+### Selected cases include improvements and declines
+
+Cases were selected deterministically as the largest positive and negative
+change in original joint segment F1 among clips with joint targets, then clip
+ID. They illustrate mechanisms and do not estimate population frequency.
+Six comparison figures and the baseline worst-case figure were visually
+checked; the saved PNG and PDF versions are retained.
+
+- A1 decline, H74oGbW1sw8_10_20: the unchanged speech [7,10) score 0.767926
+  loses the all-rejected fallback to baby cry [8,9) at 0.819377. Two true bins
+  are lost; joint per-clip F1 changes by -80 points.
+- A1 improvement, -2YWkWhIVtQ_30_40: the motorcycle proposal expands from
+  [1,6) to [0,6) and its score falls from 0.801771 to 0.763805. The unchanged
+  car [0,10) score 0.792603 becomes the fallback. Ten true bins are recovered;
+  joint F1 changes by +100 points.
+- A2 decline versus matched static thresholds, CmjceF4lpVg_150_160:
+  helicopter [2,10) scores 0.798971 under static thresholds. A2 expands it to
+  [0,10), scoring 0.746792; car [7,9) at 0.788545 wins the fallback.
+  Eight true bins are lost and two false bins added (-88.889 points).
+- A2 improvement, 9jS1INXlQ1w_160_170: acoustic guitar expands from [0,9)
+  at 0.838460 to [0,10) at 0.923386, crossing the 0.85 verifier threshold.
+  The unchanged singing score 0.838719 had been the static fallback.
+  Joint F1 rises 12.531 points. This is an accepted-interval transition,
+  so not every difference is an all-rejected fallback effect.
+
+The static-control identity check confirms that it shares A2's fusion,
+normalization, anchors, candidates and verifier, differing only in the
+threshold update rule. A2 changes 42 clean joint bins in 10 clips: 9 true
+bins gained/12 lost and 13 false bins added/8 removed. These exact traces
+show proposal/verification sensitivity, not the full wrong-history failure
+chain; the frozen mechanism replication and ablations remain required.
+
+### Causal conservative tradeoff
+
+A5 removes many detections relative to A4. On clean clips the audio head loses
+448 true bins while removing 1,797 false bins; visual loses 241 while removing
+1,246. Neither adds a clean audio/visual positive bin. Joint changes gain
+13 true bins, lose 301, add 21 false bins and remove 816. The joint selected
+helicopter decline is -48.583 points, while 54Ool76D12Q_70_80 gains two
+true car bins and improves 40 points. Both directions are retained.
+
+| Head | A4 pooled segment F1 | A5 pooled segment F1 | A4 pooled event F1 | A5 pooled event F1 |
+| --- | ---: | ---: | ---: | ---: |
+| audio | 53.5754 | 57.1395 | 35.7208 | 32.0323 |
+| video | 54.5574 | 58.8729 | 34.9228 | 28.7093 |
+| combined | 60.0189 | 61.4245 | 42.6096 | 36.9284 |
+
+All three pooled segment F1 values improve, while all three original
+video-averaged segment F1 values and pooled event F1 values decrease. The
+aggregation changes the weighting of classes/videos, so no contradiction
+or primary-metric substitution follows. These supplemental values are
+descriptive without newly estimated intervals. The frozen primary comparison
+still favors A4; A5 may offer a different precision/recall operating point,
+but it is not promoted on a post-hoc estimand.
+
+Duration summaries report mean fraction of each target event's bins detected,
+not event-detection recall. The 1, 2-4 and 5-10 second bins vary in class/event
+composition and do not establish a monotone duration effect. Per-class and
+duration CSVs for A0/A1/A2/A3/A4/A5 accompany the source reports.
+
+### Reporting metadata erratum
+
+Two completed offline confirmation report JSONs incorrectly state that
+dataset-micro F1 is stored per cell. Actual matrix metrics contain the ten
+original LLP video-averaged metrics; dataset-pooled counts/F1 are separate
+diagnose_run outputs. The [erratum](../results/processed/reporting-errata-20260928.json)
+records the exact affected paths, hashes and field. Completed report bytes and
+all numerical results are unchanged. Future report-generator wording is fixed.

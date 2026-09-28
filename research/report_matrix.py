@@ -117,7 +117,7 @@ def main():
         "notes":["Realizations and conditions are averaged within video before resampling",
                  "Intervals condition on the declared noise assets, severity grid and realization seeds",
                  "Empty-event conventions follow each named metric implementation",
-                 "Dataset-micro F1 is stored per cell but is not falsely inferred from mean per-video F1",
+                 "Original per-video metrics are averaged per cell; dataset-pooled counts and metrics require separate saved-prediction diagnostics",
                  "Clean-only/representative conditions cannot establish full-matrix robustness",
                  "An AVE development-source overlap limits independence of transfer evidence"]}
     target=ROOT/"results/processed/evaluation"/(output_id+".json");write_json(target,report)

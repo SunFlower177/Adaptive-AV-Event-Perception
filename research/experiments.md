@@ -987,3 +987,14 @@ reliability/strata reports are generated from the complete records. See
 results/tables/primary-evidence.md and final_report.md for generated values.
 The independent 947-clip test is running under the original guarded driver.
 No raw continuous, AVE transfer, LanguageBind GPU or ablation block has started.
+
+## 28 September: saved-output confirmation failure analysis
+
+Completed the 14-stage confirmation_failure_audit_20260928 queue plus clean
+A4/A5 pooled-count and duration reports. Paired changes cover all 28 cells;
+stage attribution, verifier-mode counts, class/duration metrics and selected
+case figures are clean-only. No inference or new bootstrap was performed.
+The generated confirmation-failure-evidence-20260928 tables preserve both
+original and pooled metric aggregations and check count identities. Negative
+and positive cases remain visible; no result changes frozen configurations.
+The live 947-clip test is not partially analyzed.

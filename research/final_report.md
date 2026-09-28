@@ -202,7 +202,7 @@ the latest decision-log entry for exact identities and commands.
 ## Generated primary-comparison table
 
 The [primary-evidence table](../results/tables/primary-evidence.md) is generated
-directly from the complete saved development reports by
+directly from complete saved development and confirmation reports by
 research/report_primary_evidence.py. It presents the five offline primary
 contrasts and separate A5-minus-A4 contrast with clean-performance tradeoffs.
 No held-out result is included while its matrix is incomplete. Future complete
@@ -287,3 +287,26 @@ Transfer, continuous streams, mechanism controls and ablations remain required.
 Sources: [offline report](../results/processed/evaluation/matrix-llp-confirmation-20260928T024627560649.json),
 [causal report](../results/processed/evaluation/matrix-causal-confirmation-20260928T072631160958.json), and
 [score-stratum diagnostic](../results/processed/reliability/matrix-llp-confirmation-20260928T024627560649-trial-A1-strata.json).
+
+## 28 September: completed confirmation failure audit
+
+The [generated saved-output summary](../results/tables/confirmation-failure-evidence-20260928.md)
+reports exact paired changes, selected gains/losses, clean stage attribution
+and both original and pooled metrics. A1 changes only 9 clean joint-head clips;
+A2 versus matched static thresholds changes 10. Exact cached traces demonstrate
+that proposal-boundary changes can alter interval scores and fallback choices,
+with both improvements and declines. Verification removes many false positives
+alongside true positives, so these findings do not justify deleting it.
+
+A5's clean pooled segment F1 improves in all heads, while the original
+video-averaged segment metric and pooled event F1 decrease. This is an
+aggregation/precision-recall tradeoff; the frozen primary outcome and current
+A4 preference remain unchanged. Supplemental metrics have no new intervals.
+Selected examples are post-hoc illustrations, not prevalence estimates.
+See failure_analysis.md for exact counts, scores, intervals and limitations.
+
+A metadata erratum corrects the claim that pooled F1 was stored inside each
+matrix cell. It is stored only by separate count diagnostics. Original report
+bytes/hashes and all numbers are preserved:
+[erratum](../results/processed/reporting-errata-20260928.json).
+No new method revision, held-out tuning or experiment rerun occurred.

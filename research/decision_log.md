@@ -1293,3 +1293,22 @@ traces from exact arrays with encoders explicitly forbidden. No test quality
 is read, no new hyperparameters are evaluated, and no predictive source changes.
 This advances required P0 failure analysis while retaining the existing GPU
 sequence and the no-competing-workload rule for future live latency measurements.
+
+## 2026-09-28: exact confirmation failures; no change in method selection
+
+The 14-stage cache-only audit completed successfully. Additional clean A4/A5
+diagnostics expose an aggregation-dependent tradeoff: A5 improves pooled
+segment F1 while lowering the frozen primary and pooled event metrics.
+Retain both facts; do not substitute a favorable metric. A1/A2 proposal changes
+can produce large selected gains or losses through interval verification.
+Count checks pass across independent diagnostic outputs; all 339 x 5 x 3
+clean offline final head outputs reconstruct exactly from saved arrays.
+The selected examples do not establish failure prevalence or replace the
+controlled error-history experiments.
+
+Record the two inaccurate report-metadata notes in an explicit erratum;
+preserve the completed report bytes and hashes, and fix future wording only.
+The original 14-statistic/33-artifact confirmation review remains unchanged.
+No scalar/population/revision is changed, and no optional experiment is added.
+The live test remains the sole encoder workload. See failure_analysis.md,
+the generated confirmation-failure-evidence table and its source-hash index.
