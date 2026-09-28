@@ -1,0 +1,63 @@
+# Completion evidence map - 28 September 2026
+
+This is an interim map of the exact 17 criteria in
+[goal_objective.md](goal_objective.md), not a final completion audit.
+The project is active and incomplete. Existing tests, source reviews and
+partial populations support only their stated scopes. No row below changes
+the objective or promotes an innovation. The latest operational state and
+next commands remain in [CURRENT_EXECUTION_STATUS.md](CURRENT_EXECUTION_STATUS.md).
+
+| # | Goal criterion | Available evidence | Remaining verification |
+| --- | --- | --- | --- |
+| 1 | A reproducible matched AV2A baseline exists | Preserved upstream snapshot; pinned environment/checkpoints; complete baseline development search and matched confirmation. [Reproduction record](baseline_reproduction.md), [baseline freeze](../configs/frozen/static_baseline.json). | Complete historical A0-release/A0-fixed test comparison, discrepancy report and final archive/rerun check. Matched performance is not exact published-number reproduction. |
+| 2 | A1 and A2 work independently | Separate configurations and frozen development choices; both evaluated across complete confirmation. [Component freeze](../configs/frozen/components.json), [confirmation review](../results/processed/confirmation-review-20260928.json). | Finish independent test and required controls/transfer. Implementation success is not an accuracy-improvement claim. |
+| 3 | A3 works | Combined implementation and separate frozen settings; all confirmation cells complete. [Method](thesis_method.md), [primary evidence](../results/tables/primary-evidence.md). | Complete test and final component attribution. Conditional extra A3 ablation is not triggered by current incremental evidence; main A3 comparisons remain required. |
+| 4 | A4/A5 pass strict causality tests | Real-encoder suffix tests at 2/4/8 seconds passed for one development clip and default scalars. Source review preserves the causal path. [Causality scope/provenance](../results/processed/causality-evidence-review-20260928.json). | Validate complete frozen raw-stream records and report scope explicitly. Finite prefix checks, timestamp consistency, latency and drift are different claims. |
+| 5 | LLP clean experiments are complete | Development/confirmation clean results complete; test clean outputs are durably saved and hash-checked. [Test artifact audit](../results/processed/test-progress-integrity-20260928T092039.json). | Review test clean quality only with the complete frozen matrix; historical baseline test reproduction also remains. |
+| 6 | Core robustness experiments are complete | Development and 28-cell confirmation complete; frozen test is running with two cells verified at this snapshot. [Confirmation review](../results/processed/confirmation-review-20260928.json). | Complete all 28 test cells, matched reports, duration/shift sensitivities and final contrasts. Preserve verified cells and caches. |
+| 7 | Error-propagation experiments are complete | Synthetic and 100-clip default-scalar raw-burst pilots; corrected restored-input analysis; confirmation threshold-activity diagnostics. [Failure analysis](failure_analysis.md). | Run the frozen 339-clip mechanism protocol with matched static/safeguarded/oracle controls and report conditional accuracy and censored recovery. Preflight is not an experiment. |
+| 8 | AVE transfer evaluated | All 402 clips verified; 394-clip source-disjoint sensitivity declared; representative runner preflight passed. [Transfer readiness](../results/processed/frozen-transfer-readiness-20260928.json). | Run three representative conditions with frozen LLP settings; report canonical and historical metrics, qualified modality-head targets and source-disjoint sensitivity from saved predictions. |
+| 9 | Required controls and ablations exist | Static, safeguarded, hard, unimodal and normalization controls completed in development/confirmation; A2 ablation preflight passed. [Follow-up readiness](../results/processed/frozen-followup-readiness-20260928.json). | Execute registered A2 ablations; complete causal window/fusion/static controls from actual continuous prefix records; retain conditional A3 rule. |
+| 10 | Results generated automatically | Source-indexed report scripts generated paired tables, intervals, robustness curves, threshold activity and failure summaries. [Primary evidence](../results/tables/primary-evidence.md). | Apply those generators to all remaining complete runs, check numerical provenance and render final figures. |
+| 11 | Negative results retained | Null/inconclusive offline confirmation and negative cached A5 comparison are reported; original failures and the metadata erratum remain preserved. [Report](final_report.md), [erratum](../results/processed/reporting-errata-20260928.json). | Preserve future outcomes and final adjudication, including negative transfer/ablation findings. Never replace the primary metric with a favorable secondary aggregation. |
+| 12 | Failure cases analyzed | Exact saved-output comparisons, stage counts and seven reviewed confirmation case figures. [Failure review](../results/processed/confirmation-failure-review-20260928.json). | Integrate final test/transfer/continuous failures and distinguish illustrative selection from prevalence. |
+| 13 | Literature/novelty matrix current | Primary-source review including 2025/2026 task, adaptation, calibration and streaming work. [Literature](literature_review.md), [novelty matrix](novelty_matrix.md), [latest source review](../results/processed/literature-review-20260928.json). | Refresh at final freeze; preserve version/venue/training qualifications and provisional novelty. No exhaustive-search claim. |
+| 14 | Final figures and tables exist | Complete development/confirmation exports and visual QA are available. [Figure/artifact index](../results/processed/confirmation-review-20260928.json). | Add complete test, transfer, continuous, mechanism and ablation sources; verify final figures and cross-references. Current exports are not the final thesis set. |
+| 15 | Another researcher can rerun reported experiments | Commands, exact configs, source archives, model/media identities and environment locks are recorded. [Reproducibility](reproducibility.md). | Build and verify the exact-byte archive; reconcile every reported number to commands/artifacts; disclose unavailable videos, legacy hashes and dataset access/licensing limits. A clean Git tree alone is insufficient. |
+| 16 | Final report states supported hypotheses | Provisional confirmation assessment states no A1/A2/A3 superiority and an A5 deficit on the frozen primary. [Research report](final_report.md). | Adjudicate against all completed P0 evidence and state unresolved hypotheses without post-hoc equivalence margins or test tuning. |
+| 17 | No unsupported novelty/publication claim | Current Method, literature audit and report qualify reused ideas, supplied vocabularies and synthetic streams. | Review every final claim against its actual evidence; do not infer novelty from a missing paper or publication suitability from a positive metric. |
+
+## Additional named P0 obligations
+
+The numbered checklist does not supersede the rest of the goal file.
+Representative LanguageBind confirmation remains required as an attempt:
+CPU compatibility and local checkpoint verification passed; GPU compatibility
+and baseline/final-candidate task confirmation are pending. Retain its
+approximately one-working-day compatibility timebox and three representative
+conditions. The runner's 11-group capability preflight does not widen that scope.
+
+Strict streaming additionally requires the raw development smoke and the fixed
+eight-run, 32-group confirmation protocol, including both stream orders,
+latency, memory, transitions, reset controls and finite-horizon recovery.
+Cached causal clips do not substitute for this experiment. The preserved
+100-second splices do not demonstrate naturally occurring long-video behavior.
+
+Final deliverables include thesis Method/Experiments sections, full manifests,
+logs, exact configs, metrics, plots, source/environment identities, negative
+findings and the final requirement audit. The 31 October deadline and P0/P1/P2
+policy remain unchanged. OV-AVEBench, learned calibration, wider grids and
+optional longer streams stay deferred while P0 is incomplete.
+
+## Review procedure at final completion
+
+Verify actual terminal runs and indexed artifacts, then confirm that the
+relevant analysis uses the correct population, metric, comparison and unit
+of resampling. Match each claim's breadth to the experiment's scope.
+Inspect rendered outputs as well as numerical files. Missing, indirect or
+uncertain evidence stays unresolved. Update this map after substantive
+milestones; do not rerun completed experiments simply to obtain newer logs.
+
+The historical suffix-test review catalogues existing outputs at review time.
+It does not retroactively supply their missing original hashes. Differences
+in two containing files were inspected and found confined to offline outputs
+and verification; no completed causality result was proved invalid.

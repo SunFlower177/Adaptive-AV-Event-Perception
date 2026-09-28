@@ -1373,3 +1373,19 @@ All LanguageBind groups were resolved only to verify runner capability;
 the planned representative method comparison is not widened. The test remains
 the sole encoder workload; complete its existing block before raw streaming,
 then transfer. No new settings, downloads, package changes or experiments.
+
+
+## 2026-09-28: completion evidence scope and current report
+
+Replaced stale instructions to rerun completed confirmation/cached-causal work
+in final_report.md. Added the exact 17-criterion evidence map with outstanding
+P0 obligations, without treating a running test or a successful preflight as
+completed science. Corrected the report's broad environment statement to
+distinguish the unchanged experiment environment from isolated PDF utilities.
+
+The raw suffix-test source archive remains valid. Review of 12 relevant files
+found only offline frame-score storage and candidate-relative verifier changes;
+causal encoder/state functions remain the tested implementation. The test used
+one development clip with default scalars, and its legacy outputs lack original
+hashes. Record these qualifications without declaring the historical result
+invalid or rerunning it. No predictive source, freeze or experiment changed.

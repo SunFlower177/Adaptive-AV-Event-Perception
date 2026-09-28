@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T09:21:18.603353+00:00. The research goal is active and incomplete. The user's
+Recorded 2026-09-28T09:28:52.561894+00:00. The research goal is active and incomplete. The user's
 explicit resume supersedes the historical pause text in the platform objective.
 Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -14,7 +14,7 @@ Deadline: 31 October 2026. P0 first; no optional expansion.
 | Saved-output failure audit | completed | historical 5144 | results/processed/queues/queue-20260928T075329022649.json |
 
 The test has 2/28 completed cells, 947 clips and 11 frozen groups.
-Latest observed progress: {"cell": "noise_10db-seed37", "finished_clips": 21, "total": 947}.
+Latest observed progress: {"cell": "noise_10db-seed37", "finished_clips": 141, "total": 947}.
 This is a point-in-time observation; verify the process and current progress
 before taking action. No partial test quality has been inspected.
 
@@ -170,6 +170,12 @@ configs/streams_llp_confirmation_annotation_valid.json, 32 groups / 320 clips:
 clean both orders at seed 13; staged_noise_blur both orders at seeds 13/37/73.
 No competing workload during live latency measurements. No raw continuous run
 has started yet; cached causal accuracy does not establish live performance.
+
+The [completion evidence map](completion_evidence.md) tracks all 17 goal
+criteria and the additional named P0 obligations. It is an interim inventory,
+not a completion declaration. The causality source/provenance review is in
+results/processed/causality-evidence-review-20260928.json; no historical test
+was found invalid or rerun.
 
 ## Remaining P0 work
 

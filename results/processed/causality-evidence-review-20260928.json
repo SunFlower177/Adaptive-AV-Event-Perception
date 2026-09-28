@@ -1,0 +1,147 @@
+{
+  "configuration_differences": {
+    "a4": {
+      "threshold_stage1": {
+        "frozen": 0.85,
+        "tested": 0.75
+      }
+    },
+    "a5": {
+      "beta": {
+        "frozen": 0.5,
+        "tested": 1.0
+      },
+      "delta": {
+        "frozen": 0.05,
+        "tested": 0.1
+      },
+      "eta": {
+        "frozen": 0.1,
+        "tested": 0.2
+      },
+      "threshold_stage1": {
+        "frozen": 0.85,
+        "tested": 0.75
+      }
+    }
+  },
+  "finding": "Only offline frame-score output fields and candidate-relative interval verification changed; causal encoder/state function ASTs and related runtime sources retain the tested implementation.",
+  "historical_check_scope": {
+    "checks": 6,
+    "clips": 1,
+    "cutpoints": [
+      2,
+      4,
+      8
+    ],
+    "maximum_prefix_difference": 0.0,
+    "passed": true
+  },
+  "historical_run_id": "causality-raw-20260924T132905973535",
+  "historical_run_record_sha256": "cc6444379e68290b244d2e36e4deddfb8cce6b3cd18b42f2d4cc7ea919c04bbc",
+  "historical_source_archive_verified": true,
+  "legacy_output_catalog_at_review": {
+    "diagnostics.json": {
+      "current_sha256": "a410be14e48362dfb8a25432f08b767eabf29102a6112e4c49cc1c5f30844713",
+      "original_recorded_sha256": null
+    },
+    "metrics.json": {
+      "current_sha256": "9a83b63f39fcb5424ffc489abd33f9b6cb324478b2876908cc6fed4fbfd2babf",
+      "original_recorded_sha256": null
+    },
+    "predictions.json": {
+      "current_sha256": "71517566d6429011317374bca142eec77a65e63d252f89270bba6aead16cd144",
+      "original_recorded_sha256": null
+    }
+  },
+  "limits": [
+    "This is source/provenance review, not a new encoder test.",
+    "Historical suffix test covers one development clip with default scalars, not every frozen setting or stream.",
+    "Legacy outputs lack acquisition-time hashes; current hashes cannot retroactively supply them.",
+    "No historical result was proved invalid or rerun."
+  ],
+  "recorded_utc": "2026-09-28T09:26:28.017868+00:00",
+  "reviewed_diffs": {
+    "research/engine.py": "--- tested/research/engine.py\n\n+++ current/research/engine.py\n\n@@ -71,7 +71,11 @@\n\n     for event in events:\n         score,meta=refine(event[\"start\"],event[\"end\"])\n         if config.get(\"score_scope\",\"full_vocabulary\")==\"candidate_subset\":\n-            score={key:candidate_renormalize(value,eligible) for key,value in score.items()}\n+            if \"visual_frame_scores\" not in score:\n+                raise ValueError(\"Candidate-relative verification requires per-frame scores before pooling\")\n+            score={\"audio_scores\":candidate_renormalize(score[\"audio_scores\"],eligible),\n+                   \"visual_scores\":np.mean([candidate_renormalize(frame,eligible)\n+                                           for frame in score[\"visual_frame_scores\"]],axis=0)}\n         if head==\"audio\":\n             p=score[\"audio_scores\"]\n         elif head==\"video\":",
+    "research/features.py": "--- tested/research/features.py\n\n+++ current/research/features.py\n\n@@ -166,6 +166,7 @@\n\n             arrays={key:np.asarray(value) for key,value in arrays.items()}\n             arrays[\"global_audio_scores\"]=global_out[\"audio_scores\"][0]\n             arrays[\"global_visual_scores\"]=global_out[\"visual_scores\"].mean(axis=0)\n+            arrays[\"global_visual_frame_scores\"]=global_out[\"visual_scores\"].copy()\n             arrays[\"emission_times\"]=np.arange(1,len(arrays[\"audio_scores\"])+1,dtype=float)\n         finally:\n             source.close()\n@@ -187,7 +188,8 @@\n\n             waveform,audio_end=source.audio_window(start,end)\n             frames,frame_times=source.interval_frames(start,end,8)\n             out=self.encode(waveform,frames)\n-            arrays={\"audio_scores\":out[\"audio_scores\"][0],\"visual_scores\":out[\"visual_scores\"].mean(axis=0)}\n+            arrays={\"audio_scores\":out[\"audio_scores\"][0],\"visual_scores\":out[\"visual_scores\"].mean(axis=0),\n+                    \"visual_frame_scores\":out[\"visual_scores\"].copy()}\n         finally:\n             source.close()\n         metadata={\"runtime_seconds\":time.perf_counter()-started,\"start\":start,\"end\":end,"
+  },
+  "reviewed_source_files": [
+    {
+      "changed_function_ast": [],
+      "current_sha256": "ad5f6a7f84d9ac4e1ea7f0d7c00501ba85704edb2d2ebd9ee1f7ebe103158a71",
+      "path": "research/verify_causality.py",
+      "tested_sha256": "ad5f6a7f84d9ac4e1ea7f0d7c00501ba85704edb2d2ebd9ee1f7ebe103158a71"
+    },
+    {
+      "changed_function_ast": [],
+      "current_sha256": "a063f3298e322125ba8d91bb4787b3e953cc0284910611d0d002fedd65024a39",
+      "path": "research/streaming.py",
+      "tested_sha256": "a063f3298e322125ba8d91bb4787b3e953cc0284910611d0d002fedd65024a39"
+    },
+    {
+      "changed_function_ast": [],
+      "current_sha256": "4000f96af9237bb79b70a50832a05f09b723c7daaafe2f69b70041cf0d1ff557",
+      "path": "research/causal_features.py",
+      "tested_sha256": "4000f96af9237bb79b70a50832a05f09b723c7daaafe2f69b70041cf0d1ff557"
+    },
+    {
+      "changed_function_ast": [
+        "FrozenFeatures.interval",
+        "FrozenFeatures.segments"
+      ],
+      "current_sha256": "9955119d696614fcc0b8d9015fe4da5e55fde1db489bda5181dd7cef5917abf4",
+      "path": "research/features.py",
+      "tested_sha256": "25784f6f9cb2062d217b7c68d6858695c77227674c154210c94c86025d16c8e1"
+    },
+    {
+      "changed_function_ast": [],
+      "current_sha256": "f519b7b22fc91e05f73db7addde05438d7f5bbdf759bdc6ce6cdbb43bceff5e7",
+      "path": "research/temporal.py",
+      "tested_sha256": "f519b7b22fc91e05f73db7addde05438d7f5bbdf759bdc6ce6cdbb43bceff5e7"
+    },
+    {
+      "changed_function_ast": [
+        "verify_events"
+      ],
+      "current_sha256": "4e42425dc484051662b7e0ba679e22b2e35cceb0b810fa730215e2db12cd706d",
+      "path": "research/engine.py",
+      "tested_sha256": "99067289777371a6c893c18a6706a7128a4290c9eb36e15a486ec1d0d5fa818f"
+    },
+    {
+      "changed_function_ast": [],
+      "current_sha256": "bdb82dfa786950ca3d63248c2a5d9af7d161adf1c35f1a4ea8eef43c415405f6",
+      "path": "research/encoders.py",
+      "tested_sha256": "bdb82dfa786950ca3d63248c2a5d9af7d161adf1c35f1a4ea8eef43c415405f6"
+    },
+    {
+      "changed_function_ast": [],
+      "current_sha256": "ad2dcc8bbdc76efa1c529120204ce76f61dac0adc025be9e990cb62d26ad1298",
+      "path": "research/runtime.py",
+      "tested_sha256": "ad2dcc8bbdc76efa1c529120204ce76f61dac0adc025be9e990cb62d26ad1298"
+    },
+    {
+      "changed_function_ast": [],
+      "current_sha256": "0043036fd5c4175904453d6ff9a58f2780fce36e4ea5850f6ad18cad26ccb69e",
+      "path": "research/compat.py",
+      "tested_sha256": "0043036fd5c4175904453d6ff9a58f2780fce36e4ea5850f6ad18cad26ccb69e"
+    },
+    {
+      "changed_function_ast": [],
+      "current_sha256": "cef3f7c11e9227710d77f4567473380a687c53c41b2f2835f2e61430540bd5b0",
+      "path": "research/assets.py",
+      "tested_sha256": "cef3f7c11e9227710d77f4567473380a687c53c41b2f2835f2e61430540bd5b0"
+    },
+    {
+      "changed_function_ast": [],
+      "current_sha256": "9ea58eaa04f1f0b40d1fd45f38bf43bcdbd02b2a16383ce85f7f48d5bc539596",
+      "path": "data_transforms.py",
+      "tested_sha256": "9ea58eaa04f1f0b40d1fd45f38bf43bcdbd02b2a16383ce85f7f48d5bc539596"
+    },
+    {
+      "changed_function_ast": [],
+      "current_sha256": "e8752b916716ab274e488e2c2bdc668c52a238220556055ed9bb989cc3f46a5f",
+      "path": "backbones.py",
+      "tested_sha256": "e8752b916716ab274e488e2c2bdc668c52a238220556055ed9bb989cc3f46a5f"
+    }
+  ]
+}

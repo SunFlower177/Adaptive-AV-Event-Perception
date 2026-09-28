@@ -11,13 +11,24 @@ The original supplied source is preserved on upstream-snapshot. Research changes
 are isolated on research/reliability-causal-av2a. Nine audited original core files
 match the official implementation; the supplied snapshot is not described as an
 exact byte copy of every official repository file. The pinned CLIP/CLAP environment
-works on the RTX 5070 Ti. No packages changed during this resumed phase.
+works on the RTX 5070 Ti. The experiment environment remains pinned. Optional
+PDF readers were installed only into .tools/pdf-review for source inspection;
+they are absent from the experiment interpreter's normal import path.
 
 The latest full suite passed 128 tests with 16 dependency warnings in 13.26 seconds
 (results/logs/annotation-eligibility-tests-20260925.log). Raw A4/A5
 future-suffix checks passed at 2, 4 and 8 seconds, including changed future
 availability, with earlier outputs bitwise identical. Hardware pilots, corruption
 smokes and LanguageBind CPU inference are implementation evidence, not efficacy.
+
+The suffix test used one development clip and the default A4/A5 scalars.
+A source review against its verified archive found only subsequent offline
+frame-score storage and candidate-relative verification changes; the causal
+encoder/state path remains unchanged. This does not turn the finite test into
+an exhaustive guarantee or a frozen continuous-stream performance measurement.
+Its legacy output hashes were not recorded originally; the current catalog
+does not remove that limitation. See
+[the causality evidence review](../results/processed/causality-evidence-review-20260928.json).
 
 LLP has 166 development, 340 confirmation and 950 test clips, with 34/109/250
 unavailable declared IDs and no replacements. AVE has all 402 canonical test clips.
@@ -29,8 +40,10 @@ Checkpoint 731625a and tag phase-checkpoint-2026-09-24 are preserved. The exact
 resume procedure retained the old 270 trials (540 files) byte-identically and
 reused the original 830 feature caches. The completed baseline sweep contains
 1,512 trial-cell results; the component sweep contains 2,044. Global integrity
-passes 78 terminal records and 9,056 child files (28 September recovery audit). Sixty-six legacy records lack
-original output hashes and retain that provenance limitation.
+passes 80 terminal records and 9,816 child files at the completed-confirmation
+audit, before the current test began. Sixty-six legacy records lack original
+output hashes and retain that provenance limitation. Current test progress is
+checked separately without inspecting partial quality values.
 
 ## Development comparison
 
@@ -138,11 +151,15 @@ intermediate counts, determine the task comparison.
 
 ## Remaining P0 work and claims
 
-Run the frozen 339-clip annotation-eligible confirmation matrix, then the 947-clip test and
-historical A0-release/A0-fixed test reproduction. Complete held-out A4/A5 cached-prefix
-comparisons, raw continuous integration and the eight-run confirmation protocol,
-latency/recovery, AVE transfer, representative LanguageBind, frozen mechanism
-replication, required ablations, paired intervals and failure analyses.
+The 339-clip offline and cached causal confirmation matrices and their reports
+are complete; do not rerun them. Finish the live 947-clip test and its existing
+report/cached-causal continuation. Then complete raw continuous integration and
+the eight-run confirmation protocol, latency/recovery, AVE transfer,
+representative LanguageBind, the frozen mechanism study, required ablations,
+and historical A0-release/A0-fixed test reproduction. Add those complete sources
+to final statistics and failure analyses without replacing the retained
+confirmation findings. The [completion evidence map](completion_evidence.md)
+tracks every numbered goal criterion and its remaining proof obligations.
 
 Update the final hypothesis audit from complete held-out comparisons; prefer the
 simplest supported method, including the existing baseline if the extensions fail.
@@ -179,7 +196,7 @@ the generated verification-mode table and paired-case figures.
 
 The first confirmation attempt failed on a reversed supplied audio interval
 after encoding the clean inputs; no completed cell or inspected held-out score
-exists. Enforce the already implemented strict annotation rule uniformly:
+existed at that failure. The uniform existing annotation rule was then enforced:
 exclude clips containing any interval outside 0 <= onset < offset <= 10.
 Keep raw labels and available-media manifests unchanged. No inferred relabeling,
 clip replacement, hyperparameter change or metric change is made.
