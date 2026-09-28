@@ -1041,3 +1041,17 @@ LanguageBind compatibility timebox.
 
 Exact commands, input/runner hashes and completed logs are indexed in
 results/processed/frozen-transfer-readiness-20260928.json.
+
+## 28 September: four frozen test cells verified
+
+The running matrix-llp-test-20260928T072948119542 has completed clean-seed13
+and noise_10db at seeds 13, 37 and 73: 947 clips and 11 groups per cell.
+The existing worker has advanced to noise_0db-seed13. A read-only audit verifies
+44 trial-cell results / 88 indexed trial files, eight encoded-cell files and
+3,788 segment-cache records. Earlier indexed entries, archived source and
+11 frozen semantic source hashes pass. This is artifact integrity evidence;
+partial test quality remains unreviewed.
+
+The audit is results/processed/test-progress-integrity-20260928T112233.json.
+Earlier progress snapshots remain intact. CURRENT_EXECUTION_STATUS.md gives
+the live worker/driver and exact next task; no new run or retuning was introduced.

@@ -1389,3 +1389,17 @@ causal encoder/state functions remain the tested implementation. The test used
 one development clip with default scalars, and its legacy outputs lack original
 hashes. Record these qualifications without declaring the historical result
 invalid or rerunning it. No predictive source, freeze or experiment changed.
+
+## 2026-09-28: fourth frozen test cell durable; continue the existing block
+
+Clean and all three 10 dB noise seeds are complete. The live integrity audit
+verifies 44 trial-cell entries / 88 trial files, eight encoded-cell files and
+3,788 segment caches. Earlier indexed entries, the source archive and all 11
+frozen semantic files retain their recorded identities. No partial test
+quality was inspected. The existing worker advanced to noise_0db-seed13;
+do not duplicate or restart it. Preserve the planned complete-test review,
+then raw continuous smoke/protocol and the remaining P0 tasks.
+
+Audit: results/processed/test-progress-integrity-20260928T112233.json.
+The active record/progress hashes are point-in-time identities, not final
+terminal-record hashes. No settings, priorities or scientific conclusions changed.

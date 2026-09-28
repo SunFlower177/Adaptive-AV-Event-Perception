@@ -1,6 +1,6 @@
 # Current execution status: 28 September 2026
 
-Recorded 2026-09-28T10:18:28.325540+00:00. The research goal is active and incomplete. The user's
+Recorded 2026-09-28T11:23:35.976972+00:00. The research goal is active and incomplete. The user's
 explicit resume supersedes the historical pause text in the platform objective.
 Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -13,8 +13,8 @@ Deadline: 31 October 2026. P0 first; no optional expansion.
 | Post-confirmation queue | completed | historical 14064 | results/processed/queues/queue-20260928T024731318464.json |
 | Saved-output failure audit | completed | historical 5144 | results/processed/queues/queue-20260928T075329022649.json |
 
-The test has 3/28 completed cells, 947 clips and 11 frozen groups.
-Latest observed progress: {"cell": "noise_10db-seed73", "finished_clips": 31, "total": 947}.
+The test has 4/28 completed cells, 947 clips and 11 frozen groups.
+Latest observed progress: {"cell": "noise_0db-seed13", "finished_clips": 21, "total": 947}.
 This is a point-in-time observation; verify the process and current progress
 before taking action. No partial test quality has been inspected.
 
@@ -105,12 +105,13 @@ results/processed/confirmation-threshold-review-20260928.json. The one-stream
 raw development smoke preflight passed without inference; the actual raw run
 remains pending until the test/report block finishes.
 
-The first three completed test cells pass a read-only integrity audit: 66
-trial files, 6 encoded-cell files and 2,841 segment-cache records verified.
-The source archive hash matches and all previous completed entries are
-unchanged. No quality values were inspected. Latest snapshot:
-results/processed/test-progress-integrity-20260928T101741.json.
-The earlier one-cell and two-cell snapshots remain preserved.
+The first four completed test cells pass a read-only integrity audit: 88
+trial files, 8 encoded-cell files and 3,788 segment-cache records verified.
+Clean and all three 10 dB noise realizations are complete. The source archive
+hash matches, all previous completed entries are unchanged, and all 11 frozen
+semantic source hashes match. No quality values were inspected. Latest snapshot:
+results/processed/test-progress-integrity-20260928T112233.json.
+All three earlier progress-integrity snapshots remain preserved.
 
 ## Additional literature qualification
 
@@ -164,7 +165,7 @@ smoke, then the declared eight-run confirmation protocol:
 
     .venv/Scripts/python.exe -m research.run_continuous --streams configs/streams_llp_development_annotation_valid.json --a4-config configs/frozen/a4_frozen.yaml --a5-config configs/frozen/a5_frozen.yaml --causal-freeze configs/frozen/causal.json --purpose smoke --limit-streams 1 --profile clean --order forward --realization-seed 13
 
-The development stream-spec path exists; run --check-only before launching.
+The development stream-spec path exists and its read-only preflight passed.
 Full confirmation uses
 configs/streams_llp_confirmation_annotation_valid.json, 32 groups / 320 clips:
 clean both orders at seed 13; staged_noise_blur both orders at seeds 13/37/73.
