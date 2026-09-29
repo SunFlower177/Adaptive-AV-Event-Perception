@@ -1,0 +1,92 @@
+{
+  "boot_time_utc": "2026-09-29T23:03:18.5000000Z",
+  "events": [
+    {
+      "event_id": 6005,
+      "provider": "EventLog",
+      "record_id": 82171,
+      "time_utc": "2026-09-29T23:03:28.6414550Z"
+    },
+    {
+      "event_id": 6006,
+      "provider": "EventLog",
+      "record_id": 82161,
+      "time_utc": "2026-09-29T14:57:35.6332992Z"
+    },
+    {
+      "event_id": 1074,
+      "initiator_process_name": "StartMenuExperienceHost.exe",
+      "provider": "User32",
+      "reason_code": "0x0",
+      "record_id": 82159,
+      "shutdown_type": "\u5173\u95ed\u7535\u6e90",
+      "time_utc": "2026-09-29T14:57:31.6058816Z"
+    },
+    {
+      "event_id": 6005,
+      "provider": "EventLog",
+      "record_id": 81948,
+      "time_utc": "2026-09-29T02:01:27.9104476Z"
+    },
+    {
+      "event_id": 6006,
+      "provider": "EventLog",
+      "record_id": 81938,
+      "time_utc": "2026-09-28T13:25:43.8851544Z"
+    },
+    {
+      "event_id": 1074,
+      "initiator_process_name": "StartMenuExperienceHost.exe",
+      "provider": "User32",
+      "reason_code": "0x0",
+      "record_id": 81936,
+      "shutdown_type": "\u5173\u95ed\u7535\u6e90",
+      "time_utc": "2026-09-28T13:25:40.4934578Z"
+    },
+    {
+      "event_id": 6005,
+      "provider": "EventLog",
+      "record_id": 81768,
+      "time_utc": "2026-09-28T02:33:51.2436593Z"
+    }
+  ],
+  "evidence_source": "Read-only Windows System event log and preserved child log metadata",
+  "experiment_or_system_setting_changed": false,
+  "interpretation": "Both last-progress timestamps precede a recorded Start-menu shutdown and EventLog stop; subsequent boots explain loss of process/session continuity. This supports host shutdown as the interruption explanation, not an observed experiment exception.",
+  "interrupted_logs": [
+    {
+      "last_write_utc": "2026-09-29T14:56:04.3375278Z",
+      "log_name": "core-test-20260929T021524390037-2.log",
+      "sha256": "eea683bc2f66b55801d582029e26581461e73aa8780a3249b9610990bb274318"
+    },
+    {
+      "last_write_utc": "2026-09-28T13:24:46.5851634Z",
+      "log_name": "core-test-20260928T024821574978-2.log",
+      "sha256": "8334922a8487ae06813e6e67b0f5b0f3a82ec741ca087cf01a474f5d7c55c025"
+    }
+  ],
+  "limitation": "No per-process termination event or exact worker stop time observed. Do not reconstruct incomplete timings or alter recorded discovery timestamps.",
+  "paired_timeline": [
+    {
+      "log_name": "core-test-20260929T021524390037-2.log",
+      "seconds_from_last_log_write_to_shutdown_request": 87.268354,
+      "shutdown_event_record_id": 82159
+    },
+    {
+      "log_name": "core-test-20260928T024821574978-2.log",
+      "seconds_from_last_log_write_to_shutdown_request": 53.908294,
+      "shutdown_event_record_id": 81936
+    }
+  ],
+  "privacy": "Host and account names omitted",
+  "quality_reviewed": false,
+  "query_event_ids": [
+    41,
+    6005,
+    6006,
+    6008,
+    1074
+  ],
+  "query_lookback_days": 2,
+  "recorded_utc": "2026-09-29T23:22:57.8153038Z"
+}

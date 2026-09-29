@@ -1402,3 +1402,19 @@ selection rules and source hashes, with only run/driver references rebound.
 PowerShell syntax passes. The original declaration remains preserved. No test
 quality was inspected, no completed experiment was rerun, and no scalar changed.
 The full test/report/cached-causal/integrity block remains incomplete.
+
+
+## 2026-09-30: host shutdown evidence for both test interruptions
+
+Read-only Windows System events show Start-menu shutdown requests at
+2026-09-28T13:25:40Z (record 81936) and 2026-09-29T14:57:31Z (record 82159).
+The corresponding test logs last changed about 54 and 87 seconds earlier.
+EventLog service-stop records follow, and later boot/service-start records
+confirm host continuity was lost. The current boot was 2026-09-29T23:03:18Z.
+
+This supports host shutdown as the interruption explanation. It does not
+measure each worker's exit time or establish an experiment exception. Original
+recovery records remain intact; discovery time stays distinct from stop time,
+and missing partial-cell timings are not reconstructed. No system setting,
+frozen method, experiment or analysis rule changed. The live resumed worker
+continues. Evidence: results/processed/resumption/host-interruptions-20260930.json.

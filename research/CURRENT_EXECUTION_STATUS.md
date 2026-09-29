@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-29T23:17:37.259382+00:00. The goal is active and incomplete.
+Recorded 2026-09-29T23:25:25.388459+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -20,9 +20,19 @@ parent preserves 30 encoded-cell files; its parent preserves 12 earlier ones.
 Cell occlusion_50-seed37 is running; completed cells were not rerun.
 Verification: results/processed/resumption/test-resume-verification-20260930.json.
 
+
+A later read-only Windows System-log review found shutdown requests at
+2026-09-28T13:25:40Z and 2026-09-29T14:57:31Z, about 54 and 87 seconds after
+the corresponding last progress-log writes. EventLog stops and later boots
+corroborate loss of host continuity. This supports host shutdown as the
+interruption explanation; no per-process stop time or experiment exception was
+observed. Historical discovery-time records and unknown partial timings remain
+unchanged. Evidence:
+results/processed/resumption/host-interruptions-20260930.json.
+
 The preceding test worker PID 25396, driver PID 20412, launchers 14708/9736
 and tool session 95017 have disappeared. No replacement experiment process was
-found. Cause and actual termination time are unknown. The previous run
+found. Cause and actual termination time were unknown at recovery. The previous run
 matrix-llp-test-20260929T021704961641 and its driver journal
 results/processed/queues/core-test-20260929T021524390037.json are now interrupted.
 Original records and logs are preserved under
@@ -41,7 +51,7 @@ then repeated integrity and preflight successfully before starting the successor
 Recovery readiness: results/processed/resumption/orphan-20260929T230741115372/readiness.json.
 
 The original test worker/driver and session 41639 disappeared; their termination
-cause and actual stop time are unknown. Their records/logs and recovery evidence
+cause and actual stop time were unknown at recovery. Their records/logs and recovery evidence
 are preserved under results/processed/resumption/orphan-20260929T020636273311/.
 Recovery was committed as c7e18d8. Do not poll old sessions 41639, 53110, 74920
 or 80245. Session 95017 is also dead; do not continue polling it.

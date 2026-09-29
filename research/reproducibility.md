@@ -800,3 +800,38 @@ cached-causal block and P0 order. No predictive code, scalar or population chang
 The driver chooses the interrupted test as its --resume-from parent. Recovery
 counts, log hashes and the exact command are indexed in the recovery directory's
 readiness.json. CURRENT_EXECUTION_STATUS.md records actual launch state.
+
+
+## 2026-09-30: second test recovery and host continuity
+
+The second recovery preserves 21 completed cells / 231 trial-cell results.
+The exact recovery and preflight commands were:
+
+```powershell
+.venv/Scripts/python.exe -m research.recover_interrupted --run-id matrix-llp-test-20260929T021704961641
+.venv/Scripts/python.exe -m research.recover_encoded_cell --failed-run matrix-llp-test-20260929T021704961641 --cell occlusion_50-seed37 --allow-incomplete
+.venv/Scripts/python.exe -m research.evaluate_matrix --component-freeze configs/frozen/components.json --split test --population configs/llp_test_annotation_valid.json --condition-scope robust --resume-from matrix-llp-test-20260929T021704961641 --check-only
+.venv/Scripts/python.exe -m research.core_continuation --spec configs/continue_frozen_llp_test_20260930.json
+```
+
+These commands already succeeded or launched the live continuation; they are
+a record, not a request to run a duplicate. Current process/session identities
+are in CURRENT_EXECUTION_STATUS.md. Recovery evidence is under
+results/processed/resumption/orphan-20260929T230741115372/; the successor
+inheritance audit is test-resume-verification-20260930.json in the same
+resumption parent directory. It verifies 462 copied trial files and 19,887
+feature records, plus identical progress/metric entries and unchanged semantic
+sources. The partial cell retained 268 segment and 8,394 interval caches.
+Unflushed partial predictions and timings are not completed results.
+
+Later host evidence in
+results/processed/resumption/host-interruptions-20260930.json links both test
+interruptions to recorded shutdown requests shortly after the last log writes,
+followed by EventLog stops and later boots. This supports host shutdown as the
+explanation without inventing exact worker stop times. No OS setting changed.
+Preserve manifests and cache identities across any further host interruption.
+
+The fixed failure-analysis successor is research/test_failure_protocol_20260930.md;
+its original declaration remains preserved. It may run only after the entire
+new test/report/cached-causal/integrity block succeeds. Quality remains unread
+during the partial test.
