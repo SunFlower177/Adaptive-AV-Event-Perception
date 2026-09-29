@@ -1653,3 +1653,19 @@ No quality values were inspected. The same worker continues with
 occlusion_30-seed37; no restart, scalar change or new workload occurred.
 Remaining occlusion realizations, visual dropout, temporal shifts and the full
 test/report/causal/integrity block remain incomplete.
+
+
+## 2026-09-29: nineteenth test cell verified
+
+occlusion_30-seed37 completed: 19/28 cells and 209 trial-cell results.
+All 418 trial files and twenty-six encoded-cell files in the resumed run pass
+their indexed hashes; all 947 new segment-cache hashes pass. The nineteen-cell
+feature index covers 17,993 records. Reconstructed eighteen-cell progress bytes
+match the previous audit hash, confirming earlier index and metric entries are
+unchanged. The source archive and all 11 frozen semantic hashes also match.
+
+Audit: results/processed/test-progress-integrity-20260929-cell19.json.
+No quality values were inspected. The same worker continues with
+occlusion_30-seed73; no restart, scalar change or new workload occurred.
+Remaining occlusion realizations, visual dropout, temporal shifts and the full
+test/report/causal/integrity block remain incomplete.
