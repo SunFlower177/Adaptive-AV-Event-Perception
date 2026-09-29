@@ -1338,3 +1338,19 @@ occlusion_50-seed13; no restart, scalar change or new workload occurred.
 All three 30% occlusion realizations are saved. The remaining 50% occlusion,
 visual dropout and temporal-shift cells, full test reports, cached causal
 evaluation and final integrity check remain incomplete.
+
+
+## 2026-09-29: twenty-first test cell verified
+
+occlusion_50-seed13 completed: 21/28 cells and 231 trial-cell results.
+All 462 trial files and thirty encoded-cell files in the resumed run pass
+their indexed hashes; all 947 new segment-cache hashes pass. The twenty-one-cell
+feature index covers 19,887 records. Reconstructed twenty-cell progress bytes
+match the previous audit hash, confirming earlier index and metric entries are
+unchanged. The source archive and all 11 frozen semantic hashes also match.
+
+Audit: results/processed/test-progress-integrity-20260929-cell21.json.
+No quality values were inspected. The same worker continues with
+occlusion_50-seed37; no restart, scalar change or new workload occurred.
+The remaining 50% occlusion, visual dropout and temporal-shift cells, full test
+reports, cached causal evaluation and final integrity check remain incomplete.
