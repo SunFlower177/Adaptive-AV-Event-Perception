@@ -1403,3 +1403,30 @@ then raw continuous smoke/protocol and the remaining P0 tasks.
 Audit: results/processed/test-progress-integrity-20260928T112233.json.
 The active record/progress hashes are point-in-time identities, not final
 terminal-record hashes. No settings, priorities or scientific conclusions changed.
+
+## 2026-09-29: recover interrupted frozen test without discarding completed work
+
+The recorded test worker (12904), continuation driver (1612) and active child
+launcher (2036) are absent. Tool session 41639 is also unavailable; no replacement
+experiment worker was found. The actual termination cause and time are unknown.
+The original running record, driver journal and logs are copied and hashed in
+results/processed/resumption/orphan-20260929T020636273311/. The matrix and driver
+are now recorded as interrupted; discovery time is not claimed as stop time.
+
+Recovery verified six completed cells, 66 trial-cell results, 144 indexed trial/
+encoded files and 5,682 segment caches. The incomplete noise_0db-seed73 cell
+retains 177 valid segment caches and 5,607 interval caches; 770 segment caches
+are missing. Cached scores were checked for shape/finiteness and identity,
+without reviewing partial test quality. Unflushed partial-cell timings and
+predictions are not reconstructed as historical measurements.
+
+Strict resume preflight passes for 947 clips, 11 frozen groups and 28 cells,
+with six cells reused and no encoder inference. The dated continuation spec
+preserves the same full-confirmation prerequisite, frozen inputs, test/report/
+cached-causal block and P0 order. No predictive code, scalar or population changed.
+
+    .venv/Scripts/python.exe -m research.core_continuation --spec configs/continue_frozen_llp_test_20260929.json
+
+The driver chooses the interrupted test as its --resume-from parent. Recovery
+counts, log hashes and the exact command are indexed in the recovery directory's
+readiness.json. CURRENT_EXECUTION_STATUS.md records actual launch state.

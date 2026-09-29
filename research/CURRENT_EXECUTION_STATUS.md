@@ -1,31 +1,31 @@
-# Current execution status: 28 September 2026
+# Current execution status: 29 September 2026
 
-Recorded 2026-09-28T11:23:35.976972+00:00. The research goal is active and incomplete. The user's
-explicit resume supersedes the historical pause text in the platform objective.
-Deadline: 31 October 2026. P0 first; no optional expansion.
+Recorded 2026-09-29T02:10:22.196368+00:00. The goal is active and incomplete.
+The user's explicit resume supersedes the historical pause in the platform
+objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
-## Current workers
+## Current workers and recovery
 
-| Worker | State | PID | Record |
-| --- | --- | ---: | --- |
-| Frozen LLP test matrix | running | 12904 | results/raw/matrix-llp-test-20260928T072948119542/run.json |
-| Guarded test continuation | running | 1612 | results/processed/queues/core-test-20260928T024821574978.json |
-| Post-confirmation queue | completed | historical 14064 | results/processed/queues/queue-20260928T024731318464.json |
-| Saved-output failure audit | completed | historical 5144 | results/processed/queues/queue-20260928T075329022649.json |
+No experiment worker is currently live. The recorded test PID 12904, driver
+PID 1612, launcher PID 2036 and tool session 41639 are gone. This is an observed
+interruption; its cause and actual stop time are unknown.
 
-The test has 4/28 completed cells, 947 clips and 11 frozen groups.
-Latest observed progress: {"cell": "noise_0db-seed13", "finished_clips": 21, "total": 947}.
-This is a point-in-time observation; verify the process and current progress
-before taking action. No partial test quality has been inspected.
+The interrupted run matrix-llp-test-20260928T072948119542 preserves 6/28 cells,
+947 clips and 11 frozen groups. Recovery verified 66 trial-cell entries,
+144 trial/encoded files and 5,682 segment caches. The partial noise_0db-seed73
+cell retains 177 segment caches and 5,607 interval caches; 770 segment caches
+are absent. No partial test quality has been reviewed.
 
-The real Python worker PID above differs from the Windows launcher PID 2036
-in the queue entry. Both belong to the existing driver; do not duplicate them.
-The driver tool session is 41639. Its experiment log is:
+Both original running records and driver logs are preserved under
+results/processed/resumption/orphan-20260929T020636273311/.
+The readiness.json there records hashes, successful resume preflight and the
+exact launch command. The dated spec is
+configs/continue_frozen_llp_test_20260929.json. Launch is pending this recovery
+commit; update this section with observed live identities after launch.
 
-    results/logs/core-test-20260928T024821574978-2.log
-
-The completed confirmation session 53110 and post-confirmation session 74920
-have returned exit code zero. Do not keep polling or restart those handles.
+The original test log remains
+results/logs/core-test-20260928T024821574978-2.log.
+Do not poll old sessions 41639, 53110, 74920 or 80245.
 
 ## Completed confirmation and scientific decision
 
@@ -148,17 +148,17 @@ LanguageBind capability preflight passes 339 clips / 11 resolved groups /
 compatibility and both task evaluations remain pending. Commands and hashes:
 results/processed/frozen-transfer-readiness-20260928.json.
 
-## Exact next action
+## Guarded continuation and following P0 task
 
-Monitor the existing test process, its log and driver journal. Do not relaunch:
+The earlier test/driver disappeared and are recorded as interrupted. Strict
+resume preflight passed with six completed cells reusable. Next launch:
 
-    .venv/Scripts/python.exe -m research.core_continuation --spec configs/continue_frozen_llp_test_20260928.json
+    .venv/Scripts/python.exe -m research.core_continuation --spec configs/continue_frozen_llp_test_20260929.json
 
-That command is already running. It will finish the frozen test matrix, primary/
-duration/shift/reliability reports, frozen causal test/report and integrity.
-Read complete results before final adjudication; do not retune or inspect
-partial test quality. If a worker disappears, use strict recovery and preserve
-completed cells rather than restarting a matrix.
+The driver retains the full test/report/causal/integrity block. It will use
+--resume-from matrix-llp-test-20260928T072948119542 and preserve completed cells.
+Do not inspect partial test quality or retune. Actual worker identities will
+be recorded after launch.
 
 After the test/report block, the next GPU task is the raw continuous development
 smoke, then the declared eight-run confirmation protocol:

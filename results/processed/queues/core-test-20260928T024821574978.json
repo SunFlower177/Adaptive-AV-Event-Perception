@@ -165,7 +165,11 @@
     "report_sha256": "a05d9d1222d802e65aa5e71081b3b1a10d63a1f1f3583214b6c182011029fc9f",
     "supported_method": null
   },
+  "error": "Recorded driver and active child PIDs are absent; no replacement experiment process found. Cause and actual termination time unknown.",
+  "finished_time_note": "Discovery time, not measured termination time. First two completed stages retained unchanged.",
+  "finished_utc": "2026-09-29T02:08:30.934219+00:00",
   "generator_sha256": "ed1e1ec1c90f8d0a7c5891a2ddc3bd0d0703b42759dae94acb7067b5c6b7e458",
+  "original_record_sha256": "f66c352994b3b54f62b51d0eeb3c6ef98ef2f6dd012becb0373253cc41d930db",
   "prerequisite_queue_sha256": "39ca060f26d879ccb4fa233c8c34abfa355b7e88a949ef5711d5d002583f9d61",
   "process_id": 1612,
   "spec": {
@@ -235,12 +239,16 @@
         "--condition-scope",
         "robust"
       ],
+      "interrupted_run_id": "matrix-llp-test-20260928T072948119542",
+      "interrupted_run_sha256": "ed7920f1581741277091914b576d877c4b17f687c2d8fff067ee958ada2355dc",
+      "interruption_discovered_utc": "2026-09-29T02:08:30.934219+00:00",
       "log": "results/logs/core-test-20260928T024821574978-2.log",
+      "log_sha256": "8334922a8487ae06813e6e67b0f5b0f3a82ec741ca087cf01a474f5d7c55c025",
       "module": "research.evaluate_matrix",
       "process_id": 2036,
-      "status": "running"
+      "status": "interrupted"
     }
   ],
   "started_utc": "2026-09-28T02:48:21.575979+00:00",
-  "status": "running"
+  "status": "interrupted"
 }

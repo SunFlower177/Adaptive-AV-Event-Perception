@@ -448,3 +448,13 @@ LanguageBind compatibility timebox.
 
 Exact commands, input/runner hashes and completed logs are indexed in
 results/processed/frozen-transfer-readiness-20260928.json.
+
+## 29 September: test continuation recovery
+
+An interruption of unknown cause left stale running records for the frozen 947-clip test
+and its driver. Six completed cells and their 66 trial-cell outputs pass recovery
+integrity checks; no completed baseline or proposed-method cell is rerun.
+The strict resume preflight passes and surviving partial-cell encoder caches
+will be reused. Historical A0-release/A0-fixed full-test execution remains pending.
+No baseline normalization finding or efficacy conclusion changes. Recovery:
+results/processed/resumption/orphan-20260929T020636273311/readiness.json.

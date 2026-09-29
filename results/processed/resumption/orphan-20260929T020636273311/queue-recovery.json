@@ -1,0 +1,37 @@
+{
+  "discovered_utc": "2026-09-29T02:08:30.934219+00:00",
+  "interrupted_run": "matrix-llp-test-20260928T072948119542",
+  "interrupted_run_sha256": "ed7920f1581741277091914b576d877c4b17f687c2d8fff067ee958ada2355dc",
+  "new_spec": "configs/continue_frozen_llp_test_20260929.json",
+  "new_spec_sha256": "6721f509fa87b5542ad0734ba307348517a4073f0c370b71de5e74a470464c53",
+  "original_records_and_logs": {
+    "results/logs/core-test-20260928T024821574978-0.log": {
+      "copy": "results/processed/resumption/orphan-20260929T020636273311/queue-history-core-test-20260928T024821574978-0.log",
+      "sha256": "7f5f888792533305a37cb39ea50a1b25a9d80f50a3dceb44828d6b037a3476af"
+    },
+    "results/logs/core-test-20260928T024821574978-1.log": {
+      "copy": "results/processed/resumption/orphan-20260929T020636273311/queue-history-core-test-20260928T024821574978-1.log",
+      "sha256": "d05e38c648ca818622b23b9439ca315787d4487964e793bd4614d59033ea847e"
+    },
+    "results/logs/core-test-20260928T024821574978-2.log": {
+      "copy": "results/processed/resumption/orphan-20260929T020636273311/queue-history-core-test-20260928T024821574978-2.log",
+      "sha256": "8334922a8487ae06813e6e67b0f5b0f3a82ec741ca087cf01a474f5d7c55c025"
+    },
+    "results/logs/core-test-continuation-20260928.log": {
+      "copy": "results/processed/resumption/orphan-20260929T020636273311/queue-history-core-test-continuation-20260928.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "results/processed/queues/core-test-20260928T024821574978.json": {
+      "copy": "results/processed/resumption/orphan-20260929T020636273311/queue-history-core-test-20260928T024821574978.json",
+      "sha256": "f66c352994b3b54f62b51d0eeb3c6ef98ef2f6dd012becb0373253cc41d930db"
+    }
+  },
+  "predictive_settings_changed": false,
+  "queue": "results/processed/queues/core-test-20260928T024821574978.json",
+  "queue_sha256": "08824ea942e0be63fcc9f7f0b60785107f02665f18c191adb44a906b68cd58e3",
+  "queue_status": "interrupted",
+  "reason": "Recorded driver and active child PIDs are absent; no replacement experiment process found. Cause and actual termination time unknown.",
+  "stopped_stage_index": 2,
+  "test_quality_reviewed": false,
+  "verified_completed_stages": 2
+}

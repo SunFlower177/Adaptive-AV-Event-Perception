@@ -601,3 +601,13 @@ explicit report-metadata erratum. This advances P0 analysis without competing
 GPU inference or inspecting partial test quality. Remaining task order and
 the 31 October deadline are unchanged; raw continuous work follows the frozen
 test/report block. No innovation is promoted.
+
+## 29 September: preserve and resume the interrupted frozen test
+
+The test and continuation driver disappeared without terminal records. Recovery
+preserves six completed test cells and valid partial-cell caches; strict resume
+preflight passed. Restart only the dated guarded continuation, with verified
+cell reuse and unchanged frozen settings. Finish the full test/report block
+before raw streaming, transfer, mechanism and required ablations. The October 31
+deadline, P0/P1/P2 order and no-partial-test-review rule remain unchanged.
+See CURRENT_EXECUTION_STATUS.md and the dated recovery evidence.
