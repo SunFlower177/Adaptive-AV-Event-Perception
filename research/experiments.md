@@ -1196,3 +1196,17 @@ The source archive and all 11 frozen semantic hashes also match.
 Audit: results/processed/test-progress-integrity-20260929-cell11.json.
 No quality values were inspected. The same worker continues with
 audio_dropout_50-seed37; no restart, scalar change or new workload occurred.
+
+
+## 2026-09-29: twelfth test cell verified
+
+audio_dropout_50-seed37 completed: 12/28 cells and 132 trial-cell results.
+All 264 trial files and twelve encoded-cell files in the resumed run pass their
+indexed hashes; all 947 new segment-cache hashes pass. The twelve-cell feature
+index covers 11,364 records. Reconstructed eleven-cell progress bytes match the
+previous audit hash, confirming earlier index and metric entries are unchanged.
+The source archive and all 11 frozen semantic hashes also match.
+
+Audit: results/processed/test-progress-integrity-20260929-cell12.json.
+No quality values were inspected. The same worker continues with
+audio_dropout_50-seed73; no restart, scalar change or new workload occurred.
