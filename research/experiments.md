@@ -1273,3 +1273,19 @@ No quality values were inspected. The same worker continues with
 blur_severe-seed13; no restart, scalar change or new workload occurred.
 Severe blur, occlusion, visual dropout, temporal shifts and the full
 test/report/causal/integrity block remain incomplete.
+
+
+## 2026-09-29: seventeenth test cell verified
+
+blur_severe-seed13 completed: 17/28 cells and 187 trial-cell results.
+All 374 trial files and twenty-two encoded-cell files in the resumed run pass
+their indexed hashes; all 947 new segment-cache hashes pass. The seventeen-cell
+feature index covers 16,099 records. Reconstructed sixteen-cell progress bytes
+match the previous audit hash, confirming earlier index and metric entries are
+unchanged. The source archive and all 11 frozen semantic hashes also match.
+
+Audit: results/processed/test-progress-integrity-20260929-cell17.json.
+No quality values were inspected. The same worker continues with
+occlusion_30-seed13; no restart, scalar change or new workload occurred.
+Both blur severities are saved. Occlusion, visual dropout, temporal shifts and
+the full test/report/causal/integrity block remain incomplete.
