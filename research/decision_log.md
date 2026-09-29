@@ -1605,3 +1605,19 @@ blur_moderate-seed13; no restart, scalar change or new workload occurred.
 Clean, noise, dropout, unavailable-audio and silence cells are saved. Visual and
 temporal-shift conditions and the full test/report/causal/integrity block remain
 incomplete.
+
+
+## 2026-09-29: sixteenth test cell verified
+
+blur_moderate-seed13 completed: 16/28 cells and 176 trial-cell results.
+All 352 trial files and twenty encoded-cell files in the resumed run pass
+their indexed hashes; all 947 new segment-cache hashes pass. The sixteen-cell
+feature index covers 15,152 records. Reconstructed fifteen-cell progress bytes
+match the previous audit hash, confirming earlier index and metric entries are
+unchanged. The source archive and all 11 frozen semantic hashes also match.
+
+Audit: results/processed/test-progress-integrity-20260929-cell16.json.
+No quality values were inspected. The same worker continues with
+blur_severe-seed13; no restart, scalar change or new workload occurred.
+Severe blur, occlusion, visual dropout, temporal shifts and the full
+test/report/causal/integrity block remain incomplete.
