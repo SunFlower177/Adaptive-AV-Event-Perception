@@ -1153,3 +1153,17 @@ metric entries are unchanged. Source archive and all 11 semantic hashes pass.
 Audit: results/processed/test-progress-integrity-20260929-cell8.json.
 No quality values were inspected. The same live worker has moved to
 audio_dropout_30-seed37; no new launch or setting change occurred.
+
+
+## 2026-09-29: ninth test cell verified
+
+audio_dropout_30-seed37 completed: 9/28 cells and 99 trial-cell results.
+All 198 trial files and six encoded-cell files in the resumed run pass their
+indexed hashes; all 947 new segment-cache hashes pass. Coverage is complete
+for the nine cells (8,523 records). Reconstructing the eight-cell progress
+bytes matches the previous audit hash, confirming earlier index/metric
+entries are unchanged. Source archive and all 11 semantic hashes also match.
+
+Audit: results/processed/test-progress-integrity-20260929-cell9.json.
+No quality values were inspected. The same live worker continues with
+audio_dropout_30-seed73; no restart or setting change occurred.
