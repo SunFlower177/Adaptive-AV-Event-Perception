@@ -1,0 +1,53 @@
+{
+  "artifacts": [
+    {
+      "path": "results/processed/resumption/orphan-20260929T230741115372/recovery.json",
+      "sha256": "0b6f23d0dab8b8e4a8e7cf370f7534a7a29eabedf55dbb0fc610b25dff631bcd"
+    },
+    {
+      "path": "results/processed/resumption/orphan-20260929T230741115372/queue-recovery.json",
+      "sha256": "fc56928ee190903fb1286b3dc4593dde62c6a47b9afd88f8a81754feea99dd72"
+    },
+    {
+      "path": "results/processed/resumption/matrix-llp-test-20260929T021704961641-occlusion_50-seed37-partial-cache-recovery.json",
+      "sha256": "b6453af88664a1cddb9fbfd29df61f25ca2a822dff111dac71797b7922e0ad5f"
+    },
+    {
+      "path": "results/logs/frozen-test-recovery-20260930.log",
+      "sha256": "c1212cd20c7af028231b109920201db75a21ae2d1b5bbded5a78365c3e142ab2"
+    },
+    {
+      "path": "results/logs/frozen-test-partial-cache-recovery-20260930.log",
+      "sha256": "ee304aa5598c886a19a25d2caff7c959d8ba71903786d7c0fd63124d10c650ee"
+    },
+    {
+      "path": "results/logs/frozen-test-resume-preflight-20260930.log",
+      "sha256": "60f95a169d9158f242371621ac789bc443768cf505518d076d1524c46d481772"
+    },
+    {
+      "path": "configs/continue_frozen_llp_test_20260930.json",
+      "sha256": "0b23f4e0019b7a5b77cf4e580594744ab2e894a4115b4bbe7e069a8285a3d4a8"
+    }
+  ],
+  "completed_cells": 21,
+  "completed_trial_cells": 231,
+  "missing_partial_segment_caches": 679,
+  "next_command": ".venv/Scripts/python.exe -m research.core_continuation --spec configs/continue_frozen_llp_test_20260930.json",
+  "old_session": 95017,
+  "old_session_observation": "Unknown process id; both recorded PIDs and replacement experiment processes absent",
+  "partial_interval_caches": 8394,
+  "partial_segment_caches": 268,
+  "preflight": {
+    "cells": 28,
+    "clips": 947,
+    "encoder_inference": false,
+    "reused_cells": 21,
+    "trials": 11,
+    "valid": true
+  },
+  "quality_reviewed": false,
+  "recorded_utc": "2026-09-29T23:11:29.121985+00:00",
+  "runtime_limit": "Actual stop time, cause and unflushed partial-cell timings unavailable",
+  "verified_completed_segment_caches": 19887,
+  "verified_trial_and_encoded_files": 492
+}

@@ -165,9 +165,14 @@
     "report_sha256": "a05d9d1222d802e65aa5e71081b3b1a10d63a1f1f3583214b6c182011029fc9f",
     "supported_method": null
   },
+  "error": "Recorded driver and active child PIDs are absent; no replacement experiment process found. Cause and actual termination time unknown.",
+  "finished_time_note": "Discovery time, not measured termination time",
+  "finished_utc": "2026-09-29T23:08:25.824427+00:00",
   "generator_sha256": "ed1e1ec1c90f8d0a7c5891a2ddc3bd0d0703b42759dae94acb7067b5c6b7e458",
+  "original_record_sha256": "47cd5e6de3a2143dace7e067d24f0fa1bae5cb32e9cfe8e7d9644d9c5d94e152",
   "prerequisite_queue_sha256": "39ca060f26d879ccb4fa233c8c34abfa355b7e88a949ef5711d5d002583f9d61",
   "process_id": 20412,
+  "recovered_utc": "2026-09-29T23:08:25.824427+00:00",
   "spec": {
     "confirmation_run": "matrix-llp-confirmation-20260928T024627560649",
     "input_sha256": {
@@ -239,12 +244,15 @@
         "--resume-from",
         "matrix-llp-test-20260928T072948119542"
       ],
+      "error": "Recorded driver and active child PIDs are absent; no replacement experiment process found. Cause and actual termination time unknown.",
+      "finished_time_note": "Discovery time; actual termination time and return code unknown",
       "log": "results/logs/core-test-20260929T021524390037-2.log",
+      "log_sha256": "eea683bc2f66b55801d582029e26581461e73aa8780a3249b9610990bb274318",
       "module": "research.evaluate_matrix",
       "process_id": 14708,
-      "status": "running"
+      "status": "interrupted"
     }
   ],
   "started_utc": "2026-09-29T02:15:24.394040+00:00",
-  "status": "running"
+  "status": "interrupted"
 }

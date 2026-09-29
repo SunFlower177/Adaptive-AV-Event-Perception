@@ -1,0 +1,19 @@
+{
+  "completed_cells": 21,
+  "completed_trial_cells": 231,
+  "discovered_utc": "2026-09-29T23:07:41.115372+00:00",
+  "encoder_inference": false,
+  "generator_sha256": "daf35a009857765787478285233be5f12c24e9aabda68e53145e56fe58d77e4d",
+  "original_records": {
+    "results/raw/matrix-llp-test-20260929T021704961641/run.json": {
+      "copy": "results/processed/resumption/orphan-20260929T230741115372/matrix-llp-test-20260929T021704961641-run.json",
+      "sha256": "6ab44e6d12391bbeea4db0c54f56eb25441706877093f107d2ede83e6a3680d2"
+    }
+  },
+  "reason": "Original process ID is absent; producer terminated without a terminal record. Cause and actual stop time unknown.",
+  "run_id": "matrix-llp-test-20260929T021704961641",
+  "runtime_seconds": null,
+  "scored_results_changed": false,
+  "verified_child_files": 492,
+  "verified_completed_segment_caches": 19887
+}

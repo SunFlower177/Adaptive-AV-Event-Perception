@@ -1354,3 +1354,27 @@ No quality values were inspected. The same worker continues with
 occlusion_50-seed37; no restart, scalar change or new workload occurred.
 The remaining 50% occlusion, visual dropout and temporal-shift cells, full test
 reports, cached causal evaluation and final integrity check remain incomplete.
+
+
+## 2026-09-30: second frozen-test interruption recovered
+
+The test worker 25396, continuation driver 20412, both launchers and tool
+session 95017 disappeared. A process scan found no replacement workload.
+Cause and actual stop time are unknown; discovery was 29 September UTC /
+30 September Asia/Tokyo. The log last reported 261/947 clips in
+occlusion_50-seed37, while 268 valid segment caches survived.
+
+Recovery preserved the original run record, driver journal and logs, then
+recorded interruption without an invented return code or runtime. All 21
+completed cells (231 trial-cell results), 492 indexed files and 19,887 completed
+segment-cache records pass hashes. Previous progress/metric entries still match
+the cell-21 audit. The partial cell retains 268 segment / 8,394 interval caches;
+679 segment caches remain missing. No partial quality was inspected.
+
+Strict resume preflight passes 947 clips, 11 groups, 28 cells and 21 reused
+cells. Next: the unchanged full test/report/cached-causal/integrity continuation
+using configs/continue_frozen_llp_test_20260930.json. Preserve the old failure
+analysis specification and rebind its unchanged rules to the successor before
+later execution. No additional experiment scope or scalar change.
+
+Evidence: results/processed/resumption/orphan-20260929T230741115372/readiness.json.
