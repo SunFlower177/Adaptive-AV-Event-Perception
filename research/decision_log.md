@@ -1766,3 +1766,24 @@ recovery records remain intact; discovery time stays distinct from stop time,
 and missing partial-cell timings are not reconstructed. No system setting,
 frozen method, experiment or analysis rule changed. The live resumed worker
 continues. Evidence: results/processed/resumption/host-interruptions-20260930.json.
+
+
+## 2026-09-30: twenty-second test cell verified
+
+occlusion_50-seed37 completed: 22/28 cells and 242 trial-cell results.
+All 484 trial files and two encoded-cell files in the latest successor pass
+their indexed hashes; all 947 cell segment-cache hashes pass. The full feature
+index covers 20,834 records. Reconstructed 21-cell progress bytes match the
+previous audit SHA-256, confirming earlier index and metric entries unchanged.
+The source archive and all 11 frozen semantic hashes also match.
+
+The resumed cell reused all 268 surviving segment and 8,394 interval caches;
+their recorded hashes remain unchanged. It encoded the missing 679 segments
+and 20,995 intervals. Historical partial timings remain unknown; mixed cached
+and fresh runtime is not streaming latency evidence. The immediate interrupted
+parent retains 30 encoded-cell files and its parent retains 12.
+
+Audit: results/processed/test-progress-integrity-20260930-cell22.json.
+No quality values were inspected. The same worker continues with
+occlusion_50-seed73. The last 50% occlusion realization, visual dropout,
+temporal shifts and full test/report/causal/integrity block remain incomplete.

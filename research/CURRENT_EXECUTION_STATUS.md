@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-29T23:25:25.388459+00:00. The goal is active and incomplete.
+Recorded 2026-09-29T23:55:54.683744+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -17,8 +17,16 @@ All 21 inherited cells (231 trial-cell results), 462 copied trial files,
 19,887 feature records and progress/metric index bytes match the interrupted
 parent exactly. Source archive and 11 frozen semantic hashes pass. The immediate
 parent preserves 30 encoded-cell files; its parent preserves 12 earlier ones.
-Cell occlusion_50-seed37 is running; completed cells were not rerun.
-Verification: results/processed/resumption/test-resume-verification-20260930.json.
+Inherited-result verification:
+results/processed/resumption/test-resume-verification-20260930.json.
+
+Twenty-two of 28 test cells are complete (242 trial-cell results);
+occlusion_50-seed73 is running. All 484 trial files and the successor's two
+encoded-cell files pass their hashes. The latest feature index covers 20,834
+clip/cell records. The completed resumed cell reused 268 segment and 8,394
+interval caches, with retained hashes verified, and encoded 679 missing segment
+and 20,995 missing interval inputs. All 947 segment-cache hashes pass.
+Latest audit: results/processed/test-progress-integrity-20260930-cell22.json.
 
 
 A later read-only Windows System-log review found shutdown requests at
@@ -41,9 +49,9 @@ results/processed/resumption/orphan-20260929T230741115372/.
 All 21 completed cells, 231 trial-cell results, 492 indexed child files and
 19,887 completed segment-cache records pass recovery verification. The progress
 and running-record bytes matched the committed cell-21 audit before recovery.
-Cell occlusion_50-seed37 retains 268 valid segment caches and 8,394 interval
-caches; 679 segment caches remain missing. Unflushed predictions and timings
-are not treated as completed results.
+At recovery, occlusion_50-seed37 retained 268 valid segment caches and 8,394
+interval caches; 679 segment caches were missing and have since been produced.
+Unflushed predictions and timings are not treated as completed results.
 
 Strict resume preflight passes 947 clips / 11 groups / 28 cells / 21 reused
 cells without encoder inference. Recovery was committed as 322c254; the driver
@@ -62,9 +70,9 @@ to their interrupted parent. The parent's 12 encoded-cell files remain preserved
 and indexed there. Source archive and 11 frozen semantic files pass verification.
 See results/processed/resumption/test-resume-verification-20260929.json.
 
-The resumed noise_0db-seed73 cell is complete. Twenty-one of 28 test cells
-are complete (231 trial-cell results); occlusion_50-seed37 was interrupted.
-All 462 trial files and the resumed run's thirty encoded-cell files pass hashes.
+Before the second interruption, the first resumed run completed 21 of 28 cells
+(231 trial-cell results), including noise_0db-seed73. Its 462 trial files and
+thirty encoded-cell files passed their hashes.
 All six inherited cells and 5,682 inherited feature records are unchanged.
 The interrupted parent separately preserves its original 12 encoded-cell files.
 
@@ -166,9 +174,18 @@ The twenty-first cell (occlusion_50-seed13) passes all 947 new segment-cache
 hashes. Coverage is complete for 19,887 clip/cell records. Reconstructing the
 twenty-cell progress bytes matches the prior SHA-256, confirming previous
 index and metric entries are unchanged. Source archive and 11 semantic hashes
-pass. Latest audit: results/processed/test-progress-integrity-20260929-cell21.json.
-The remaining 50% occlusion, visual dropout and temporal-shift cells, full test
-reports, cached causal evaluation and final integrity check remain incomplete.
+pass. Twenty-first-cell audit:
+results/processed/test-progress-integrity-20260929-cell21.json.
+
+The twenty-second cell (occlusion_50-seed37) passes all artifact and 947
+segment-cache hashes. Reconstructing the previous 21-cell progress bytes matches
+the prior SHA-256, confirming earlier index/metric entries are unchanged. Source
+archive and 11 frozen semantic hashes pass. Its 268 surviving segment and 8,394
+interval caches were all reused; their retained hashes are unchanged.
+Latest audit: results/processed/test-progress-integrity-20260930-cell22.json.
+The last 50% occlusion realization, visual dropout and temporal-shift cells,
+full test reports, cached causal evaluation and final integrity check remain
+incomplete.
 
 No partial test quality was reviewed. Resumed runtime mixes cache and fresh work;
 the interrupted unflushed timings remain unknown and are not reconstructed.
