@@ -1,6 +1,6 @@
 # Current execution status: 29 September 2026
 
-Recorded 2026-09-29T02:19:33.432987+00:00. The goal is active and incomplete.
+Recorded 2026-09-29T03:06:44.437042+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -25,11 +25,21 @@ to their interrupted parent. The parent's 12 encoded-cell files remain preserved
 and indexed there. Source archive and 11 frozen semantic files pass verification.
 See results/processed/resumption/test-resume-verification-20260929.json.
 
-The incomplete noise_0db-seed73 cell retained 177 valid segment caches and
-5,607 interval caches; 770 segment caches were absent at recovery. It is now
-replaying existing caches and encoding the missing features. No partial test
-quality has been reviewed. The exact original running records and unflushed
-timing limitations remain documented; no historical timing was fabricated.
+The resumed noise_0db-seed73 cell is now complete. Seven of 28 test cells
+are complete (77 trial-cell results); audio_dropout_30-seed13 is running.
+All 154 trial files and the resumed run's two encoded-cell files pass hashes.
+All six inherited cells and 5,682 inherited feature records are unchanged.
+The interrupted parent separately preserves its original 12 encoded-cell files.
+
+The completed resumed cell reused exactly 177 segment caches and 5,607 interval
+caches, with all retained hashes verified; it encoded the 770 missing segment
+caches and 23,751 missing intervals. All 947 cell segment-cache hashes match.
+Source archive and 11 semantic hashes still pass. Audit:
+results/processed/test-progress-integrity-20260929-cell7.json.
+
+No partial test quality was reviewed. Resumed runtime mixes cache and fresh work;
+the interrupted unflushed timings remain unknown and are not reconstructed.
+This run supplies offline accuracy evidence after completion, not live latency.
 
 ## Completed confirmation and scientific decision
 

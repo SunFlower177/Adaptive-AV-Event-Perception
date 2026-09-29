@@ -1466,3 +1466,24 @@ queue waits only for the offline parent; the documented launch guard additionall
 requires the complete test/report/causal/integrity driver. CPU review precedes
 raw continuous latency work. Readiness is structural, not evidence of a completed
 experiment: results/processed/test-failure-readiness-20260929.json.
+
+
+## 2026-09-29: recovered seventh test cell completed and verified
+
+noise_0db-seed73 is complete in matrix-llp-test-20260929T021704961641.
+The test now has 7/28 cells and 77 trial-cell results; the existing worker moved
+to audio_dropout_30-seed13 without a new launch. Clean and all three 10 dB and
+0 dB noise realizations are complete. No quality values were inspected.
+
+The resumed run's 154 trial files and two encoded-cell files pass their indexed
+hashes. All 66 inherited trial entries and 5,682 feature records are unchanged.
+The stopped parent retains its 12 original encoded-cell files. The seventh
+cell's 947 segment-cache hashes pass; exactly 177 segment and 5,607 interval
+cache hits match the recovered catalog and retain their original hashes.
+Fresh inference covered the missing 770 segment caches and 23,751 intervals.
+
+All 11 frozen semantic sources and the source archive still match. The
+point-in-time audit is results/processed/test-progress-integrity-20260929-cell7.json.
+Its live run/progress hashes are observation identities, not terminal hashes.
+Mixed cached/fresh runtime and unknown interrupted timings cannot support a
+live-latency claim. Continue the same test/report block with unchanged settings.
