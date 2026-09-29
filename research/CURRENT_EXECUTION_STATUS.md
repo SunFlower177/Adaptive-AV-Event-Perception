@@ -1,6 +1,6 @@
 # Current execution status: 29 September 2026
 
-Recorded 2026-09-29T08:42:34.091819+00:00. The goal is active and incomplete.
+Recorded 2026-09-29T09:20:31.359937+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -25,9 +25,9 @@ to their interrupted parent. The parent's 12 encoded-cell files remain preserved
 and indexed there. Source archive and 11 frozen semantic files pass verification.
 See results/processed/resumption/test-resume-verification-20260929.json.
 
-The resumed noise_0db-seed73 cell is complete. Fourteen of 28 test cells
-are complete (154 trial-cell results); audio_silence-seed13 is running.
-All 308 trial files and the resumed run's sixteen encoded-cell files pass hashes.
+The resumed noise_0db-seed73 cell is complete. Fifteen of 28 test cells
+are complete (165 trial-cell results); blur_moderate-seed13 is running.
+All 330 trial files and the resumed run's eighteen encoded-cell files pass hashes.
 All six inherited cells and 5,682 inherited feature records are unchanged.
 The interrupted parent separately preserves its original 12 encoded-cell files.
 
@@ -79,8 +79,16 @@ The fourteenth cell (audio_unavailable-seed13) passes all 947 new segment-cache
 hashes. Coverage is complete for 13,258 clip/cell records. Reconstructing the
 thirteen-cell progress bytes matches the prior SHA-256, confirming previous
 index and metric entries are unchanged. Source archive and 11 semantic hashes
-pass. Latest audit: results/processed/test-progress-integrity-20260929-cell14.json.
-Half of the declared test cells are complete; the full comparison remains pending.
+pass. Fourteenth-cell audit:
+results/processed/test-progress-integrity-20260929-cell14.json.
+
+The fifteenth cell (audio_silence-seed13) passes all 947 new segment-cache
+hashes. Coverage is complete for 14,205 clip/cell records. Reconstructing the
+fourteen-cell progress bytes matches the prior SHA-256, confirming previous
+index and metric entries are unchanged. Source archive and 11 semantic hashes
+pass. Latest audit: results/processed/test-progress-integrity-20260929-cell15.json.
+Clean, noise, dropout, unavailable-audio and silence cells are saved; visual
+and temporal-shift conditions and the full comparison remain incomplete.
 
 No partial test quality was reviewed. Resumed runtime mixes cache and fresh work;
 the interrupted unflushed timings remain unknown and are not reconstructed.

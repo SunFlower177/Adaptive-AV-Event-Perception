@@ -1240,3 +1240,20 @@ Audit: results/processed/test-progress-integrity-20260929-cell14.json.
 No quality values were inspected. The same worker continues with
 audio_silence-seed13; no restart, scalar change or new workload occurred.
 The full test/report/causal/integrity block remains incomplete.
+
+
+## 2026-09-29: fifteenth test cell verified
+
+audio_silence-seed13 completed: 15/28 cells and 165 trial-cell results.
+All 330 trial files and eighteen encoded-cell files in the resumed run pass
+their indexed hashes; all 947 new segment-cache hashes pass. The fifteen-cell
+feature index covers 14,205 records. Reconstructed fourteen-cell progress bytes
+match the previous audit hash, confirming earlier index and metric entries are
+unchanged. The source archive and all 11 frozen semantic hashes also match.
+
+Audit: results/processed/test-progress-integrity-20260929-cell15.json.
+No quality values were inspected. The same worker continues with
+blur_moderate-seed13; no restart, scalar change or new workload occurred.
+Clean, noise, dropout, unavailable-audio and silence cells are saved. Visual and
+temporal-shift conditions and the full test/report/causal/integrity block remain
+incomplete.
