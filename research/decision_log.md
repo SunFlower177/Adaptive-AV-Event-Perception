@@ -1430,3 +1430,22 @@ cached-causal block and P0 order. No predictive code, scalar or population chang
 The driver chooses the interrupted test as its --resume-from parent. Recovery
 counts, log hashes and the exact command are indexed in the recovery directory's
 readiness.json. CURRENT_EXECUTION_STATUS.md records actual launch state.
+
+
+## 2026-09-29: frozen test resumed with verified inherited cells
+
+Recovery commit c7e18d8 preserves the stopped test and driver histories. The new
+guarded driver passed global integrity (81 terminal records, 9,960 child files,
+zero errors/unmanifested runs; 66 legacy records lack original output hashes)
+and strict resume preflight before starting matrix-llp-test-20260929T021704961641.
+
+All six inherited cells were copied without inference: 66 trial-cell entries,
+132 byte-identical trial files and 5,682 byte-identical feature records. The
+parent retains its 12 indexed encoded-cell files. The source archive and all
+11 frozen semantic hashes pass. The partial seventh cell reuses the surviving
+177 segment / 5,607 interval caches and continues missing inference. This is
+not a completed seventh cell or a quality review.
+
+Verification: results/processed/resumption/test-resume-verification-20260929.json.
+Live worker/session/log identities are in CURRENT_EXECUTION_STATUS.md. Continue
+the existing block; no duplicate test, scalar change or optional experiment.

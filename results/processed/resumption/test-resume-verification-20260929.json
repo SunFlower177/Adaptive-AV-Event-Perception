@@ -1,0 +1,72 @@
+{
+  "completed_cells": [
+    "clean-seed13",
+    "noise_0db-seed13",
+    "noise_0db-seed37",
+    "noise_10db-seed13",
+    "noise_10db-seed37",
+    "noise_10db-seed73"
+  ],
+  "completed_driver_stages": [
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.check_integrity"
+      ],
+      "log": "results/logs/core-test-20260929T021524390037-0.log",
+      "log_sha256": "a2c6597d1c06650805899e83227ae76602b17fc608611f8fff301f81228a28eb",
+      "module": "research.check_integrity",
+      "process_id": 14100,
+      "returncode": 0,
+      "runs": [],
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.evaluate_matrix",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--split",
+        "test",
+        "--population",
+        "configs/llp_test_annotation_valid.json",
+        "--condition-scope",
+        "robust",
+        "--resume-from",
+        "matrix-llp-test-20260928T072948119542",
+        "--check-only"
+      ],
+      "log": "results/logs/core-test-20260929T021524390037-1.log",
+      "log_sha256": "4cb8a7b82f6af2559f44911882938f3d7ffbedc32ca299815c3b1605b1fc1dca",
+      "module": "research.evaluate_matrix",
+      "process_id": 2516,
+      "returncode": 0,
+      "runs": [],
+      "status": "completed"
+    }
+  ],
+  "copied_trial_cells": 66,
+  "copied_trial_files_verified_byte_identical": 132,
+  "driver_journal": "results/processed/queues/core-test-20260929T021524390037.json",
+  "driver_process_id": 20412,
+  "encoded_cell_files": "12 originals remain indexed in interrupted parent; not copied or re-encoded",
+  "encoder_inference_during_audit": false,
+  "feature_records_verified_byte_identical": 5682,
+  "frozen_semantic_sources_verified": 11,
+  "parent_run": "matrix-llp-test-20260928T072948119542",
+  "parent_run_sha256": "ed7920f1581741277091914b576d877c4b17f687c2d8fff067ee958ada2355dc",
+  "progress_snapshot_sha256": "71cf77b163a29213d357843ed2be2ce378fdd2840f1299ae3d588391bfb532e0",
+  "quality_reviewed": false,
+  "recorded_utc": "2026-09-29T02:18:44.520386+00:00",
+  "recovery_commit": "c7e18d8",
+  "resumed_run": "matrix-llp-test-20260929T021704961641",
+  "run_record_snapshot_sha256": "6ab44e6d12391bbeea4db0c54f56eb25441706877093f107d2ede83e6a3680d2",
+  "snapshot_warning": "Active run/progress identities at observation, not terminal hashes",
+  "source_archive_verified": true,
+  "test_log": "results/logs/core-test-20260929T021524390037-2.log",
+  "tool_session_id": 95017,
+  "worker_process_id": 25396
+}

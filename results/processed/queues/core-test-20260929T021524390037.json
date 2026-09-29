@@ -1,0 +1,250 @@
+{
+  "confirmation_review": {
+    "clean_contrasts": [
+      {
+        "bootstrap_samples": 2000,
+        "candidate": "A1",
+        "ci95_high": 0.289843895604784,
+        "ci95_low": -0.2359882005899705,
+        "family": "clean",
+        "mean_difference": 0.014524328249818422,
+        "metric": "avg_type",
+        "n_pairs": 339,
+        "primary_contrast": false,
+        "reference": "A0-segment",
+        "seed": 42
+      },
+      {
+        "bootstrap_samples": 2000,
+        "candidate": "A2",
+        "ci95_high": 0.6288977656501797,
+        "ci95_low": -0.7420066309684101,
+        "family": "clean",
+        "mean_difference": -0.027519327127992523,
+        "metric": "avg_type",
+        "n_pairs": 339,
+        "primary_contrast": false,
+        "reference": "A0-segment",
+        "seed": 42
+      },
+      {
+        "bootstrap_samples": 2000,
+        "candidate": "A2",
+        "ci95_high": 0.18549029995015096,
+        "ci95_low": -0.47345374753184266,
+        "family": "clean",
+        "mean_difference": -0.12889589459799922,
+        "metric": "avg_type",
+        "n_pairs": 339,
+        "primary_contrast": false,
+        "reference": "control_static_threshold",
+        "seed": 42
+      },
+      {
+        "bootstrap_samples": 2000,
+        "candidate": "A2",
+        "ci95_high": 0.4497063838296738,
+        "ci95_low": -0.8740155033959889,
+        "family": "clean",
+        "mean_difference": -0.19809990924191953,
+        "metric": "avg_type",
+        "n_pairs": 339,
+        "primary_contrast": false,
+        "reference": "control_safeguarded_bbse",
+        "seed": 42
+      },
+      {
+        "bootstrap_samples": 2000,
+        "candidate": "A3",
+        "ci95_high": 0.6754782346059952,
+        "ci95_low": -0.6530342790522674,
+        "family": "clean",
+        "mean_difference": 0.03786985671496935,
+        "metric": "avg_type",
+        "n_pairs": 339,
+        "primary_contrast": false,
+        "reference": "A1",
+        "seed": 42
+      },
+      {
+        "bootstrap_samples": 2000,
+        "candidate": "A3",
+        "ci95_high": 0.7439445118168806,
+        "ci95_low": -0.6531884013838429,
+        "family": "clean",
+        "mean_difference": 0.05239418496478779,
+        "metric": "avg_type",
+        "n_pairs": 339,
+        "primary_contrast": false,
+        "reference": "A0-segment",
+        "seed": 42
+      },
+      {
+        "bootstrap_samples": 2000,
+        "candidate": "A3",
+        "ci95_high": 0.4331145775234036,
+        "ci95_low": -0.2041641383375631,
+        "family": "clean",
+        "mean_difference": 0.07991351209278036,
+        "metric": "avg_type",
+        "n_pairs": 339,
+        "primary_contrast": false,
+        "reference": "A2",
+        "seed": 42
+      },
+      {
+        "bootstrap_samples": 2000,
+        "candidate": "A3",
+        "ci95_high": 1.9021397238836022,
+        "ci95_low": -1.1070922513844472,
+        "family": "clean",
+        "mean_difference": 0.4422817159086945,
+        "metric": "avg_type",
+        "n_pairs": 339,
+        "primary_contrast": false,
+        "reference": "engineering_candidate_normalization",
+        "seed": 42
+      }
+    ],
+    "decision": "Proceed with the independent frozen test replication irrespective of sign; no model or scalar revision",
+    "limits": "Interval sign is not automatic scientific support; clean tradeoffs, static/recovery controls and transfer remain required",
+    "parent_run": "matrix-llp-confirmation-20260928T024627560649",
+    "primary_contrasts": [
+      {
+        "candidate": "A1",
+        "degenerate_empirical_variance": false,
+        "interval_assessment": "unresolved sign",
+        "mean_difference": 0.00014981160908353517,
+        "reference": "A0-segment",
+        "simultaneous_high": 0.07634443939075583,
+        "simultaneous_low": -0.07604481617258876,
+        "standard_error": 0.029503010030735168
+      },
+      {
+        "candidate": "A2",
+        "degenerate_empirical_variance": false,
+        "interval_assessment": "unresolved sign",
+        "mean_difference": -0.17334926044420754,
+        "reference": "A0-segment",
+        "simultaneous_high": 0.20664265440021548,
+        "simultaneous_low": -0.5533411752886306,
+        "standard_error": 0.14713511439910104
+      },
+      {
+        "candidate": "A2",
+        "degenerate_empirical_variance": false,
+        "interval_assessment": "unresolved sign",
+        "mean_difference": -0.03850577638352798,
+        "reference": "control_static_threshold",
+        "simultaneous_high": 0.18476194419687017,
+        "simultaneous_low": -0.26177349696392616,
+        "standard_error": 0.0864505804621478
+      },
+      {
+        "candidate": "A2",
+        "degenerate_empirical_variance": false,
+        "interval_assessment": "unresolved sign",
+        "mean_difference": -0.17659645201103247,
+        "reference": "control_safeguarded_bbse",
+        "simultaneous_high": 0.18249882213436958,
+        "simultaneous_low": -0.5356917261564345,
+        "standard_error": 0.1390438116642358
+      },
+      {
+        "candidate": "A3",
+        "degenerate_empirical_variance": false,
+        "interval_assessment": "unresolved sign",
+        "mean_difference": -0.12016418370737726,
+        "reference": "A1",
+        "simultaneous_high": 0.30536467888877494,
+        "simultaneous_low": -0.5456930463035294,
+        "standard_error": 0.1647672895983542
+      }
+    ],
+    "report_path": "results/processed/evaluation/matrix-llp-confirmation-20260928T024627560649.json",
+    "report_sha256": "a05d9d1222d802e65aa5e71081b3b1a10d63a1f1f3583214b6c182011029fc9f",
+    "supported_method": null
+  },
+  "generator_sha256": "ed1e1ec1c90f8d0a7c5891a2ddc3bd0d0703b42759dae94acb7067b5c6b7e458",
+  "prerequisite_queue_sha256": "39ca060f26d879ccb4fa233c8c34abfa355b7e88a949ef5711d5d002583f9d61",
+  "process_id": 20412,
+  "spec": {
+    "confirmation_run": "matrix-llp-confirmation-20260928T024627560649",
+    "input_sha256": {
+      "configs/frozen/causal.json": "f5863cf91aa193ca113db91e0c9a8fdb947ddcb357150ac37fa45c422d220ec8",
+      "configs/frozen/components.json": "e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997",
+      "configs/llp_test_annotation_valid.json": "a4654880bd69d142629152cb200e8948eaf810ff6eba8b1dfcb2d238d863aea3",
+      "configs/llp_test_annotation_valid_duration985.json": "2c992a530b9c6d1693d59623c8ee98c1480a8a99632f724f659fc015ae0c7563"
+    },
+    "max_wait_hours": 24,
+    "policy": "Required frozen test replication regardless of confirmation direction; reuse complete runs and resume stopped cells; never retune or launch streaming/transfer automatically",
+    "prerequisite_queue": "results/processed/queues/queue-20260928T024731318464.json",
+    "prerequisite_spec_sha256": "02b740e2d4f586a7e2a76923b586c6dfd486dc00fd3fff3e07ac1ef695f89e27",
+    "replaces_interrupted_continuation": "results/processed/queues/core-test-20260928T024821574978.json"
+  },
+  "spec_sha256": "6721f509fa87b5542ad0734ba307348517a4073f0c370b71de5e74a470464c53",
+  "stages": [
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.check_integrity"
+      ],
+      "log": "results/logs/core-test-20260929T021524390037-0.log",
+      "log_sha256": "a2c6597d1c06650805899e83227ae76602b17fc608611f8fff301f81228a28eb",
+      "module": "research.check_integrity",
+      "process_id": 14100,
+      "returncode": 0,
+      "runs": [],
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.evaluate_matrix",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--split",
+        "test",
+        "--population",
+        "configs/llp_test_annotation_valid.json",
+        "--condition-scope",
+        "robust",
+        "--resume-from",
+        "matrix-llp-test-20260928T072948119542",
+        "--check-only"
+      ],
+      "log": "results/logs/core-test-20260929T021524390037-1.log",
+      "log_sha256": "4cb8a7b82f6af2559f44911882938f3d7ffbedc32ca299815c3b1605b1fc1dca",
+      "module": "research.evaluate_matrix",
+      "process_id": 2516,
+      "returncode": 0,
+      "runs": [],
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.evaluate_matrix",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--split",
+        "test",
+        "--population",
+        "configs/llp_test_annotation_valid.json",
+        "--condition-scope",
+        "robust",
+        "--resume-from",
+        "matrix-llp-test-20260928T072948119542"
+      ],
+      "log": "results/logs/core-test-20260929T021524390037-2.log",
+      "module": "research.evaluate_matrix",
+      "process_id": 14708,
+      "status": "running"
+    }
+  ],
+  "started_utc": "2026-09-29T02:15:24.394040+00:00",
+  "status": "running"
+}

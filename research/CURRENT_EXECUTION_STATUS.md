@@ -1,31 +1,35 @@
 # Current execution status: 29 September 2026
 
-Recorded 2026-09-29T02:10:22.196368+00:00. The goal is active and incomplete.
+Recorded 2026-09-29T02:19:33.432987+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
 ## Current workers and recovery
 
-No experiment worker is currently live. The recorded test PID 12904, driver
-PID 1612, launcher PID 2036 and tool session 41639 are gone. This is an observed
-interruption; its cause and actual stop time are unknown.
+The frozen test has resumed as matrix-llp-test-20260929T021704961641, worker
+PID 25396 (launcher 14708). Driver PID 20412 (launcher 9736) runs in tool
+session 95017. Its journal is
+results/processed/queues/core-test-20260929T021524390037.json and its test log is
+results/logs/core-test-20260929T021524390037-2.log.
+The outer log is results/logs/core-test-continuation-20260929.log.
 
-The interrupted run matrix-llp-test-20260928T072948119542 preserves 6/28 cells,
-947 clips and 11 frozen groups. Recovery verified 66 trial-cell entries,
-144 trial/encoded files and 5,682 segment caches. The partial noise_0db-seed73
-cell retains 177 segment caches and 5,607 interval caches; 770 segment caches
-are absent. No partial test quality has been reviewed.
+The original test worker/driver and session 41639 disappeared; their termination
+cause and actual stop time are unknown. Their records/logs and recovery evidence
+are preserved under results/processed/resumption/orphan-20260929T020636273311/.
+Recovery was committed as c7e18d8. Do not poll old sessions 41639, 53110, 74920
+or 80245.
 
-Both original running records and driver logs are preserved under
-results/processed/resumption/orphan-20260929T020636273311/.
-The readiness.json there records hashes, successful resume preflight and the
-exact launch command. The dated spec is
-configs/continue_frozen_llp_test_20260929.json. Launch is pending this recovery
-commit; update this section with observed live identities after launch.
+The resumed run copied six completed cells (947 clips, 11 groups, 66 trial-cell
+results). All 132 copied trial files and 5,682 feature records are byte-identical
+to their interrupted parent. The parent's 12 encoded-cell files remain preserved
+and indexed there. Source archive and 11 frozen semantic files pass verification.
+See results/processed/resumption/test-resume-verification-20260929.json.
 
-The original test log remains
-results/logs/core-test-20260928T024821574978-2.log.
-Do not poll old sessions 41639, 53110, 74920 or 80245.
+The incomplete noise_0db-seed73 cell retained 177 valid segment caches and
+5,607 interval caches; 770 segment caches were absent at recovery. It is now
+replaying existing caches and encoding the missing features. No partial test
+quality has been reviewed. The exact original running records and unflushed
+timing limitations remain documented; no historical timing was fabricated.
 
 ## Completed confirmation and scientific decision
 
@@ -40,8 +44,8 @@ The seven-stage post-confirmation queue completed successfully: primary report,
 330-clip duration sensitivity, shifted-boundary report, A1 reliability audit,
 cached causal matrix, causal report and global integrity.
 
-Global integrity: 80 terminal records, 9,816 indexed child files, no errors,
-and no unmanifested run at that audit. The new test began afterward.
+Global integrity before this resumed test: 81 terminal records, 9,960 indexed
+child files, no errors and no unmanifested run. The new test began afterward.
 Sixty-six legacy records still lack original output hashes.
 
 The five offline primary simultaneous intervals all include zero. A1's effect
@@ -109,9 +113,10 @@ The first four completed test cells pass a read-only integrity audit: 88
 trial files, 8 encoded-cell files and 3,788 segment-cache records verified.
 Clean and all three 10 dB noise realizations are complete. The source archive
 hash matches, all previous completed entries are unchanged, and all 11 frozen
-semantic source hashes match. No quality values were inspected. Latest snapshot:
+semantic source hashes match. No quality values were inspected. That historical snapshot is
 results/processed/test-progress-integrity-20260928T112233.json.
-All three earlier progress-integrity snapshots remain preserved.
+The six-cell recovery and resumed-copy verification above supersede its counts.
+All earlier progress-integrity snapshots remain preserved.
 
 ## Additional literature qualification
 
@@ -150,15 +155,17 @@ results/processed/frozen-transfer-readiness-20260928.json.
 
 ## Guarded continuation and following P0 task
 
-The earlier test/driver disappeared and are recorded as interrupted. Strict
-resume preflight passed with six completed cells reusable. Next launch:
+The guarded continuation is already live. Monitor session 95017 and the current
+driver journal/test log above; do not launch a duplicate. Its reproducible
+invocation was:
 
     .venv/Scripts/python.exe -m research.core_continuation --spec configs/continue_frozen_llp_test_20260929.json
 
-The driver retains the full test/report/causal/integrity block. It will use
---resume-from matrix-llp-test-20260928T072948119542 and preserve completed cells.
-Do not inspect partial test quality or retune. Actual worker identities will
-be recorded after launch.
+The driver selected --resume-from matrix-llp-test-20260928T072948119542.
+Its integrity and strict resume checks passed before inference. It retains the
+full test/report/cached-causal/integrity block. Wait for the complete block,
+review the full held-out evidence, and then proceed. No partial test quality
+review or retuning.
 
 After the test/report block, the next GPU task is the raw continuous development
 smoke, then the declared eight-run confirmation protocol:
