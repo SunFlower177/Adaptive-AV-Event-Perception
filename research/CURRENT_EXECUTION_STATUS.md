@@ -1,6 +1,6 @@
 # Current execution status: 29 September 2026
 
-Recorded 2026-09-29T07:23:14.932052+00:00. The goal is active and incomplete.
+Recorded 2026-09-29T08:12:02.186900+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -25,9 +25,9 @@ to their interrupted parent. The parent's 12 encoded-cell files remain preserved
 and indexed there. Source archive and 11 frozen semantic files pass verification.
 See results/processed/resumption/test-resume-verification-20260929.json.
 
-The resumed noise_0db-seed73 cell is complete. Twelve of 28 test cells
-are complete (132 trial-cell results); audio_dropout_50-seed73 is running.
-All 264 trial files and the resumed run's twelve encoded-cell files pass hashes.
+The resumed noise_0db-seed73 cell is complete. Thirteen of 28 test cells
+are complete (143 trial-cell results); audio_unavailable-seed13 is running.
+All 286 trial files and the resumed run's fourteen encoded-cell files pass hashes.
 All six inherited cells and 5,682 inherited feature records are unchanged.
 The interrupted parent separately preserves its original 12 encoded-cell files.
 
@@ -66,7 +66,14 @@ The twelfth cell (audio_dropout_50-seed37) passes all 947 new segment-cache
 hashes. Coverage is complete for 11,364 clip/cell records. Reconstructing the
 eleven-cell progress bytes matches the prior SHA-256, confirming previous index
 and metric entries are unchanged. Source archive and 11 semantic hashes pass.
-Latest audit: results/processed/test-progress-integrity-20260929-cell12.json.
+Twelfth-cell audit: results/processed/test-progress-integrity-20260929-cell12.json.
+
+The thirteenth cell (audio_dropout_50-seed73) passes all 947 new segment-cache
+hashes. Coverage is complete for 12,311 clip/cell records. Reconstructing the
+twelve-cell progress bytes matches the prior SHA-256, confirming previous index
+and metric entries are unchanged. Source archive and 11 semantic hashes pass.
+Latest audit: results/processed/test-progress-integrity-20260929-cell13.json.
+All three 50% audio-dropout realizations are complete; no quality was reviewed.
 
 No partial test quality was reviewed. Resumed runtime mixes cache and fresh work;
 the interrupted unflushed timings remain unknown and are not reconstructed.
