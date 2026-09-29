@@ -1487,3 +1487,17 @@ point-in-time audit is results/processed/test-progress-integrity-20260929-cell7.
 Its live run/progress hashes are observation identities, not terminal hashes.
 Mixed cached/fresh runtime and unknown interrupted timings cannot support a
 live-latency claim. Continue the same test/report block with unchanged settings.
+
+
+## 2026-09-29: eighth test cell verified
+
+audio_dropout_30-seed13 completed, bringing the frozen test to 8/28 cells and
+88 trial-cell results. All 176 trial files and four encoded-cell files in the
+resumed run pass their indexed hashes. The new cell's 947 segment caches verify;
+all required clip/cell records are present (7,576). Reconstructing the seven-cell
+progress bytes matches the preceding audit's SHA-256, confirming its index and
+metric entries are unchanged. Source archive and all 11 semantic hashes pass.
+
+Audit: results/processed/test-progress-integrity-20260929-cell8.json.
+No quality values were inspected. The same live worker has moved to
+audio_dropout_30-seed37; no new launch or setting change occurred.

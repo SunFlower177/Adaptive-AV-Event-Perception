@@ -1,6 +1,6 @@
 # Current execution status: 29 September 2026
 
-Recorded 2026-09-29T03:06:44.437042+00:00. The goal is active and incomplete.
+Recorded 2026-09-29T03:59:32.077525+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -25,9 +25,9 @@ to their interrupted parent. The parent's 12 encoded-cell files remain preserved
 and indexed there. Source archive and 11 frozen semantic files pass verification.
 See results/processed/resumption/test-resume-verification-20260929.json.
 
-The resumed noise_0db-seed73 cell is now complete. Seven of 28 test cells
-are complete (77 trial-cell results); audio_dropout_30-seed13 is running.
-All 154 trial files and the resumed run's two encoded-cell files pass hashes.
+The resumed noise_0db-seed73 cell is now complete. Eight of 28 test cells
+are complete (88 trial-cell results); audio_dropout_30-seed37 is running.
+All 176 trial files and the resumed run's four encoded-cell files pass hashes.
 All six inherited cells and 5,682 inherited feature records are unchanged.
 The interrupted parent separately preserves its original 12 encoded-cell files.
 
@@ -36,6 +36,12 @@ caches, with all retained hashes verified; it encoded the 770 missing segment
 caches and 23,751 missing intervals. All 947 cell segment-cache hashes match.
 Source archive and 11 semantic hashes still pass. Audit:
 results/processed/test-progress-integrity-20260929-cell7.json.
+
+The eighth cell (audio_dropout_30-seed13) also passes its artifact and 947 new
+segment-cache hashes. Its eight-cell index covers 7,576 clip/cell feature
+records. Reconstructing the previous seven-cell progress bytes reproduces the
+prior recorded SHA-256, proving those index and metric entries are unchanged.
+Latest audit: results/processed/test-progress-integrity-20260929-cell8.json.
 
 No partial test quality was reviewed. Resumed runtime mixes cache and fresh work;
 the interrupted unflushed timings remain unknown and are not reconstructed.
