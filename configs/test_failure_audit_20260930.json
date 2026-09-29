@@ -1,0 +1,196 @@
+{
+  "analysis_kind": "Descriptive test failure analysis, fixed before test quality review; no model selection or new confirmatory claim",
+  "compute_scope": "CPU saved outputs and cached arrays; no encoder inference. Run after completed core-test block and before raw continuous latency workloads",
+  "declared_utc": "2026-09-29T02:26:57.697411+00:00",
+  "derived_from": "configs/confirmation_failure_audit_20260928.json",
+  "derived_from_sha256": "7e2522d1ac78b2e1a06d489e5ccb49fffa688c5e51c7e392dff50ce3781a41c7",
+  "followup_after_queue": "Apply identical A4/A5 comparison and clean diagnostics to the completed causal_test_run from the core-test journal; then report_failure_evidence and A2 threshold activity. No new quality-based case rule.",
+  "interpretation": "Diagnostic selection after complete confirmation; no confirmatory inference or result-based retuning; no claim all held-out failures share one cause",
+  "manual_launch_gate": "Require results/processed/queues/core-test-20260929T231217122280.json status completed. followup_queue itself waits only for wait_for_run, so do not launch this spec until the stronger gate passes.",
+  "max_wait_hours": 1,
+  "quality_reviewed": false,
+  "resolution_note": "Second interrupted parent recovered; only parent run/driver references rebound. Original rules, stage arguments apart from parent IDs, and analysis sources unchanged. No test quality inspected or analysis executed.",
+  "resolved_from": "configs/test_failure_audit_20260929.json",
+  "resolved_from_sha256": "9359e115aa90f3147afcb92590d42ce82faad39e1bfbc4ebf6d488fa861610ad",
+  "resolved_utc": "2026-09-29T23:16:29.189661+00:00",
+  "selection": "Same confirmation rules: all 28 cells for A1 vs A0-segment and A2 vs static paired changes; clean stage/verifier attribution; largest positive and negative joint-F1 examples with nonempty targets and clip-ID ties; worst strict joint-event A0 example; original per-class/duration diagnostics A0/A1/A2/A3",
+  "source_code_commit": "aa37d6261276c7c043977b49143f42f55826cb98",
+  "source_sha256": {
+    "research/audit_detection_stages.py": "8556741fd7d603fc3f234594abe9d1ec9480c1be36244f69912e610e00e86f17",
+    "research/audit_verification_modes.py": "ad7cbae545e800df4f82935900c9a1fbb0f1acbaa55d1c68aeae9226a1791068",
+    "research/compare_saved_predictions.py": "cca041ec1d220e5cbbdc220571d635b4a66bdad1b940129f53c5876234f087ab",
+    "research/diagnose_run.py": "f9112d7e924a54859af1558ec176ef8955195b69af373ac41a8e5c275cb4e9fe",
+    "research/trace_verification.py": "3a6f07924e3c0f208acc5e0b02bad23d8c5673d16dffaf00d261e21013e49974"
+  },
+  "stages": [
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493",
+        "--reference",
+        "A0-segment",
+        "--candidate",
+        "A1",
+        "--plot-cell",
+        "clean-seed13",
+        "--plot-per-direction",
+        "1"
+      ],
+      "expectation": "command_success",
+      "module": "research.compare_saved_predictions"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493",
+        "--reference",
+        "control_static_threshold",
+        "--candidate",
+        "A2",
+        "--plot-cell",
+        "clean-seed13",
+        "--plot-per-direction",
+        "1"
+      ],
+      "expectation": "command_success",
+      "module": "research.compare_saved_predictions"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493",
+        "--trial-id",
+        "A0-segment",
+        "--cell-id",
+        "clean-seed13",
+        "--plot-cases",
+        "1"
+      ],
+      "expectation": "command_success",
+      "module": "research.diagnose_run"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493",
+        "--trial-id",
+        "A1",
+        "--cell-id",
+        "clean-seed13",
+        "--plot-cases",
+        "0"
+      ],
+      "expectation": "command_success",
+      "module": "research.diagnose_run"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493",
+        "--trial-id",
+        "A2",
+        "--cell-id",
+        "clean-seed13",
+        "--plot-cases",
+        "0"
+      ],
+      "expectation": "command_success",
+      "module": "research.diagnose_run"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493",
+        "--trial-id",
+        "A3",
+        "--cell-id",
+        "clean-seed13",
+        "--plot-cases",
+        "0"
+      ],
+      "expectation": "command_success",
+      "module": "research.diagnose_run"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493",
+        "--trial-id",
+        "A0-segment",
+        "--cell-id",
+        "clean-seed13"
+      ],
+      "expectation": "command_success",
+      "module": "research.audit_detection_stages"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493",
+        "--trial-id",
+        "A1",
+        "--cell-id",
+        "clean-seed13"
+      ],
+      "expectation": "command_success",
+      "module": "research.audit_detection_stages"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493",
+        "--trial-id",
+        "A2",
+        "--cell-id",
+        "clean-seed13"
+      ],
+      "expectation": "command_success",
+      "module": "research.audit_detection_stages"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493",
+        "--trial-id",
+        "control_static_threshold",
+        "--cell-id",
+        "clean-seed13"
+      ],
+      "expectation": "command_success",
+      "module": "research.audit_detection_stages"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493",
+        "--trials",
+        "A0-segment",
+        "A1",
+        "A2",
+        "A3",
+        "control_static_threshold",
+        "--cell",
+        "clean-seed13"
+      ],
+      "expectation": "command_success",
+      "module": "research.audit_verification_modes"
+    },
+    {
+      "args": [
+        "--comparison-report",
+        "results/processed/failures/matrix-llp-test-20260929T231354821493-compare-A1-vs-A0-segment.json"
+      ],
+      "expectation": "command_success",
+      "module": "research.trace_verification"
+    },
+    {
+      "args": [
+        "--comparison-report",
+        "results/processed/failures/matrix-llp-test-20260929T231354821493-compare-A2-vs-control_static_threshold.json"
+      ],
+      "expectation": "command_success",
+      "module": "research.trace_verification"
+    }
+  ],
+  "wait_for_run": "matrix-llp-test-20260929T231354821493"
+}

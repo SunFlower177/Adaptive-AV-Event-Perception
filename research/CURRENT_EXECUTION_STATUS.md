@@ -1,12 +1,26 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-29T23:11:29.121985+00:00. The goal is active and incomplete.
+Recorded 2026-09-29T23:17:37.259382+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
 ## Current workers and recovery
 
-The latest test worker PID 25396, driver PID 20412, launchers 14708/9736
+The frozen test is live as matrix-llp-test-20260929T231354821493. Worker
+PID 13204 (launcher 10148) and driver PID 16668 (launcher 14784) run in tool
+session 60143. Journal:
+results/processed/queues/core-test-20260929T231217122280.json.
+Test log: results/logs/core-test-20260929T231217122280-2.log.
+Outer log: results/logs/core-test-continuation-20260930.log.
+
+All 21 inherited cells (231 trial-cell results), 462 copied trial files,
+19,887 feature records and progress/metric index bytes match the interrupted
+parent exactly. Source archive and 11 frozen semantic hashes pass. The immediate
+parent preserves 30 encoded-cell files; its parent preserves 12 earlier ones.
+Cell occlusion_50-seed37 is running; completed cells were not rerun.
+Verification: results/processed/resumption/test-resume-verification-20260930.json.
+
+The preceding test worker PID 25396, driver PID 20412, launchers 14708/9736
 and tool session 95017 have disappeared. No replacement experiment process was
 found. Cause and actual termination time are unknown. The previous run
 matrix-llp-test-20260929T021704961641 and its driver journal
@@ -22,8 +36,8 @@ caches; 679 segment caches remain missing. Unflushed predictions and timings
 are not treated as completed results.
 
 Strict resume preflight passes 947 clips / 11 groups / 28 cells / 21 reused
-cells without encoder inference. The next action is the same frozen test
-continuation using configs/continue_frozen_llp_test_20260930.json.
+cells without encoder inference. Recovery was committed as 322c254; the driver
+then repeated integrity and preflight successfully before starting the successor.
 Recovery readiness: results/processed/resumption/orphan-20260929T230741115372/readiness.json.
 
 The original test worker/driver and session 41639 disappeared; their termination
@@ -32,7 +46,7 @@ are preserved under results/processed/resumption/orphan-20260929T020636273311/.
 Recovery was committed as c7e18d8. Do not poll old sessions 41639, 53110, 74920
 or 80245. Session 95017 is also dead; do not continue polling it.
 
-The resumed run copied six completed cells (947 clips, 11 groups, 66 trial-cell
+The first resumed run copied six completed cells (947 clips, 11 groups, 66 trial-cell
 results). All 132 copied trial files and 5,682 feature records are byte-identical
 to their interrupted parent. The parent's 12 encoded-cell files remain preserved
 and indexed there. Source archive and 11 frozen semantic files pass verification.
@@ -274,21 +288,25 @@ results/processed/frozen-transfer-readiness-20260928.json.
 
 ## Guarded continuation and following P0 task
 
-The previous continuation is interrupted and fully preserved. Relaunch after
-this recovery checkpoint with:
+The guarded continuation is already live. Monitor session 60143 and the current
+driver journal/test log above; do not launch a duplicate. Its invocation was:
 
     .venv/Scripts/python.exe -m research.core_continuation --spec configs/continue_frozen_llp_test_20260930.json
 
-The driver should select --resume-from matrix-llp-test-20260929T021704961641.
-Its strict resume preflight passed; the driver repeats integrity and preflight
-before inference. It retains the full test/report/cached-causal/integrity block.
+The driver selected --resume-from matrix-llp-test-20260929T021704961641.
+Integrity passed 82 terminal records / 10,452 child files, no errors or
+unmanifested runs; 66 legacy records lack original output hashes as previously
+documented. Strict resume preflight passed 947 clips / 11 groups / 28 cells /
+21 reused cells. The full test/report/cached-causal/integrity block continues.
 Wait for the complete block before reviewing test quality; no retuning.
 
-After relaunch, verify copied completed files/cache identities and record the
-new worker, driver, session, journal and run ID. Rebind the unexecuted fixed CPU
-failure protocol to that successor while preserving its old spec and unchanged
-selection rules. Run that analysis only after the full successor block succeeds
-and before raw continuous latency workloads.
+After the block, review full results and execute the unchanged fixed CPU
+failure analysis in [test_failure_protocol_20260930.md](test_failure_protocol_20260930.md).
+The original 29 September protocol/spec/readiness remain preserved. Its
+13-stage successor changes parent run/driver references only, passes source and
+PowerShell syntax validation, and is not launched. Readiness:
+results/processed/test-failure-readiness-20260930.json.
+Complete this CPU analysis before raw continuous latency workloads.
 
 The next GPU task is the raw continuous development
 smoke, then the declared eight-run confirmation protocol:

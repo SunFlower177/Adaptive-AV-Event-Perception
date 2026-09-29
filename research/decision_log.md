@@ -1726,3 +1726,27 @@ analysis specification and rebind its unchanged rules to the successor before
 later execution. No additional experiment scope or scalar change.
 
 Evidence: results/processed/resumption/orphan-20260929T230741115372/readiness.json.
+
+
+## 2026-09-30: frozen test successor verified and live
+
+Recovery checkpoint 322c254 precedes the launch of
+matrix-llp-test-20260929T231354821493. Driver 16668 / worker 13204 run in session
+60143, with journal results/processed/queues/core-test-20260929T231217122280.json.
+The driver passed integrity (82 terminal records, 10,452 child files, no errors
+or unmanifested runs; 66 previously documented legacy unhashed records) and
+strict resume preflight before continuing occlusion_50-seed37.
+
+All 21 inherited cells / 231 trial-cell results, 462 copied trial files,
+19,887 feature records and progress/metric index bytes match the interrupted
+parent. The source archive and 11 frozen semantic hashes pass. The immediate
+parent retains its 30 encoded-cell files; the earlier parent retains 12.
+Audit: results/processed/resumption/test-resume-verification-20260930.json.
+
+The unexecuted failure-analysis successor is
+configs/test_failure_audit_20260930.json, documented in
+research/test_failure_protocol_20260930.md. All 13 stages retain the original
+selection rules and source hashes, with only run/driver references rebound.
+PowerShell syntax passes. The original declaration remains preserved. No test
+quality was inspected, no completed experiment was rerun, and no scalar changed.
+The full test/report/cached-causal/integrity block remains incomplete.
