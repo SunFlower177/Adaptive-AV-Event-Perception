@@ -1449,3 +1449,20 @@ not a completed seventh cell or a quality review.
 Verification: results/processed/resumption/test-resume-verification-20260929.json.
 Live worker/session/log identities are in CURRENT_EXECUTION_STATUS.md. Continue
 the existing block; no duplicate test, scalar change or optional experiment.
+
+
+## 2026-09-29: fix full-test failure review before quality inspection
+
+Prepared configs/test_failure_audit_20260929.json and
+research/test_failure_protocol.md from the completed confirmation audit, with
+the same paired changes, clean stage attribution and deterministic gain/loss
+case rules. Thirteen offline queue stages pass structural validation; all five
+analysis-source hashes match their confirmation versions. Causal comparisons,
+clean A4/A5 diagnostics, consolidated evidence and threshold activity use the
+existing generators after the full driver completes.
+
+No analysis was launched and no partial test quality was read. The existing
+queue waits only for the offline parent; the documented launch guard additionally
+requires the complete test/report/causal/integrity driver. CPU review precedes
+raw continuous latency work. Readiness is structural, not evidence of a completed
+experiment: results/processed/test-failure-readiness-20260929.json.

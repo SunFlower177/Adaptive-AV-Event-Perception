@@ -167,7 +167,12 @@ full test/report/cached-causal/integrity block. Wait for the complete block,
 review the full held-out evidence, and then proceed. No partial test quality
 review or retuning.
 
-After the test/report block, the next GPU task is the raw continuous development
+After the test/report block, review the full results and run the fixed CPU
+failure analysis in [test_failure_protocol.md](test_failure_protocol.md). It
+reuses the confirmation rules and existing generators, with no new encoder
+experiment. It is prepared but not launched; complete it before latency work.
+
+The next GPU task is the raw continuous development
 smoke, then the declared eight-run confirmation protocol:
 
     .venv/Scripts/python.exe -m research.run_continuous --streams configs/streams_llp_development_annotation_valid.json --a4-config configs/frozen/a4_frozen.yaml --a5-config configs/frozen/a5_frozen.yaml --causal-freeze configs/frozen/causal.json --purpose smoke --limit-streams 1 --profile clean --order forward --realization-seed 13
