@@ -708,3 +708,32 @@ Evidence: [full integrity](../results/processed/languagebind-confirmation-integr
 The frozen 339-clip mechanism experiment is next, followed by required A2
 ablations, historical baseline test reproduction and final reporting/archive.
 No expanded LanguageBind, OV-AVEBench or calibration work is triggered.
+
+
+## 30 September: pinned environment reconstructed in isolation
+
+The 101-package lock installs into .tools/reproduction-check using the existing
+Python 3.10.18 base interpreter. Its exact package versions, CLIP VCS revision
+and tokenizer bytes match the original environment. Thirteen CPU imports pass;
+all 156 tests pass with 16 dependency warnings in 20.60 seconds. CUDA was hidden
+in test/import child processes and no encoder weights were loaded. The original
+experiment package versions and frozen predictive source hashes remain unchanged.
+
+The first new verifier omitted runtime.configure before CLAP import and
+inherited HF_HOME=D:/hf_cache. Thirteen auxiliary-tokenizer files totalling
+1,589,063 bytes have creation/modification times within that check. Both
+helpers/tests had finished before the stop guard ran; no process was terminated.
+Original logs/source and the defect record are preserved, with no external
+deletion. This first pass supports package/test identity, not offline isolation.
+
+The corrected helper invokes the unchanged project offline cache setup before
+imports, rejects external overrides, and checks actual resolved library cache
+paths. Original and fresh checks both pass with identical workspace-local
+HF/transformers paths. Only those inadequate import checks were repeated;
+the successful test suite and all experiments were not rerun.
+
+Evidence: [environment rebuild review](../results/processed/environment-rebuild-review-20260930.json).
+This proves fresh package reconstruction on this host; source relocation,
+archive restoration and cross-hardware GPU/timing replication are separate.
+The isolated verification environment is excluded from the final archive,
+whose environment will be recreated from the pinned lock.

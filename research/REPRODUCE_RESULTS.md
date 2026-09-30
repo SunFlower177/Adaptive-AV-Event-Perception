@@ -51,8 +51,9 @@ Different hardware does not establish identical latency or bitwise inference.
 
 A fresh environment uses the existing local bootstrap and the full
 [101-package freeze](../configs/environment-windows-cu128.lock.txt).
-These commands install packages and require network access; they have not
-been executed again during the current research run:
+These commands install packages and require network access. The full lock was
+successfully installed into a fresh .tools/reproduction-check environment on
+this host; the original environment was not upgraded:
 
     powershell -ExecutionPolicy Bypass -File scripts/bootstrap.ps1
     .bootstrap/Scripts/uv.exe pip install --python .venv/Scripts/python.exe --extra-index-url https://download.pytorch.org/whl/cu128 --index-strategy unsafe-best-match -r configs/environment-windows-cu128.lock.txt
@@ -63,7 +64,23 @@ including the CLIP Git revision. Keep installation caches under this workspace
 as configured by the bootstrap. Acquisition tools have a separate
 [media environment freeze](../configs/environment-media.lock.txt); optional
 PDF readers are isolated and are not experiment dependencies.
-The final clean-environment restoration check is pending.
+The fresh package environment matches all 101 locked distributions, CLIP's
+Git commit and tokenizer bytes; thirteen CPU imports and all 156 tests pass.
+[Rebuild review](../results/processed/environment-rebuild-review-20260930.json)
+records exact commands, log hashes and the initial cache-policy correction.
+This used the existing Python 3.10.18 base interpreter on the same host;
+fresh-machine and relocated archive restoration remain unverified.
+
+Before CPU import verification set CUDA_VISIBLE_DEVICES=-1 in its child
+environment and invoke research.verify_environment_lock --output with a new
+JSON path. This verifier applies the repository's offline workspace-cache
+setup before imports and rejects external cache overrides. Its first version
+omitted that step, and CLAP import created approximately 1.59 MB of auxiliary
+tokenizer files under inherited D:/hf_cache. Those checks had already finished
+when stopping was attempted. The initial logs/source and correction are
+preserved; external files were not deleted. Both corrected original/fresh
+environment checks pass. This was an audit-helper defect, not a modification
+of the experiment runner's unchanged cache configuration.
 
 Models resolve local pinned caches with network access disabled in
 research.runtime.configure. Restore assets using
@@ -77,9 +94,8 @@ After restoration, check the environment and artifact identities before inferenc
     .venv/Scripts/python.exe -m pytest tests -q
     .venv/Scripts/python.exe -m research.check_integrity
 
-The latest full suite has 155 passing tests; five focused archive tests passed
-after a further archive test was added. This is not yet a claim that the final
-156-test suite has run. The integrity checker validates terminal records,
+The latest full suite in the rebuilt environment passed all 156 tests with
+16 dependency warnings in 20.60 seconds; CUDA was hidden in that child process. The integrity checker validates terminal records,
 source archives, indexed outputs and child files. Its explicit 66 legacy
 missing-output-hash limitations must remain disclosed. Full cache and media
 checks are separately indexed in each completed block's review.
@@ -237,6 +253,7 @@ complete gate, report and figures; do not inspect partial effects or rerun it.
 The registered A2 ablation and historical A0 test reproduction have prepared
 commands in CURRENT_EXECUTION_STATUS.md but no completed results yet.
 
-Final archive names, size/hash receipts, restoration evidence, final source
+Fresh package reconstruction is verified on this host. Final archive names,
+size/hash receipts, relocation/restoration evidence, final source
 commit and those outstanding run IDs must be added here before completion.
 The current guide/index are not an archive-restoration certificate.

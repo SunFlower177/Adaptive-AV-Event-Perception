@@ -1,0 +1,49 @@
+{
+  "commands": [
+    {
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.verify_environment_lock",
+        "--output",
+        "results\\processed\\environment-original-offline-lock-check-20260930.json"
+      ],
+      "exit_code": 0,
+      "log": "results/logs/environment-original-offline-lock-check-20260930.log",
+      "log_sha256": "397d6b7cb31773523c5b1b73d27fb6f439fc373dafd3a797a2197030c9d18fd1",
+      "name": "original",
+      "output": "results/processed/environment-original-offline-lock-check-20260930.json",
+      "output_sha256": "81c216b185600bbfc692988c4f57736d1d06575cefb3a7fa0059388de76611b2",
+      "pid": 2164,
+      "status": "completed"
+    },
+    {
+      "command": [
+        ".tools/reproduction-check/Scripts/python.exe",
+        "-m",
+        "research.verify_environment_lock",
+        "--output",
+        "results\\processed\\environment-fresh-offline-lock-check-20260930.json"
+      ],
+      "exit_code": 0,
+      "log": "results/logs/environment-fresh-offline-lock-check-20260930.log",
+      "log_sha256": "6d83a152a42e6a940d49beaab921f197702c5c22b901e16a8540c4414c84dff7",
+      "name": "fresh",
+      "output": "results/processed/environment-fresh-offline-lock-check-20260930.json",
+      "output_sha256": "86fd7570b45efed05535da71595d9415c34e212404a8fe65619dc4ab0eb41edb",
+      "pid": 21800,
+      "status": "completed"
+    }
+  ],
+  "exact_package_vcs_tokenizer_equality": true,
+  "finished_utc": "2026-09-30T10:05:00.779976+00:00",
+  "offline_cache_paths": {
+    "HF_HOME": "D:\\PythonProgram\\AV2A-main\\.cache\\huggingface",
+    "HF_HUB_CACHE": "D:\\PythonProgram\\AV2A-main\\.cache\\huggingface\\hub",
+    "TRANSFORMERS_CACHE": "D:\\PythonProgram\\AV2A-main\\.cache\\huggingface\\hub"
+  },
+  "reason": "Correct the incomplete cache-isolation check; preserve first imports/156 passing tests; no test or benchmark rerun.",
+  "started_utc": "2026-09-30T10:04:51.603957+00:00",
+  "status": "passed",
+  "verifier_sha256": "4b6224fdce503953ded931f67c74c1bdd7c57ab4dceedd82496b2292f43ac475"
+}

@@ -20,8 +20,13 @@ works on the RTX 5070 Ti. The experiment environment remains pinned. Optional
 PDF readers were installed only into .tools/pdf-review for source inspection;
 they are absent from the experiment interpreter's normal import path.
 
-The latest full repository suite passed 155 tests with 16 dependency warnings
-in 12.16 seconds (results/logs/full-suite-after-languagebind-recovery-20260930.log).
+The latest full suite passed 156 tests with 16 dependency warnings in
+20.60 seconds in a freshly rebuilt isolated package environment
+(results/logs/environment-rebuild-fresh-tests-20260930.log). All101 packages,
+CLIP VCS/tokenizer and thirteen CPU imports match the original environment.
+The first import-helper cache-policy defect and corrected offline checks are
+documented in results/processed/environment-rebuild-review-20260930.json.
+Same-host package recreation does not substitute for relocated archive testing.
 CUDA was hidden in the test child process; compatibility preprocessing tests
 stub the neural network. This includes the prefix/reporting and new historical
 provenance tests. The separate real-GPU sharing smoke passed before recovery. Raw A4/A5

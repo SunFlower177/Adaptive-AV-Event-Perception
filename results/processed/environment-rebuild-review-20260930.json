@@ -1,0 +1,38 @@
+{
+  "CLIP_tokenizer_bytes_equal": true,
+  "CPU_imports": 13,
+  "correction": "Both corrected verifiers use unchanged project offline configuration before imports and resolve actual HF/transformers caches inside this workspace. Both pass, with identical package/VCS/tokenizer identities. Tests were not rerun.",
+  "current_reproduction_guide_sha256": "f43c67e9e52dc842479564a9a635677b013d69846190f1aa363c5e6e18fe3a3d",
+  "current_verifier_sha256": "4b6224fdce503953ded931f67c74c1bdd7c57ab4dceedd82496b2292f43ac475",
+  "exact_package_and_CLIP_VCS_equality": true,
+  "frozen_prediction_sources_unchanged": true,
+  "initial_deviation": "First verifier lacked runtime.configure before CLAP import, creating about1.59MB in13 auxiliary-tokenizer files under inherited D:/hf_cache. First receipt is package/test evidence only, not offline cache isolation. No helper remained when stop was attempted; nothing external was deleted.",
+  "logs_sha256": {
+    "results/logs/environment-fresh-offline-lock-check-20260930.log": "6d83a152a42e6a940d49beaab921f197702c5c22b901e16a8540c4414c84dff7",
+    "results/logs/environment-original-offline-lock-check-20260930.log": "397d6b7cb31773523c5b1b73d27fb6f439fc373dafd3a797a2197030c9d18fd1",
+    "results/logs/environment-rebuild-fresh-lock-check-20260930.log": "26a482d5be3e76f5fe8df088190722e5cff96ea1fc59fb22282972d5b6a708a6",
+    "results/logs/environment-rebuild-fresh-tests-20260930.log": "2328d05923e8cc607f11bdd5767c01ec18be3e46ebb5f09e714b1d6b84f2455c",
+    "results/logs/environment-rebuild-install-20260930.log": "144d5e23d7bf07eff4d643c0c54baed49a4bd45ea6a1d28a9a1ee689343cd623",
+    "results/logs/environment-rebuild-original-lock-check-20260930.log": "f9aadf1a19dbe688d087f9877f5dd6fdbf8591ef7601c887d5bec4c321aee617",
+    "results/logs/environment-rebuild-venv-20260930.log": "d9687addc5ab6f4178191e330d4c0a11cefd411bdc16d79b6e5df46b42df4a0c"
+  },
+  "original_experiment_packages_still_match_lock": true,
+  "package_count": 101,
+  "receipts_sha256": {
+    "results/processed/environment-fresh-offline-lock-check-20260930.json": "86fd7570b45efed05535da71595d9415c34e212404a8fe65619dc4ab0eb41edb",
+    "results/processed/environment-import-cache-correction-20260930.json": "f05e62f89400d3b22f3d8c5593341bba81fa75f65368a5f137d7fdc3f17b2d5c",
+    "results/processed/environment-offline-import-check-20260930.json": "eea12cbc45ff8753d89281e764a0a8b9d65a52c8e291f12c8563f9a934d14d0f",
+    "results/processed/environment-original-offline-lock-check-20260930.json": "81c216b185600bbfc692988c4f57736d1d06575cefb3a7fa0059388de76611b2",
+    "results/processed/environment-rebuild-20260930.json": "3daafd1e4d49b8d253e7fe4e9701892eb8d4fac82cae35ba5ed8e9ae7c8a7f1b"
+  },
+  "recorded_utc": "2026-09-30T10:07:18.421209+00:00",
+  "remaining_limits": "Fresh package environment on same host and base Python; no relocated source/archive verification, independent GPU rerun, cross-hardware bitwise equivalence or timing claim. Original installed package sources were not upgraded.",
+  "status": "passed_with_recorded_initial_cache_deviation",
+  "tests": {
+    "environment": ".tools/reproduction-check",
+    "gpu_hidden": true,
+    "passed": 156,
+    "seconds": 20.6,
+    "warnings": 16
+  }
+}

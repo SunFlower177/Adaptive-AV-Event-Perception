@@ -1,0 +1,118 @@
+{
+  "cache_observations": [
+    {
+      "bytes": 0,
+      "created_during_check": true,
+      "created_utc": "2026-09-30T10:01:28.240077+00:00",
+      "modified_during_check": true,
+      "modified_utc": "2026-09-30T10:01:28.240077+00:00",
+      "path": "D:\\hf_cache\\hub\\models--bert-base-uncased\\.no_exist\\86b5e0934494bd15c9632b12f734a8a67f723594\\added_tokens.json"
+    },
+    {
+      "bytes": 0,
+      "created_during_check": true,
+      "created_utc": "2026-09-30T10:01:28.423282+00:00",
+      "modified_during_check": true,
+      "modified_utc": "2026-09-30T10:01:28.423282+00:00",
+      "path": "D:\\hf_cache\\hub\\models--bert-base-uncased\\.no_exist\\86b5e0934494bd15c9632b12f734a8a67f723594\\special_tokens_map.json"
+    },
+    {
+      "bytes": 40,
+      "created_during_check": true,
+      "created_utc": "2026-09-30T10:01:27.654727+00:00",
+      "modified_during_check": true,
+      "modified_utc": "2026-09-30T10:01:27.654727+00:00",
+      "path": "D:\\hf_cache\\hub\\models--bert-base-uncased\\refs\\main"
+    },
+    {
+      "bytes": 570,
+      "created_during_check": true,
+      "created_utc": "2026-09-30T10:01:28.954467+00:00",
+      "modified_during_check": true,
+      "modified_utc": "2026-09-30T10:01:29.127466+00:00",
+      "path": "D:\\hf_cache\\hub\\models--bert-base-uncased\\snapshots\\86b5e0934494bd15c9632b12f734a8a67f723594\\config.json"
+    },
+    {
+      "bytes": 48,
+      "created_during_check": true,
+      "created_utc": "2026-09-30T10:01:28.602960+00:00",
+      "modified_during_check": true,
+      "modified_utc": "2026-09-30T10:01:28.774959+00:00",
+      "path": "D:\\hf_cache\\hub\\models--bert-base-uncased\\snapshots\\86b5e0934494bd15c9632b12f734a8a67f723594\\tokenizer_config.json"
+    },
+    {
+      "bytes": 231508,
+      "created_during_check": true,
+      "created_utc": "2026-09-30T10:01:27.656727+00:00",
+      "modified_during_check": true,
+      "modified_utc": "2026-09-30T10:01:28.036886+00:00",
+      "path": "D:\\hf_cache\\hub\\models--bert-base-uncased\\snapshots\\86b5e0934494bd15c9632b12f734a8a67f723594\\vocab.txt"
+    },
+    {
+      "bytes": 0,
+      "created_during_check": true,
+      "created_utc": "2026-09-30T10:01:32.173909+00:00",
+      "modified_during_check": true,
+      "modified_utc": "2026-09-30T10:01:32.173909+00:00",
+      "path": "D:\\hf_cache\\hub\\models--facebook--bart-base\\.no_exist\\aadd2ab0ae0c8268c7c9693540e9904811f36177\\added_tokens.json"
+    },
+    {
+      "bytes": 0,
+      "created_during_check": true,
+      "created_utc": "2026-09-30T10:01:32.349910+00:00",
+      "modified_during_check": true,
+      "modified_utc": "2026-09-30T10:01:32.349910+00:00",
+      "path": "D:\\hf_cache\\hub\\models--facebook--bart-base\\.no_exist\\aadd2ab0ae0c8268c7c9693540e9904811f36177\\special_tokens_map.json"
+    },
+    {
+      "bytes": 0,
+      "created_during_check": true,
+      "created_utc": "2026-09-30T10:01:32.519421+00:00",
+      "modified_during_check": true,
+      "modified_utc": "2026-09-30T10:01:32.519421+00:00",
+      "path": "D:\\hf_cache\\hub\\models--facebook--bart-base\\.no_exist\\aadd2ab0ae0c8268c7c9693540e9904811f36177\\tokenizer_config.json"
+    },
+    {
+      "bytes": 40,
+      "created_during_check": true,
+      "created_utc": "2026-09-30T10:01:31.768617+00:00",
+      "modified_during_check": true,
+      "modified_utc": "2026-09-30T10:01:31.768617+00:00",
+      "path": "D:\\hf_cache\\hub\\models--facebook--bart-base\\refs\\main"
+    },
+    {
+      "bytes": 1716,
+      "created_during_check": true,
+      "created_utc": "2026-09-30T10:01:32.706927+00:00",
+      "modified_during_check": true,
+      "modified_utc": "2026-09-30T10:01:32.714930+00:00",
+      "path": "D:\\hf_cache\\hub\\models--facebook--bart-base\\snapshots\\aadd2ab0ae0c8268c7c9693540e9904811f36177\\config.json"
+    },
+    {
+      "bytes": 456318,
+      "created_during_check": true,
+      "created_utc": "2026-09-30T10:01:31.982616+00:00",
+      "modified_during_check": true,
+      "modified_utc": "2026-09-30T10:01:31.995116+00:00",
+      "path": "D:\\hf_cache\\hub\\models--facebook--bart-base\\snapshots\\aadd2ab0ae0c8268c7c9693540e9904811f36177\\merges.txt"
+    },
+    {
+      "bytes": 898823,
+      "created_during_check": true,
+      "created_utc": "2026-09-30T10:01:31.769619+00:00",
+      "modified_during_check": true,
+      "modified_utc": "2026-09-30T10:01:31.787619+00:00",
+      "path": "D:\\hf_cache\\hub\\models--facebook--bart-base\\snapshots\\aadd2ab0ae0c8268c7c9693540e9904811f36177\\vocab.json"
+    }
+  ],
+  "corrected_verifier_sha256": "4b6224fdce503953ded931f67c74c1bdd7c57ab4dceedd82496b2292f43ac475",
+  "first_package_identity_and_tests": "Both environments match101 locked packages/VCS/tokenizer;156 tests pass. This does not establish offline cache isolation.",
+  "first_receipt_sha256": "3daafd1e4d49b8d253e7fe4e9701892eb8d4fac82cae35ba5ed8e9ae7c8a7f1b",
+  "issue": "First verifier imported CLAP before runtime.configure, inheriting HF_HOME=D:/hf_cache and online auxiliary-tokenizer resolution.",
+  "no_external_cleanup": "No external files deleted or moved. Observed cache timestamps are evidence of current filesystem state, not a pre-run filesystem snapshot.",
+  "original_verifier": "results/processed/environment-check-history-20260930/verify_environment_lock.py",
+  "original_verifier_sha256": "55facb5c35037f153956970554e656b4a7a1cecc9a590571290d75273682f293",
+  "recorded_utc": "2026-09-30T10:03:55.075248+00:00",
+  "resolution": "Apply unchanged research.runtime.configure(offline=True) before all encoder-library imports; require actual library cache paths under workspace. Repeat only invalid cache-isolation checks, not tests or experiments.",
+  "stop_attempt": "By the time the process guard ran, both import helpers and CPU tests had completed; no helper process was terminated. Mechanism PID2904 remains live."
+}

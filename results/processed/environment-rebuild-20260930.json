@@ -1,0 +1,100 @@
+{
+  "checks_sha256": {
+    "results/processed/environment-fresh-lock-check-20260930.json": "7971c6a809e9199981adc8bce8016b9041577a6d1950e2e8875ac466ed957f30",
+    "results/processed/environment-original-lock-check-20260930.json": "ed7a3e62e6a98c4bcdf51e1d915ce391ebf8a630fffdf08f905708605f5384e5"
+  },
+  "commands": [
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.bootstrap\\Scripts\\uv.exe",
+        "venv",
+        "--python",
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "D:\\PythonProgram\\AV2A-main\\.tools\\reproduction-check"
+      ],
+      "exit_code": 0,
+      "log": "results/logs/environment-rebuild-venv-20260930.log",
+      "log_sha256": "d9687addc5ab6f4178191e330d4c0a11cefd411bdc16d79b6e5df46b42df4a0c",
+      "name": "venv",
+      "pid": 24784,
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.bootstrap\\Scripts\\uv.exe",
+        "pip",
+        "install",
+        "--python",
+        "D:\\PythonProgram\\AV2A-main\\.tools\\reproduction-check\\Scripts\\python.exe",
+        "--extra-index-url",
+        "https://download.pytorch.org/whl/cu128",
+        "--index-strategy",
+        "unsafe-best-match",
+        "-r",
+        "D:\\PythonProgram\\AV2A-main\\configs\\environment-windows-cu128.lock.txt"
+      ],
+      "exit_code": 0,
+      "log": "results/logs/environment-rebuild-install-20260930.log",
+      "log_sha256": "144d5e23d7bf07eff4d643c0c54baed49a4bd45ea6a1d28a9a1ee689343cd623",
+      "name": "install",
+      "pid": 1700,
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.verify_environment_lock",
+        "--output",
+        "results/processed/environment-original-lock-check-20260930.json"
+      ],
+      "exit_code": 0,
+      "log": "results/logs/environment-rebuild-original-lock-check-20260930.log",
+      "log_sha256": "f9aadf1a19dbe688d087f9877f5dd6fdbf8591ef7601c887d5bec4c321aee617",
+      "name": "original-lock-check",
+      "pid": 2792,
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.tools\\reproduction-check\\Scripts\\python.exe",
+        "-m",
+        "research.verify_environment_lock",
+        "--output",
+        "results/processed/environment-fresh-lock-check-20260930.json"
+      ],
+      "exit_code": 0,
+      "log": "results/logs/environment-rebuild-fresh-lock-check-20260930.log",
+      "log_sha256": "26a482d5be3e76f5fe8df088190722e5cff96ea1fc59fb22282972d5b6a708a6",
+      "name": "fresh-lock-check",
+      "pid": 18140,
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.tools\\reproduction-check\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "tests",
+        "-q"
+      ],
+      "exit_code": 0,
+      "log": "results/logs/environment-rebuild-fresh-tests-20260930.log",
+      "log_sha256": "2328d05923e8cc607f11bdd5767c01ec18be3e46ebb5f09e714b1d6b84f2455c",
+      "name": "fresh-tests",
+      "pid": 4184,
+      "status": "completed"
+    }
+  ],
+  "environment": ".tools/reproduction-check",
+  "exact_package_vcs_tokenizer_equality": true,
+  "experiment_environment_untouched": true,
+  "finished_install_utc": "2026-09-30T09:59:24.677913+00:00",
+  "finished_verification_utc": "2026-09-30T10:02:30.242902+00:00",
+  "gpu_hidden_in_child": true,
+  "package_lock_sha256": "1cc1c41795e41cd8b34a036edad3501a98b2ecab4517457a41797a0a2f6b2135",
+  "scope": "Fresh isolated package install and CPU regression, same host/base interpreter. Not relocation, encoder inference, latency reproduction or archive restoration.",
+  "started_utc": "2026-09-30T09:59:11.917546+00:00",
+  "status": "verified",
+  "verifier_sha256": "55facb5c35037f153956970554e656b4a7a1cecc9a590571290d75273682f293"
+}

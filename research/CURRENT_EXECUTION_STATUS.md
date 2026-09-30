@@ -185,8 +185,14 @@ results/processed/ablation-figure-readiness-20260930.json.
 Two source-indexed method schematics are generated, visually reviewed and linked
 from thesis_method.md. Review: results/processed/method-schematics-review-20260930.json.
 They add no empirical evidence or method change.
-Latest full repository regression: 155 passed / 16 dependency warnings / 12.16s.
-CUDA hidden in the child test process; no real encoder. Receipt:
+Latest full repository regression: 156 passed / 16 dependency warnings / 20.60s
+in a fresh .tools/reproduction-check environment. All101 package versions,
+CLIP VCS/tokenizer and thirteen CPU imports match the original environment.
+CUDA hidden; no encoder weights. Initial import-cache deviation and correction
+are explicit; no scientific source or installed experiment package changed.
+Review: results/processed/environment-rebuild-review-20260930.json.
+Same-host package reconstruction passes; relocated archive check remains pending.
+Earlier 155-test receipt is preserved in
 results/processed/full-suite-after-languagebind-recovery-20260930.json.
 The historical 146-test records above remain valid for their earlier snapshot.
 The goal remains ACTIVE and incomplete; remaining P0 work is listed below.
@@ -608,7 +614,8 @@ job. Evidence: results/processed/ablation-cache-coverage-probe-20260930.json.
    Verify working-byte restoration separately from Git history/line endings.
    Actual final bundle/archive remains pending. REPRODUCE_RESULTS.md and its
    25-run/four-queue index now consolidate current commands and populations;
-   static CLI/path/hash checks pass, but environment/archive restoration and
+   static CLI/path/hash checks and same-host isolated package reconstruction pass,
+   but source relocation/archive restoration and
    pending P0 run integration still require final verification;
    the live-workspace guard and five archive tests pass. Review:
    results/processed/archive-coverage-review-20260930.json.
