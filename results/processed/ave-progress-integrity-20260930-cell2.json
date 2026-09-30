@@ -1,0 +1,25 @@
+{
+  "completed_cell_ids": [
+    "clean-seed13",
+    "noise_0db-seed13"
+  ],
+  "completed_cells": 2,
+  "completed_trial_results": 22,
+  "encoded_files_verified": 4,
+  "feature_records_sha256": "d64be2d649f916f171b89ecf59f93b99cbbba09cd60c5a3734fb77ae9a3c6b85",
+  "frozen_predictive_sources_unchanged": true,
+  "observation": "Clean/noise complete; blur still running. Continue existing worker, never restart completed cells.",
+  "prior_clean_progress_and_feature_records_byte_identical": true,
+  "progress_sha256": "52402d9f912b7a5b77f0796ae5d4a783e0cfc4f3b96f0d5f40f730e78d856a93",
+  "quality_reviewed": false,
+  "recorded_utc": "2026-09-30T07:16:04.213950+00:00",
+  "run_id": "matrix-ave-test-20260930T063934423413",
+  "run_sha256": "60f4f2da55e58d1fff9d6637ddf15e6a00af8ee5b7f0b4f2e07a47c1c8061d0a",
+  "scope": "Completed-cell integrity only; no quality fields reviewed or interval-cache completeness claim.",
+  "segment_cache_files_verified": 804,
+  "source_archive_verified": true,
+  "status": "running",
+  "tool_session": 14300,
+  "trial_child_files_verified": 44,
+  "worker_pid": 22288
+}
