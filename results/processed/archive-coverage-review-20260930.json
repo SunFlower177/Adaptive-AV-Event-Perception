@@ -1,0 +1,193 @@
+{
+  "actual_workspace_guard": "Archive requires a safe checkpoint; running record: matrix-llp-confirmation-20260930T082344905904",
+  "changes": [
+    "Explicit root .gitattributes inclusion",
+    "Explicit .cache/literature inclusion under --include-inputs",
+    "Generated results/processed/*.bundle ignored by Git while retained by archive result collector",
+    "Final procedure now creates and verifies branch/tag history bundle before inventory"
+  ],
+  "current_literature_assets": [
+    {
+      "bytes": 43714,
+      "path": ".cache/literature/avrecap-abstract-20260928.html",
+      "sha256": "e47e3a32a51b3c44469c05f26fa75da24476aa90cd5b2b910749abeb29eb0b4a"
+    },
+    {
+      "bytes": 750969,
+      "path": ".cache/literature/avrecap-v4.html",
+      "sha256": "071a61709eae05f2eef4d1e008b60ee620f573fb6059c938ab0161b46ab455a7"
+    },
+    {
+      "bytes": 4166043,
+      "path": ".cache/literature/dai25-label-shift.pdf",
+      "sha256": "afddbf63577c7ffc67c1b6d61bdaee64900cfb213272e9257d66be68bcef7bb5"
+    },
+    {
+      "bytes": 64689,
+      "path": ".cache/literature/dai25-label-shift.txt",
+      "sha256": "d366b585f6b8685136b2b75ad47baf6abf068067083f6cd4037d8d4e2cb2f415"
+    },
+    {
+      "bytes": 338983,
+      "path": ".cache/literature/dai25-page2.png",
+      "sha256": "5656527f59a4f1cde6b1b35859d6a430952629d32d436481210ab22b60cd8107"
+    },
+    {
+      "bytes": 373309,
+      "path": ".cache/literature/dai25-page4.png",
+      "sha256": "ed4ae7b35811ccffd7b16c779d66b4d4821d60cfbd6254451fa27b0d11b34007"
+    },
+    {
+      "bytes": 368930,
+      "path": ".cache/literature/dai25-page5.png",
+      "sha256": "4815b25208b579f1bb2924c3526eb83c7559e2f4acc23a35d766a5b934aa5d88"
+    },
+    {
+      "bytes": 338983,
+      "path": ".cache/literature/dai25-review/dai25-label-shift-page2.png",
+      "sha256": "5656527f59a4f1cde6b1b35859d6a430952629d32d436481210ab22b60cd8107"
+    },
+    {
+      "bytes": 373309,
+      "path": ".cache/literature/dai25-review/dai25-label-shift-page4.png",
+      "sha256": "ed4ae7b35811ccffd7b16c779d66b4d4821d60cfbd6254451fa27b0d11b34007"
+    },
+    {
+      "bytes": 368930,
+      "path": ".cache/literature/dai25-review/dai25-label-shift-page5.png",
+      "sha256": "4815b25208b579f1bb2924c3526eb83c7559e2f4acc23a35d766a5b934aa5d88"
+    },
+    {
+      "bytes": 1065,
+      "path": ".cache/literature/dai25-review/dai25-label-shift-read.json",
+      "sha256": "b167608a7f6784bce0d13e5424efb814e88e6d065c739d20b9593144668338d3"
+    },
+    {
+      "bytes": 64689,
+      "path": ".cache/literature/dai25-review/dai25-label-shift.txt",
+      "sha256": "d366b585f6b8685136b2b75ad47baf6abf068067083f6cd4037d8d4e2cb2f415"
+    },
+    {
+      "bytes": 763589,
+      "path": ".cache/literature/eccv-video-list-20260928.html",
+      "sha256": "a126d1d3a4a07fc9e63f7f45d366c6819cfc9b6a7c16bc0bfb5ec5f1b2c8d387"
+    },
+    {
+      "bytes": 247131,
+      "path": ".cache/literature/jeong26a-page36.png",
+      "sha256": "852c5784f50b270966c9612333ea9a8b846e59354f5b7ddf65446e8be6478993"
+    },
+    {
+      "bytes": 46220,
+      "path": ".cache/literature/jeong26a-page37.png",
+      "sha256": "fdd351ff0e38beba9cdae473b5963a5435522381ee3ad6cbd2341958681e6e54"
+    },
+    {
+      "bytes": 392169,
+      "path": ".cache/literature/jeong26a-page5.png",
+      "sha256": "7efa566d6d33df968b6ae4075a1f71ed2d4b975d2050ed00c61b5e35a22c1854"
+    },
+    {
+      "bytes": 247131,
+      "path": ".cache/literature/jeong26a-review/jeong26a-page36.png",
+      "sha256": "852c5784f50b270966c9612333ea9a8b846e59354f5b7ddf65446e8be6478993"
+    },
+    {
+      "bytes": 392169,
+      "path": ".cache/literature/jeong26a-review/jeong26a-page5.png",
+      "sha256": "7efa566d6d33df968b6ae4075a1f71ed2d4b975d2050ed00c61b5e35a22c1854"
+    },
+    {
+      "bytes": 897,
+      "path": ".cache/literature/jeong26a-review/jeong26a-read.json",
+      "sha256": "3a38725fc00624dace19cacc315f29865bae0a960d3c83c4919fdeab5dc0200f"
+    },
+    {
+      "bytes": 186407,
+      "path": ".cache/literature/jeong26a-review/jeong26a.txt",
+      "sha256": "e2a428c9beac735c5a11885b420b5a7b3b9660d2f04bf255cde4e49bce161913"
+    },
+    {
+      "bytes": 1489625,
+      "path": ".cache/literature/jeong26a.pdf",
+      "sha256": "e4cc9352e0ded3a862e67845b85427758e5f29ba3fa4dec316e36f4d7c0fe277"
+    },
+    {
+      "bytes": 186481,
+      "path": ".cache/literature/jeong26a.txt",
+      "sha256": "f667781f5c2f3f8813b3a60ab9b05962073f2df52d93e6a6e0bcca985ab4cb18"
+    },
+    {
+      "bytes": 397651,
+      "path": ".cache/literature/refresh-20260930/gar26-v1.html",
+      "sha256": "17b6bd7221ccabdbdaf301a148834604d6e8383a370fdf00325b3922806799de"
+    },
+    {
+      "bytes": 42310,
+      "path": ".cache/literature/refresh-20260930/gmf26-abstract.html",
+      "sha256": "9a78f49a633e9c1b6e82a2a3873a9204969acdc35b63b0b421b7e80388bacc79"
+    },
+    {
+      "bytes": 446627,
+      "path": ".cache/literature/refresh-20260930/gmf26-v1.html",
+      "sha256": "c61ad588faf223a3b7c774d9ebda11a676c42b5d9b5f43af9ed3aa2d0c7ae5a6"
+    },
+    {
+      "bytes": 1324901,
+      "path": ".cache/literature/refresh-20260930/isca26-index.html",
+      "sha256": "3b7d53b798ccee9211bf358754874ad465279a8ec913da6308d6ac98d7bad722"
+    },
+    {
+      "bytes": 42371,
+      "path": ".cache/literature/refresh-20260930/mad26-abstract.html",
+      "sha256": "e62816d41496121502612a8b53a4d7a0d58424b58ec7a1adb8d66ea79772d04b"
+    },
+    {
+      "bytes": 316941,
+      "path": ".cache/literature/refresh-20260930/mad26-v2.html",
+      "sha256": "29fcdf9af8d86b7f5fa6f025c1532bdd345921ef7c3a1763b833d9f4ab6dc967"
+    },
+    {
+      "bytes": 159136,
+      "path": ".cache/literature/refresh-20260930/moon26-v1.html",
+      "sha256": "d33a1e1ae6c332a7824cd56d2a29dc3977d7ee87ae72885b1b75b343f334691d"
+    },
+    {
+      "bytes": 43697,
+      "path": ".cache/literature/refresh-20260930/prime26-abstract.html",
+      "sha256": "ab5c2ebe40a9ed875bbca23e147ae33e61b5dc3baa47436f517f068052dfbfd7"
+    },
+    {
+      "bytes": 41462,
+      "path": ".cache/literature/refresh-20260930/scope26-abstract.html",
+      "sha256": "efb5af80ca72cf440ebaddccbd805bc162921371df3daa5ea806d70bddd4b1e5"
+    }
+  ],
+  "current_literature_files": 31,
+  "identified_omissions": [
+    "Root .gitattributes was excluded by extension-only root selection",
+    "Referenced .cache/literature evidence was omitted despite private exact-byte handoff scope"
+  ],
+  "limits": [
+    "Private local handoff only; no public redistribution authorization",
+    "Git history does not replace archived working bytes: line-ending normalization changes source/cache hashes",
+    "Final clean-state inventory/build/verify and archive-wide requirement audit remain pending"
+  ],
+  "literature_bytes": 14020528,
+  "no_archive_inventory_or_build_started": true,
+  "recorded_utc": "2026-09-30T09:22:33.415367+00:00",
+  "source_sha256": {
+    ".gitattributes": "e45b7ca80e8dd172251c6fc35a847032ba6a848c4e83843e6acb5b01b324b05f",
+    ".gitignore": "e840948ca9ce7a96168846d8b7a48bc28018e160cd0fde735b44d7dea57fa26d",
+    "research/archive_workspace.py": "d6bd787ab25ad3eb2e642e731347c086d4321d4d3331db549f1cf9c84d391c21",
+    "tests/test_archive_workspace.py": "287d5a15fdcc63ece20c2555c4ba68ac7f875754e42c286ab2369774d3182094"
+  },
+  "status": "archive coverage corrected; final archive/history bundle not built",
+  "tests": {
+    "exit_code": 0,
+    "log": "results/logs/archive-explicit-assets-final-tests-20260930.log",
+    "log_sha256": "223bd0c30fba3190a654715382d1118f56839cf64d21ae5103edf3f0a5d6dd6d",
+    "passed": 5,
+    "seconds": 0.12
+  }
+}

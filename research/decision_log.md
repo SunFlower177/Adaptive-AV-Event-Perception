@@ -2279,3 +2279,27 @@ evidence. Provenance and export-contract tests pass, and existing pilot bytes
 confirm the contract. The report requires exact event-to-metric reconstruction.
 Actual historical task inference/report/render remain pending. Evidence:
 results/processed/historical-baseline-report-readiness-20260930.json.
+
+
+### Archive coverage correction before final handoff
+
+A source review found that the initial archive collector omitted root
+.gitattributes and the cached literature evidence referenced by the audit.
+Both are now included explicitly (literature under --include-inputs); unrelated
+cache credentials/state remain excluded. The literature subtree currently holds
+31 files / 14,020,528 bytes. Five archive tests pass, and the real workspace
+guard correctly refuses the still-running LanguageBind matrix. No final
+inventory, ZIP or history bundle has been created.
+
+After all required work is complete and committed, create and verify
+results/processed/final-history.bundle from --branches --tags before the final
+inventory. It is ignored by Git to avoid a recursive history artifact, but the
+archive includes it through results/processed. Record the bundle's refs/hash,
+including checkpoint 731625a and phase-checkpoint-2026-09-24, in the final audit.
+Refuse an existing bundle path rather than overwriting an older handoff.
+
+When restoring into a fresh location, preserve the ZIP's raw working-file bytes.
+Git history may be restored separately; do not perform a checkout over those
+files and assume source hashes survived line-ending normalization. The complete
+current rerun/handoff guide and restoration verification remain final P0 work.
+Evidence: results/processed/archive-coverage-review-20260930.json.

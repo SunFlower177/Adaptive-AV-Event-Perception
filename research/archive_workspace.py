@@ -53,7 +53,7 @@ def collect_paths(root,include_inputs):
         if name in paths and paths[name]!=category:return
         paths[name]=category
     for p in root.iterdir():
-        if p.is_file() and (p.suffix in {".py",".md",".yml",".yaml"} or p.name==".gitignore"):
+        if p.is_file() and (p.suffix in {".py",".md",".yml",".yaml"} or p.name in {".gitignore",".gitattributes"}):
             add(p,"source")
     for directory in CORE_DIRS:
         for p in walk_files(root,directory):add(p,"source")
@@ -61,6 +61,7 @@ def collect_paths(root,include_inputs):
     for directory in RESULT_DIRS:
         for p in walk_files(root,directory):add(p,"result")
     if include_inputs:
+        for p in walk_files(root,".cache/literature"):add(p,"literature_source_asset")
         for directory in ("datasets/LLP","datasets/AVE","datasets/DEMAND",
                           ".cache/features",".cache/corruptions"):
             for p in walk_files(root,directory):add(p,"media_or_derived_input")

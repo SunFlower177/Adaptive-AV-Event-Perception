@@ -606,6 +606,13 @@ job. Evidence: results/processed/ablation-cache-coverage-probe-20260930.json.
    source/CLI checks and three provenance tests pass, actual report/render pending.
 4. Final statistics, remaining transfer failure cases, hypothesis assessment, thesis/report,
    exact-byte archive and requirement-by-requirement completion audit.
+   Archive collector now includes .gitattributes and explicit literature evidence.
+   At the final committed safe checkpoint, create/verify the ignored
+   results/processed/final-history.bundle (--branches --tags) before inventory.
+   Verify working-byte restoration separately from Git history/line endings.
+   Actual final bundle/archive and current consolidated rerun guide remain pending;
+   the live-workspace guard and five archive tests pass. Review:
+   results/processed/archive-coverage-review-20260930.json.
 
 No OV-AVEBench, learned calibration or expanded grid before P0 completion.
 Code, plots and partial matrices are not a completed research goal.

@@ -55,3 +55,25 @@ def test_archive_collects_only_explicit_model_files_and_preserves_local_refs(tmp
     assert ref.relative_to(tmp_path).as_posix() in paths
     assert ".cache/huggingface/token" not in paths
     assert "results/archives/old.zip" not in paths
+
+
+def test_archive_preserves_line_ending_policy_and_explicit_literature_evidence(tmp_path):
+    fixture(tmp_path)
+    attributes = tmp_path / ".gitattributes"
+    attributes.write_bytes(b"*.py text eol=lf\n")
+    literature = tmp_path / ".cache/literature/refresh/paper.html"
+    literature.parent.mkdir(parents=True)
+    literature.write_text("<html>pinned primary-source evidence</html>")
+    token = tmp_path / ".cache/unrelated/private-token"
+    token.parent.mkdir(parents=True)
+    token.write_text("not an explicit archival asset")
+    history = tmp_path / "results/processed/final-history.bundle"
+    history.parent.mkdir(parents=True)
+    history.write_bytes(b"history artifact")
+    core = collect_paths(tmp_path, False)
+    complete = collect_paths(tmp_path, True)
+    assert core[".gitattributes"] == "source"
+    assert ".cache/literature/refresh/paper.html" not in core
+    assert complete[".cache/literature/refresh/paper.html"] == "literature_source_asset"
+    assert complete["results/processed/final-history.bundle"] == "result"
+    assert ".cache/unrelated/private-token" not in complete

@@ -437,14 +437,20 @@ A byte-preserving ZIP64 handoff utility is prepared. It selects source,
 annotations/configs, completed raw outputs, logs, generated reports and explicitly
 listed inputs. It excludes installed environments, package caches, unrelated
 Hugging Face state and incoming downloads. --include-inputs adds acquired media,
-noise, exact feature/corruption caches, pinned model files and required local
-model references. This is a local handoff; it does not authorize public media
+noise, exact feature/corruption caches, pinned model files, required local
+model references and explicitly scoped cached literature evidence. Root
+.gitattributes is preserved as source. This is a local handoff; it does not authorize public media
 redistribution. Environment recreation still uses the pinned configs/scripts.
 
-At the final safe checkpoint, first pass the existing artifact integrity audit.
-Then inventory, build and independently verify:
+At the final safe checkpoint, finish and commit the research source/report
+snapshot, then pass the existing artifact integrity audit. With no existing
+results/processed/final-history.bundle, preserve and verify the branches/tags
+before inventory. The generated bundle is locally ignored by Git but explicitly
+included through results/processed in the byte archive:
 
     python -m research.check_integrity
+    git -c safe.directory=D:/PythonProgram/AV2A-main bundle create results/processed/final-history.bundle --branches --tags
+    git -c safe.directory=D:/PythonProgram/AV2A-main bundle verify results/processed/final-history.bundle
     python -m research.archive_workspace plan --include-inputs --output results/processed/final-archive-inventory.json
     python -m research.archive_workspace build --manifest results/processed/final-archive-inventory.json --output results/archives/av2a-final-local.zip
     python -m research.archive_workspace verify --archive results/archives/av2a-final-local.zip
@@ -1046,3 +1052,27 @@ Receipt: results/processed/full-suite-after-languagebind-recovery-20260930.json.
 Log: results/logs/full-suite-after-languagebind-recovery-20260930.log.
 Earlier focused/full logs remain preserved. Frozen scientific settings are
 unchanged. Further test repetition requires a relevant change or new failure.
+
+
+### Archive coverage correction before final handoff
+
+A source review found that the initial archive collector omitted root
+.gitattributes and the cached literature evidence referenced by the audit.
+Both are now included explicitly (literature under --include-inputs); unrelated
+cache credentials/state remain excluded. The literature subtree currently holds
+31 files / 14,020,528 bytes. Five archive tests pass, and the real workspace
+guard correctly refuses the still-running LanguageBind matrix. No final
+inventory, ZIP or history bundle has been created.
+
+After all required work is complete and committed, create and verify
+results/processed/final-history.bundle from --branches --tags before the final
+inventory. It is ignored by Git to avoid a recursive history artifact, but the
+archive includes it through results/processed. Record the bundle's refs/hash,
+including checkpoint 731625a and phase-checkpoint-2026-09-24, in the final audit.
+Refuse an existing bundle path rather than overwriting an older handoff.
+
+When restoring into a fresh location, preserve the ZIP's raw working-file bytes.
+Git history may be restored separately; do not perform a checkout over those
+files and assume source hashes survived line-ending normalization. The complete
+current rerun/handoff guide and restoration verification remain final P0 work.
+Evidence: results/processed/archive-coverage-review-20260930.json.

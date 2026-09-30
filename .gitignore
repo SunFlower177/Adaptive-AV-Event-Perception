@@ -26,3 +26,4 @@ cropped_files/
 *.npz
 *.npy
 /results/archives/
+/results/processed/*.bundle
