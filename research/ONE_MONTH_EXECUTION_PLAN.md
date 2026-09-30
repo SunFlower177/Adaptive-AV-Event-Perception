@@ -993,3 +993,20 @@ Evidence: [full integrity](../results/processed/languagebind-confirmation-integr
 The frozen 339-clip mechanism experiment is next, followed by required A2
 ablations, historical baseline test reproduction and final reporting/archive.
 No expanded LanguageBind, OV-AVEBench or calibration work is triggered.
+
+
+## 30 September: frozen held-out mechanism started
+
+After completed LanguageBind review and commit 67c74b6, the previously frozen
+339-clip mechanism protocol started as mechanism-confirmation-20260930T094714994684.
+Only this encoder worker is active (session 60390). Clean features are reused;
+two brief raw noise/blur bursts require their distinct feature identities.
+Five threshold rules and FP/FN history interventions use the fixed clean
+candidate set without deployment verification. All scalar/protocol/source
+identities pass; first durable child artifacts pass. No partial quality review.
+
+The exact invocation and receipt are in CURRENT_EXECUTION_STATUS.md and
+results/processed/frozen-mechanism-confirmation-20260930-launch.json.
+Let it finish, verify terminal/children/cache identities, generate the frozen
+report/figures and assess structural versus task effects. Then run registered
+A2 ablations. This launch is not completion or evidence for an improvement.

@@ -142,7 +142,16 @@ and all rows; frozen scientific/evaluation settings are unchanged.
 Engineering reader corrections concern existing clean/wrapper metadata only;
 failed log preserved. Do not rerun completed LanguageBind work or GPU smokes.
 
-NEXT ENCODER TASK (already preflighted; exclusive GPU):
+CURRENT LIVE ENCODER: mechanism-confirmation-20260930T094714994684.
+Tool session 60390; actual encoder PID 2904; launcher PID 3280.
+Started from committed LanguageBind review 67c74b6. Frozen 339-clip protocol,
+parent and source archive/source identities pass; initial clip files are
+durable and hash-verified. No partial mechanism quality has been inspected.
+Startup: results/processed/frozen-mechanism-startup-review-20260930.json.
+Receipt: results/processed/frozen-mechanism-confirmation-20260930-launch.json.
+Log: results/logs/frozen-mechanism-confirmation-20260930.log.
+
+Continue this worker, do not duplicate it. Exact running command:
 
     .venv/Scripts/python.exe -m research.frozen_mechanism --parent-run matrix-llp-confirmation-20260928T024627560649 --protocol configs/mechanism_confirmation_annotation_valid_protocol.json
 
@@ -582,7 +591,7 @@ job. Evidence: results/processed/ablation-cache-coverage-probe-20260930.json.
 ## Remaining P0 work
 
 1. LanguageBind is complete and reviewed; no rerun or expansion.
-2. Execute frozen 339-clip mechanism and required annotation-eligible A2 ablations.
+2. Finish active frozen 339-clip mechanism and review; then required annotation-eligible A2 ablations.
 3. Historical A0-release/A0-fixed test reproduction and discrepancy report.
    Use configs/a0_release_test.yaml and configs/llp_test_annotation_valid.json
    with research.run_baseline --purpose evaluation; derive fixed audio via

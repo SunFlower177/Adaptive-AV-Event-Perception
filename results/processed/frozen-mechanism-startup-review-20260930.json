@@ -1,0 +1,16 @@
+{
+  "clips": 339,
+  "next": "Let current worker finish; terminal/cache/child gate, report_frozen_mechanism, plot_frozen_mechanism, complete-block interpretation before A2 ablation.",
+  "predictive_source_hashes_unchanged": true,
+  "protocol_and_parent_identity_verified": true,
+  "quality_values_inspected": false,
+  "recorded_utc": "2026-09-30T09:48:30.410950+00:00",
+  "resume": "Only if truly stopped incomplete: preserve terminal/progress, use same command with --resume-from mechanism-confirmation-20260930T094714994684; check-only first; never duplicate live worker.",
+  "run_id": "mechanism-confirmation-20260930T094714994684",
+  "saved_clip_files_verified": 16,
+  "source_archive_sha256": "689ae7c50a9241e3ceea25e45745067a76631ac402b87dcb420e5ecb532a50f9",
+  "source_commit": "67c74b64dd70c2861c7022ff38268773f2fab4c0",
+  "status": "running",
+  "tool_session": 60390,
+  "worker_pid": 2904
+}
