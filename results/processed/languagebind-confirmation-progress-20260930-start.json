@@ -1,0 +1,25 @@
+{
+  "cells": 3,
+  "clips": 339,
+  "completed_cell_quality_reviewed": false,
+  "first_clip_progress_observed": true,
+  "groups": [
+    "A0-segment",
+    "A1"
+  ],
+  "launch_receipt": "results/processed/languagebind-confirmation-20260930-launch.json",
+  "launcher_pid": 276,
+  "log": "results/logs/languagebind-confirmation-20260930.log",
+  "next_task": "Continue this worker; review only after all three cells and complete artifact gate. Then report_matrix and saved-prediction failure diagnostics. Do not restart completed cells or overlap an encoder.",
+  "protocol_inputs_unchanged": true,
+  "protocol_trials_cells_population_verified": true,
+  "recorded_utc": "2026-09-30T07:48:06.641866+00:00",
+  "run_id": "matrix-llp-confirmation-20260930T074548528123",
+  "run_snapshot_sha256": "10db8a643767daf27bcf1e98b13c424f5dc19c4f42abaacca9867a6376b18ab4",
+  "source_archive_verified": true,
+  "status": "running",
+  "tool_session": 52485,
+  "unique_sources": 339,
+  "worker_pid": 10592,
+  "wrapper_pid": 2624
+}

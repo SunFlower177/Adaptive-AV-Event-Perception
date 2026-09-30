@@ -1871,3 +1871,13 @@ An initial wrapper preflight aborted before launching a model because its broad
 command-string worker guard matched embedded launcher text. Exact adjacent
 Python module arguments replaced that guard; no experiment was duplicated.
 The declared two-arm, 339-clip, three-condition LanguageBind evaluation is next.
+
+## 30 September: frozen LanguageBind confirmation launched
+
+GPU compatibility passed before matrix-llp-confirmation-20260930T074548528123
+started. It is running in tool session 52485 (worker 10592), with first clean
+clip logged and no quality reviewed. Startup protocol/source/population checks
+pass for 339 sources, two methods and three cells. Retain the complete-block
+quality gate, one encoder workload and unchanged scalars. Log:
+results/logs/languagebind-confirmation-20260930.log. Recovery instructions and
+the exact post-run report command are in CURRENT_EXECUTION_STATUS.md.

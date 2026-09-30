@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T07:45:01.408817+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T07:48:06.641866+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -93,9 +93,32 @@ Review: results/processed/languagebind-gpu-smoke-review-20260930.json.
 Synthetic compatibility is not task quality; no downloads or installations.
 The initial guard-only abort and correction are recorded in the launch receipt.
 
-Exact NEXT encoder task is the declared task confirmation:
+LanguageBind task confirmation is RUNNING in tool session 52485:
+matrix-llp-confirmation-20260930T074548528123, worker PID 10592,
+launcher PID 276, wrapper PID 2624. First clean clip logged; 339 unique sources,
+two methods, three cells. Protocol trials/cells/population and input/source
+hashes pass. No task quality has been reviewed.
+Log: results/logs/languagebind-confirmation-20260930.log.
+Launch receipt: results/processed/languagebind-confirmation-20260930-launch.json.
+Startup audit: results/processed/languagebind-confirmation-progress-20260930-start.json.
+Continue this worker; do not launch the command a second time.
+
+Exact launched command:
 
     .venv/Scripts/python.exe -m research.evaluate_matrix --component-freeze configs/frozen/components.json --dataset LLP --split confirmation --population configs/llp_confirmation_annotation_valid.json --condition-scope representative --backbone language_bind --groups A0-segment A1
+
+When the complete matrix finishes, verify terminal/manifest/child/cache identities
+and the final launch receipt, then generate its existing report:
+
+    .venv/Scripts/python.exe -m research.report_matrix --run-id matrix-llp-confirmation-20260930T074548528123
+
+Review the declared A1-minus-A0 primary family mean and all secondary results,
+with selection-after-CLIP evidence disclosed. The one-column centered bootstrap
+interval is primary; do not choose the more favorable secondary interval.
+Generate saved-prediction failure diagnostics, preserve negative findings and
+keep all settings fixed. Then run the already preflighted frozen mechanism
+protocol; no encoder overlap. Expired process handles require manifest/process
+inspection and strict resume, never a fresh full rerun.
 
 Use configs/languagebind_confirmation_protocol_20260930.json and verify its
 input hashes. One encoder workload; the complete three-cell quality gate applies.
