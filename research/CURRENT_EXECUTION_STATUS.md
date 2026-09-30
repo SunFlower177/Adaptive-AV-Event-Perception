@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T06:42:32.769186+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T07:08:18.772040+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -76,6 +76,11 @@ Verified population: 402 clips / 402 unique sources, 11 frozen groups, 3 conditi
 Log: results/logs/ave-frozen-transfer-20260930.log.
 Launch guards verified all frozen transfer inputs and no competing research
 worker. No AVE quality has been opened; review after all three cells complete.
+The clean cell is complete and independently hash-checked: 11 trial results,
+22 trial child files, 2 encoded files and 402 segment caches; all frozen
+predictive sources and the source archive pass. Audit:
+results/processed/ave-progress-integrity-20260930-cell1.json.
+At 07:07 UTC the worker remained live at noise 281/402; no quality was reviewed.
 The final shell receipt will be
 results/processed/ave-frozen-transfer-20260930-launch.json.
 Exact launched command:
@@ -87,6 +92,14 @@ then generate both reports without another encoder run:
 
     .venv/Scripts/python.exe -m research.report_matrix --run-id matrix-ave-test-20260930T063934423413
     .venv/Scripts/python.exe -m research.report_matrix --run-id matrix-ave-test-20260930T063934423413 --population-filter configs/ave_test_disjoint_llp.json
+
+Then run the already declared saved-decoding diagnostics:
+
+    .venv/Scripts/python.exe -m research.illustrate_ave_transfer --run-id matrix-ave-test-20260930T063934423413
+
+Its pre-quality descriptive protocol is configs/ave_failure_protocol_20260930.json
+(commit c7de1ad). It has passed import/CLI validation; actual analysis is pending
+the completed AVE gate. Verify exact metric reconstruction and inspect all PNGs.
 
 The sensitivity is 394 source-disjoint clips. Save logs, inspect figures and
 report canonical versus historical metrics with the AVE modality-label caveat.

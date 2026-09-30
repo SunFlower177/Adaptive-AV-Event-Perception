@@ -1,0 +1,23 @@
+{
+  "completed_cell_ids": [
+    "clean-seed13"
+  ],
+  "completed_cells": 1,
+  "completed_trial_results": 11,
+  "encoded_files_verified": 2,
+  "feature_records_sha256": "386b20e952f647bca71d3318250e1f0a3312b576d83cd2e594d692762438a9b1",
+  "frozen_predictive_sources_unchanged": true,
+  "observation": "Worker independently confirmed live; current noise cell incomplete, no terminal run. Continue existing worker, never restart completed clean cell.",
+  "progress_sha256": "d6cca966eb4706bf731c592646c11590e15971f845e7173d7a9d7f0bb2404f8c",
+  "quality_reviewed": false,
+  "recorded_utc": "2026-09-30T07:08:18.772040+00:00",
+  "run_id": "matrix-ave-test-20260930T063934423413",
+  "run_sha256": "60f4f2da55e58d1fff9d6637ddf15e6a00af8ee5b7f0b4f2e07a47c1c8061d0a",
+  "scope": "Integrity of currently completed cells only; no quality fields reviewed or interval-cache completeness claim.",
+  "segment_cache_files_verified": 402,
+  "source_archive_verified": true,
+  "status": "running",
+  "tool_session": 14300,
+  "trial_child_files_verified": 22,
+  "worker_pid": 22288
+}
