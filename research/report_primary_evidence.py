@@ -68,8 +68,16 @@ def extract_rows(report, record):
                          else "pointwise 95%; separate single causal contrast")
     else:
         raise ValueError("Unsupported evidence source: " + kind)
-    if len(pairs) != (1 if kind == "frozen_causal_matrix" else 5):
-        raise ValueError("Primary table requires the full declared method/control family")
+    representative_languagebind = (
+        kind == "frozen_evaluation_matrix" and config.get("dataset") == "LLP"
+        and config.get("backbone") == "language_bind" and split == "confirmation"
+        and config.get("condition_scope") == "representative"
+        and {t["trial_id"] for t in config["trials"]} == {"A0-segment", "A1"}
+        and pairs == [("A0-segment", "A1")])
+    if len(pairs) != (1 if kind == "frozen_causal_matrix" else 5) and not representative_languagebind:
+        raise ValueError("Primary table requires the full declared method/control family or the representative LanguageBind pair")
+    if representative_languagebind:
+        interval_kind = "approximate simultaneous 95%; one declared LanguageBind transfer contrast"
     rows = []
     for (reference, candidate), comparison in zip(pairs, primary):
         clean = one(comparisons, reference, candidate, "clean",
@@ -88,7 +96,11 @@ def extract_rows(report, record):
             "interval_kind": interval_kind, "interval_sign": sign,
             "clean_effect_pp": clean_effect, "clean_ci95_low_pp": clean_low,
             "clean_ci95_high_pp": clean_high,
-            "support_decision": "not adjudicated by this table"})
+            "support_decision": "not adjudicated by this table", "selection_scope": None})
+        if representative_languagebind:
+            rows[-1]["selection_scope"] = (
+                "A0-segment/A1 group scope chosen after CLIP+CLAP results and before LanguageBind accuracy; "
+                "all scalars transferred unchanged, same confirmation sources")
     return rows
 
 
@@ -130,7 +142,7 @@ def render_figures(identities, rows):
         labels = [names.get(r["candidate"], r["candidate"]) + " minus " +
                   names.get(r["reference"], r["reference"]) for r in values]
         metric = "Type@segment F1" if first["metric"] == "avg_type" else "Joint canonical accuracy"
-        backbone = {"clip_clap": "CLIP + CLAP", "languagebind": "LanguageBind"}.get(first["backbone"], first["backbone"])
+        backbone = {"clip_clap": "CLIP + CLAP", "languagebind": "LanguageBind", "language_bind": "LanguageBind"}.get(first["backbone"], first["backbone"])
         primary_label = ("Approximate simultaneous 95% intervals" if "simultaneous" in first["interval_kind"]
                          else "Pointwise 95% intervals")
         lower = min(0., *[r[key] for r in values for key in ("effect_pp", "ci95_low_pp", "clean_effect_pp", "clean_ci95_low_pp")])
@@ -138,12 +150,14 @@ def render_figures(identities, rows):
         padding = max(upper - lower, .1) * .12
         note = ("Exploratory development estimates; selection uncertainty excluded." if first["split"] == "development"
                 else "Primary coverage is as labeled; clean intervals are pointwise. Interval sign alone does not establish support.")
+        if first.get("selection_scope"):
+            note += " " + first["selection_scope"] + "."
         if first["setting"] == "cached causal prefix":
             note += " Cached prefix replay does not measure live latency."
         if any(r["interval_sign"] == "empirically degenerate" for r in values):
             note += " Zero-width empirical intervals do not establish population certainty."
         with plt.rc_context({"pdf.fonttype": 42, "ps.fonttype": 42, "font.size": 10}):
-            fig, axes = plt.subplots(1, 2, sharey=True, figsize=(11.8, max(3.2, .5 * len(values) + 1.7)))
+            fig, axes = plt.subplots(1, 2, sharey=True, figsize=(11.8, max(4.0 if first.get("selection_scope") else 3.2, .5 * len(values) + 1.7)))
             for ax, prefix, title, color in zip(axes, ("", "clean_"),
                     ("Family mean change\n" + primary_label, "Clean change\nPointwise 95% intervals"),
                     ("#285780", "#317870")):
@@ -226,6 +240,8 @@ def main():
                   "| --- | ---: | --- | ---: |"]
         for row in values:
             lines.append(f"| {row['candidate']} minus {row['reference']} | {row['effect_pp']:+.4f} [{row['ci95_low_pp']:+.4f}, {row['ci95_high_pp']:+.4f}] | {row['interval_sign']} | {row['clean_effect_pp']:+.4f} [{row['clean_ci95_low_pp']:+.4f}, {row['clean_ci95_high_pp']:+.4f}] |")
+        if first.get("selection_scope"):
+            lines += ["", "Selection scope: " + first["selection_scope"] + "."]
         lines += ["", "Source: " + identity["path"] + "; SHA-256 " + identity["sha256"] + ".", ""]
         for figure in result["figures"]:
             if figure["source_run"] == identity["source_run"]:

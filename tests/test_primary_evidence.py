@@ -88,3 +88,32 @@ def test_reader_rejects_changed_source_record_and_outputs(tmp_path, monkeypatch)
     write_json(directory / "run.json", record | {"status": "running"})
     with pytest.raises(ValueError, match="Source run identity changed"):
         load_report(report_path)
+
+
+def test_declared_languagebind_pair_keeps_centered_interval_and_selection_scope():
+    record, report = fixture()
+    record["config"].update(backbone="language_bind", condition_scope="representative",
+                            trials=[{"trial_id": "A0-segment"}, {"trial_id": "A1"}])
+    report["paired_comparisons"] = report["paired_comparisons"][:2]
+    block = report["simultaneous_primary_family_mean"]
+    block["n_contrasts"] = 1
+    block["contrasts"] = block["contrasts"][:1]
+    rows = extract_rows(report, record)
+    assert len(rows) == 1 and rows[0]["ci95_low_pp"] == -.2
+    assert "one declared LanguageBind" in rows[0]["interval_kind"]
+    assert "after CLIP+CLAP" in rows[0]["selection_scope"]
+    assert rows[0]["interval_sign"] == "unresolved"  # Do not use favorable percentile interval.
+    # Mixed final exports use one CSV schema for full-family and two-arm sources.
+    full_record, full_report = fixture()
+    assert set(rows[0]) == set(extract_rows(full_report, full_record)[0])
+    for change in ({"backbone": "clip_clap"}, {"condition_scope": "robust"}, {"split": "test"}):
+        invalid = copy.deepcopy(record)
+        invalid["config"].update(change)
+        candidate_report = copy.deepcopy(report)
+        candidate_report["split"] = invalid["config"]["split"]
+        with pytest.raises(ValueError, match="full declared method/control"):
+            extract_rows(candidate_report, invalid)
+    incomplete = copy.deepcopy(report)
+    incomplete["simultaneous_primary_family_mean"]["n_contrasts"] = 5
+    with pytest.raises(ValueError, match="Incomplete simultaneous family"):
+        extract_rows(incomplete, record)

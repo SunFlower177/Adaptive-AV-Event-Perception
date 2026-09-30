@@ -140,8 +140,13 @@ and the final launch receipt, then generate its existing report:
 Review the declared A1-minus-A0 primary family mean and all secondary results,
 with selection-after-CLIP evidence disclosed. The one-column centered bootstrap
 interval is primary; do not choose the more favorable secondary interval.
-Generate saved-prediction failure diagnostics, preserve negative findings and
-keep all settings fixed. Then run the already preflighted frozen mechanism
+Generate the seven-stage saved-prediction diagnostics from
+configs/languagebind_failure_audit_20260930.json, rebinding only its completed
+run placeholder after the terminal gate. The formatter supports this declared
+two-arm contrast and discloses selection scope; five focused tests pass.
+Readiness: results/processed/languagebind-reporting-readiness-20260930.json.
+Actual diagnostic/report execution is pending; no partial quality was viewed.
+Preserve negative findings and keep all settings fixed. Then run the already preflighted frozen mechanism
 protocol; no encoder overlap. Expired process handles require manifest/process
 inspection and strict resume, never a fresh full rerun.
 

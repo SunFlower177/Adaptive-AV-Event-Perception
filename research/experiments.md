@@ -1905,3 +1905,25 @@ Only after an observed stop, preserved cell audit, successful GPU sharing smoke
 and strict check-only resume may the new launcher resume remaining cells.
 If the observed failure differs, diagnose it rather than assuming this cause.
 No new scalar, method, population, condition or primary metric is selected.
+
+### 30 September: LanguageBind saved-output analysis fixed before quality
+
+The seven-stage CPU failure protocol is declared while the clean matrix cell
+is still running; no LanguageBind quality has been viewed. It retains paired
+changes for all three conditions, clean A0/A1 per-class/duration and stage
+diagnostics, exact verifier reconstruction, and fixed gain/loss/baseline
+failure selection. All modules already support saved LanguageBind arrays.
+Missing caches remain errors, never triggers for encoder inference.
+
+The primary evidence exporter now accepts exactly the declared representative
+LanguageBind A0-segment/A1 pair while preserving the full-family guard for
+core LLP. It retains the centered one-column primary interval and explicitly
+discloses method-scope selection after CLIP+CLAP results. Five focused tests
+pass, including rejection of truncated core reports and consistent mixed-source
+CSV columns. No existing report or figure was regenerated.
+
+Protocol: configs/languagebind_failure_audit_20260930.json.
+Readiness: results/processed/languagebind-reporting-readiness-20260930.json.
+Bind the template to the eventual complete terminal successor only after
+artifact gates; then execute all stages and inspect the figures. Pending
+LanguageBind compatibility recovery remains a separate prerequisite.

@@ -1,0 +1,27 @@
+{
+  "actual_reports_run": false,
+  "coverage": "Full method-family requirement retained for core LLP; only the declared representative LanguageBind pair is accepted as a one-contrast transfer. Centered interval and selection scope preserved; mixed-source CSV schema checked.",
+  "formatter_sha256": "cf00b51d1ef51b35a5234576f2fcbd04bed16a3d8be853de08828f7c3c6c7b36",
+  "formatter_test_exit_code": 0,
+  "formatter_tests_passed": 5,
+  "protocol": "configs/languagebind_failure_audit_20260930.json",
+  "protocol_sha256": "6983fcba21836e6ca7fd11db6eb928bd6d1a2f8c10496c0c6737da6cdf4da368",
+  "quality_reviewed": false,
+  "recorded_utc": "2026-09-30T08:10:00.244256+00:00",
+  "stage_syntax_and_allowlist_validated": true,
+  "stages": 7,
+  "test_log": "results/logs/languagebind-primary-export-regression-final-20260930.log",
+  "test_log_sha256": "ae94a7c1c8743a6712520d21fce7ba5dd6ca25e4f51daf1293deab7773f6d891",
+  "test_source_sha256": "19ad714d8d775c3b06896ddb4f0ad1f18d359eb5329e33fc3db865f2fa8012c3",
+  "unchanged_protocol_input_hashes": {
+    "configs/frozen/components.json": "e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997",
+    "configs/languagebind-checkpoints.lock.json": "5ead8d658f4772792be79c14085221dd4a5101986bdc876806decad3384a3149",
+    "configs/llp_confirmation_annotation_valid.json": "e035dbc1f9991482b5c3d5ae05226c4a954441878bfa03bd4dd71982777f6eed",
+    "research/encoder_factory.py": "1781b1794b97ea78abf9110d8f16c388eb4294d3424c8a050f2ee569f4948620",
+    "research/evaluate_matrix.py": "827ba5326cb9062788aee0c4863acfa2059e0361c58c25940de002b738a40649",
+    "research/languagebind_features.py": "269682a24fb7c68b341b60bb318301013737478dcf2154ac6828304c508651a3",
+    "research/report_matrix.py": "93d4e023ea04c31783f953c7a9a6b580ec2f4384dffebba1c0da5aa0806411a6",
+    "research/simultaneous_statistics.py": "d413e2ee9a824ff26d7c7a7e1ee07d59841a4616a5014c5e69fda5c2a31d9bd7",
+    "research/statistics.py": "31f6c85c8c093bd34af48e19f886252391724fedc3e940ec9c51a75175b2c4e7"
+  }
+}

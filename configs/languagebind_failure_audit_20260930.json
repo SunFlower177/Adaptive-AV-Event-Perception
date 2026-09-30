@@ -1,0 +1,145 @@
+{
+  "backbone": "language_bind",
+  "compute": "CPU saved predictions and arrays only; helpers refuse missing caches instead of running an encoder. No new confidence interval, method, scalar or corruption realization.",
+  "declared_utc": "2026-09-30T08:10:00.236254+00:00",
+  "expected_clean_reconstruction_head_records": 2034,
+  "gate": "All three conditions, six trial-cell results, exact protocol inputs/trials/population and terminal/source/child/cache identities verified before quality review or diagnostic execution.",
+  "groups": [
+    "A0-segment",
+    "A1"
+  ],
+  "original_protocol": "configs/languagebind_confirmation_protocol_20260930.json",
+  "original_protocol_sha256": "b73ca8c646e199685f6081c4dd50852ef00271ce9b533e033f1cd3981cf8c18d",
+  "parent_rule": "Use the completed terminal run or strict-resume successor of matrix-llp-confirmation-20260930T074548528123. Never bind the queue to a failed/incomplete run.",
+  "population": "339 annotation-valid unique-source LLP confirmation clips",
+  "primary_export_command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.report_primary_evidence",
+    "--reports",
+    "results/processed/evaluation/{completed_run_id}.json",
+    "--output-name",
+    "primary-evidence-languagebind-20260930"
+  ],
+  "quality_reviewed": false,
+  "queue_binding": "Once a complete valid parent exists, resolve only {completed_run_id} in stage arguments, set wait_for_run to it, use max_wait_hours=1, preserve this template and its SHA in the resolved spec. Do not launch merely because a clean cell is complete.",
+  "report_command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.report_matrix",
+    "--run-id",
+    "{completed_run_id}"
+  ],
+  "reporting_limits": [
+    "Primary centered one-column bootstrap interval is retained even if the secondary percentile interval is more favorable",
+    "Method subset chosen after CLIP+CLAP evidence but before LanguageBind accuracy; scalar choices unchanged",
+    "Same confirmation sources are not a new independent sample",
+    "Macro original and pooled-count F1 have different estimands",
+    "Case selection is descriptive, not prevalence or causal identification",
+    "Historical interval cache digests were not recorded by the writer; current identity/payload checks do not retroactively fix that"
+  ],
+  "schema_version": 1,
+  "selection": "All three conditions: paired per-head changes. Clean: largest positive/negative joint original segment-F1 differences, nonempty joint targets, clip-ID ties, one per direction. Baseline worst strict joint-event example with nonempty target, then more FN bins, then clip ID. If a direction has no eligible case, report that absence.",
+  "source_sha256": {
+    "research/audit_detection_stages.py": "8556741fd7d603fc3f234594abe9d1ec9480c1be36244f69912e610e00e86f17",
+    "research/audit_verification_modes.py": "ad7cbae545e800df4f82935900c9a1fbb0f1acbaa55d1c68aeae9226a1791068",
+    "research/compare_saved_predictions.py": "cca041ec1d220e5cbbdc220571d635b4a66bdad1b940129f53c5876234f087ab",
+    "research/diagnose_run.py": "f9112d7e924a54859af1558ec176ef8955195b69af373ac41a8e5c275cb4e9fe",
+    "research/followup_queue.py": "3446b56a59c78299d4ae6ce8e73f93c22d79d701297b1d34fe43e29095194fb7",
+    "research/report_matrix.py": "93d4e023ea04c31783f953c7a9a6b580ec2f4384dffebba1c0da5aa0806411a6",
+    "research/report_primary_evidence.py": "cf00b51d1ef51b35a5234576f2fcbd04bed16a3d8be853de08828f7c3c6c7b36",
+    "research/trace_verification.py": "3a6f07924e3c0f208acc5e0b02bad23d8c5673d16dffaf00d261e21013e49974"
+  },
+  "stages_template": [
+    {
+      "args": [
+        "--run-id",
+        "{completed_run_id}",
+        "--reference",
+        "A0-segment",
+        "--candidate",
+        "A1",
+        "--plot-cell",
+        "clean-seed13",
+        "--plot-per-direction",
+        "1"
+      ],
+      "expectation": "command_success",
+      "module": "research.compare_saved_predictions"
+    },
+    {
+      "args": [
+        "--run-id",
+        "{completed_run_id}",
+        "--trial-id",
+        "A0-segment",
+        "--cell-id",
+        "clean-seed13",
+        "--plot-cases",
+        "1"
+      ],
+      "expectation": "command_success",
+      "module": "research.diagnose_run"
+    },
+    {
+      "args": [
+        "--run-id",
+        "{completed_run_id}",
+        "--trial-id",
+        "A1",
+        "--cell-id",
+        "clean-seed13",
+        "--plot-cases",
+        "0"
+      ],
+      "expectation": "command_success",
+      "module": "research.diagnose_run"
+    },
+    {
+      "args": [
+        "--run-id",
+        "{completed_run_id}",
+        "--trial-id",
+        "A0-segment",
+        "--cell-id",
+        "clean-seed13"
+      ],
+      "expectation": "command_success",
+      "module": "research.audit_detection_stages"
+    },
+    {
+      "args": [
+        "--run-id",
+        "{completed_run_id}",
+        "--trial-id",
+        "A1",
+        "--cell-id",
+        "clean-seed13"
+      ],
+      "expectation": "command_success",
+      "module": "research.audit_detection_stages"
+    },
+    {
+      "args": [
+        "--run-id",
+        "{completed_run_id}",
+        "--trials",
+        "A0-segment",
+        "A1",
+        "--cell",
+        "clean-seed13"
+      ],
+      "expectation": "command_success",
+      "module": "research.audit_verification_modes"
+    },
+    {
+      "args": [
+        "--comparison-report",
+        "results/processed/failures/{completed_run_id}-compare-A1-vs-A0-segment.json"
+      ],
+      "expectation": "command_success",
+      "module": "research.trace_verification"
+    }
+  ],
+  "status": "declared; no diagnostic executed"
+}
