@@ -1,11 +1,14 @@
 # Reproduce the AV2A research results
 
-This is the current handoff guide, updated 30 September 2026. The historical
+This is the current handoff guide, updated 1 October 2026.
+The scientific findings and literature cutoff remain 30 September 2026. The historical
 [reproducibility log](reproducibility.md) preserves earlier commands and
 failures; its old populations and queued continuations are not current
 instructions. All currently required inference blocks are complete and reviewed.
-Scientific synthesis and the complete run index are prepared; final archival
-restoration and completion verification remain pending. See [current status](CURRENT_EXECUTION_STATUS.md).
+Scientific synthesis, archive restoration and relocated verification are complete.
+The [handoff review](../results/processed/final-handoff-review-20261001.json)
+records the actual checks; [current status](CURRENT_EXECUTION_STATUS.md) identifies
+the completion release.
 
 The [complete machine-readable index](../results/processed/reproduction-index-final-20260930.json)
 covers all 112 terminal runs, 29 curated completed runs, four completed queues,
@@ -17,11 +20,13 @@ Historical commands record what happened, including strict resumes. Do not
 execute completed experiments again in this workspace. Inference examples are
 for a separate restored workspace when an independent replication is intended.
 Legacy hash limitations and the fixed-export wrapper's unrecorded child exit
-status remain explicit; a new index does not retroactively authenticate them.
+status remain explicit. Five early smoke runs lack original source archives;
+five interrupted/paused records lack runtime fields. All 29 curated final runs
+have the required metadata. Later verification does not reconstruct those gaps.
 
 ## Files required
 
-Use the final verified local archive when it becomes available. It must include
+The verified local archive is results/archives/av2a-final-local.zip. It includes
 source/configuration bytes, terminal manifests and complete raw run directories,
 logs, reports, cached features, acquired media with receipts, pinned model
 assets, and literature evidence. The Git bundle separately preserves branches
@@ -35,8 +40,9 @@ records are required even if selection is not repeated.
 Preserve archive bytes. Do not checkout Git files over a restored workspace:
 CRLF/LF changes can invalidate recorded source identities and cache keys.
 The original nine audited AV2A core files and the upstream snapshot remain
-separate from the research implementations. Relocation and archive restoration
-have not yet received the final empirical handoff check.
+separate from the research implementations. Archive restoration and relocated
+CPU checks have passed; source-byte and artifact identities are recorded in the
+[handoff review](../results/processed/final-handoff-review-20261001.json).
 
 The input archive is for local/private research preservation. Dataset code
 licenses do not grant video redistribution rights. If media access cannot be
@@ -70,11 +76,14 @@ as configured by the bootstrap. Acquisition tools have a separate
 [media environment freeze](../configs/environment-media.lock.txt); optional
 PDF readers are isolated and are not experiment dependencies.
 The fresh package environment matches all 101 locked distributions, CLIP's
-Git commit and tokenizer bytes; thirteen CPU imports and all 156 tests pass.
+Git commit and tokenizer bytes. The first rebuilt-environment run passed 156
+tests; the later relocated full suite, including four restoration tests, passed
+all 160 tests with 16 dependency warnings in 14.11 seconds. Thirteen CPU imports pass.
 [Rebuild review](../results/processed/environment-rebuild-review-20260930.json)
 records exact commands, log hashes and the initial cache-policy correction.
-This used the existing Python 3.10.18 base interpreter on the same host;
-fresh-machine and relocated archive restoration remain unverified.
+This used the existing Python 3.10.18 base interpreter on the same host.
+Exact-byte archive restoration and relocated CPU execution are now verified;
+fresh-machine and cross-hardware GPU replication are not claimed.
 
 Before CPU import verification set CUDA_VISIBLE_DEVICES=-1 in its child
 environment and invoke research.verify_environment_lock --output with a new
@@ -99,8 +108,10 @@ After restoration, check the environment and artifact identities before inferenc
     .venv/Scripts/python.exe -m pytest tests -q
     .venv/Scripts/python.exe -m research.check_integrity
 
-The latest full suite in the rebuilt environment passed all 156 tests with
-16 dependency warnings in 20.60 seconds; CUDA was hidden in that child process. The integrity checker validates terminal records,
+The latest relocated full suite passed all 160 tests with 16 dependency warnings
+in 14.11 seconds; CUDA was hidden in that child process. The earlier original-root
+rebuilt-environment run passed 156 tests in 20.60 seconds.
+The integrity checker validates terminal records,
 source archives, indexed outputs and child files. Its explicit 66 legacy
 missing-output-hash limitations must remain disclosed. Full cache and media
 checks are separately indexed in each completed block's review.
@@ -253,7 +264,7 @@ recovered output does not mean correct output. Synthetic 100-second splices
 are not naturally occurring long videos. Report encoder/init/I/O timing,
 resident memory and bounded state with their distinct measured scopes.
 
-## Completed follow-up blocks and remaining handoff
+## Completed follow-up blocks
 
 The frozen mechanism study is complete:
 mechanism-confirmation-20260930T094714994684, governed by
@@ -275,17 +286,17 @@ Do not rerun either. Its fixed-export bookkeeping wrapper failed after the
 completed child; child exit status was not saved. Outputs/manifest/log verified.
 The report-only continuation completed successfully.
 
-Fresh package reconstruction is verified on this host. Final archive names,
-size/hash receipts, relocation/restoration evidence, final source
-commit and detached verification receipts must be added here before completion.
-The current guide/index are not an archive-restoration certificate.
+Fresh package reconstruction, exact-byte restoration and relocated checks are
+verified on this host. The complete proof is indexed in
+results/processed/final-handoff-review-20261001.json. The scientific archive and
+postarchive documentation/history identities are separated below.
 
 
-## Final packaging utilities (prepared, actual archive pending)
+## Verified packaging and restoration
 
 The fixed final evidence consolidation command is:
 
-    .venv/Scripts/python.exe -m research.report_final_evidence --historical-report results/processed/baseline/<completed-release-run>-comparison.json
+    .venv/Scripts/python.exe -m research.report_final_evidence --historical-report results/processed/baseline/a0-release-evaluation-20260930T104126931727-comparison.json
 
 It requires the completed historical report, preserves all18 held-out contrasts,
 all declared continuous controls, all seven A2 removals and the historical
@@ -293,8 +304,9 @@ engineering rows, and computes no new inference or intervals. All existing
 primary source rows reconcile; the combined export is complete in results/processed/final-evidence-20260930.json
 and reviewed in results/processed/final-evidence-review-20260930.json.
 
-After a terminal, committed snapshot, create and verify the Git bundle before
-archive inventory. The byte-preserving restoration command is:
+The scientific snapshot was committed and its Git bundle verified before archive
+inventory. The following command completed successfully in this workspace;
+do not repeat it against the existing destination:
 
     .venv/Scripts/python.exe -m research.restore_archive --archive results/archives/av2a-final-local.zip --destination .tools/final-restoration --receipt results/processed/final-archive-restoration.json
 
@@ -303,9 +315,11 @@ Every member must stay within the new directory, match its recorded byte count
 and hash, and pass closed-file readback before the directory is published.
 This restores bytes only. Git references and relocated CPU execution must be
 verified separately; do not checkout Git over restored source bytes.
-Five existing archive tests and four restoration tests pass. Actual archive
-and restoration have not yet been run. Readiness:
-results/processed/final-evidence-restoration-readiness-20260930.json.
+All 1,382,226 payload files passed archive readback and restored-file readback.
+The archive checksum matched after restoration. The complete relocated suite
+passes all 160 tests, including the five archive and four restoration tests.
+The earlier readiness receipt remains historical; the completed proof is
+results/processed/final-handoff-review-20261001.json.
 
 
 ## Consolidated manuscript sources
@@ -314,7 +328,10 @@ research.synthesize_manuscript reads the unchanged final evidence, streaming
 summary, frozen mechanism summary and preserved protocol draft, then renders
 research/final_report.md and research/thesis_experiments.md. It does not run
 encoders or estimate intervals. Its input/output identities are in
-results/processed/manuscript-synthesis-20260930.json. The original chronological
+results/processed/manuscript-synthesis-20260930.json. The later provenance and
+handoff-status prose updates preserve every numerical table line and are recorded
+in results/processed/manuscript-provenance-correction-20261001.json and
+results/processed/manuscript-handoff-update-20261001.json. The original chronological
 drafts are preserved with hashes. Run it only in a separate analysis copy if
 regeneration is needed; current reviewed manuscripts should remain intact.
 
@@ -327,14 +344,57 @@ scientific source identities, even though later reporting helpers were added.
 
 ## Snapshot and detached verification boundary
 
-The pre-freeze estimate is75.21GB across1,382,219 explicit files. Allow at least
-151GB plus filesystem/ZIP overhead for the archive and a full restore; the
-measured workspace has830.49GB free. The installed environment is excluded.
+The scientific snapshot is commit7fee3b362066120f2f38c2c22e566fdacd3e8689.
+Checkpoint731625aa73983c4322e8e32b5b63ff10a6cf27e3 and tag
+phase-checkpoint-2026-09-24 remain preserved. The completion release uses
+tag research-complete-2026-10-01; its final Git bundle records the closure commit.
 
-The archive embeds its exact-byte inventory and the verified Git bundle.
-Its commit is the scientific snapshot before packaging. The inventory itself
-is not committed as a giant Git blob; its detached hash and archive receipt
-identify it. Archive/restore/relocation receipts and final closure documentation
-necessarily follow this frozen snapshot. Preserve those detached files beside
-the archive; they cannot be included in the archive whose final hash they attest.
-Do not rebuild a verified archive merely to embed its own verification receipt.
+| Artifact | Identity / role |
+| --- | --- |
+| results/archives/av2a-final-local.zip | Immutable scientific snapshot;76,036,844,167 bytes; SHA256 bd28fb9c254baf6b0e9a1e17f4408da8d5355dc33c36badfbfa7b1a587f721f8 |
+| Embedded ARCHIVE_MANIFEST.json |1,382,226 payload files /75,291,156,154 bytes; embedded manifest SHA256 af2f564d3e7effb44dc8b1daad6469cbbcd9d0f8acef2b84b0054fd6349b05bb |
+| results/processed/final-archive-inventory.json | Standalone inventory SHA256 dced6c8e23f6c0846d410b6cc28de80cae08da6082b822c503a284923d5aa716; parsed content equals embedded manifest; newline serialization differs |
+| results/processed/final-history.bundle | Original snapshot history;76,343,794 bytes; SHA256 29501ec8168f683370cb8ce253acf5fa07d6374d133f133138769a9a9d60def4 |
+| results/archives/av2a-handoff-supplement-20261001.zip | Corrected documentation and postarchive verification; consult its detached receipt, results/processed/handoff-supplement-receipt-20261001.json |
+| results/archives/av2a-final-closure.bundle | Final branches/tags and closure commit; consult results/archives/final-closure-history-20261001.json |
+
+The installed environment is excluded. Archive plus restored payload consumes
+151,328,000,321 bytes before filesystem overhead, rebuilt environments and the
+small supplement. The earlier disk audit had830.49GB free; this is a recorded
+prepackaging measurement, not a claim about current free space.
+
+The archive embeds its exact-byte inventory and the original verified Git bundle.
+The full manifest is intentionally Git-ignored. Restoration to
+.tools/final-restoration preserved every file and the manifest bytes.
+The bare-history clone independently passed ref equality and git fsck --full;
+no checkout was performed over line-ending-sensitive source bytes.
+
+The postarchive supplement contains the corrected manuscript provenance/status
+text, final guide and completion evidence, verification helpers, journals and
+logs. Its manifest identifies the immutable base archive and every included file.
+Keep the supplement receipt and final history bundle beside it. A receipt cannot
+be included in the archive whose own final checksum it attests.
+
+For an independent copy, first restore and verify the base archive into a new
+contained directory. Verify the supplement's checksum and member hashes against
+its receipt/manifest, then apply only its listed files to that restored copy.
+This intentionally updates documentation and the manuscript-text generator;
+recorded predictive sources, configs, caches and numerical results are unchanged.
+Keep the original ZIP and embedded inventory as the scientific snapshot record.
+Restore the final Git bundle separately as a bare repository to inspect history
+and tags; do not checkout Git over byte-verified prediction sources.
+
+The11 relocated stages all exited0: module root,101-package/13-import check,
+160 tests, five frozen check-only configurations, nine representative cache hits,
+112-record/13,174-child integrity audit, and final evidence regeneration.
+The regenerated18 held-out,18 continuous,seven factor,four historical-view and
+30 historical-contrast rows match their source report. Markdown/CSV bytes and
+PNG pixels match; PDF timestamp byte identity is not asserted.
+The nine cache probes cover clean/noise/blur for LLP CLIP+CLAP, AVE CLIP+CLAP
+and LLP LanguageBind; cache misses and encoder loading were forbidden.
+They demonstrate representative relocation lookup, while complete archive
+readback establishes preservation of all payload bytes.
+
+This is same-host validation with the existing base Python and a rebuilt package
+environment. It does not establish fresh-machine or cross-hardware GPU inference
+identity. Historical provenance gaps and the media-access restrictions above remain.

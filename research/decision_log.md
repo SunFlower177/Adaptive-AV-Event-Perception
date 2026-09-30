@@ -2538,3 +2538,53 @@ Packaging progress is logged every10,000 files; no archived content is rewritten
 The large embedded inventory is excluded from Git, with detached hashes retained.
 Scientific snapshot and subsequent archival verification have separate identities;
 the final closure must not claim an archive contains its own later receipts.
+
+## 1 October 2026: archive verified; restoration and closure still active
+
+The30September scientific freeze is7fee3b362066120f2f38c2c22e566fdacd3e8689.
+The local archive has passed complete member readback:1,382,226 files and
+75,291,156,154 payload bytes. Archive SHA256:
+bd28fb9c254baf6b0e9a1e17f4408da8d5355dc33c36badfbfa7b1a587f721f8.
+Embedded and standalone inventory objects match; their distinct byte hashes
+are recorded in results/processed/archive-build-review-20261001.json.
+
+After the archive became immutable, apply only the prepared provenance wording
+correction. It qualifies a universal statement: all29 curated final runs have
+the required metadata, but five early smoke records lack source archives and
+five interrupted/paused records lack runtimes. Preserve these gaps and the66
+legacy output-hash limitations. All numerical tables remain unchanged; no
+inference, resampling, tuning or scientific conclusion changed.
+See results/processed/manuscript-provenance-correction-20261001.json.
+
+The archive restoration and subsequent CPU relocation checks remain active.
+Do not restart them or mark the goal complete based on archive creation alone.
+The final documentation/receipt supplement will identify the frozen snapshot
+and closure separately; rebuilding the large archive is unnecessary.
+
+## 1 October 2026: exact-byte handoff and relocated verification passed
+
+Scientific/literature freeze remains30September at7fee3b362066120f2f38c2c22e566fdacd3e8689.
+The1,382,226-file scientific archive and complete restoration both pass readback.
+Archive SHA256 bd28fb9c254baf6b0e9a1e17f4408da8d5355dc33c36badfbfa7b1a587f721f8.
+The original Git bundle's three refs and full bare-repository fsck pass.
+
+All11 relocated CPU stages pass:101 locked packages/13 imports,160 tests with
+16 warnings in14.11seconds, five frozen configurations, nine representative
+cache hits with inference forbidden,112-record/13,174-child artifact integrity
+and exact final evidence rows/Markdown/CSV/PNG reproduction. This is same-host
+verification using the existing base Python, not fresh-machine/GPU replication.
+
+All29 curated final runs and33 review/lock/population identities were rechecked.
+The nine original baseline files and444 Python/configuration files are unchanged.
+Only manuscript provenance/status prose changes; all numerical tables remain
+identical. Five old smoke records lack source archives, five interrupted/paused
+records lack runtimes,66 lack original output hashes, and the fixed-export
+child exit status remains unknown. No historical field is fabricated.
+
+Evidence: results/processed/final-handoff-review-20261001.json and
+research/completion_evidence.md. The original archive remains immutable;
+the final documentation/proof supplement and separate closure Git bundle are
+identified in research/REPRODUCE_RESULTS.md. The actual supplement receipt and
+tag research-complete-2026-10-01 are the final release checks.
+No new inference, resampling, model download or environment installation occurred.
+No positive method claim or optional experiment is added.

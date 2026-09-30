@@ -1,0 +1,67 @@
+{
+  "changes": [
+    {
+      "after_sha256": "d524807d416b858b5f868043e2ec8c06f89ffbe72c04377f487821283a529d4d",
+      "before_sha256": "8bc67fc83221f021195d2e59a1901bfaebf7975c5d42a1b3bbdd475105c714b6",
+      "path": "research/synthesize_manuscript.py"
+    },
+    {
+      "after_sha256": "5a936d91322e68845667a284b3c0a0a71eacbeb756e7417e141d031b529905d7",
+      "before_sha256": "8f7a520022f7cbc0a5b1b5496f37b0fc513858535d3a5f4a194761a866f389b9",
+      "path": "research/final_report.md"
+    },
+    {
+      "after_sha256": "5ae59cf214d48d8ceb85518d60383ee4bbc1d18645d91afac3a0e3b495c77495",
+      "before_sha256": "76fee0192714d492735e4dc943d1ad7a576556ed5dac91d7fff38cf0a8bb9b24",
+      "path": "research/thesis_experiments.md"
+    },
+    {
+      "after_sha256": "1901ea8ff3539e1aee1c882e8d120d601ba3cfe32284f962f36dd40c95f2b57c",
+      "before_sha256": "32aa020b50af6a996a79fa2a88eb9e3b309536d76dc2cec69180b60131009de1",
+      "path": "research/REPRODUCE_RESULTS.md"
+    },
+    {
+      "after_sha256": "0a3f7f2f4eeb72db6c1c803969828a184a46e57598020ffe1e5d2508f2dd7841",
+      "before_sha256": "bcad782d4c585fafec9272b224cc604b5c4a39d1b324a85fbf7fa7f4cbc7a89c",
+      "path": "research/completion_evidence.md"
+    },
+    {
+      "after_sha256": "84fe2b0d5946198ebff7aab0864550e1e368dfbc94351f5d3cac82294f3407c7",
+      "before_sha256": "eee017b741adb12c39a1ad6d40b4f8c3aac9883a7e79e88c3c74b2ac1682b88f",
+      "path": "research/CURRENT_EXECUTION_STATUS.md"
+    },
+    {
+      "after_sha256": "b78fc7708bec3e203ff914f9dbe45eb03af296d92301489aeccd1f7ee8a0c998",
+      "before_sha256": "733334fcad72a104fb7a2872bd2b6002b43ffc114602eb962e33971e56f3682d",
+      "path": "research/decision_log.md"
+    },
+    {
+      "after_sha256": "2be765f2630fa24c82aa2a0891fde75b37ef9c691d09059b72b38018bea54f36",
+      "before_sha256": "7fc4772281becff54c278c8509117543bfd190067234e738b5e538878538c217",
+      "path": "research/ONE_MONTH_EXECUTION_PLAN.md"
+    },
+    {
+      "after_sha256": "9667b44f474e43b262309b464d50d4a0555129f7edbe57f2ccbba062b835ef5d",
+      "before_sha256": "9cfedc2256a38288f8a6bb8b9f0775ccd9d05a5edfb0dee4ac584afa11a9e66d",
+      "path": "research/reproducibility.md"
+    },
+    {
+      "after_sha256": "157a367ccea28182743027c1b69aa452594c36ac125a1e589edd60ea571eaba4",
+      "before_sha256": "c6a586542ed1244351fccc39fb18504a77039a13fbed83d88099ed3ae5ff9c9c",
+      "path": "research/experiments.md"
+    },
+    {
+      "after_sha256": "65bd61f3271a0bf0bd7bc854a5befa6b68f50ebfdf01a8c6f4bdb4620942c8d1",
+      "before_sha256": "bea3d81f2a36ff2021af2182e6756a076f28edf5eb2ac2da39905d4587720986",
+      "path": "research/baseline_reproduction.md"
+    }
+  ],
+  "evidence": "results/processed/final-handoff-review-20261001.json",
+  "new_inference": false,
+  "new_statistics": false,
+  "numerical_table_lines_unchanged": true,
+  "recorded_utc": "2026-09-30T17:18:32.998963+00:00",
+  "scope": "Replace pending handoff descriptions with actual passed checks; preserve the science cutoff, all quantitative tables and negative findings. Final release receipts/tag remain separate evidence.",
+  "source_sha256": "1e21219896bfdfc06431519df97ee84e3afe58b4a8fd26ef16b839e04a0c69e2",
+  "status": "reviewed_handoff_prose_update"
+}

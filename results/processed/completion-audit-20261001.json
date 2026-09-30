@@ -1,0 +1,416 @@
+{
+  "ave_unique_total": 402,
+  "completed_queues": 4,
+  "curated_final_runs": 29,
+  "goal_file_sha256": "e23b60a9c9ea260819f59603a7fc4438d9275d6d2e28dd2269e6e0c9b6cca2c4",
+  "handoff_review_sha256": "889e361221f99e725e9aaddd2389cb6791bc1a9b8ed57e4b6991a8af89bf5cd8",
+  "indexed_artifacts_rechecked": 352,
+  "indexed_terminal_records": 112,
+  "limits": [
+    "66 legacy runs without original output hashes",
+    "five early smoke runs without original source archives",
+    "five interrupted/paused records without runtimes",
+    "fixed-export child exit status not recorded",
+    "Same host/base Python; separately rebuilt locked package environment and relocated source/assets. Not fresh-machine or cross-hardware GPU replication. Cache lookup tested in nine representative cases; every archive payload file was independently readback-verified.",
+    "No exact published-population claim; no true unseen-category or natural-long-video generalization claim; no offline method superiority promotion."
+  ],
+  "llp_annotation_valid_total": 1452,
+  "local_link_checks": [
+    {
+      "document": "research/README.md",
+      "local_links_checked": 21,
+      "sha256": "9d4a831faab24e6e18f1802ac1668765e325e8144b27953f57e6805cf1398537"
+    },
+    {
+      "document": "research/CURRENT_EXECUTION_STATUS.md",
+      "local_links_checked": 3,
+      "sha256": "84fe2b0d5946198ebff7aab0864550e1e368dfbc94351f5d3cac82294f3407c7"
+    },
+    {
+      "document": "research/completion_evidence.md",
+      "local_links_checked": 37,
+      "sha256": "0a3f7f2f4eeb72db6c1c803969828a184a46e57598020ffe1e5d2508f2dd7841"
+    },
+    {
+      "document": "research/REPRODUCE_RESULTS.md",
+      "local_links_checked": 11,
+      "sha256": "1901ea8ff3539e1aee1c882e8d120d601ba3cfe32284f962f36dd40c95f2b57c"
+    },
+    {
+      "document": "research/final_report.md",
+      "local_links_checked": 25,
+      "sha256": "5a936d91322e68845667a284b3c0a0a71eacbeb756e7417e141d031b529905d7"
+    },
+    {
+      "document": "research/thesis_method.md",
+      "local_links_checked": 9,
+      "sha256": "0d52869fe0c3d6df8ccef202efd1fa2c59468018b283cfa26e66088241f5cb47"
+    },
+    {
+      "document": "research/thesis_experiments.md",
+      "local_links_checked": 22,
+      "sha256": "5ae59cf214d48d8ceb85518d60383ee4bbc1d18645d91afac3a0e3b495c77495"
+    }
+  ],
+  "manuscript_table_checks": {
+    "research/final_report.md": {
+      "table_lines": 44,
+      "unchanged_from_scientific_snapshot": true
+    },
+    "research/thesis_experiments.md": {
+      "table_lines": 48,
+      "unchanged_from_scientific_snapshot": true
+    }
+  },
+  "new_inference": false,
+  "new_statistics": false,
+  "recorded_utc": "2026-09-30T17:23:54.059510+00:00",
+  "requirements": [
+    {
+      "assessment": "Complete within characterized reproduction scope",
+      "evidence_files": [
+        {
+          "path": "results/processed/historical-baseline-review-20260930.json",
+          "sha256": "b58b9fb04b07381dbdf3fc773b192888fc553988cab9efc2cbf88a5944621d41"
+        },
+        {
+          "path": "configs/frozen/static_baseline.json",
+          "sha256": "9b88060149011a7c276e0ceb55e49f0a089d35305ac55c1e64ae45073d4c1c24"
+        }
+      ],
+      "evidence_text": "Frozen A0-segment selection and matched main matrices; historical A0-release and exact audio re-export on947 identical sources. [Historical review](../results/processed/historical-baseline-review-20260930.json), [baseline freeze](../configs/frozen/static_baseline.json).",
+      "mapped_requirement": "Matched and historical baselines",
+      "number": 1,
+      "requirement": "A reproducible matched AV2A baseline exists.",
+      "scope": "Exact published-population numbers are not claimed: missing media, eligibility and the environment port are characterized under the approved stop-loss. Exact-byte archive and relocated execution are verified."
+    },
+    {
+      "assessment": "Complete scientific evidence",
+      "evidence_files": [
+        {
+          "path": "research/thesis_method.md",
+          "sha256": "0d52869fe0c3d6df8ccef202efd1fa2c59468018b283cfa26e66088241f5cb47"
+        },
+        {
+          "path": "results/processed/test-review-20260930.json",
+          "sha256": "c103c6dc177100badbe83cd4d717a3de38adc6cc668bc0e828db649abd2cba92"
+        },
+        {
+          "path": "results/processed/a2-ablation-review-20260930.json",
+          "sha256": "66d304f36791022745a867b1a48958554fee819460e2b2138e1f3c4beff9d321"
+        }
+      ],
+      "evidence_text": "Separate source/config switches, frozen grids, confirmation/test and transfer matrices. [Method](thesis_method.md), [test review](../results/processed/test-review-20260930.json), [A2 factors](../results/processed/a2-ablation-review-20260930.json).",
+      "mapped_requirement": "Independent A1/A2 implementations",
+      "number": 2,
+      "requirement": "A1 and A2 work as independent implementations.",
+      "scope": "Implementation success is not improvement: A1 unresolved; specified A2 contrasts negative; static comparison unresolved."
+    },
+    {
+      "assessment": "Complete scientific evidence",
+      "evidence_files": [
+        {
+          "path": "results/tables/final-evidence-20260930.md",
+          "sha256": "cb945c21f493e6974f6b353c69c76365a127eccd9ef947ca2fba2607ecc4ec3e"
+        }
+      ],
+      "evidence_text": "Combined arm and separate frozen settings in every main offline cell; primary A3-minus-A1 test contrast retained. [Consolidated table](../results/tables/final-evidence-20260930.md).",
+      "mapped_requirement": "A3 implementation and comparison",
+      "number": 3,
+      "requirement": "A3 works.",
+      "scope": "The selected combined configuration is not supported. Conditional extra A3 factor experiments are not triggered."
+    },
+    {
+      "assessment": "Complete within tested scope",
+      "evidence_files": [
+        {
+          "path": "results/processed/causality-evidence-review-20260928.json",
+          "sha256": "50c87db9d680b0ff48ef93082179b904a398393975775ddb586f0feb233dae8b"
+        },
+        {
+          "path": "results/processed/streaming/continuous-60adc240d77fdfeb-prefix-audit.json",
+          "sha256": "b7376446f65880fe7157c9622c4ec153f60a707c438dc51077b5c81b14b9f3db"
+        }
+      ],
+      "evidence_text": "Raw push-interface/source audit; real-encoder suffix checks at2/4/8s; all192 frozen continuous-prefix pairs preserve earlier observations/outputs/state. [Earlier provenance](../results/processed/causality-evidence-review-20260928.json), [prefix audit](../results/processed/streaming/continuous-60adc240d77fdfeb-prefix-audit.json).",
+      "mapped_requirement": "Strict A4/A5 causality",
+      "number": 4,
+      "requirement": "A4 and A5 pass strict causality tests.",
+      "scope": "Finite tests plus inspected information access; no universal empirical proof or new-label discovery claim."
+    },
+    {
+      "assessment": "Complete scientific evidence",
+      "evidence_files": [
+        {
+          "path": "results/processed/test-review-20260930.json",
+          "sha256": "c103c6dc177100badbe83cd4d717a3de38adc6cc668bc0e828db649abd2cba92"
+        },
+        {
+          "path": "results/processed/historical-baseline-review-20260930.json",
+          "sha256": "b58b9fb04b07381dbdf3fc773b192888fc553988cab9efc2cbf88a5944621d41"
+        }
+      ],
+      "evidence_text": "166 development,339 confirmation,947 test annotation-valid sources; historical947 reproduction and matched clean results. [Test review](../results/processed/test-review-20260930.json), [historical review](../results/processed/historical-baseline-review-20260930.json).",
+      "mapped_requirement": "LLP clean experiments",
+      "number": 5,
+      "requirement": "LLP clean experiments are complete.",
+      "scope": "Availability and annotation-valid populations remain explicit; clean scores cannot replace the declared robustness endpoint."
+    },
+    {
+      "assessment": "Complete scientific evidence",
+      "evidence_files": [
+        {
+          "path": "results/processed/test-block-integrity-20260930.json",
+          "sha256": "6c2def1cbfab21c5971c157fb5ba840cee9953f1575f06bc888103d173959a0b"
+        },
+        {
+          "path": "results/tables/final-evidence-20260930.md",
+          "sha256": "cb945c21f493e6974f6b353c69c76365a127eccd9ef947ca2fba2607ecc4ec3e"
+        }
+      ],
+      "evidence_text": "14 conditions/28 cells, fixed stochastic seeds, all main arms and required controls; cached causal matrices complete.308 offline trial-cell results on947 test sources. [Test audit](../results/processed/test-block-integrity-20260930.json), [table](../results/tables/final-evidence-20260930.md).",
+      "mapped_requirement": "Core robustness",
+      "number": 6,
+      "requirement": "Core robustness experiments are complete.",
+      "scope": "Sensor-recovery versus delivered-content targets, transformed shift labels, asymmetric modality cases and duration sensitivities are documented."
+    },
+    {
+      "assessment": "Complete scientific evidence",
+      "evidence_files": [
+        {
+          "path": "results/processed/frozen-mechanism-review-20260930.json",
+          "sha256": "7b4e0a1c58ab25ce33ac4fb528e038d26c3981c24e3c8cb9cc5d3f170f1a177f"
+        }
+      ],
+      "evidence_text": "Synthetic/fixed-score and100-clip pilots plus frozen339-clip history/burst study with original, safeguarded, bounded, oracle-clean-history and static rules.6330 trajectory effect rows reconcile. [Mechanism review](../results/processed/frozen-mechanism-review-20260930.json).",
+      "mapped_requirement": "Error propagation",
+      "number": 7,
+      "requirement": "Error-propagation experiments are complete.",
+      "scope": "Structural immunity and lower state drift are supported; incremental conditional accuracy over static is unresolved. Eligibility, oracle-state scope and recovery censoring remain explicit."
+    },
+    {
+      "assessment": "Complete scientific evidence",
+      "evidence_files": [
+        {
+          "path": "results/processed/ave-review-20260930.json",
+          "sha256": "b0b83f9077effbbb01fa7d05100022f1e820a3ec43dc1b88a6bdaa3c28af064a"
+        }
+      ],
+      "evidence_text": "402 canonical sources,11 arms,3 representative cells;394-source sensitivity without encoder rerun;39,798 reconstructed metric records. [AVE review](../results/processed/ave-review-20260930.json).",
+      "mapped_requirement": "AVE transfer",
+      "number": 8,
+      "requirement": "AVE transfer has been evaluated.",
+      "scope": "No tuning; all five primary intervals include zero. Joint-target and historical-decoder distinctions retained."
+    },
+    {
+      "assessment": "Complete scientific evidence",
+      "evidence_files": [
+        {
+          "path": "results/processed/a2-ablation-review-20260930.json",
+          "sha256": "66d304f36791022745a867b1a48958554fee819460e2b2138e1f3c4beff9d321"
+        },
+        {
+          "path": "results/processed/streaming-review-20260930.json",
+          "sha256": "50bb38d80e3d8e4a408a8484e7ccf138ff8eb303cbb2620a78426ec77f738d51"
+        }
+      ],
+      "evidence_text": "Tuned fixed fusion/static thresholds, unimodal/hard/safeguarded/normalization controls; A2 seven factors over5 cells; six continuous controls over8 parents. [A2 review](../results/processed/a2-ablation-review-20260930.json), [stream review](../results/processed/streaming-review-20260930.json).",
+      "mapped_requirement": "Required controls and ablations",
+      "number": 9,
+      "requirement": "Required controls and ablations exist.",
+      "scope": "No factor winner is promoted. Static largely retains continuous gains; inactive outer clip is a copied identity."
+    },
+    {
+      "assessment": "Complete scientific evidence",
+      "evidence_files": [
+        {
+          "path": "results/processed/final-evidence-review-20260930.json",
+          "sha256": "0730cc13ed7ad3f6c45c84c2dbc1de846d1663d4349931cb68c21f394992f3c6"
+        },
+        {
+          "path": "research/report_final_evidence.py",
+          "sha256": "39084463febd31ac4907ca0aacd0e729c45bae4114218c70863e87fc82f38bf6"
+        }
+      ],
+      "evidence_text": "RunRecord outputs and source-indexed generators; final consolidation retains18 held-out,18 continuous,7 A2 and30 historical contrasts. [Final review](../results/processed/final-evidence-review-20260930.json), [generator](report_final_evidence.py).",
+      "mapped_requirement": "Automatic results",
+      "number": 10,
+      "requirement": "Results are generated automatically.",
+      "scope": "Final report tables are rendered from stored rows by synthesize_manuscript; no newly selected statistics."
+    },
+    {
+      "assessment": "Complete scientific evidence",
+      "evidence_files": [
+        {
+          "path": "research/final_report.md",
+          "sha256": "5a936d91322e68845667a284b3c0a0a71eacbeb756e7417e141d031b529905d7"
+        },
+        {
+          "path": "research/decision_log.md",
+          "sha256": "b78fc7708bec3e203ff914f9dbe45eb03af296d92301489aeccd1f7ee8a0c998"
+        },
+        {
+          "path": "research/failure_analysis.md",
+          "sha256": "f5527ac043c50ce528af143c40e23a3681a020916cd84185de9f58fcc84c8309"
+        }
+      ],
+      "evidence_text": "Unresolved fusion/transfer, negative A2/A3/cached-A5, favorable/negative controls, interrupted producers and execution failures retained. [Report](final_report.md), [decision log](decision_log.md), [failure log](failure_analysis.md).",
+      "mapped_requirement": "Negative results and failures",
+      "number": 11,
+      "requirement": "Negative results are retained.",
+      "scope": "Includes the earlier pooled-F1 metadata erratum, LanguageBind clean-row exposure, import-cache side effect and unrecorded fixed-export child exit code."
+    },
+    {
+      "assessment": "Complete scientific evidence",
+      "evidence_files": [
+        {
+          "path": "results/processed/test-failure-review-20260930.json",
+          "sha256": "b3e49630c1ec655d5d7dedccdae366a0caad248e4f20bd085ce7bc33ac52b573"
+        },
+        {
+          "path": "results/processed/continuous-failure-review-20260930.json",
+          "sha256": "c77c6d9eb21116d7ce5eba61cc4464473ebfb9ccff4784b1410df1b2b19a36f2"
+        },
+        {
+          "path": "results/processed/languagebind-review-20260930.json",
+          "sha256": "7cf68f5ff6cab2157f5778f064fa8bf2701a88743724f7360011008684253a65"
+        }
+      ],
+      "evidence_text": "Exact saved-output reconstruction and figures for development, confirmation, test, streams, AVE and LanguageBind; mechanism and factor diagnostics. [Test failures](../results/processed/test-failure-review-20260930.json), [continuous failures](../results/processed/continuous-failure-review-20260930.json), [LanguageBind review](../results/processed/languagebind-review-20260930.json).",
+      "mapped_requirement": "Failure analysis",
+      "number": 12,
+      "requirement": "Failure cases are analyzed.",
+      "scope": "Selected extremes are examples, not prevalence or causal proof; verifier precision/recall tradeoffs and helpful feedback are retained."
+    },
+    {
+      "assessment": "Complete as of30September2026",
+      "evidence_files": [
+        {
+          "path": "research/literature_review.md",
+          "sha256": "e9a37c6e248d090b810d06848547a4863b78dbf2d1bb8300d02484201201c5c9"
+        },
+        {
+          "path": "results/processed/literature-review-20260930.json",
+          "sha256": "4d7496c96e03f6a6da5f2672be5eae648e887518e4ae242eea4278a3b727502b"
+        },
+        {
+          "path": "research/novelty_matrix.md",
+          "sha256": "c6040133a9a5b844e5bc058b04f82735c105c4785e70d0b5af02fe4dfacf17c6"
+        }
+      ],
+      "evidence_text": "Targeted primary-source2025/2026 audit and latest refresh, versions/training fields and close negative-fusion precedent. [Literature](literature_review.md), [latest review](../results/processed/literature-review-20260930.json), [novelty](novelty_matrix.md).",
+      "mapped_requirement": "Current literature/novelty",
+      "number": 13,
+      "requirement": "The literature/novelty matrix is current.",
+      "scope": "No exhaustive-search or first-method claim. Recheck versions if manuscript freeze advances to a later date."
+    },
+    {
+      "assessment": "Complete scientific evidence",
+      "evidence_files": [
+        {
+          "path": "results/processed/reproduction-index-final-20260930.json",
+          "sha256": "22b11157ad12366dbbef79731af31f11f3139e729776ba990d8ea22a79165316"
+        }
+      ],
+      "evidence_text": "352 indexed derived artifacts, including source-indexed final tables, original metrics, robustness, per-head/event, streaming latency/recovery, mechanisms, ablations and failure figures. All final block PNGs visually reviewed; PDFs saved. [Final index](../results/processed/reproduction-index-final-20260930.json).",
+      "mapped_requirement": "Figures and tables",
+      "number": 14,
+      "requirement": "Final figures and tables exist.",
+      "scope": "Derived artifacts include exploratory and historical outputs, not352 independent studies. Final-source indexes distinguish them."
+    },
+    {
+      "assessment": "Verified within same-host scope",
+      "evidence_files": [
+        {
+          "path": "results/processed/final-handoff-review-20261001.json",
+          "sha256": "889e361221f99e725e9aaddd2389cb6791bc1a9b8ed57e4b6991a8af89bf5cd8"
+        },
+        {
+          "path": "research/REPRODUCE_RESULTS.md",
+          "sha256": "1901ea8ff3539e1aee1c882e8d120d601ba3cfe32284f962f36dd40c95f2b57c"
+        },
+        {
+          "path": "results/processed/reproduction-index-final-20260930.json",
+          "sha256": "22b11157ad12366dbbef79731af31f11f3139e729776ba990d8ea22a79165316"
+        }
+      ],
+      "evidence_text": "112 terminal/29 curated runs indexed;101 locked packages/13 imports;160 tests pass. All1,382,226 payload files restored/readback-verified;11 relocated stages pass, including five configurations, nine cache probes and exact final report reproduction. [Handoff review](../results/processed/final-handoff-review-20261001.json), [guide](REPRODUCE_RESULTS.md), [index](../results/processed/reproduction-index-final-20260930.json).",
+      "mapped_requirement": "Reproducible handoff",
+      "number": 15,
+      "requirement": "Another researcher could rerun the reported experiments.",
+      "scope": "No fresh-machine or cross-hardware GPU claim. Preserve66 legacy output-hash gaps, five missing source archives, five missing runtimes and media-access limits. The supplement receipt and closure tag identify the final package."
+    },
+    {
+      "assessment": "Complete scientific synthesis",
+      "evidence_files": [
+        {
+          "path": "research/final_report.md",
+          "sha256": "5a936d91322e68845667a284b3c0a0a71eacbeb756e7417e141d031b529905d7"
+        },
+        {
+          "path": "research/thesis_experiments.md",
+          "sha256": "5ae59cf214d48d8ceb85518d60383ee4bbc1d18645d91afac3a0e3b495c77495"
+        },
+        {
+          "path": "results/processed/manuscript-editorial-review-20260930.json",
+          "sha256": "f77182a4cbb4355cd12efd100daf5855bdb0ca4764ddda803867c9190ecaec28"
+        }
+      ],
+      "evidence_text": "[Final report](final_report.md) and [Experiments chapter](thesis_experiments.md) adjudicate every research question against complete P0 evidence. [Editorial review](../results/processed/manuscript-editorial-review-20260930.json).",
+      "mapped_requirement": "Explicit supported hypotheses",
+      "number": 16,
+      "requirement": "final\\_report.md states exactly which hypotheses were supported.",
+      "scope": "Offline extensions are not promoted; context-specific continuous benefit and static-control explanation are central. The verified archival handoff is separately indexed."
+    },
+    {
+      "assessment": "Complete scientific review",
+      "evidence_files": [
+        {
+          "path": "research/thesis_method.md",
+          "sha256": "0d52869fe0c3d6df8ccef202efd1fa2c59468018b283cfa26e66088241f5cb47"
+        },
+        {
+          "path": "research/novelty_matrix.md",
+          "sha256": "c6040133a9a5b844e5bc058b04f82735c105c4785e70d0b5af02fe4dfacf17c6"
+        },
+        {
+          "path": "research/final_report.md",
+          "sha256": "5a936d91322e68845667a284b3c0a0a71eacbeb756e7417e141d031b529905d7"
+        }
+      ],
+      "evidence_text": "Method attribution, current novelty matrix and report mark dynamic fusion/gates/forgetting as prior ingredients; empirical paper narrative explicitly provisional. [Method](thesis_method.md), [novelty matrix](novelty_matrix.md), [report](final_report.md).",
+      "mapped_requirement": "No unsupported novelty/publication claim",
+      "number": 17,
+      "requirement": "No unsupported novelty or publication claim is made.",
+      "scope": "Supplied vocabularies and synthetic100-second streams do not prove unseen-category or natural long-video performance. No publication guarantee."
+    }
+  ],
+  "review_basis": "Requirement scopes and limitations were manually reconciled with the completed block reviews and final manuscript; these checks bind that adjudication to current artifact identities. Passing tests alone is not used as proof of scientific efficacy.",
+  "scientific_cutoff": "2026-09-30",
+  "separate_release_evidence_required": [
+    "results/processed/handoff-supplement-receipt-20261001.json",
+    "refs/tags/research-complete-2026-10-01",
+    "results/archives/final-closure-history-20261001.json"
+  ],
+  "source_config_files_unchanged": 444,
+  "source_sha256": "35b51a813d42d5e5134bb93c3f370d5941cdf1943fc6755c284ed579d2379fd8",
+  "status": "scientific_and_reproducibility_requirements_verified",
+  "usable_populations": {
+    "configs/ave_test_available.json": {
+      "sha256": "c27fca921e348bd0a64b1b797adfc97f65bafb7352554dfb300f9bc85191284a",
+      "usable_clips": 402
+    },
+    "configs/llp_confirmation_annotation_valid.json": {
+      "sha256": "e035dbc1f9991482b5c3d5ae05226c4a954441878bfa03bd4dd71982777f6eed",
+      "usable_clips": 339
+    },
+    "configs/llp_development_annotation_valid.json": {
+      "sha256": "d683e8a7c04aab30702b9a0a4170adac6a04c845ef633e9f3582444ce26949d5",
+      "usable_clips": 166
+    },
+    "configs/llp_test_annotation_valid.json": {
+      "sha256": "a4654880bd69d142629152cb200e8948eaf810ff6eba8b1dfcb2d238d863aea3",
+      "usable_clips": 947
+    }
+  }
+}

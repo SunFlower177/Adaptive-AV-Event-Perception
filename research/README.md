@@ -2,7 +2,12 @@
 
 This branch preserves the released AV2A source and adds a reproducible comparison
 of reliability fusion, bounded threshold state and causal observation processing.
-Research efficacy remains unresolved until the frozen held-out studies finish.
+The required studies are complete. Offline A1 efficacy is unresolved; the
+specified A2/A3 test contrasts are negative. A5 improves on A4 in the declared
+synthetic continuous streams, while a static-threshold control retains most
+of that gain. Stability is not evidence of incremental accuracy.
+Start with the [final report](final_report.md), [reproduction guide](REPRODUCE_RESULTS.md)
+and [completion evidence](completion_evidence.md).
 Current LLP scoring populations are 166 development, 339 confirmation and 947
 test clips; media availability remains 166/340/950. Use the annotation_valid
 population/stream/protocol files described in the latest decision log. The first
@@ -24,7 +29,7 @@ handoff; later execution is recorded in the plan and decision log.
 - [Baseline reproduction](baseline_reproduction.md), [datasets](datasets.md),
   [failures](failure_analysis.md), and [limitations](limitations.md)
 - [Thesis Method](thesis_method.md), [thesis Experiments](thesis_experiments.md),
-  and [in-progress research report](final_report.md)
+  and [final research report](final_report.md)
 
 The protocol is internally predeclared in versioned files, not externally
 registered. Development searches select scalar settings; no encoder, prompt
@@ -34,7 +39,8 @@ hyperparameter selection.
 ## Execute and verify
 
 Use the pinned project environment; exact commands and resume procedures are
-in [reproducibility.md](reproducibility.md). Basic checks:
+in [REPRODUCE_RESULTS.md](REPRODUCE_RESULTS.md). The historical
+[reproducibility log](reproducibility.md) preserves earlier attempts. Basic checks:
 
     .venv/Scripts/python.exe -m pytest tests -q
     .venv/Scripts/python.exe -m research.check_integrity
@@ -48,9 +54,11 @@ continuous replay and mechanism runners each record their exact configuration.
 
 ## Interpret the artifacts
 
-../results/manifest.jsonl indexes terminal runs. Each ../results/raw/RUN_ID/
-contains its run record, source archive, config, population, predictions, metrics,
-diagnostics and console logs. Multi-cell runs index hashed child outputs and
+../results/manifest.jsonl indexes all112 terminal runs. The29 curated final
+runs retain their records, source archives, configs, populations, predictions,
+metrics, diagnostics and logs. Historical gaps remain explicit: five early smoke
+records lack source archives, five interrupted/paused records lack runtimes, and
+66 legacy records lack original output hashes. Multi-cell runs index child outputs and
 save durable progress for verified resume. Local media, weights and feature
 caches are outside Git; completed outputs must not be regenerated just to
 refresh a report.
@@ -61,3 +69,10 @@ integration smokes, development selection, oracle-candidate mechanism studies,
 and frozen confirmation/test evaluation. A completed smoke or a mathematically
 bounded state is not evidence of task improvement. Legacy runs without original
 output hashes remain explicitly identified by the integrity report.
+
+The exact-byte scientific archive and full restoration are verified. In the
+relocated workspace,160 tests and all frozen configuration/cache/report checks
+pass in the separately rebuilt101-package environment. This is same-host
+verification; no fresh-machine or cross-hardware GPU replication is claimed.
+The final guide distinguishes the immutable scientific ZIP, corrected-document
+supplement, detached receipts and closure Git bundle.

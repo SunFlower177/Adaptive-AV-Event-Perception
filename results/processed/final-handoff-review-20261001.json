@@ -1,0 +1,267 @@
+{
+  "archive": {
+    "bytes": 76036844167,
+    "path": "results/archives/av2a-final-local.zip",
+    "payload_bytes": 75291156154,
+    "payload_files": 1382226,
+    "sha256": "bd28fb9c254baf6b0e9a1e17f4408da8d5355dc33c36badfbfa7b1a587f721f8"
+  },
+  "check_only_configurations": [
+    "LLP test",
+    "AVE test",
+    "LanguageBind confirmation",
+    "cached causal test",
+    "raw continuous"
+  ],
+  "closure_local_date": "2026-10-01",
+  "closure_packaging_status": "Final documentation, small supplement and closure Git history are tracked separately; this receipt proves only the completed snapshot checks.",
+  "curated_final_runs_rechecked": 29,
+  "embedded_inventory": {
+    "bytes": 363674615,
+    "member": "ARCHIVE_MANIFEST.json",
+    "sha256": "af2f564d3e7effb44dc8b1daad6469cbbcd9d0f8acef2b84b0054fd6349b05bb"
+  },
+  "environment": {
+    "encoder_weights_loaded": false,
+    "gpu_visible": false,
+    "imports": 13,
+    "packages": 101
+  },
+  "historical_limits": [
+    "66 legacy runs without original output hashes",
+    "five early smoke runs without original source archives",
+    "five interrupted/paused records without runtimes",
+    "fixed-export child exit status not recorded"
+  ],
+  "integrity": {
+    "child_files": 13174,
+    "errors": 0,
+    "legacy_missing_output_hashes": 66,
+    "terminal_records": 112,
+    "unmanifested_runs": 0
+  },
+  "new_encoder_inference": false,
+  "new_statistics": false,
+  "png_pixels_identical": true,
+  "proof_files": [
+    {
+      "bytes": 37052,
+      "path": "results/archives/archive-build-readback-20260930.log",
+      "sha256": "62024c4ff0804eee82e9ca4fa5701a0280b84c1cbb07693904bc7c203b47a926"
+    },
+    {
+      "bytes": 17768,
+      "path": "results/archives/archive-inventory-20260930.log",
+      "sha256": "fe6fd5aab70703bba506fdafe7f483a5e4a8efd7375291832560d4a0fc91d006"
+    },
+    {
+      "bytes": 1802,
+      "path": "results/archives/archive-inventory-review-20260930.json",
+      "sha256": "619a7648928614403678f56547ba8082151ace610a4e1d4e7b6a8135dab9a730"
+    },
+    {
+      "bytes": 21296,
+      "path": "results/archives/archive-restore-readback-20260930.log",
+      "sha256": "6ec144bd039ae01294467db4c083a70f861e04251a387f30f558482632a67fe4"
+    },
+    {
+      "bytes": 195,
+      "path": "results/archives/av2a-final-local.zip.receipt.json",
+      "sha256": "5ceb9e5d29a98adfbe89f57cd26a5dadd77e2129292c8eaabeb375b7fc92e1fb"
+    },
+    {
+      "bytes": 1601,
+      "path": "results/archives/final-audit-provenance-notes-20260930.json",
+      "sha256": "c02a7a77c2c80a5415ee4c4814b9db2295f424d123ccf56d76a789e0195407bc"
+    },
+    {
+      "bytes": 3911,
+      "path": "results/archives/final-handoff-stages.json",
+      "sha256": "878e0f7410dc7a6613aca8cc829e76349d95f1c83dfc6067e2e6ef7584b5307a"
+    },
+    {
+      "bytes": 0,
+      "path": "results/archives/git-bundle-create-20260930.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 396,
+      "path": "results/archives/git-bundle-verify-20260930.log",
+      "sha256": "aa744ec07646266015af07867bc6081c398dad9f4f24df776208cc586eeacecd"
+    },
+    {
+      "bytes": 1752,
+      "path": "results/archives/git-history-restoration-20260930.json",
+      "sha256": "e59d8a53ed5ab003c019be03f56e3b460236c3476b016a809399ab4333c08679"
+    },
+    {
+      "bytes": 381,
+      "path": "results/archives/git-history-restoration-20260930.log",
+      "sha256": "ced89160c0abde22bb81459c635a54dcc1791d5be0c22a87301801a5fc760153"
+    },
+    {
+      "bytes": 12335,
+      "path": "results/archives/preclosure-metadata-audit-20260930.json",
+      "sha256": "5aca12c4a04ad9e4cc1ceb804f2350d1dd3843e9ddba4ca3059f1dfa32502138"
+    },
+    {
+      "bytes": 104,
+      "path": "results/archives/relocated-ave-config-20260930.log",
+      "sha256": "fb62383e8088734844befdb4e024c4ed41d3216fdcedbf159104cf9862108995"
+    },
+    {
+      "bytes": 12057,
+      "path": "results/archives/relocated-cache-hits-20260930.json",
+      "sha256": "52ed1dbf05cfdbf28bbe9f378fcc4fdf18f2ae3343bd159f94caf65c3f5dea09"
+    },
+    {
+      "bytes": 82,
+      "path": "results/archives/relocated-cache-hits-20260930.log",
+      "sha256": "ac5eb35f493f6145ea42576756b0979d7adfb267740eaddc4df11b61a8e00e21"
+    },
+    {
+      "bytes": 114,
+      "path": "results/archives/relocated-causal-config-20260930.log",
+      "sha256": "c18b04481ccef42f2887f7f4ee76c50d8b76e489a89078b624a76dc98744c12d"
+    },
+    {
+      "bytes": 95,
+      "path": "results/archives/relocated-continuous-config-20260930.log",
+      "sha256": "61cda83cab1596191b5fe377cf01714699f9f2b5fa8f9ad45ed257e6c2870a5b"
+    },
+    {
+      "bytes": 7286,
+      "path": "results/archives/relocated-environment-20260930.json",
+      "sha256": "614965822c3c4fc973bb629736e82a4aca0c2c982cf77eb7d54adef3fbddbcf8"
+    },
+    {
+      "bytes": 884,
+      "path": "results/archives/relocated-environment-20260930.log",
+      "sha256": "e060b1c72fa8190b07e1b5115f3e3f7a9d93c8af72e77ec94fd791142445e593"
+    },
+    {
+      "bytes": 802,
+      "path": "results/archives/relocated-final-report-20260930.log",
+      "sha256": "628472323e6034dfe823a4e3103930fde773bfa840d8ad702b4b16dd307e0d64"
+    },
+    {
+      "bytes": 3368,
+      "path": "results/archives/relocated-integrity-20260930.json",
+      "sha256": "0e8304b2daa427265078ced65bd07d2fa3bd9e5696f80f2c882b5831f7c2fb15"
+    },
+    {
+      "bytes": 132,
+      "path": "results/archives/relocated-integrity-20260930.log",
+      "sha256": "4b37c3b02e26ea9f81d3786a7ce7282e915c6a43c65589a6cf4b0fc69c1db73c"
+    },
+    {
+      "bytes": 960,
+      "path": "results/archives/relocated-languagebind-config-20260930.log",
+      "sha256": "b9b05dca660eea48dfccc550557eab1e59c1c2c7ef84741e02fbcc19e1f992f5"
+    },
+    {
+      "bytes": 105,
+      "path": "results/archives/relocated-llp-config-20260930.log",
+      "sha256": "d05e38c648ca818622b23b9439ca315787d4487964e793bd4614d59033ea847e"
+    },
+    {
+      "bytes": 88,
+      "path": "results/archives/relocated-module-root-20260930.log",
+      "sha256": "157a1d53516bb2743a26e893b677a4538e5ce1192e0a8b07e991b9528a83f074"
+    },
+    {
+      "bytes": 3674,
+      "path": "results/archives/relocated-tests-20260930.log",
+      "sha256": "a1182086dbd5bf62ca1ac5acf1b101457b6d818031627c26169112bcef2d9ab4"
+    },
+    {
+      "bytes": 11038,
+      "path": "results/archives/relocated-verification-20260930.json",
+      "sha256": "ce9ed51cb3db2532075fb96badaf4b6435833c70d9e2eca915286a316495e55d"
+    },
+    {
+      "bytes": 825,
+      "path": "results/archives/relocation-continuation-20260930.json",
+      "sha256": "020375f4f1a6d08fe46817130a7bde76ef189c51483e61a7a8bedf26c33a3cfd"
+    },
+    {
+      "bytes": 639,
+      "path": "results/archives/relocation-continuation-20260930.log",
+      "sha256": "ab41db528ee51f7cb9cf2e270193f85a9bbc14c2f6da07f248443d0e28b367b3"
+    },
+    {
+      "bytes": 3343,
+      "path": "results/archives/verify-relocated-cache-20260930.py",
+      "sha256": "04af351ade10149d3fc6e57a3ec206422bfebc80828199c08bad45df9d48587f"
+    },
+    {
+      "bytes": 6999,
+      "path": "results/archives/verify-relocated-handoff-20260930.py",
+      "sha256": "0f8cf07a607b67180e6977ac6e2fcc1ddec96a7a7c950226cdfce6091ad2872d"
+    },
+    {
+      "bytes": 2015,
+      "path": "results/processed/archive-build-review-20261001.json",
+      "sha256": "8662c0ce71fb0c6b3cfd1ae95407c28e661205b0f8ee01e6ddd44917282bd3b1"
+    },
+    {
+      "bytes": 726,
+      "path": "results/processed/final-archive-restoration.json",
+      "sha256": "ad1358c61892e4771e49fa5c0102e5b2749adbbaeac69dc312933d0ac2f8ed6a"
+    },
+    {
+      "bytes": 116618,
+      "path": "results/processed/handoff-source-identity-review-20261001.json",
+      "sha256": "d833237a3dd2b66142547b33ee2d455e5b2f04b18418acd2973d8c978a4b3175"
+    },
+    {
+      "bytes": 4832,
+      "path": "results/processed/manuscript-provenance-correction-20261001.json",
+      "sha256": "9d06ef906315b423a7666580aa341ba35f8203464e50f0ea33f686e357d179d3"
+    },
+    {
+      "bytes": 3782,
+      "path": ".tools/final-handoff/run_archive.py",
+      "sha256": "697103893fbd41dd7962b9cb230a78f02206689e054cebd387ead11927841b83"
+    },
+    {
+      "bytes": 1955,
+      "path": ".tools/final-handoff/continue_after_archive.py",
+      "sha256": "b041d0b68cbe84a4d244e9f4740669c73dab6c661c51c24c519917d9ded89f93"
+    },
+    {
+      "bytes": 7216,
+      "path": ".tools/final-handoff/review_handoff.py",
+      "sha256": "b181883bd24116b68853e781d3166abaf18c50b91346b525695eb1a810a91c64"
+    }
+  ],
+  "recorded_utc": "2026-09-30T17:14:50.514980+00:00",
+  "relocated_stages_passed": 11,
+  "report_row_counts": {
+    "a2_factor_rows": 7,
+    "held_out_rows": 18,
+    "historical_contrasts": 30,
+    "historical_rows": 4,
+    "raw_continuous_rows": 18
+  },
+  "representative_cache_hits": 9,
+  "restored_manifest_bytes_identical": true,
+  "restored_root": "D:\\PythonProgram\\AV2A-main\\.tools\\final-restoration",
+  "review_lock_population_files_rechecked": 33,
+  "scientific_literature_cutoff": "2026-09-30",
+  "scientific_snapshot_commit": "7fee3b362066120f2f38c2c22e566fdacd3e8689",
+  "scope": "Same host/base Python; separately rebuilt locked package environment and relocated source/assets. Not fresh-machine or cross-hardware GPU replication. Cache lookup tested in nine representative cases; every archive payload file was independently readback-verified.",
+  "source_identity_review": "results/processed/handoff-source-identity-review-20261001.json",
+  "standalone_inventory": {
+    "bytes": 371967995,
+    "path": "results/processed/final-archive-inventory.json",
+    "sha256": "dced6c8e23f6c0846d410b6cc28de80cae08da6082b822c503a284923d5aa716"
+  },
+  "status": "verified_scientific_snapshot_handoff",
+  "table_bytes_identical": true,
+  "tests": {
+    "passed": 160,
+    "seconds": 14.11,
+    "warnings": 16
+  }
+}

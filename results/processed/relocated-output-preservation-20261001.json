@@ -1,0 +1,39 @@
+{
+  "files": [
+    {
+      "bytes": 43001,
+      "preserved": "results/archives/relocated-output-20260930/processed/relocated-final-evidence-check-20260930.json",
+      "sha256": "5d77c631455becc691cc028644bbe9610be9e003b9631ad050621c93dc7f3528",
+      "source": ".tools/final-restoration/results/processed/relocated-final-evidence-check-20260930.json"
+    },
+    {
+      "bytes": 10770,
+      "preserved": "results/archives/relocated-output-20260930/tables/relocated-final-evidence-check-20260930.md",
+      "sha256": "cb945c21f493e6974f6b353c69c76365a127eccd9ef947ca2fba2607ecc4ec3e",
+      "source": ".tools/final-restoration/results/tables/relocated-final-evidence-check-20260930.md"
+    },
+    {
+      "bytes": 6580,
+      "preserved": "results/archives/relocated-output-20260930/tables/relocated-final-evidence-check-20260930-held-out.csv",
+      "sha256": "3237f383f1a51bfd161109956ad9d66de5a677f27a6c307fda382e638a7f7b78",
+      "source": ".tools/final-restoration/results/tables/relocated-final-evidence-check-20260930-held-out.csv"
+    },
+    {
+      "bytes": 187010,
+      "preserved": "results/archives/relocated-output-20260930/figures/relocated-final-evidence-check-20260930-offline.png",
+      "sha256": "c6a8c5f2598e146d1332606dbf89e2cd87e69e82c57947e23c077b658649959b",
+      "source": ".tools/final-restoration/results/figures/relocated-final-evidence-check-20260930-offline.png"
+    },
+    {
+      "bytes": 23997,
+      "preserved": "results/archives/relocated-output-20260930/figures/relocated-final-evidence-check-20260930-offline.pdf",
+      "sha256": "abbc9d4000601076fb6bb854253c40d4855397cb26458b0f7505da02a6169a74",
+      "source": ".tools/final-restoration/results/figures/relocated-final-evidence-check-20260930-offline.pdf"
+    }
+  ],
+  "new_inference": false,
+  "new_statistics": false,
+  "recorded_utc": "2026-09-30T17:26:11.353426+00:00",
+  "scope": "Preserve actual relocated report regeneration outputs in the postarchive supplement.",
+  "status": "preserved_byte_identically"
+}

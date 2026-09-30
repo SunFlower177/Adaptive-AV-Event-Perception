@@ -2,12 +2,12 @@
 
 ## Current live status
 
-See [CURRENT_EXECUTION_STATUS.md](CURRENT_EXECUTION_STATUS.md) for active worker
-identities, guarded continuation and the latest eligible populations. Historical
-entries below preserve the sequence of decisions and may contain earlier counts.
+See [CURRENT_EXECUTION_STATUS.md](CURRENT_EXECUTION_STATUS.md) for the verified
+handoff, release identity and final eligible populations. Historical entries
+below preserve earlier decisions, pending steps and population counts.
 
 
-Status: active execution. Frozen LLP confirmation/test, raw continuous streaming and AVE transfer are complete and reviewed. No offline A1/A2/A3 superiority is established; raw A5 gains are largely retained by a static-threshold control. Representative LanguageBind confirmation is complete and reviewed; its A1 primary effect remains unresolved. Frozen mechanism and required A2 ablations are complete and reviewed; historical baseline test reproduction is complete; the consolidated scientific report and complete source index are prepared; archive/restoration verification remain. See CURRENT_EXECUTION_STATUS.md.
+Status: required P0 science and archive/restoration/relocation checks are complete. Offline A1 efficacy is unresolved; specified A2/A3 contrasts are negative. Raw continuous A5 gains are largely retained by a static-threshold control. Representative LanguageBind, AVE transfer, frozen mechanism, required ablations, historical baseline reproduction and thesis/report synthesis are reviewed. All160 relocated tests pass. The actual supplement receipt and final Git tag identify the closure release; see CURRENT_EXECUTION_STATUS.md and completion_evidence.md.
 
 The accepted thread plan defines the science. `goal_objective.md` is the
 deadline-specific scope and takes precedence on priorities, budget and stopping
@@ -17,12 +17,12 @@ rules. The project does not count baseline corrections as research contributions
 
 | Due | Required outcome | Completion evidence | Current status |
 | --- | --- | --- | --- |
-| 30 Sep | Versioned source, isolated environment, dataset manifest, smoke tests, 100-clip pilot | Commit, environment lock, manifests, test/pilot logs and measured compute estimate | Versioned source/environment/manifests and smokes complete; 100-clip AVE and LLP hardware pilots complete; LLP frozen at 166 development, 340 confirmation and 950 test; AVE 402 |
+| 30 Sep | Versioned source, isolated environment, dataset manifest, smoke tests, 100-clip pilot | Commit, environment lock, manifests, test/pilot logs and measured compute estimate | Versioned source/environment/manifests and smokes complete; 100-clip AVE and LLP hardware pilots complete; LLP1456 acquired/1452 annotation-valid (166 development,339 confirmation,947 test); AVE402 |
 | 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | A1/A2/A3 and controls smoke-tested; 54-trial clean/robust baseline searches complete and frozen; 73-setting component robustness complete; component and causal scalars frozen |
 | 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | 100-clip real-burst pilot and full 339-clip confirmation/947-clip test complete; frozen 339-clip mechanism complete and reviewed |
 | 21 Oct | Strict A4/A5, suffix invariance, streaming and AVE transfer | Raw-observation causality tests, latency/memory logs, transfer results | Frozen raw A4/A5 streams, latency/recovery, six controls and 192 prefix pairs complete; AVE transfer reviewed |
 | 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | LLP/AVE/stream/LanguageBind failure analysis complete; representative LanguageBind and required offline A2 ablations reviewed |
-| 31 Oct | Frozen reproducible repository, final report, thesis sections, figures/tables | Requirement-by-requirement completion audit and rerun commands | Scientific report, thesis sections, tables/figures and complete run index prepared; final archive/restoration audit pending |
+| 31 Oct | Frozen reproducible repository, final report, thesis sections, figures/tables | Requirement-by-requirement completion audit and rerun commands | Scientific report, thesis sections, tables/figures, run index and full archive/restoration/relocation verified; final package identified by its receipt and closure tag |
 
 ## P0 scientific core
 
@@ -1137,3 +1137,46 @@ Packaging progress is logged every10,000 files; no archived content is rewritten
 The large embedded inventory is excluded from Git, with detached hashes retained.
 Scientific snapshot and subsequent archival verification have separate identities;
 the final closure must not claim an archive contains its own later receipts.
+
+## Handoff update, 1 October 2026
+
+All required scientific blocks are complete under the existing P0 scope.
+The31October deadline and P0/P1/P2 policy remain unchanged. The scientific
+snapshot/literature cutoff is30September; archival verification crosses into
+1October without extending the scientific search or adding experiments.
+
+The1,382,226-file archive has passed full readback and inventory reconciliation.
+Git history and the original checkpoint/tag are separately verified.
+Archive restoration is currently running; CPU relocation checks follow
+automatically. Completion still requires their actual receipts, final
+17-criterion reconciliation, a versioned documentation/verification supplement
+and a closure commit. See CURRENT_EXECUTION_STATUS.md for the active journals.
+Do not rerun completed experiments or start optional P1/P2 work during this gate.
+
+## 1 October 2026: exact-byte handoff and relocated verification passed
+
+Scientific/literature freeze remains30September at7fee3b362066120f2f38c2c22e566fdacd3e8689.
+The1,382,226-file scientific archive and complete restoration both pass readback.
+Archive SHA256 bd28fb9c254baf6b0e9a1e17f4408da8d5355dc33c36badfbfa7b1a587f721f8.
+The original Git bundle's three refs and full bare-repository fsck pass.
+
+All11 relocated CPU stages pass:101 locked packages/13 imports,160 tests with
+16 warnings in14.11seconds, five frozen configurations, nine representative
+cache hits with inference forbidden,112-record/13,174-child artifact integrity
+and exact final evidence rows/Markdown/CSV/PNG reproduction. This is same-host
+verification using the existing base Python, not fresh-machine/GPU replication.
+
+All29 curated final runs and33 review/lock/population identities were rechecked.
+The nine original baseline files and444 Python/configuration files are unchanged.
+Only manuscript provenance/status prose changes; all numerical tables remain
+identical. Five old smoke records lack source archives, five interrupted/paused
+records lack runtimes,66 lack original output hashes, and the fixed-export
+child exit status remains unknown. No historical field is fabricated.
+
+Evidence: results/processed/final-handoff-review-20261001.json and
+research/completion_evidence.md. The original archive remains immutable;
+the final documentation/proof supplement and separate closure Git bundle are
+identified in research/REPRODUCE_RESULTS.md. The actual supplement receipt and
+tag research-complete-2026-10-01 are the final release checks.
+No new inference, resampling, model download or environment installation occurred.
+No positive method claim or optional experiment is added.

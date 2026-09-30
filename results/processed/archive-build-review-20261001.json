@@ -1,0 +1,47 @@
+{
+  "archive": "results/archives/av2a-final-local.zip",
+  "archive_bytes": 76036844167,
+  "archive_sha256": "bd28fb9c254baf6b0e9a1e17f4408da8d5355dc33c36badfbfa7b1a587f721f8",
+  "build_stage": {
+    "command": [
+      "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+      "-m",
+      "research.archive_workspace",
+      "build",
+      "--manifest",
+      "results/processed/final-archive-inventory.json",
+      "--output",
+      "results/archives/av2a-final-local.zip"
+    ],
+    "finished_utc": "2026-09-30T15:07:23.713916+00:00",
+    "log": "results/archives/archive-build-readback-20260930.log",
+    "log_sha256": "62024c4ff0804eee82e9ca4fa5701a0280b84c1cbb07693904bc7c203b47a926",
+    "name": "archive-build-readback",
+    "pid": 2760,
+    "returncode": 0,
+    "started_utc": "2026-09-30T13:20:56.639903+00:00",
+    "status": "completed"
+  },
+  "embedded_inventory": {
+    "bytes": 363674615,
+    "member": "ARCHIVE_MANIFEST.json",
+    "sha256": "af2f564d3e7effb44dc8b1daad6469cbbcd9d0f8acef2b84b0054fd6349b05bb"
+  },
+  "manifest_objects_identical": true,
+  "new_inference": false,
+  "receipt_sha256": "5ceb9e5d29a98adfbe89f57cd26a5dadd77e2129292c8eaabeb375b7fc92e1fb",
+  "recorded_utc": "2026-09-30T15:09:46.005293+00:00",
+  "relocated_verification": "pending",
+  "restoration_status_at_review": "in_progress",
+  "scope": "Full archive build/readback plus parsed inventory reconciliation; restoration and relocated execution require their own receipts.",
+  "serialization_note": "Separate raw hashes retained; standalone Windows text output and embedded JSON newline serialization differ.",
+  "snapshot_git_commit": "7fee3b362066120f2f38c2c22e566fdacd3e8689",
+  "standalone_inventory": {
+    "bytes": 371967995,
+    "path": "results/processed/final-archive-inventory.json",
+    "sha256": "dced6c8e23f6c0846d410b6cc28de80cae08da6082b822c503a284923d5aa716"
+  },
+  "status": "verified",
+  "uncompressed_bytes": 75291156154,
+  "verified_files": 1382226
+}

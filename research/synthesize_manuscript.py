@@ -389,17 +389,26 @@ global driver or CUDA installation was changed by that correction.
 
 The original source snapshot and checkpoint tag are preserved. The original
 270 paused trial-cell results and 830 feature caches were reused where equivalent.
-Every terminal run records its resolved configuration, population, seeds,
-source archive, environment and outputs. The current integrity audit covers
+The 29 curated final runs retain resolved configurations, populations, seeds,
+source archives, environments, checkpoint identities, outputs and runtimes.
+The full history also includes five early smoke runs without original source
+archives and five interrupted or paused records without recorded runtimes.
+Those historical gaps remain explicit; later checks cannot fill them.
+The current integrity audit covers
 112 terminal records and 13,174 child files without errors or unmanifested runs;
 the legacy limitations above remain.
 
 The environment uses Python 3.10.18, PyTorch 2.7.1+cu128 and pinned CLIP/CLAP/
 LanguageBind assets. A same-host fresh package reconstruction matches all 101
-locked distributions and passes 156 tests; four subsequent restoration tests
-pass separately. This is not yet evidence of a fresh-machine GPU replication.
-The latest environment/test and artifact evidence is indexed in the
-[reproduction guide](REPRODUCE_RESULTS.md).
+locked distributions. After exact-byte archive restoration, all 160 tests pass
+with 16 dependency warnings. Five frozen configuration checks, nine representative
+cache hits with inference forbidden, and the complete artifact audit pass.
+The final report reproduces all stored comparison rows, identical Markdown/CSV
+tables and identical PNG pixels from the relocated workspace.
+These checks use the same host and base Python; they do not establish a
+fresh-machine or cross-hardware GPU replication.
+The [handoff review](../results/processed/final-handoff-review-20261001.json)
+and [reproduction guide](REPRODUCE_RESULTS.md) record the evidence and limits.
 
 The main numerical tables, uncertainty intervals and figures are generated from
 saved results. The synthesis script copies their stored rows and computes no new

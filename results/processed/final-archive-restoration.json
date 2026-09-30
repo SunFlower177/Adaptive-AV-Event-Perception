@@ -1,0 +1,13 @@
+{
+  "archive": "D:\\PythonProgram\\AV2A-main\\results\\archives\\av2a-final-local.zip",
+  "archive_sha256": "bd28fb9c254baf6b0e9a1e17f4408da8d5355dc33c36badfbfa7b1a587f721f8",
+  "bytes_restored": 75291156154,
+  "destination": "D:\\PythonProgram\\AV2A-main\\.tools\\final-restoration",
+  "environment_reinstalled": false,
+  "files_restored_and_readback_verified": 1382226,
+  "generator_sha256": "fd265138a80bf5ec00e684f5836ea72dd3ccff24e7cc92a53d0dd2999ff9fa42",
+  "recorded_utc": "2026-09-30T17:08:25.308388+00:00",
+  "scope": "Exact working-byte restoration; Git history and relocated execution are separate checks.",
+  "snapshot_git_commit": "7fee3b362066120f2f38c2c22e566fdacd3e8689",
+  "status": "verified"
+}

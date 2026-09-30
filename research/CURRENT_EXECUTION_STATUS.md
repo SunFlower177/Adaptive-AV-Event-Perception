@@ -1,8 +1,9 @@
-# Current execution status: 30 September 2026
+# Current execution status: verified P0 handoff, 1 October 2026
 
-The goal is ACTIVE and incomplete. The explicit resume overrides the historical
-pause in the platform objective. Deadline:31 October2026; P0 first.
-There are no active experiment, encoder or report workers.
+All required scientific and relocation checks have passed. The scientific and
+literature cutoff is30September2026; the approved deadline remains31October2026.
+There are no active experiment, encoder, archive or verification workers.
+No additional P1/P2 experiment is required for the accepted core scope.
 
 ## Completed science
 
@@ -42,9 +43,9 @@ Global integrity:112 terminal records/13,174 child files, zero errors and
 unmanifested runs. Sixty-six legacy records lack original output hashes.
 Original270 paused trial results and830 feature caches remain preserved.
 Checkpoint731625a and tag phase-checkpoint-2026-09-24 remain in history.
-Latest full-suite receipt:156 passed in the isolated fresh package environment.
-The four new archive-restoration tests pass separately; the five existing
-archive tests also pass. Do not call that a full160-test run.
+The relocated full suite passes160 tests with16 warnings in14.11seconds,
+using the separately rebuilt101-package environment. Five early smoke records
+lack original source archives; five interrupted/paused records lack runtimes.
 
 ## Authoritative evidence
 
@@ -64,43 +65,35 @@ The consolidated report preserves18 held-out contrasts,18 continuous
 contrasts,seven A2 factors and30 historical engineering contrasts, without
 new inference or confidence intervals. Do not overwrite it to change a claim.
 
-## Exact next task
+## Verified handoff
 
-Scientific synthesis and the complete reproduction index are reviewed. The final
-report and Experiments chapter render all headline comparison rows from saved
-reports. Earlier chronological drafts remain byte-identical archival copies.
-All54 local chapter links resolve;112 terminal runs,29 main runs,four queues,
-15 reviews and352 derived tables/figures are indexed.
+The immutable scientific snapshot is7fee3b362066120f2f38c2c22e566fdacd3e8689.
+The original checkpoint731625a/tag phase-checkpoint-2026-09-24 is preserved.
+The76,036,844,167-byte ZIP passed full readback. All1,382,226 payload files
+were restored and checked again; archive SHA256:
+bd28fb9c254baf6b0e9a1e17f4408da8d5355dc33c36badfbfa7b1a587f721f8.
 
-The read-only size collector has completed:1,382,219 files,75,214,800,924 bytes
-before the final Git bundle/metadata. Archive plus restored payload is about
-150.43GB against830.49GB free. Filesystem/ZIP overhead is additional and fits
-the available headroom. No experiment or encoder remains active.
+All11 relocated CPU stages exited0: module root, environment/imports,160 tests,
+five frozen configurations, nine representative cache hits, artifact integrity
+and final report regeneration. All comparison rows, Markdown/CSV bytes and PNG
+pixels match. No encoder inference or new statistical estimation occurred.
+The verification uses the same host/base Python; it is not fresh-machine or
+cross-hardware GPU replication.
 
-Take a committed safe snapshot and create/verify the Git bundle BEFORE
-the exact-byte archive inventory:
+[Handoff review](../results/processed/final-handoff-review-20261001.json),
+[completion evidence](completion_evidence.md), and
+[reproduction guide](REPRODUCE_RESULTS.md) give the complete scope and commands.
 
-    git -c safe.directory=D:/PythonProgram/AV2A-main bundle create results/processed/final-history.bundle --branches --tags
-    git -c safe.directory=D:/PythonProgram/AV2A-main bundle verify results/processed/final-history.bundle
-    .venv/Scripts/python.exe -m research.archive_workspace plan --include-inputs --output results/processed/final-archive-inventory.json
-    .venv/Scripts/python.exe -m research.archive_workspace build --manifest results/processed/final-archive-inventory.json --output results/archives/av2a-final-local.zip
-    .venv/Scripts/python.exe -m research.restore_archive --archive results/archives/av2a-final-local.zip --destination .tools/final-restoration --receipt results/processed/final-archive-restoration.json
+## Completion release
 
-Check that every destination is new; refuse overwrite. Build already verifies
-every ZIP member before publication; restoration verifies written bytes again.
-Keep the snapshot stable during inventory/build. Verify Git history separately
-from working bytes; do not checkout Git over restored CRLF-sensitive sources.
-Perform a relocated CPU source/report/config check without rerunning any
-encoder experiment. Fresh package reconstruction is already verified on this
-host; do not reinstall the same environment again. Its initial import-helper
-cache deviation and correction remain documented.
+The postarchive supplement contains the qualified manuscript provenance,
+actual verification records, updated guide and requirement audit. All numerical
+table rows and frozen prediction sources/configs are unchanged.
+The original scientific archive retains its preclosure documentation bytes.
 
-Archive collector includes explicit literature and pinned model/media inputs.
-Installed environments and package caches are excluded. The archive is for
-private/local research preservation, not public redistribution of videos.
-Archive/restore receipts are detached verification of a frozen snapshot and
-must identify the exact commit; no archive can include its own final checksum.
-
-Only after handoff verification and the final17-criterion audit may the goal
-be marked complete. Do not start optional OV-AVEBench, calibration, larger
-LanguageBind or longer-stream experiments to pursue a favorable result.
+The release identity is tag research-complete-2026-10-01. Verify the supplement
+receipt at results/processed/handoff-supplement-receipt-20261001.json and final
+history receipt at results/archives/final-closure-history-20261001.json.
+Those receipts and the actual Git tag establish packaging completion; this
+document alone does not substitute for them. After they pass, no P0 work remains.
+Do not restart completed experiments or optional expansions to seek a positive result.

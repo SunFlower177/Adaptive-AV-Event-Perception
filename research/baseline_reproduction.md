@@ -851,3 +851,31 @@ are saved. Evidence:
 [held-out overview](../results/figures/final-evidence-20260930-offline.png).
 No further encoder experiment is required by the current P0 evidence.
 Final synthesis, source index and archival/restoration verification remain.
+
+## 1 October 2026: exact-byte handoff and relocated verification passed
+
+Scientific/literature freeze remains30September at7fee3b362066120f2f38c2c22e566fdacd3e8689.
+The1,382,226-file scientific archive and complete restoration both pass readback.
+Archive SHA256 bd28fb9c254baf6b0e9a1e17f4408da8d5355dc33c36badfbfa7b1a587f721f8.
+The original Git bundle's three refs and full bare-repository fsck pass.
+
+All11 relocated CPU stages pass:101 locked packages/13 imports,160 tests with
+16 warnings in14.11seconds, five frozen configurations, nine representative
+cache hits with inference forbidden,112-record/13,174-child artifact integrity
+and exact final evidence rows/Markdown/CSV/PNG reproduction. This is same-host
+verification using the existing base Python, not fresh-machine/GPU replication.
+
+All29 curated final runs and33 review/lock/population identities were rechecked.
+The nine original baseline files and444 Python/configuration files are unchanged.
+Only manuscript provenance/status prose changes; all numerical tables remain
+identical. Five old smoke records lack source archives, five interrupted/paused
+records lack runtimes,66 lack original output hashes, and the fixed-export
+child exit status remains unknown. No historical field is fabricated.
+
+Evidence: results/processed/final-handoff-review-20261001.json and
+research/completion_evidence.md. The original archive remains immutable;
+the final documentation/proof supplement and separate closure Git bundle are
+identified in research/REPRODUCE_RESULTS.md. The actual supplement receipt and
+tag research-complete-2026-10-01 are the final release checks.
+No new inference, resampling, model download or environment installation occurred.
+No positive method claim or optional experiment is added.
