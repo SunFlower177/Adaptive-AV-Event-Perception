@@ -29,7 +29,17 @@ def write_json(path: str | Path, value) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_name(path.name + ".tmp")
     temporary.write_text(json.dumps(value, indent=2, sort_keys=True, allow_nan=False) + "\n", encoding="utf-8")
-    os.replace(temporary, path)
+    # Windows readers/scanners may briefly deny replacement of an existing file.
+    # Keep the old snapshot intact and leave the complete temporary on exhaustion.
+    delays = (0.01, 0.05, 0.1, 0.25, 0.5)
+    for attempt in range(len(delays) + 1):
+        try:
+            os.replace(temporary, path)
+            break
+        except PermissionError as exc:
+            if getattr(exc, "winerror", None) not in {5, 32, 33} or attempt == len(delays):
+                raise
+            time.sleep(delays[attempt])
 
 def command_output(args: list[str]) -> dict:
     try:

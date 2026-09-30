@@ -1,0 +1,8 @@
+﻿{
+    "started_utc":  "2026-09-30T05:41:53.9015100Z",
+    "finished_utc":  "2026-09-30T05:42:24.9844037Z",
+    "exit_code":  1,
+    "log":  "results/logs/continuous-confirmation-queue-20260930.log",
+    "log_sha256":  "962f6bee5d485d495b41392f8891dfac6b42aa5866bebca075b851d1652d05f1",
+    "scope":  "Eight declared raw continuous confirmation runs, exclusive latency measurement"
+}

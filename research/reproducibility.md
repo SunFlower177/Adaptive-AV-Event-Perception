@@ -847,3 +847,38 @@ The four existing primary-evidence tests passed on 30 September.
 The exact command and 28 new reviewed artifacts are indexed in
 results/processed/test-review-20260930.json. Reuse verified completed exports;
 do not rerun old sources just to extend the summary.
+
+## 30 September: continuous checkpoint access failure recovered without reruns
+
+The first confirmation run continuous-evaluation-20260930T054156901648 failed
+with Windows PermissionError (WinError 5) while replacing progress.json after
+stream seven. The prior six-stream checkpoint and complete seven-stream
+temporary were preserved. A sharing/access conflict is consistent with the
+failure, but the log does not identify the lock holder.
+
+The recovery CLI verifies the failed manifest/source/output identities, every
+completed stream and emission structure, and exact preservation of all previous
+checkpoint entries before promotion. Both original snapshots and the unchanged
+failed terminal record are backed up. All seven streams / 700 emissions and
+their recorded timings are recovered; resume preflight confirms seven copied
+streams, with no encoder inference or partial quality review.
+
+    .venv/Scripts/python.exe -m research.recover_continuous_progress --run-id continuous-evaluation-20260930T054156901648 --apply
+
+Atomic JSON writes now retry only Windows access/sharing PermissionError codes
+5/32/33, for at most six attempts and 0.91 seconds of delay. Permanent/unrelated
+errors still fail while preserving the old and temporary snapshots. The fix is
+outside per-emission timing and changes no predictor. Fifteen focused tests and
+the full 146-test suite pass; sixteen existing dependency warnings remain.
+Review: results/processed/continuous-checkpoint-recovery-review-20260930.json.
+
+The successor queue resumes the first run from seven complete streams; the
+other seven runs were never launched. Scope, population, settings and quality
+review gate are unchanged. After source/input guards and a worker-exclusivity
+check, launch:
+
+    .venv/Scripts/python.exe -m research.followup_queue --spec configs/continuous_confirmation_resume_queue_20260930.json
+
+Do not restart the original queue. The failed journal and all results remain
+preserved. Review all eight completed runs together, then generate the complete
+stream report and required saved-prefix controls. P0 and October 31 remain.

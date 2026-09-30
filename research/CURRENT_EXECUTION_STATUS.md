@@ -40,9 +40,17 @@ saved-output transition-value checks. Frozen predictive hashes are unchanged.
 The retry continuous-smoke-20260930T053828347601 completed and passed full
 artifact/payload/timestamp checks. Its emission values exactly match the failed
 attempt. Review: results/processed/continuous-development-smoke-review-20260930.json.
-Actual confirmation preflight passes 32 groups / 320 clips. Next: launch
-configs/continuous_confirmation_queue_20260930.json with source/input hash guards
-and exclusive latency execution. No partial confirmation quality review.
+The initial eight-run queue failed during its first run on Windows progress-file
+replacement, after seven complete streams. Original queue:
+results/processed/queues/queue-20260930T054154006017.json.
+Parent: continuous-evaluation-20260930T054156901648 (failed, preserved).
+Validated pending-progress promotion recovers all seven streams and timings.
+Resume preflight: 32 groups / 320 clips / seven copied streams.
+No partial quality review or completed-stream re-encoding occurred.
+Bounded atomic-write retry and recovery tests pass; full suite:146 tests.
+Review: results/processed/continuous-checkpoint-recovery-review-20260930.json.
+Next: launch configs/continuous_confirmation_resume_queue_20260930.json with
+source/input guards and exclusive latency execution. Do not restart the old queue.
 
 All 21 inherited cells (231 trial-cell results), 462 copied trial files,
 19,887 feature records and progress/metric index bytes match the interrupted

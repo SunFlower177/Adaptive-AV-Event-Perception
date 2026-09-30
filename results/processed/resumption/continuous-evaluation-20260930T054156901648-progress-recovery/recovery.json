@@ -1,0 +1,26 @@
+{
+  "backup": "results/processed/resumption/continuous-evaluation-20260930T054156901648-progress-recovery",
+  "child_files_verified": 7,
+  "command": [
+    "python",
+    "-m",
+    "research.recover_continuous_progress",
+    "--run-id",
+    "continuous-evaluation-20260930T054156901648",
+    "--apply"
+  ],
+  "encoder_inference": false,
+  "failed_run_sha256": "d052046994409883b04433035f77663110616f3dea0b9d1957aa6b8df4a94f12",
+  "observation_structure_verified": true,
+  "pending_progress_sha256": "900003e194d242cc1b70cad3d2e1719d15a69fd7b54209a24a5507096b851161",
+  "previous_completed_streams": 6,
+  "previous_entries_unchanged": true,
+  "previous_progress_sha256": "915ce5918120efe916e2a881a3241d20848e377d80d0b19f5220cda6b50c51eb",
+  "provenance_limit": "Pending checkpoint bytes first hashed at recovery; child hashes were recorded by the failed producer",
+  "quality_inspected": false,
+  "recorded_utc": "2026-09-30T05:46:00.304155+00:00",
+  "recovered_completed_streams": 7,
+  "run_id": "continuous-evaluation-20260930T054156901648",
+  "scope": "Promote complete pending progress only; preserve failed terminal record, logs, both checkpoint snapshots and every completed emission/timing",
+  "status": "promoted"
+}
