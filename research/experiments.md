@@ -2041,3 +2041,22 @@ readout and score-only bounded-state update are explicit.
 These are implementation schematics, not experiments or efficacy/novelty
 evidence. The historical A0-release pipeline and all per-head admissibility
 details remain separately specified in the text and source.
+
+
+## 30 September: two LanguageBind cells verified; blur is active
+
+The resumed matrix-llp-confirmation-20260930T082344905904 completed noise0dB
+and entered severe blur with the same live encoder. Together with inherited
+clean outputs, two of three cells are durable. The cell-2 audit verified eight
+trial files, two successor encoded files, 678 segment records and 11,121
+interval references (11,799 distinct caches). All 5,772 clean caches and
+inherited clean predictions/metrics/index records are unchanged. The original
+failed producer's two clean encoded files stay preserved in its directory.
+
+No quality value was displayed by this audit. The earlier accidental clean-row
+exposure remains disclosed; no corrupted-condition quality was inspected.
+Original protocol/source hashes pass, and the compatibility launcher has
+continued into an actually shared corrupted receiver. Keep the current blur
+worker running, then perform the terminal complete-matrix gate and unchanged
+report/failure protocol. Integrity:
+results/processed/languagebind-cell2-integrity-20260930.json.

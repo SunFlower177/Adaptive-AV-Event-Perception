@@ -1,0 +1,31 @@
+{
+  "audit_quality_values_displayed": false,
+  "cache_catalog": "results/processed/languagebind-cell2-cache-catalog-20260930.json",
+  "cache_catalog_sha256": "7c7f1dd3e190bcb19b87f5196360ada5d1dec4db1b5fea7ed5dbdd7af586422c",
+  "clips": 339,
+  "completed_cells": [
+    "clean-seed13",
+    "noise_0db-seed13"
+  ],
+  "distinct_cache_files_verified": 11799,
+  "feature_records_sha256": "b577845608ab216ad8b47ab9546003f6be69515a95e09d965c25f4912eba4992",
+  "inherited_clean_files_metrics_records_unchanged": true,
+  "interval_hash_limit": "Current interval digests and identity/finite checks do not supply original writer digests.",
+  "interval_references_verified": 11121,
+  "new_cache_finite_identity_checks": 6027,
+  "next_task": "Continue same worker through blur, then terminal/full-artifact gate and declared reporting.",
+  "parent_clean_encoded_files_preserved": 2,
+  "previous_clean_caches_unchanged": 5772,
+  "prior_quality_exposure": "Two clean aggregate rows inadvertently exposed during failed-parent schema audit; no subsequent quality inspection or protocol change.",
+  "progress_sha256": "208201ebdbb8d62b7ace384afb3f2b94d69b289f3dbe56adb5cd662f905abc56",
+  "protocol_input_and_predictive_source_hashes_unchanged": true,
+  "recorded_utc": "2026-09-30T09:00:09.315106+00:00",
+  "run_id": "matrix-llp-confirmation-20260930T082344905904",
+  "segment_records_verified": 678,
+  "source_archive_verified": true,
+  "status": "running",
+  "successor_encoded_files_verified": 2,
+  "trial_files_verified": 8,
+  "trial_results": 4,
+  "worker_pid": 15996
+}

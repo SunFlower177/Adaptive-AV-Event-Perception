@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T08:25:33.342535+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T09:01:03.423396+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -120,8 +120,17 @@ Evidence: results/processed/languagebind-resume-preflight-20260930.json.
 
 CURRENT LIVE RUN: matrix-llp-confirmation-20260930T082344905904,
 tool session 39201, actual encoder PID 15996, venv launcher PID 22412.
-The first noise0dB clip has logged. Continue this worker; do not launch a
-second encoder or duplicate its command.
+Clean and noise0dB are now complete (2/3 cells); severe blur has logged its
+first eleven clips and the same encoder process is live. Continue this worker;
+do not launch a second encoder or duplicate its command.
+The cell-2 checkpoint verifies eight trial files, two successor encoded files,
+678 segment records and 11,121 interval references / 11,799 distinct caches.
+All 5,772 previously audited clean caches and inherited clean output/index
+bytes remain unchanged; 6,027 new noise caches pass finite payload/identity
+checks. The failed parent's two clean encoded files remain preserved there.
+Audit: results/processed/languagebind-cell2-integrity-20260930.json.
+This audit displayed no quality values. The earlier two-clean-row exposure
+remains disclosed; no corrupted-condition quality has been inspected.
 Log: results/logs/languagebind-confirmation-resume-20260930.log.
 Receipt: results/processed/languagebind-confirmation-resume-20260930-launch.json.
 All four inherited trial files, progress/metric index and 339 feature records
