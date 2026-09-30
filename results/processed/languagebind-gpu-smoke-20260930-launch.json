@@ -1,0 +1,17 @@
+{
+  "command": [
+    "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+    "-m",
+    "research.languagebind_smoke",
+    "--device",
+    "cuda"
+  ],
+  "exit_code": 0,
+  "finished_utc": "2026-09-30T07:42:49.237467+00:00",
+  "log": "results/logs/languagebind-gpu-smoke-20260930.log",
+  "log_sha256": "0b1a9c2f9a3234b2e6d4d4d5c443c57f5152d3ab035e0477188c6d224ee5f7a5",
+  "prior_preflight_failure": "A broad command-string guard aborted before launching any model; it matched text embedded in the launcher. Replaced by Python executable and exact adjacent -m/research module argument check. No research workers exist.",
+  "protocol_sha256": "b73ca8c646e199685f6081c4dd50852ef00271ce9b533e033f1cd3981cf8c18d",
+  "started_utc": "2026-09-30T07:42:33.255608+00:00",
+  "status": "completed"
+}

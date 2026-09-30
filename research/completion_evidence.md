@@ -31,8 +31,9 @@ next commands remain in [CURRENT_EXECUTION_STATUS.md](CURRENT_EXECUTION_STATUS.m
 
 The numbered checklist does not supersede the rest of the goal file.
 Representative LanguageBind confirmation remains required as an attempt:
-CPU compatibility and local checkpoint verification passed; GPU compatibility
-and the declared A0-segment/A1 task confirmation are pending. The two-arm
+CPU/GPU compatibility and exact local checkpoint loading passed; the declared
+A0-segment/A1 task confirmation remains pending. GPU review:
+results/processed/languagebind-gpu-smoke-review-20260930.json. The two-arm
 339-clip, three-condition preflight passes; A1 is an unresolved candidate,
 selected after CLIP+CLAP evidence and before LanguageBind accuracy. Retain its
 approximately one-working-day compatibility timebox and three representative

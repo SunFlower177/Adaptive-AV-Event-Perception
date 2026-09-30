@@ -1,0 +1,116 @@
+{
+  "branches": {
+    "image": {
+      "runtime_seconds": 2.321340099999361,
+      "shapes": {
+        "audio_features": [
+          1,
+          768
+        ],
+        "audio_scores": [
+          1,
+          3
+        ],
+        "visual_features": [
+          1,
+          768
+        ],
+        "visual_scores": [
+          1,
+          3
+        ]
+      }
+    },
+    "video": {
+      "runtime_seconds": 0.540320399999473,
+      "shapes": {
+        "audio_features": [
+          1,
+          768
+        ],
+        "audio_scores": [
+          1,
+          3
+        ],
+        "visual_features": [
+          1,
+          768
+        ],
+        "visual_scores": [
+          1,
+          3
+        ]
+      }
+    }
+  },
+  "checkpoints_downloaded": false,
+  "decision": "Proceed to the declared 339-clip/two-arm/three-condition confirmation; no settings changed",
+  "exact_checkpoint_loading": {
+    "audio": {
+      "error_msgs": [],
+      "mismatched_keys": [],
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "image": {
+      "error_msgs": [],
+      "mismatched_keys": [],
+      "missing_keys": [],
+      "unexpected_keys": []
+    },
+    "video": {
+      "error_msgs": [],
+      "mismatched_keys": [],
+      "missing_keys": [],
+      "unexpected_keys": []
+    }
+  },
+  "finite_payloads_verified": true,
+  "launch_receipt_sha256": "827584d5ff3a0f82f2d2c801a6d9b32722b3c1b6ca782209eb5025e91bd5221d",
+  "log_sha256": "0b1a9c2f9a3234b2e6d4d4d5c443c57f5152d3ab035e0477188c6d224ee5f7a5",
+  "metrics": {
+    "exact_checkpoint_keys": true,
+    "finite_outputs": true,
+    "model_load_seconds": 7.508041200002481,
+    "not_quality_evaluation": true,
+    "rss_after_bytes": 1420214272
+  },
+  "next_command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.evaluate_matrix",
+    "--component-freeze",
+    "configs/frozen/components.json",
+    "--dataset",
+    "LLP",
+    "--split",
+    "confirmation",
+    "--population",
+    "configs/llp_confirmation_annotation_valid.json",
+    "--condition-scope",
+    "representative",
+    "--backbone",
+    "language_bind",
+    "--groups",
+    "A0-segment",
+    "A1"
+  ],
+  "outputs_verified": {
+    "config.json": "d82f124ff8cba122c4bff041d87f61d178ab4465c966938ddee32fd5a9d2b7b7",
+    "diagnostics.json": "6c1588865131b16c8658b1a3092e971bcc71bb305d49fd9e925b9d1bc9d3021a",
+    "metrics.json": "4541a4a58abb3334df5a86ed65c74a9101072249e717d41f956eeca0894d2c2f",
+    "population.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "predictions.json": "10c480803573263d635bd8f9c3597bee36990aa44ced667064545a5e55ec1310",
+    "stderr.log": "780db32a08b75842649ac5c6a1faaa0b478a0cf59a60827631637577a1a3a851",
+    "stdout.log": "e4c839e22ed77052d991525dc5bcb540b9bc273bccbf693b8539ced86e3e3d23"
+  },
+  "packages_installed": false,
+  "protocol_sha256": "b73ca8c646e199685f6081c4dd50852ef00271ce9b533e033f1cd3981cf8c18d",
+  "recorded_utc": "2026-09-30T07:44:09.843024+00:00",
+  "run_id": "languagebind-cuda-smoke-20260930T074237993249",
+  "run_sha256": "d597990e28a8ebe4ec0ea5a8ea23728bd23fcd7be76c30acbb34afa6556ccf43",
+  "source_archive_verified": true,
+  "status": "passed",
+  "task_quality_evaluated": false,
+  "terminal_manifest_verified": true
+}

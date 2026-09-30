@@ -1856,3 +1856,18 @@ The GPU smoke is still pending at this record. Keep one encoder workload and
 the one-working-day compatibility timebox. Then frozen mechanism, offline
 A2 ablations, historical baseline, final report/archive remain. October 31
 and P0/P1/P2 priorities are unchanged.
+
+## 30 September: LanguageBind GPU compatibility passed
+
+languagebind-cuda-smoke-20260930T074237993249 completed with exit 0.
+All image/audio/video checkpoints loaded with empty missing/unexpected/mismatched
+key and error lists. Both single-frame and eight-frame branches returned finite
+768-dimensional audio/visual features and three-label scores. This synthetic
+compatibility input is not task accuracy or deployment latency. No package or
+checkpoint installation was required. Terminal, source and output identities
+pass: results/processed/languagebind-gpu-smoke-review-20260930.json.
+
+An initial wrapper preflight aborted before launching a model because its broad
+command-string worker guard matched embedded launcher text. Exact adjacent
+Python module arguments replaced that guard; no experiment was duplicated.
+The declared two-arm, 339-clip, three-condition LanguageBind evaluation is next.
