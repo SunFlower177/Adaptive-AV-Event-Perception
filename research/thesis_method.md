@@ -1,4 +1,4 @@
-# Method — thesis draft, updated 28 September 2026
+# Method - thesis draft, updated 30 September 2026
 
 **Status.** This section specifies the implemented, predeclared comparison.
 It is not a claim that the proposed components improve accuracy. Baseline,
@@ -102,9 +102,12 @@ through an additional adaptive rule. Unimodal outputs are unchanged by A1.
 Entropy weighting, modality gating and log-odds weighting are established
 ideas. The empirical question is whether this inexpensive score-shape proxy
 helps this AVEP task after the static baseline is properly tuned. The method
-does not estimate calibrated correctness: positive affine compression of raw
-similarities leaves z-normalized scores unchanged, and confidently incorrect
-or off-screen evidence can receive a high proxy value.
+does not estimate calibrated correctness: a positive affine transformation
+of raw similarities leaves z-normalized scores unchanged in exact arithmetic
+while both score vectors remain above the implementation's standard-deviation
+floor (10^-6). Crossing that floor instead triggers the declared 0.5 fallback;
+finite precision can also break exact equality. Confidently incorrect or
+off-screen evidence can receive a high proxy value.
 
 ## Original feedback and A2: bounded evidence state
 
@@ -312,6 +315,29 @@ call uses one target row, making its implemented ridge coefficient
 bound does not handle undefined normalization/NaNs and does not establish
 statistical validity of the fitted weights. It does rule out claiming an
 unregularized or necessarily singular inverse as the confirmed feedback defect.
+
+## What the frozen bounds and ablations identify
+
+For the selected A2 configuration, the unclipped threshold lies in
+[0.55,0.75]; for A3 it lies in [0.60,0.70]; for A5 it lies in [0.80,0.90].
+These follow from the fixed anchors/displacements and |k m|<=1, before looking
+at test outputs. All three ranges are strictly inside the outer [0.05,0.95]
+safety interval. The outer clip therefore cannot explain their measured
+behavior. Removing it is an analytic identity under these settings, which the
+registered ablation runner handles by copying the unchanged anchor artifacts.
+
+This does not make the entire bounded rule identical to a static threshold.
+The displacement scale, fixed-anchor evidence, uncertainty/agreement gates
+and temporal retention still affect its state and predictions. Their utility
+requires the declared factor and static-control comparisons; an inactive
+safety operation supplies no empirical support by itself.
+
+The one-step-evidence ablation sets eta=1. Its state is then m_t=g_t e_t,
+but the threshold for emission t still uses the previous state m_(t-1)
+and the current temporal factor k_t. It removes retention of older evidence,
+not the one-bin update order. The static-threshold control sets displacement
+to zero; its frozen-input replay compares accuracy, not a separately profiled
+optimized static deployment or encoder latency.
 
 ## Frozen-setting recovery qualification
 

@@ -5,6 +5,41 @@ LanguageBind, frozen mechanism, required offline ablations and final synthesis
 remain pending. Generate all numerical result tables from manifests
 and per-video metrics; do not insert selected favorable values manually.
 
+## Evidence and scope at this draft
+
+The unit of inference and deployment setting determine what each result means.
+The following assessment uses only fully reviewed blocks; the running
+LanguageBind matrix contributes no accuracy evidence.
+
+| Research question | Current evidence | Defensible interpretation and open obligation |
+| --- | --- | --- |
+| Does A1 improve matched offline detection? | Its LLP confirmation/test and representative AVE primary intervals include zero. On LLP test the uncalibrated squared-score proxy improves while the primary detection effect remains unresolved. | No established offline benefit and no equivalence claim. Score quality does not substitute for the complete detector outcome. Finish the predeclared cross-backbone confirmation without changing scalars. |
+| Does A2 provide useful adaptation? | Boundedness and conditional contraction follow from its recurrence. LLP test is worse than original and safeguarded feedback on the primary criterion; its static-threshold contrast is unresolved. AVE is unresolved. | A stability property is not a task-accuracy result. The frozen history/burst mechanism study and registered one-factor ablations are still required; preserve the matched static control and censoring. |
+| Does A3 justify combining the components? | The frozen LLP test contrast against development-selected A1 is negative. AVE does not establish improvement. | The selected combined configuration is not supported. This is a deployable-configuration comparison, not a pure fusion-factor effect, because A3's selected state scalars differ from A2's. The conditional extra A3 ablation is not triggered. |
+| Can causal prediction work on the declared streams? | Raw suffix tests and all 192 frozen prefix pairs pass within their tested scope. The raw continuous setting supports A5 over A4, whereas isolated-clip causal replay favors A4. | Support depends on the deployment setting. Rolling activation uses a supplied vocabulary; no new label names are discovered. Synthetic concatenations and prerecorded timing do not establish natural long-video or camera performance. |
+| Is bounded adaptation needed for the continuous gain? | A5's static-threshold control retains most of the gain; its pointwise contrast with A5 includes zero. Removing dynamic fusion has a small adverse staged contrast. | Prefer the simpler explanation unless stronger evidence emerges. Neither equivalence to static nor universal value of dynamic fusion follows. More joint events are missed under A5 despite fewer false positives. |
+
+Primary comparisons, auxiliary metrics and diagnostics retain their declared
+roles. A favorable secondary head, pooled score, selected clip or degradation
+condition cannot replace an unresolved or negative primary result. The eight
+LLP families include clean performance; the three-family AVE/LanguageBind scope
+is a representative transfer check, not the full robustness matrix. Simultaneous
+coverage applies within the named contrast family, not across every dataset,
+backbone, metric and exploratory diagnostic in the project.
+
+The same confirmation sources appear in several protocols. Continuous results
+resample 32 disjoint ten-clip groups after averaging orders/seeds; isolated-clip
+and transfer results resample unique video sources within their own populations.
+Those analyses are not pooled as independent replications of a single effect.
+The AVE source-disjoint sensitivity addresses known cross-dataset source
+overlap; it does not establish independence from foundation-model pretraining.
+
+Sources: [LLP primary evidence](../results/tables/primary-evidence-test-20260930.md),
+[continuous evidence](../results/tables/streaming-evidence-20260930.md),
+[AVE evidence](../results/tables/primary-evidence-ave-20260930.md) and the
+[completion map](completion_evidence.md). This is an interim assessment;
+required unfinished experiments are not inferred from these results.
+
 ## Research questions
 
 1. Does A1 improve robustness over the tuned fixed-fusion control, and do its
@@ -310,7 +345,7 @@ All values are original Type@segment F1 percentages on 166 development clips. Th
 
 The first confirmation attempt failed on a reversed supplied audio interval
 after encoding the clean inputs; no completed cell or inspected held-out score
-exists. Enforce the already implemented strict annotation rule uniformly:
+existed at that point. The existing strict annotation rule was enforced uniformly:
 exclude clips containing any interval outside 0 <= onset < offset <= 10.
 Keep raw labels and available-media manifests unchanged. No inferred relabeling,
 clip replacement, hyperparameter change or metric change is made.
@@ -375,8 +410,10 @@ primary evidence table and final_report.md for source-derived effect sizes,
 interval types and clean tradeoffs. The 330-clip duration sensitivity preserves
 unresolved primary signs. No held-out result changes settings; the independent
 947-clip test was still running at the confirmation checkpoint. It is now
-complete and reviewed below. Raw continuous latency/recovery and transfer remain
-pending and cannot be inferred from cached-prefix comparisons.
+complete and reviewed below. Raw continuous latency/recovery and AVE transfer
+have since been measured separately and are reported below; they are not
+inferred from these cached-prefix comparisons. LanguageBind confirmation is
+still running and contributes no partial quality result.
 
 ## 28 September: completed confirmation failure audit
 
@@ -390,8 +427,8 @@ alongside true positives, so these findings do not justify deleting it.
 
 A5's clean pooled segment F1 improves in all heads, while the original
 video-averaged segment metric and pooled event F1 decrease. This is an
-aggregation/precision-recall tradeoff; the frozen primary outcome and current
-A4 preference remain unchanged. Supplemental metrics have no new intervals.
+aggregation/precision-recall tradeoff; the frozen primary outcome and isolated-clip
+A4 accuracy preference remain unchanged. Supplemental metrics have no new intervals.
 Selected examples are post-hoc illustrations, not prevalence estimates.
 See failure_analysis.md for exact counts, scores, intervals and limitations.
 
@@ -473,9 +510,10 @@ remain byte-identical. A named-output option prevents overwriting that history.
 
 The fixed saved-output failure protocol subsequently completed; its review is
 recorded below.
-Raw continuous latency/recovery, AVE, representative LanguageBind, the frozen
-mechanism study, required ablations and historical baseline reproduction still
-remain. These negative and unresolved results do not shrink those obligations.
+The separate raw continuous and AVE blocks are complete and reported below.
+Representative LanguageBind, the frozen mechanism study, required offline
+ablations and historical baseline reproduction remain. The negative and
+unresolved test results do not shrink those obligations.
 
 ## 30 September: independent test failure analysis completed
 
@@ -549,7 +587,7 @@ Full-precision metrics/counts, duration summaries and selected-case links:
 [test failure evidence](../results/tables/test-failure-evidence-20260930.md).
 Run definitions and all commands:
 [test failure protocol](test_failure_protocol_20260930.md).
-Next: the declared exclusive raw continuous smoke and latency/recovery block.
+The subsequent raw continuous block is reported in the next section; it is a separate deployment setting.
 
 ## 30 September: frozen raw continuous confirmation and controls
 
@@ -567,7 +605,7 @@ the complete-block gate. Seven streams recovered from a Windows checkpoint
 replacement failure retain identical emission bytes and timing entries. No
 completed stream was re-encoded. The six fixed controls completed eight CPU-only
 replays and preserve all 51,200 A4/A5 anchor records and 25,600 prefix inputs.
-Global integrity now verifies 103 terminal records and 11,714 child files without
+At the streaming review, global integrity verified 103 terminal records and 11,714 child files without
 errors; the 66 legacy original-output-hash limitations remain.
 
 The primary contrast is staged A5 minus A4 in original Type@segment F1,
@@ -664,9 +702,9 @@ censoring and exact recovery counts, is
 Source identities, gates, output hashes, visual QA and limitations:
 [streaming review](../results/processed/streaming-review-20260930.json).
 No encoder training, scalar revision, optional experiment or positive-method
-publication claim follows this block. AVE transfer, representative LanguageBind,
-the frozen mechanism experiment, required offline ablations, historical
-baseline reproduction and final reporting/archive remain P0.
+publication claim follows this block. AVE transfer is complete below.
+Representative LanguageBind, the frozen mechanism experiment, required offline
+ablations, historical baseline reproduction and final reporting/archive remain P0.
 
 ## 30 September: continuous failure examples complete
 

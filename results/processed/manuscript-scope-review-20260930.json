@@ -1,0 +1,53 @@
+{
+  "document_sha256": {
+    "research/final_report.md": "3f1f7d49201dadb66638de9b36a56d213b40f30d9dfa417455af23ee9f43bcb8",
+    "research/thesis_experiments.md": "623a5f3b28e284098240bc44488a59f2a03eca71d3cde52e22c4241b443c2c99",
+    "research/thesis_method.md": "584e0815c9ea0997fcdda86a3c840a83a2f9c6ddbfdff4a2c4ba0a326d09c813"
+  },
+  "languagebind_quality_reviewed": false,
+  "link_checker_correction": "Initial regex treated an indented clip-range equation as a Markdown link. It was corrected to omit code lines before the successful path check.",
+  "link_scope": "Relative file targets in prose; indented equation/code lines excluded; anchor spelling and external URLs not checked",
+  "local_link_paths_resolved": 59,
+  "outer_clip_ranges": {
+    "A2": {
+      "anchor": 0.65,
+      "delta": 0.1,
+      "maximum": 0.75,
+      "minimum": 0.55
+    },
+    "A3": {
+      "anchor": 0.65,
+      "delta": 0.05,
+      "maximum": 0.7000000000000001,
+      "minimum": 0.6
+    },
+    "A5": {
+      "anchor": 0.85,
+      "delta": 0.05,
+      "maximum": 0.9,
+      "minimum": 0.7999999999999999
+    }
+  },
+  "primary_interval_claims_match_sources": true,
+  "qualifications": [
+    "Normalization affine invariance requires nondegenerate variance and exact arithmetic",
+    "Frozen outer safety clips are inactive analytically; not empirical support",
+    "One-step evidence retains previous-bin threshold update order",
+    "Replay control accuracy is not separately measured optimized static latency",
+    "Simultaneous coverage is per named contrast family; no global coverage claim",
+    "Repeated confirmation sources are not pooled as independent replications"
+  ],
+  "recorded_utc": "2026-09-30T07:55:51.268835+00:00",
+  "scope": "Manuscript reconciliation and analytical/source check during live LanguageBind; no partial quality review or new inference",
+  "source_sha256": {
+    "configs/frozen/a5_frozen.yaml": "fbdf44eb7db923a0024637752c2d48b2277279b6a3464b33a711e35158756929",
+    "configs/frozen/components.json": "e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997",
+    "research/features.py": "9955119d696614fcc0b8d9015fe4da5e55fde1db489bda5181dd7cef5917abf4",
+    "research/temporal.py": "f519b7b22fc91e05f73db7addde05438d7f5bbdf759bdc6ce6cdbb43bceff5e7",
+    "research/threshold_ablations.py": "9222b4b37bed87ce2ab466de6038f2e93b95798e58fe8ded63196de56418e515",
+    "results/processed/primary-evidence-ave-20260930.json": "a5ae9832e1190a1a870b499c8c681481455d3ab2e19020e6fa0a4a89b7bde03e",
+    "results/processed/primary-evidence-test-20260930.json": "234857f340c00f5f66f998366f86b68765c3ba68471e28d5285b910e9e7ba926",
+    "results/processed/streaming-evidence-20260930.json": "cc2b0cc62e8a8981f38e90952a40d542702cfb3a903cea851e188caccb228292"
+  },
+  "unfinished_p0_preserved": true
+}

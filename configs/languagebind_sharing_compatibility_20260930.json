@@ -1,0 +1,103 @@
+{
+  "change": "Explicit research.languagebind_matrix launcher supplies the unchanged stateless data_transforms.AudioTransform as a class fallback to shared recipients. Fresh model instances keep their instance processor.",
+  "cpu_regression": {
+    "command": [
+      ".venv/Scripts/python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_languagebind_sharing.py",
+      "tests/test_evaluate_matrix.py"
+    ],
+    "exit_code": 0,
+    "log": "results/logs/languagebind-sharing-regression-20260930.log",
+    "log_sha256": "1a2562e2ee48ab08e24d5cb6a04086c4cea51076072b1cc0652f9a30a2ed1b12",
+    "neural_network": "stubbed; actual CPU preprocessing used",
+    "passed": 5,
+    "seconds": 3.19,
+    "warnings": 2
+  },
+  "current_live_run": "matrix-llp-confirmation-20260930T074548528123",
+  "discovery": "While clean cell is running, source review found model/text-only sharing omits LanguageBindFeatures.audio_transform. CPU regression reproduces AttributeError with both one and eight frames.",
+  "gpu_smoke_command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.languagebind_sharing_smoke"
+  ],
+  "interpretation": "A compatibility correction, not a method revision or evidence of improved accuracy. Any unexpected failure receives its own diagnosis; no bypass of source or cache checks.",
+  "new_source_sha256": {
+    "research/languagebind_matrix.py": "16cf02a4b01eb759d794ba9d36dda3f375547ae46f46a8b139774ac59e53d066",
+    "research/languagebind_sharing_smoke.py": "714c0c0adcbac27ad96f429b835dc6b4898e04adbc99eb557b7de68907434726",
+    "tests/test_languagebind_sharing.py": "14ff31a0f447623076bf5b3d1c6145341d2ebe6327b11389a863c19efdf89622"
+  },
+  "next_gate": [
+    "Continue the existing producer; do not interrupt its clean atomic cell or start another encoder.",
+    "Observe terminal status and actual exception. If the expected AttributeError occurs, verify and preserve all completed cells/caches/manifest/logs before recovery.",
+    "Once no encoder worker remains, run the new shared-receiver GPU smoke; it must show bitwise equal fresh/shared arrays for image and video.",
+    "Use the compatibility launcher with --resume-from and --check-only. Existing strict source/config/population/cache guards must pass without exception.",
+    "Resume only after the above gates. Verify copied clean cell files/metrics/caches byte-identically. Review no task quality until all three cells complete."
+  ],
+  "original_input_sha256": {
+    "configs/frozen/components.json": "e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997",
+    "configs/languagebind-checkpoints.lock.json": "5ead8d658f4772792be79c14085221dd4a5101986bdc876806decad3384a3149",
+    "configs/llp_confirmation_annotation_valid.json": "e035dbc1f9991482b5c3d5ae05226c4a954441878bfa03bd4dd71982777f6eed",
+    "research/encoder_factory.py": "1781b1794b97ea78abf9110d8f16c388eb4294d3424c8a050f2ee569f4948620",
+    "research/evaluate_matrix.py": "827ba5326cb9062788aee0c4863acfa2059e0361c58c25940de002b738a40649",
+    "research/languagebind_features.py": "269682a24fb7c68b341b60bb318301013737478dcf2154ac6828304c508651a3",
+    "research/report_matrix.py": "93d4e023ea04c31783f953c7a9a6b580ec2f4384dffebba1c0da5aa0806411a6",
+    "research/simultaneous_statistics.py": "d413e2ee9a824ff26d7c7a7e1ee07d59841a4616a5014c5e69fda5c2a31d9bd7",
+    "research/statistics.py": "31f6c85c8c093bd34af48e19f886252391724fedc3e940ec9c51a75175b2c4e7"
+  },
+  "original_protocol": "configs/languagebind_confirmation_protocol_20260930.json",
+  "original_protocol_sha256": "b73ca8c646e199685f6081c4dd50852ef00271ce9b533e033f1cd3981cf8c18d",
+  "quality_reviewed": false,
+  "recorded_utc": "2026-09-30T08:04:22.284504+00:00",
+  "resume_command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.languagebind_matrix",
+    "--component-freeze",
+    "configs/frozen/components.json",
+    "--dataset",
+    "LLP",
+    "--split",
+    "confirmation",
+    "--population",
+    "configs/llp_confirmation_annotation_valid.json",
+    "--condition-scope",
+    "representative",
+    "--backbone",
+    "language_bind",
+    "--groups",
+    "A0-segment",
+    "A1",
+    "--resume-from",
+    "matrix-llp-confirmation-20260930T074548528123"
+  ],
+  "schema_version": 1,
+  "status": "prepared; GPU sharing smoke and actual failed-run recovery pending",
+  "strict_resume_check_command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.languagebind_matrix",
+    "--component-freeze",
+    "configs/frozen/components.json",
+    "--dataset",
+    "LLP",
+    "--split",
+    "confirmation",
+    "--population",
+    "configs/llp_confirmation_annotation_valid.json",
+    "--condition-scope",
+    "representative",
+    "--backbone",
+    "language_bind",
+    "--groups",
+    "A0-segment",
+    "A1",
+    "--resume-from",
+    "matrix-llp-confirmation-20260930T074548528123",
+    "--check-only"
+  ],
+  "unchanged": "No edits to any original protocol input/source, preprocessing definition, model, scalar, population, condition, metric, cache identity, evaluate_matrix.py or strict resume validator."
+}

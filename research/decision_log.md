@@ -2186,3 +2186,27 @@ A3 ablation. Canonical joint metrics remain primary, historical first-event
 metrics are separately named. Complete metric reconstruction and all seven
 figure checks pass. The receipt BOM was an audit-reader issue, not a failed
 experiment. Continue the already declared narrow LanguageBind attempt.
+
+### 30 September: prospective LanguageBind condition-sharing compatibility issue
+
+While the first clean cell is still running, code inspection and CPU regression
+reproduced a missing audio_transform on recipients of the matrix's model/text
+sharing. Fresh first-cell instances are unaffected. This is not yet an observed
+terminal experiment failure. Preserve the current worker and let its atomic
+clean cell finish; inspect its actual terminal status before any recovery.
+
+An explicit compatibility launcher supplies the same stateless AudioTransform
+as a class fallback for reused recipients. Original predictive sources, feature
+identities, evaluate_matrix and strict resume checks remain byte-identical.
+Five CPU tests pass (real preprocessing, stub network), including missing-field
+reproduction and exact fresh/shared outputs for image/eight-frame inputs.
+A separate real-GPU sharing smoke is prepared but has NOT run. No competing
+encoder or task-quality inspection was introduced.
+
+The immutable original protocol remains intact; a separate engineering
+amendment records exact sources, tests and gates:
+configs/languagebind_sharing_compatibility_20260930.json.
+Only after an observed stop, preserved cell audit, successful GPU sharing smoke
+and strict check-only resume may the new launcher resume remaining cells.
+If the observed failure differs, diagnose it rather than assuming this cause.
+No new scalar, method, population, condition or primary metric is selected.

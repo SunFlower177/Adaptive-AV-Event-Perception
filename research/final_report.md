@@ -156,11 +156,17 @@ intermediate counts, determine the task comparison.
 
 ## Remaining P0 work and claims
 
+The [thesis evidence-and-scope assessment](thesis_experiments.md#evidence-and-scope-at-this-draft)
+separates current task evidence, structural properties, deployment differences
+and still-required studies. No partial LanguageBind quality is included.
+
+
 The 339-clip offline/cached-causal confirmation and 947-clip independent test
 blocks are complete and preserved. Raw streaming confirmation, its six required
 controls, latency/recovery review and frozen-prefix audit are also complete.
-Remaining P0 work is AVE transfer, representative LanguageBind, the frozen
-mechanism study, required offline ablations, historical A0-release/A0-fixed test
+AVE transfer and its saved-output failure review are complete. Remaining P0
+work is representative LanguageBind, the frozen mechanism study, required
+offline ablations, historical A0-release/A0-fixed test
 reproduction, representative remaining failure cases and final reporting/archive.
 The [completion evidence map](completion_evidence.md) tracks all obligations.
 
@@ -246,8 +252,8 @@ PNG and vector PDF figures for each complete source report. They show primary
 family-mean effects alongside clean tradeoffs, retain the reported interval
 types, and label development selection uncertainty. The current exports include
 completed development and confirmation reports and were visually checked.
-The independent test now has a separate dated evidence table and figures below;
-transfer sources remain pending.
+The independent test and AVE transfer have separate dated evidence tables
+and reviewed figures below. LanguageBind accuracy remains pending.
 
 ## Held-out confirmation completed on 28 September
 
@@ -316,8 +322,8 @@ alongside true positives, so these findings do not justify deleting it.
 
 A5's clean pooled segment F1 improves in all heads, while the original
 video-averaged segment metric and pooled event F1 decrease. This is an
-aggregation/precision-recall tradeoff; the frozen primary outcome and current
-A4 preference remain unchanged. Supplemental metrics have no new intervals.
+aggregation/precision-recall tradeoff; the frozen primary outcome and isolated-clip
+A4 accuracy preference remain unchanged. Supplemental metrics have no new intervals.
 Selected examples are post-hoc illustrations, not prevalence estimates.
 See failure_analysis.md for exact counts, scores, intervals and limitations.
 
@@ -408,9 +414,10 @@ remain byte-identical. A named-output option prevents overwriting that history.
 
 The fixed saved-output failure protocol subsequently completed; its review is
 recorded below.
-Raw continuous latency/recovery, AVE, representative LanguageBind, the frozen
-mechanism study, required ablations and historical baseline reproduction still
-remain. These negative and unresolved results do not shrink those obligations.
+The separate raw continuous and AVE blocks are complete and reported below.
+Representative LanguageBind, the frozen mechanism study, required offline
+ablations and historical baseline reproduction remain. The negative and
+unresolved test results do not shrink those obligations.
 
 ## 30 September: independent test failure analysis completed
 
@@ -484,7 +491,7 @@ Full-precision metrics/counts, duration summaries and selected-case links:
 [test failure evidence](../results/tables/test-failure-evidence-20260930.md).
 Run definitions and all commands:
 [test failure protocol](test_failure_protocol_20260930.md).
-Next: the declared exclusive raw continuous smoke and latency/recovery block.
+The subsequent raw continuous block is reported in the next section; it is a separate deployment setting.
 
 ## 30 September: frozen raw continuous confirmation and controls
 
@@ -502,7 +509,7 @@ the complete-block gate. Seven streams recovered from a Windows checkpoint
 replacement failure retain identical emission bytes and timing entries. No
 completed stream was re-encoded. The six fixed controls completed eight CPU-only
 replays and preserve all 51,200 A4/A5 anchor records and 25,600 prefix inputs.
-Global integrity now verifies 103 terminal records and 11,714 child files without
+At the streaming review, global integrity verified 103 terminal records and 11,714 child files without
 errors; the 66 legacy original-output-hash limitations remain.
 
 The primary contrast is staged A5 minus A4 in original Type@segment F1,
@@ -599,9 +606,9 @@ censoring and exact recovery counts, is
 Source identities, gates, output hashes, visual QA and limitations:
 [streaming review](../results/processed/streaming-review-20260930.json).
 No encoder training, scalar revision, optional experiment or positive-method
-publication claim follows this block. AVE transfer, representative LanguageBind,
-the frozen mechanism experiment, required offline ablations, historical
-baseline reproduction and final reporting/archive remain P0.
+publication claim follows this block. AVE transfer is complete below.
+Representative LanguageBind, the frozen mechanism experiment, required offline
+ablations, historical baseline reproduction and final reporting/archive remain P0.
 
 ## 30 September: continuous failure examples complete
 

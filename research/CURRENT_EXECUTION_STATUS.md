@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T07:48:06.641866+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T08:04:22.284504+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -107,6 +107,31 @@ Exact launched command:
 
     .venv/Scripts/python.exe -m research.evaluate_matrix --component-freeze configs/frozen/components.json --dataset LLP --split confirmation --population configs/llp_confirmation_annotation_valid.json --condition-scope representative --backbone language_bind --groups A0-segment A1
 
+A prospective condition-sharing bug was confirmed on CPU while clean runs:
+the matrix shares LanguageBind model/text tensors but omits audio_transform.
+The fresh clean receiver is unaffected; later reused receivers are expected to
+raise AttributeError. No actual terminal failure has yet been observed.
+Keep the current atomic clean cell running; do not launch another encoder.
+Five CPU regression tests pass with actual preprocessing and a stub network.
+
+The explicit compatibility launcher and real-GPU sharing smoke are prepared.
+All original protocol input hashes, feature keys and strict resume sources
+remain unchanged. Engineering amendment (read before recovery):
+configs/languagebind_sharing_compatibility_20260930.json.
+
+After an ACTUAL terminal failure, first preserve/verify completed cells and the
+manifest, and confirm the exception. Then, with no encoder worker running:
+
+    .venv/Scripts/python.exe -m research.languagebind_sharing_smoke
+
+This GPU check is currently UNRUN. Require exact fresh/shared arrays, then
+run the amendment's strict_resume_check_command (--check-only). Resume through
+research.languagebind_matrix with the same arguments and --resume-from
+matrix-llp-confirmation-20260930T074548528123, only after those gates pass.
+Do not weaken source checks, modify the original protocol, or re-encode clean.
+If terminal behavior differs from this expectation, inspect it before acting.
+The original source implementation is not patched while its worker runs.
+
 When the complete matrix finishes, verify terminal/manifest/child/cache identities
 and the final launch receipt, then generate its existing report:
 
@@ -124,6 +149,12 @@ Use configs/languagebind_confirmation_protocol_20260930.json and verify its
 input hashes. One encoder workload; the complete three-cell quality gate applies.
 Scope was chosen after CLIP+CLAP review and before LanguageBind accuracy.
 A1 remains unproven. No rerun of completed AVE or LLP cells.
+A manuscript/source audit reconciles completed-task wording and separates task
+support, structural properties, repeated-source inference and pending evidence.
+Frozen A2/A3/A5 thresholds lie inside the outer safety clip, so its removal is
+analytically inactive. Affine score invariance is qualified by variance-floor
+and numerical precision assumptions. Review:
+results/processed/manuscript-scope-review-20260930.json.
 The targeted 30 September literature refresh is complete and committed (10859d5):
 five relevant additions, nine primary HTML assets, revised novelty qualifications.
 Evidence: results/processed/literature-review-20260930.json.
