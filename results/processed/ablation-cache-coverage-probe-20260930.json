@@ -1,0 +1,25 @@
+{
+  "all_required_paths_exist": false,
+  "clips_probed": 2,
+  "decision": "Ablation needs at least one new interval encoding; wait for exclusive GPU access.",
+  "distinct_interval_paths_probed": 29,
+  "encoder_inference": false,
+  "ground_truth_read": false,
+  "limits": "Existing interval payloads/hashes were not revalidated by this existence probe; it cannot certify a complete experiment.",
+  "metric_computation": false,
+  "missing_interval": {
+    "cache_path": ".cache/features/ce7cc7bd482986d58ded4dadd45c277acd981224db4752652d2927562952c1e7.npz",
+    "cell_id": "clean-seed13",
+    "clip_id": "-7tDh-UQR7Q_50_60",
+    "end": 8,
+    "segment_cache_sha256": "697aef8852027e5057bbdd1f93ffd2fde9c8c5d399bbf6425931aa18cca40f77",
+    "start": 1
+  },
+  "parent_run": "matrix-llp-confirmation-20260928T024627560649",
+  "parent_run_sha256": "b7289e808935d7a3eca1f93303cd4552113a51f11a4e2e1da0420f3ff8cc248d",
+  "prediction_files_written": false,
+  "probe": "Exact stage-1 interval request enumeration; stop at first missing verifier cache",
+  "protocol_sha256": "88e558a99beb7148d9cee9b3ffb160eac3383f136e3c07d0e53f403649bb6a44",
+  "recorded_utc": "2026-09-30T08:12:34.343184+00:00",
+  "required_clip_cells": 1695
+}

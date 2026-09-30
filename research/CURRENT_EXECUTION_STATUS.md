@@ -564,6 +564,11 @@ not a completion declaration. The causality source/provenance review is in
 results/processed/causality-evidence-review-20260928.json; no historical test
 was found invalid or rerun.
 
+The read-only A2-ablation interval probe found a missing verifier cache on
+the second clean clip. It computed no metric and ran no encoder; the ablation
+requires exclusive GPU access and cannot be advanced as a cache-only concurrent
+job. Evidence: results/processed/ablation-cache-coverage-probe-20260930.json.
+
 ## Remaining P0 work
 
 1. Representative LanguageBind GPU compatibility/confirmation, timeboxed.

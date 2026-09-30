@@ -1927,3 +1927,15 @@ Readiness: results/processed/languagebind-reporting-readiness-20260930.json.
 Bind the template to the eventual complete terminal successor only after
 artifact gates; then execute all stages and inspect the figures. Pending
 LanguageBind compatibility recovery remains a separate prerequisite.
+
+### 30 September: offline ablation still requires exclusive encoder access
+
+A read-only interval-request probe checked two clean clip/factor sets and
+29 distinct requested paths, stopping at the first missing verifier interval:
+-7tDh-UQR7Q_50_60, [1,8). Existing segment arrays were verified; no labels,
+metrics, encoder inference or prediction artifacts were produced. This proves
+that the declared 1,695 clip-cell ablation cannot run entirely from existing
+interval caches while LanguageBind uses the GPU. It is not a count of all
+missing intervals or a full-cache integrity audit. Keep the existing execution
+order and wait for exclusive encoder access. Evidence:
+results/processed/ablation-cache-coverage-probe-20260930.json.
