@@ -1835,3 +1835,19 @@ No quality values were inspected. The same worker continues with
 visual_dropout_30-seed73. The final visual-dropout and two temporal-shift cells,
 full test reports, cached causal evaluation and final integrity check remain
 incomplete.
+
+
+## 2026-09-30: twenty-sixth test cell verified
+
+visual_dropout_30-seed73 completed: 26/28 cells and 286 trial-cell results.
+All 572 trial files and ten encoded-cell files in the latest successor pass
+their indexed hashes; all 947 new segment-cache hashes pass. The feature index
+covers 24,622 records. Reconstructed 25-cell progress bytes match the prior
+SHA-256, confirming earlier index and metric entries unchanged. The source
+archive and all 11 frozen semantic hashes also match.
+
+Audit: results/processed/test-progress-integrity-20260930-cell26.json.
+All three visual-dropout realizations are saved. No quality values were
+inspected. The same worker continues with audio_shift_minus1-seed13.
+The two temporal-shift cells, full test reports, cached causal evaluation
+and final integrity check remain incomplete.
