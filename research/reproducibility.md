@@ -1031,3 +1031,18 @@ readout and score-only bounded-state update are explicit.
 These are implementation schematics, not experiments or efficacy/novelty
 evidence. The historical A0-release pipeline and all per-head admissibility
 details remain separately specified in the text and source.
+
+
+### Full regression suite after compatibility and reporting additions
+
+All 155 repository tests pass, with 16 existing dependency warnings, in
+12.16 seconds. CUDA was hidden only in the test child process; real preprocessing
+used a stubbed LanguageBind network. No competing encoder, package installation
+or experiment rerun occurred. This checks cross-module compatibility after the
+new sharing, prefix/reporting and historical-provenance tests; it does not
+substitute for real-GPU compatibility or completed task-quality evidence.
+
+Receipt: results/processed/full-suite-after-languagebind-recovery-20260930.json.
+Log: results/logs/full-suite-after-languagebind-recovery-20260930.log.
+Earlier focused/full logs remain preserved. Frozen scientific settings are
+unchanged. Further test repetition requires a relevant change or new failure.

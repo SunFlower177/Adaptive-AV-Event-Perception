@@ -1,0 +1,32 @@
+{
+  "child_environment_overrides": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "MKL_NUM_THREADS": "2",
+    "NUMEXPR_NUM_THREADS": "2",
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "2"
+  },
+  "command": [
+    "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "tests"
+  ],
+  "exit_code": 0,
+  "finished_utc": "2026-09-30T09:03:20.704438+00:00",
+  "log": "results/logs/full-suite-after-languagebind-recovery-20260930.log",
+  "log_sha256": "2ce2b6b7583518ef187436916b1826be6669896b5de263b625ffe342ffc3a795",
+  "reason": "Cross-module regression after new compatibility, prefix/reporting and historical-provenance tests; no changes to scientific settings.",
+  "scope": "Repository tests only; CUDA hidden in child environment, LanguageBind neural model stubbed in preprocessing tests. No real encoder workload.",
+  "source_commit": "1a35be78a58fccbf3006be8b310e7051f05311c6",
+  "started_utc": "2026-09-30T09:03:07.793193+00:00",
+  "status": "passed",
+  "summary": {
+    "failures": 0,
+    "passed": 155,
+    "seconds": 12.16,
+    "warnings": 16
+  },
+  "warning_scope": "Existing matplotlib/pyparsing and legacy torchvision deprecations; no installation or environment change."
+}

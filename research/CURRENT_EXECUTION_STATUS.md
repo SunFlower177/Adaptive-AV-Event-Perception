@@ -189,6 +189,10 @@ results/processed/ablation-figure-readiness-20260930.json.
 Two source-indexed method schematics are generated, visually reviewed and linked
 from thesis_method.md. Review: results/processed/method-schematics-review-20260930.json.
 They add no empirical evidence or method change.
+Latest full repository regression: 155 passed / 16 dependency warnings / 12.16s.
+CUDA hidden in the child test process; no real encoder. Receipt:
+results/processed/full-suite-after-languagebind-recovery-20260930.json.
+The historical 146-test records above remain valid for their earlier snapshot.
 The goal remains ACTIVE and incomplete; remaining P0 work is listed below.
 
 All 21 inherited cells (231 trial-cell results), 462 copied trial files,

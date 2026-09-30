@@ -20,9 +20,11 @@ works on the RTX 5070 Ti. The experiment environment remains pinned. Optional
 PDF readers were installed only into .tools/pdf-review for source inspection;
 they are absent from the experiment interpreter's normal import path.
 
-The latest full suite passed 146 tests with 16 dependency warnings in 15.68 seconds
-(results/logs/full-suite-after-continuous-recovery-20260930.log). The later
-saved-stream prefix audit additionally passes six focused tests. Raw A4/A5
+The latest full repository suite passed 155 tests with 16 dependency warnings
+in 12.16 seconds (results/logs/full-suite-after-languagebind-recovery-20260930.log).
+CUDA was hidden in the test child process; compatibility preprocessing tests
+stub the neural network. This includes the prefix/reporting and new historical
+provenance tests. The separate real-GPU sharing smoke passed before recovery. Raw A4/A5
 future-suffix checks passed at 2, 4 and 8 seconds, including changed future
 availability, with earlier outputs bitwise identical. Hardware pilots, corruption
 smokes and LanguageBind CPU inference are implementation evidence, not efficacy.
