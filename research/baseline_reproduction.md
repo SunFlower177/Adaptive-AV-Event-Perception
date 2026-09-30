@@ -784,3 +784,70 @@ Historical947 baseline preflight passes with no encoder inference.
 Next: original whole-video A0-release on the same 947 annotation-valid test
 sources, exact A0-fixed re-export, and frozen engineering comparison report.
 The original reader-import failure/log is preserved; no output was modified.
+
+## 30 September: historical947 baseline reproduction complete
+
+The original whole-video parser completed 947 annotation-valid LLP test clips in
+a0-release-evaluation-20260930T104126931727; all source/output identities,
+947 clip checkpoints, raw modality outputs, timings and random states reconcile.
+The same media/source IDs and encoder checkpoints are used by the matched matrix.
+A0-fixed is a0-fixed-reexport-20260930T105259579571, derived from preserved
+parser audio with no encoder rerun. All four views' saved metric vectors
+reconstruct exactly (37,880 metric values / 11,364 head records).
+
+| Protocol | Audio segment | Visual segment | Joint segment | Original Type@segment |
+| --- | ---: | ---: | ---: | ---: |
+| A0-release | 36.24185 | 48.82737 | 55.91894 | 46.99605 |
+| A0-fixed | 45.40965 | 48.82737 | 55.91894 | 50.05199 |
+| A0-segment | 46.85392 | 52.57719 | 53.20374 | 50.87828 |
+| Candidate-relative | 44.38710 | 54.23440 | 51.28751 | 49.96967 |
+
+Correcting the audio export increases audio segment F1 by +9.16780 pp
+[6.84743,11.38379], audio event F1 by +7.25507 [4.96168,9.50983],
+and Type@segment by +3.05593 [2.28248,3.79460]. Visual and joint event lists
+are exactly unchanged; their zero effects are a construction identity.
+The released audio and visual event lists are identical but evaluated against
+different modality targets, so their F1 values need not be identical. This
+correction is engineering work and is never attributed to A1/A2/A3.
+
+A0-segment minus A0-fixed is +0.82630 pp [-0.16386,1.80519] for Type,
+-2.71520 [-4.67139,-0.89362] for joint segment F1 and
+-2.69271 [-4.76131,-0.57176] for joint event F1. The matched segment pipeline
+is not uniformly better. This contrast bundles input/decoder/normalization and
+scalar differences: historical stage thresholds are .75/.75, whereas the frozen
+matched pair is .65/.85; alpha=.45 is shared. It cannot isolate an individual
+design change. Matched inputs still supply the appropriate control for A1-A3.
+
+With all other selected scalars matched, candidate-relative minus full-vocabulary
+normalization is -0.90861 pp [-1.87239,0.07120] in Type. Its audio and joint
+segment effects are -2.46681 and -1.91623 pp, while visual segment improves by
++1.65721; the complete ten-metric table and all30 engineering contrasts are
+retained. This does not overturn the earlier negative audit of the proposed
+unreachable-threshold mechanism. No normalization choice is selected on test.
+
+All intervals here are descriptive pointwise paired-video percentiles,
+2,000 samples/seed42. The reporting protocol predates historical inference but
+was written after matched-test review. One parser seed was preserved; these
+intervals do not estimate between-seed variation. Missing media and the
+annotation-valid restriction prevent exact published-population reproduction.
+
+The original mean parser compute time is .603864s/clip, mean end-to-end .619890s,
+and peak allocated GPU memory1,101,756,928bytes; initialization is excluded.
+Lightweight CPU artifact work occurred concurrently. These figures are not a
+controlled comparison with streaming latency or cache throughput.
+
+A bookkeeping wrapper failed after the fixed export returned; its child exit
+code was not durably saved and remains unknown. The completed manifest, outputs
+and success log passed, so the export was not repeated. The continuation's
+historical report and consolidated-evidence stages both exited0. All failures
+and logs remain preserved. Global integrity:112 terminal records/13,174 child
+files, no errors/unmanifested runs;66 legacy hash limitations remain.
+
+The historical PNG and consolidated four-panel PNG were inspected; both PDFs
+are saved. Evidence:
+[historical review](../results/processed/historical-baseline-review-20260930.json),
+[historical figure](../results/figures/a0-release-evaluation-20260930T104126931727-comparison.png),
+[consolidated table](../results/tables/final-evidence-20260930.md),
+[held-out overview](../results/figures/final-evidence-20260930-offline.png).
+No further encoder experiment is required by the current P0 evidence.
+Final synthesis, source index and archival/restoration verification remain.

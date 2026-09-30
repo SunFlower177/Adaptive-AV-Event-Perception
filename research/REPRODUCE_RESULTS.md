@@ -3,9 +3,8 @@
 This is the current handoff guide, updated 30 September 2026. The historical
 [reproducibility log](reproducibility.md) preserves earlier commands and
 failures; its old populations and queued continuations are not current
-instructions. The project is still incomplete: the frozen mechanism study is reviewed;
-historical test reproduction and final archive
-restoration remain pending. See [current status](CURRENT_EXECUTION_STATUS.md).
+instructions. All currently required inference blocks are complete and reviewed.
+Final synthesis, full source indexing and archive restoration remain pending. See [current status](CURRENT_EXECUTION_STATUS.md).
 
 The [machine-readable index](../results/processed/reproduction-index-20260930.json)
 records completed run identities through LanguageBind, source archives,
@@ -260,8 +259,14 @@ separate analysis copy, use research.report_ablations --run-id with that ID,
 then research.plot_ablations --report with its processed report path.
 research.audit_threshold_ablations and research.review_threshold_ablations
 verify saved identities/metrics with --run-id; neither performs inference.
-Historical A0 test reproduction has a passing preflight but no completed test
-result yet. Its exact command is in CURRENT_EXECUTION_STATUS.md.
+Historical A0 test reproduction is complete:
+a0-release-evaluation-20260930T104126931727 and
+a0-fixed-reexport-20260930T105259579571. The exact full reconstruction and30
+engineering contrasts are reviewed in
+results/processed/historical-baseline-review-20260930.json.
+Do not rerun either. Its fixed-export bookkeeping wrapper failed after the
+completed child; child exit status was not saved. Outputs/manifest/log verified.
+The report-only continuation completed successfully.
 
 Fresh package reconstruction is verified on this host. Final archive names,
 size/hash receipts, relocation/restoration evidence, final source
@@ -278,8 +283,8 @@ The fixed final evidence consolidation command is:
 It requires the completed historical report, preserves all18 held-out contrasts,
 all declared continuous controls, all seven A2 removals and the historical
 engineering rows, and computes no new inference or intervals. All existing
-primary source rows reconcile; actual combined export still awaits historical
-completion.
+primary source rows reconcile; the combined export is complete in results/processed/final-evidence-20260930.json
+and reviewed in results/processed/final-evidence-review-20260930.json.
 
 After a terminal, committed snapshot, create and verify the Git bundle before
 archive inventory. The byte-preserving restoration command is:

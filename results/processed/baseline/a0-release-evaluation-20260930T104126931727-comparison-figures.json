@@ -1,0 +1,16 @@
+{
+  "generator_sha256": "19b62d29df8233fa9d7ccbec4ee67c5047ba6ece603c785eda383995f0392a8a",
+  "new_inference": false,
+  "outputs": [
+    {
+      "path": "results/figures/a0-release-evaluation-20260930T104126931727-comparison.png",
+      "sha256": "c0af05017fcfcbcbf781629cc68f0a005b6dc1db2376b9659c643fcfe330e5ba"
+    },
+    {
+      "path": "results/figures/a0-release-evaluation-20260930T104126931727-comparison.pdf",
+      "sha256": "b1513a2ddf24f10bd7389225bd2bafa9a36c36d0a521641dc94ddec1388aa375"
+    }
+  ],
+  "source_report": "results/processed/baseline/a0-release-evaluation-20260930T104126931727-comparison.json",
+  "source_report_sha256": "26ec158c25c87ad1e141dc1640a7cfafad10b4fef68f53f27f1dd406f78f27ed"
+}

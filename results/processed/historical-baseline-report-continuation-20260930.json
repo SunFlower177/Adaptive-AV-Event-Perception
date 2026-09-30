@@ -1,0 +1,40 @@
+{
+  "finished_utc": "2026-09-30T10:54:12.500813+00:00",
+  "fixed_run": "a0-fixed-reexport-20260930T105259579571",
+  "preserved_driver_failure_sha256": "264b7cf741584fa2e0a07754d3d3f5a4ac941bbdd8191d16bd84d2b12f6415e4",
+  "release_run": "a0-release-evaluation-20260930T104126931727",
+  "stages": [
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.report_historical_baseline",
+        "--release",
+        "a0-release-evaluation-20260930T104126931727",
+        "--fixed",
+        "a0-fixed-reexport-20260930T105259579571",
+        "--matrix",
+        "matrix-llp-test-20260929T231354821493"
+      ],
+      "exit_code": 0,
+      "log": "results/logs/historical-baseline-report-20260930.log",
+      "log_sha256": "045506a959d1dd16500ecc1128dd51075f3259858aade15ec293cf4fecbd91da",
+      "name": "historical-baseline-report"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.report_final_evidence",
+        "--historical-report",
+        "results/processed/baseline/a0-release-evaluation-20260930T104126931727-comparison.json"
+      ],
+      "exit_code": 0,
+      "log": "results/logs/final-evidence-consolidation-20260930.log",
+      "log_sha256": "5fe15d4dabc640e85f47ff73fd48de76df8b62da83947d3a60186b1afff3a17e",
+      "name": "final-evidence-consolidation"
+    }
+  ],
+  "started_utc": "2026-09-30T10:54:01.165112+00:00",
+  "status": "completed"
+}

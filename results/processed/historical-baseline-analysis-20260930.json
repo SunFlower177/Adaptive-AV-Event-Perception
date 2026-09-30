@@ -1,0 +1,15 @@
+{
+  "completed_export_log": "results\\logs\\historical-baseline-fixed-export-20260930.log",
+  "completed_export_log_sha256": "0fa9cb9ba64b05b58d5ea727b7af18a235044d78ee5e9f6e68e276bdb17aa8de",
+  "driver_error": "UnboundLocalError: augmented assignment to record inside stage() made record local; failed when recording child result after the export subprocess returned.",
+  "exit_code_limit": "Child exit code was not durably recorded before wrapper failure. Completed run/manifest/output hashes and success log verified; do not rerun.",
+  "failed_utc": "2026-09-30T10:53:34.965863+00:00",
+  "fixed_run": "a0-fixed-reexport-20260930T105259579571",
+  "fixed_run_sha256": "c8dcb4513aed2804b9deb51d6002e3a6e6ec67edeb8c96e6158aedd73bc71e7b",
+  "next": "Continue with historical report and evidence consolidation only, using this completed fixed run.",
+  "reexport_exit_code": null,
+  "release_run": "a0-release-evaluation-20260930T104126931727",
+  "stages": [],
+  "started_utc": "2026-09-30T10:52:58.465992+00:00",
+  "status": "driver_failed_after_completed_export"
+}

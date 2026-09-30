@@ -7,7 +7,7 @@ identities, guarded continuation and the latest eligible populations. Historical
 entries below preserve the sequence of decisions and may contain earlier counts.
 
 
-Status: active execution. Frozen LLP confirmation/test, raw continuous streaming and AVE transfer are complete and reviewed. No offline A1/A2/A3 superiority is established; raw A5 gains are largely retained by a static-threshold control. Representative LanguageBind confirmation is complete and reviewed; its A1 primary effect remains unresolved. Frozen mechanism and required A2 ablations are complete and reviewed; historical baseline test reproduction is running. See CURRENT_EXECUTION_STATUS.md.
+Status: active execution. Frozen LLP confirmation/test, raw continuous streaming and AVE transfer are complete and reviewed. No offline A1/A2/A3 superiority is established; raw A5 gains are largely retained by a static-threshold control. Representative LanguageBind confirmation is complete and reviewed; its A1 primary effect remains unresolved. Frozen mechanism and required A2 ablations are complete and reviewed; historical baseline test reproduction is complete; final synthesis/archive remain. See CURRENT_EXECUTION_STATUS.md.
 
 The accepted thread plan defines the science. `goal_objective.md` is the
 deadline-specific scope and takes precedence on priorities, budget and stopping
@@ -1084,3 +1084,26 @@ durable clip checkpoints pass. No partial quality review. Let it finish, gate
 all artifacts, derive fixed audio from preserved parser outputs with no new
 encoder, then execute the frozen historical discrepancy report. If interrupted,
 validate and resume this exact run; do not restart completed clips.
+
+## 30 September: historical test and consolidated evidence reviewed
+
+Historical a0-release-evaluation-20260930T104126931727 and fixed re-export
+a0-fixed-reexport-20260930T105259579571 are complete on the same947 test sources.
+All raw/child/source identities and all37,880 saved per-clip metric values pass.
+Audio correction raises Type by3.05593pp [2.28248,3.79460], an engineering effect.
+Matched segment versus fixed Type remains unresolved, with lower joint scores.
+Candidate-relative normalization has unresolved Type and mixed head effects.
+No research setting is changed or promoted.
+
+The complete 18 held-out contrasts, 18 raw-stream contrasts, seven A2 factors
+and all30 historical engineering contrasts are consolidated without new
+inference/statistics. Historical and combined PNGs reviewed/PDFs saved.
+Global integrity:112 terminal records/13,174 child files, zero errors/orphans;
+66 legacy limitations remain. Fixed-export wrapper failure retained; completed
+export was verified and not repeated, child exit code unknown. Reports exit0.
+
+Reviews: results/processed/historical-baseline-review-20260930.json and
+results/processed/final-evidence-review-20260930.json.
+Next P0: coherent final thesis/report synthesis, complete reproduction index,
+exact-byte archive, restoration/relocation and17-criterion completion audit.
+No new robustness/streaming/transfer/ablation inference is required.

@@ -1,0 +1,18 @@
+{
+  "all_raw_outputs_timings_and_original_audio_reconcile": true,
+  "audit_source_sha256": "9a2b6db6b79d0161f64c5afe43fd2897dcdb561957be71724d8363a183945f55",
+  "clip_artifacts_and_random_state_records_verified": 947,
+  "clips": 947,
+  "launch_receipt_sha256": "63470a69dbcb73912c36ba802a0e8ee4be6b344d2b0acff6ec79753b115b3d43",
+  "matched_matrix_population_and_checkpoints_equal": true,
+  "new_inference": false,
+  "next": "Derive fixed audio once from saved outputs; generate frozen engineering report",
+  "protocol_sha256": "eedb939cbb4195dc24c3b777f3c450ae815cc6405037b15363c7e2f53b5d548e",
+  "quality_values_displayed": false,
+  "recorded_utc": "2026-09-30T10:51:59.332362+00:00",
+  "run_id": "a0-release-evaluation-20260930T104126931727",
+  "run_sha256": "f53a6a24f670d1524936f7cb46bb3a36dc7454d9be8a3bd69506d7a7c2dbd73b",
+  "source_archive_sha256": "2b425bffb82399ae727c56b0a5120bc1c790b0237d73f95672eb78694d18c66b",
+  "source_semantics_unchanged": true,
+  "status": "passed"
+}

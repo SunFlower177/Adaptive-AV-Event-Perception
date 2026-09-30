@@ -2225,3 +2225,26 @@ Historical947 baseline preflight passes with no encoder inference.
 Next: original whole-video A0-release on the same 947 annotation-valid test
 sources, exact A0-fixed re-export, and frozen engineering comparison report.
 The original reader-import failure/log is preserved; no output was modified.
+
+## 30 September: historical test and consolidated evidence reviewed
+
+Historical a0-release-evaluation-20260930T104126931727 and fixed re-export
+a0-fixed-reexport-20260930T105259579571 are complete on the same947 test sources.
+All raw/child/source identities and all37,880 saved per-clip metric values pass.
+Audio correction raises Type by3.05593pp [2.28248,3.79460], an engineering effect.
+Matched segment versus fixed Type remains unresolved, with lower joint scores.
+Candidate-relative normalization has unresolved Type and mixed head effects.
+No research setting is changed or promoted.
+
+The complete 18 held-out contrasts, 18 raw-stream contrasts, seven A2 factors
+and all30 historical engineering contrasts are consolidated without new
+inference/statistics. Historical and combined PNGs reviewed/PDFs saved.
+Global integrity:112 terminal records/13,174 child files, zero errors/orphans;
+66 legacy limitations remain. Fixed-export wrapper failure retained; completed
+export was verified and not repeated, child exit code unknown. Reports exit0.
+
+Reviews: results/processed/historical-baseline-review-20260930.json and
+results/processed/final-evidence-review-20260930.json.
+Next P0: coherent final thesis/report synthesis, complete reproduction index,
+exact-byte archive, restoration/relocation and17-criterion completion audit.
+No new robustness/streaming/transfer/ablation inference is required.

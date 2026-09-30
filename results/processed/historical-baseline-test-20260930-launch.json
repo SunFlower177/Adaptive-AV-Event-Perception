@@ -11,12 +11,15 @@
     "--purpose",
     "evaluation"
   ],
+  "exit_code": 0,
+  "finished_utc": "2026-09-30T10:51:32.854619+00:00",
   "log": "results/logs/historical-baseline-test-20260930.log",
+  "log_sha256": "07d37a75400a15918cfea6a35a552d87187d1cc02496e2b99d9b025d55ff4313",
   "preflight_sha256": "82ec7f3969d32f9723119cb202495d59a8efc4f6ed3a08a33c8365734d445235",
   "protocol_sha256": "eedb939cbb4195dc24c3b777f3c450ae815cc6405037b15363c7e2f53b5d548e",
   "scope": "947 annotation-valid LLP test sources, original whole-video A0-release once. No partial quality review. Derive A0-fixed from saved raw parser audio with no encoder rerun.",
   "source_commit": "7c6ad0397e994c7848b3c21fe0700c35199a97da",
   "started_utc": "2026-09-30T10:41:22.775847+00:00",
-  "status": "running",
+  "status": "completed",
   "worker_pid": 18264
 }

@@ -3,10 +3,12 @@
 Baseline/component/causal development selection is complete and immutable.
 The full frozen LLP confirmation matrices are complete. Offline confirmation
 does not establish A1/A2/A3 gains, and cached causal A5 underperforms A4.
-Independent LLP test, AVE transfer, representative LanguageBind, continuous
-latency/recovery and final hypothesis adjudication remain incomplete. Preserve
-these negative/inconclusive findings without treating unresolved signs as
-equivalence or noninferiority.
+Independent LLP test, AVE, representative LanguageBind, continuous latency/recovery,
+frozen mechanism, required A2 factors and historical baseline reproduction are
+now complete and reviewed. No offline extension is promoted; synthetic continuous
+A5 gains are mostly retained by static thresholds. Final synthesis/archive remain.
+Preserve negative/unresolved findings without treating zero-containing intervals
+as equivalence or noninferiority.
 
 The operational environment is a Blackwell-compatible port, not the original
 PyTorch/CUDA environment. Missing and changed YouTube media prevent assuming
