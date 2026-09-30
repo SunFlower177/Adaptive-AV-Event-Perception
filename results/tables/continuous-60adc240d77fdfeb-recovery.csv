@@ -1,0 +1,13 @@
+bootstrap_samples,candidate,candidate_mean,ci95_high,ci95_low,cluster_unit,head,mean_difference,metric,n_pairs,reference,reference_mean,seed
+2000,A5,0.0,-0.890625,-1.8334635416666667,"complete stream group, with order/seed averaging before paired resampling",audio,-1.34375,changed_class_bins,32,A4,1.34375,42
+2000,A5,4.018990772302858e-09,-0.005270004875163237,-0.00673373173147787,"complete stream group, with order/seed averaging before paired resampling",audio,-0.005977935695952043,threshold_mean_absolute_displacement,32,A4,0.005977939714942815,42
+2000,A5,1.0,0.390625,0.16666666666666669,"complete stream group, with order/seed averaging before paired resampling",audio,0.2760416666666667,decision_recovered_within_horizon,32,A4,0.7239583333333333,42
+2000,A5,1.0,1.0,1.0,"complete stream group, with order/seed averaging before paired resampling",audio,1.0,threshold_recovered_within_horizon,32,A4,0.0,42
+2000,A5,0.3125,-0.671875,-1.609765625,"complete stream group, with order/seed averaging before paired resampling",video,-1.109375,changed_class_bins,32,A4,1.421875,42
+2000,A5,0.00046970382315490716,-0.004178510456981762,-0.005679177176562191,"complete stream group, with order/seed averaging before paired resampling",video,-0.0048887839907257235,threshold_mean_absolute_displacement,32,A4,0.005358487813880632,42
+2000,A5,1.0,0.203125,0.046875,"complete stream group, with order/seed averaging before paired resampling",video,0.125,decision_recovered_within_horizon,32,A4,0.875,42
+2000,A5,0.3125,0.42226562499999787,0.203125,"complete stream group, with order/seed averaging before paired resampling",video,0.3125,threshold_recovered_within_horizon,32,A4,0.0,42
+2000,A5,0.09375,-0.8488281250000006,-1.6354166666666667,"complete stream group, with order/seed averaging before paired resampling",combined,-1.2395833333333335,changed_class_bins,32,A4,1.3333333333333335,42
+2000,A5,0.00010044648505235613,-0.004684833951553134,-0.006949411878723219,"complete stream group, with order/seed averaging before paired resampling",combined,-0.005695818878187289,threshold_mean_absolute_displacement,32,A4,0.005796265363239645,42
+2000,A5,1.0,0.296875,0.140625,"complete stream group, with order/seed averaging before paired resampling",combined,0.21875,decision_recovered_within_horizon,32,A4,0.78125,42
+2000,A5,0.984375,1.0,0.953125,"complete stream group, with order/seed averaging before paired resampling",combined,0.984375,threshold_recovered_within_horizon,32,A4,0.0,42

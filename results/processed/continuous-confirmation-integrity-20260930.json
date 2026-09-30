@@ -1,0 +1,201 @@
+{
+  "clips": 320,
+  "complete_protocol": true,
+  "component_timing_records": 102400,
+  "copied_files_byte_identical": true,
+  "copied_parent": "continuous-evaluation-20260930T054156901648",
+  "copied_progress_list_lengths": {
+    "model_load_attempts": 1,
+    "per_clip": 280,
+    "per_stream": 28,
+    "replay_wall_timings": 700,
+    "source_open_timings": 70,
+    "stream_artifacts": 7,
+    "timings": 2800,
+    "transition_events": 1204,
+    "transition_summaries": 84
+  },
+  "copied_streams": 7,
+  "emissions": 25600,
+  "global_integrity": {
+    "checked_child_files": 11458,
+    "errors": [],
+    "legacy_without_output_hashes": 66,
+    "path": "results/processed/artifact_integrity.json",
+    "sha256": "8fb74756e094d3c1b0d90d59e368eb2514d56de2886c233c1b43cbf5d19f4f20",
+    "terminal_records": 95,
+    "unmanifested_runs": []
+  },
+  "groups": 32,
+  "limitations": [
+    "Synthetic concatenations, not natural long-video generalization",
+    "First seven forward clean streams preserve their original measured timings; initialization across two attempts is explicit",
+    "No later completed experiment was rerun"
+  ],
+  "prior_integrity_sha256": "1c6ef50e6d6e964d42e3e2693d2f1651b0a6057e487449c0445ef221083dabbe",
+  "prior_integrity_snapshot": "results/processed/integrity/artifact-integrity-before-continuous-20260930.json",
+  "quality_reviewed_at_gate": false,
+  "queue": "results/processed/queues/queue-20260930T054840150733.json",
+  "queue_receipt": "results/processed/continuous-confirmation-resume-queue-20260930-launch.json",
+  "queue_receipt_sha256": "7461291387356195fd88f1426018a6cfe08f9d32c9eca2e1737584fe00bd6005",
+  "queue_sha256": "3132b6b5415455b66c7e1b3e039c8d0d64267ac91934cf32e87e2028845706ea",
+  "recorded_utc": "2026-09-30T06:03:33.144495+00:00",
+  "replay_wall_timing_records": 25600,
+  "runs": [
+    {
+      "clips": 320,
+      "order": "forward",
+      "output_sha256": {
+        "config.json": "12a33f304bd28a7107efafd75e8fc1808f1f6c63a73b6fa479fd353469113599",
+        "diagnostics.json": "ad3758f36e1bf8d2716c824bf70c552d5e14c648f0cdbb9d8863ed3e39c8f84f",
+        "metrics.json": "7b8f6b131f9a95c3d4f71046e15e40fd51a63f3aff904ac736243e752d59883c",
+        "population.json": "d87419d692b5d555ca071caf809f5281155df6c291e0ad20a55be310d41ea37d",
+        "predictions.json": "8f4fc5e1cd64967f31270f5e336e0e6f4af1333a58612d752acb1b45cd1150c1",
+        "stderr.log": "a31efb387aceced23e9cd143eeed7a973f8373aab169124cff2b82aa0d187f24",
+        "stdout.log": "e56e24c802cf8b89565d7e513c5b9fedaef7817a8361ce6638afb8e45cd114e0"
+      },
+      "profile": "clean",
+      "run_id": "continuous-evaluation-20260930T054843355823",
+      "run_sha256": "51cddfc1dc12678fa8ddd95bd1001265b9def519b1619588012c4d34031d062c",
+      "seed": 13,
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "streams": 32
+    },
+    {
+      "clips": 320,
+      "order": "reverse",
+      "output_sha256": {
+        "config.json": "bc82d9f3e52ebf7f6ac5e0128c8f42a19c0da3d257fe5da26bfb9d248e5aa8ab",
+        "diagnostics.json": "e33784bd805f0d752f7a2017893dac96c3f59f7d275e63d0965e1307d81600bc",
+        "metrics.json": "0a028b2c370f80e8a946085a064e2d365442af14d8f7e4446dec5ebfc50e0c40",
+        "population.json": "d87419d692b5d555ca071caf809f5281155df6c291e0ad20a55be310d41ea37d",
+        "predictions.json": "3657b12357c16011976323e0f589d2108357952f90ad0d0ec8c10ec90a155c22",
+        "stderr.log": "a31efb387aceced23e9cd143eeed7a973f8373aab169124cff2b82aa0d187f24",
+        "stdout.log": "e8872cbe84b321f4df3b44015a007d54cf8b3fbe0f75445fd04d3c12a3140f16"
+      },
+      "profile": "clean",
+      "run_id": "continuous-evaluation-20260930T055003951653",
+      "run_sha256": "82e5c76e7400ef86e1712e9a5db2b63b9f594b921aa0148832a021dcf6565db7",
+      "seed": 13,
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "streams": 32
+    },
+    {
+      "clips": 320,
+      "order": "forward",
+      "output_sha256": {
+        "config.json": "7ad28a8d5619a90441a391990cd7942593bfdd6854838a0487337996a93c28ac",
+        "diagnostics.json": "1c8b8ef7ce46100f8e1aba52cf26e0adad7df6307e926f707cc4079bb525c384",
+        "metrics.json": "1a2fdf8da7d000045935e2e8f5b4fbf89c60b3e1b36c1158e97d1815300bbd7f",
+        "population.json": "d87419d692b5d555ca071caf809f5281155df6c291e0ad20a55be310d41ea37d",
+        "predictions.json": "12fd598486b19be542a71c2b20f7b3dab582e60d8d13d34f964dffcec69aa007",
+        "stderr.log": "a31efb387aceced23e9cd143eeed7a973f8373aab169124cff2b82aa0d187f24",
+        "stdout.log": "fe9196875310a6cba8e1332dd585510c1702fafefc1bc58cf0ee6017e3310e26"
+      },
+      "profile": "staged_noise_blur",
+      "run_id": "continuous-evaluation-20260930T055142375113",
+      "run_sha256": "d48513a5bdd7a3ef07abed7b0ffcb83d23ab15abc210593b608ccaea3b9c30d4",
+      "seed": 13,
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "streams": 32
+    },
+    {
+      "clips": 320,
+      "order": "reverse",
+      "output_sha256": {
+        "config.json": "fde5849efb609f6352e9a4093bc59a6ec2f6253c3fbee6335610b475d0c6d11f",
+        "diagnostics.json": "e876a548ca18b2a9a87ddbd7567dd0543735631fdf821457f9ee3f4d5ac1b5e9",
+        "metrics.json": "4b139ed4be9a97965916f72c641ae51d998da3e3cae3b1602c8665b9d854d8fb",
+        "population.json": "d87419d692b5d555ca071caf809f5281155df6c291e0ad20a55be310d41ea37d",
+        "predictions.json": "fddbe34e45aa01e0d1f4492ed6f04f6cbe57d9e773a42fe78171ff9decb74ea0",
+        "stderr.log": "a31efb387aceced23e9cd143eeed7a973f8373aab169124cff2b82aa0d187f24",
+        "stdout.log": "f1338ef5d44e7c8fe01148c52734c3907957cebeb5fe9fa381fcbc3ece256414"
+      },
+      "profile": "staged_noise_blur",
+      "run_id": "continuous-evaluation-20260930T055324723376",
+      "run_sha256": "c5af77c5a28024412a480ed385cadb6fb85e9050331b48883a62902ecfaad7ac",
+      "seed": 13,
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "streams": 32
+    },
+    {
+      "clips": 320,
+      "order": "forward",
+      "output_sha256": {
+        "config.json": "79e0afb8e503508be347c4df6cb69b5ca99070ba787aa474d61a7d71943d1dd2",
+        "diagnostics.json": "e3b0726006a34e4ea4d700a0eefb820dbb01317e46cefac94d1dd96eb28b848b",
+        "metrics.json": "39b0541398929f8a03790af4b69a67afc1e242c7bd8ba81c2ea613933ca21a5f",
+        "population.json": "d87419d692b5d555ca071caf809f5281155df6c291e0ad20a55be310d41ea37d",
+        "predictions.json": "7da00b7859d0ba54fdeb31e1a1a5c1a1ffa07b3a1dfbca32b9330ac864082a95",
+        "stderr.log": "a31efb387aceced23e9cd143eeed7a973f8373aab169124cff2b82aa0d187f24",
+        "stdout.log": "18e82b97575340a406b324d17e8110e2ae96e90bd45d4e45797d647184efda85"
+      },
+      "profile": "staged_noise_blur",
+      "run_id": "continuous-evaluation-20260930T055506255083",
+      "run_sha256": "ca0aee9ea71f85010b075090bc67debe76a02032a53fb9fea52a9ed9f77ac488",
+      "seed": 37,
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "streams": 32
+    },
+    {
+      "clips": 320,
+      "order": "reverse",
+      "output_sha256": {
+        "config.json": "d5c977933a75998cadd145a8b8b04c87e97f9299a8eeda1f9621fa8b2d954ab7",
+        "diagnostics.json": "eb9f0114600acc81616760ccf104a51fc5e63efa2b354ec86305b28031d5ca7f",
+        "metrics.json": "c4178549cd572322c704f9e119b5aa6a7530598fe260f089229865166ac105a8",
+        "population.json": "d87419d692b5d555ca071caf809f5281155df6c291e0ad20a55be310d41ea37d",
+        "predictions.json": "34793e9eb4f62058412c77deb1507f4ca2e57a1cb7b0b4fa7c3f3e669cd66b3d",
+        "stderr.log": "a31efb387aceced23e9cd143eeed7a973f8373aab169124cff2b82aa0d187f24",
+        "stdout.log": "5d6cd174a9d578843654e21ef2a76aa085a96578fde9da7ac5201eff46d2240f"
+      },
+      "profile": "staged_noise_blur",
+      "run_id": "continuous-evaluation-20260930T055648804227",
+      "run_sha256": "9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375",
+      "seed": 37,
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "streams": 32
+    },
+    {
+      "clips": 320,
+      "order": "forward",
+      "output_sha256": {
+        "config.json": "5ab5a41f09326956a716a47f212a278b4b28e433d98a238b43ef4843ddf3e234",
+        "diagnostics.json": "d153f49ad4fb0dd9958f4b46310abf6cab3a906ec52d45142bc23b1020a61e09",
+        "metrics.json": "58b514e05f99a7f773524dfe9ab5d14ade7bf8d4e150a6763a2ca8b2405027ba",
+        "population.json": "d87419d692b5d555ca071caf809f5281155df6c291e0ad20a55be310d41ea37d",
+        "predictions.json": "9347f42a60cb4a9ed3acfa36683d34fbf52fed6ca04817e4a3bfb0081ca715e0",
+        "stderr.log": "a31efb387aceced23e9cd143eeed7a973f8373aab169124cff2b82aa0d187f24",
+        "stdout.log": "839f307caf982df85c5d90e5137fc62abc5df77849240c1f35e20ee674b4c886"
+      },
+      "profile": "staged_noise_blur",
+      "run_id": "continuous-evaluation-20260930T055831044547",
+      "run_sha256": "be419d807a54bb2dc1b20e1fac597e10d7969efe07b528f513330972034c3076",
+      "seed": 73,
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "streams": 32
+    },
+    {
+      "clips": 320,
+      "order": "reverse",
+      "output_sha256": {
+        "config.json": "d49830fd22ff9e1d90939a2bc5fe0521def13bfeeb3e1d3e427dc20d85c68240",
+        "diagnostics.json": "1eb51a41ff08c14a2cc83440e8f7d49607975d6496e231d6d3044e475a36679d",
+        "metrics.json": "3b6400014de6e09eed59433563143b7846cbdd883f311fc4835ef91bfc00b154",
+        "population.json": "d87419d692b5d555ca071caf809f5281155df6c291e0ad20a55be310d41ea37d",
+        "predictions.json": "880dcbd83d4ea4cb84acecf897024810902c9ea74cc0ffa38065d0dda880f3b0",
+        "stderr.log": "a31efb387aceced23e9cd143eeed7a973f8373aab169124cff2b82aa0d187f24",
+        "stdout.log": "df22de7744a4108c4561680d40cbc80c842ffd4030932c7069f9f7ca6883c6a8"
+      },
+      "profile": "staged_noise_blur",
+      "run_id": "continuous-evaluation-20260930T060013336998",
+      "run_sha256": "0270a70738d4488b781a8c1576887f4b61fcd928c2baed4c5cfdd69ead9f4bc8",
+      "seed": 73,
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "streams": 32
+    }
+  ],
+  "source_open_records": 2560,
+  "source_semantic_hashes_unchanged": true,
+  "verified_stream_files": 256
+}

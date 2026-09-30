@@ -1,0 +1,110 @@
+{
+  "declared_utc": "2026-09-30T06:07:18.434461+00:00",
+  "inputs_sha256": {
+    "results/raw/continuous-evaluation-20260930T054843355823/run.json": "51cddfc1dc12678fa8ddd95bd1001265b9def519b1619588012c4d34031d062c",
+    "results/raw/continuous-evaluation-20260930T055003951653/run.json": "82e5c76e7400ef86e1712e9a5db2b63b9f594b921aa0148832a021dcf6565db7",
+    "results/raw/continuous-evaluation-20260930T055142375113/run.json": "d48513a5bdd7a3ef07abed7b0ffcb83d23ab15abc210593b608ccaea3b9c30d4",
+    "results/raw/continuous-evaluation-20260930T055324723376/run.json": "c5af77c5a28024412a480ed385cadb6fb85e9050331b48883a62902ecfaad7ac",
+    "results/raw/continuous-evaluation-20260930T055506255083/run.json": "ca0aee9ea71f85010b075090bc67debe76a02032a53fb9fea52a9ed9f77ac488",
+    "results/raw/continuous-evaluation-20260930T055648804227/run.json": "9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375",
+    "results/raw/continuous-evaluation-20260930T055831044547/run.json": "be419d807a54bb2dc1b20e1fac597e10d7969efe07b528f513330972034c3076",
+    "results/raw/continuous-evaluation-20260930T060013336998/run.json": "0270a70738d4488b781a8c1576887f4b61fcd928c2baed4c5cfdd69ead9f4bc8"
+  },
+  "max_wait_hours": 1,
+  "post_queue": "Require eight completed child runs, then research.report_stream_ablations --runs with all child IDs; no partial quality review",
+  "scientific_protocol": "configs/ablation_annotation_valid_protocol.json",
+  "scientific_protocol_sha256": "88e558a99beb7148d9cee9b3ffb160eac3383f136e3c07d0e53f403649bb6a44",
+  "scope": "Required six fixed stream controls on all eight completed raw-prefix parents; A4/A5 anchor outputs copied, no encoders, no tuning, no new latency claims",
+  "source_sha256": {
+    "research/artifacts.py": "ca1311db15b827e3b659dc784dc21c841f04b5d3876ae1ec914bcd1264f701f7",
+    "research/followup_queue.py": "3446b56a59c78299d4ae6ce8e73f93c22d79d701297b1d34fe43e29095194fb7",
+    "research/report_stream_ablations.py": "c0feda968247d6a89ab19a9fb5f61c1c68081a81ab4f763a98af9577ff174b50",
+    "research/stream_ablations.py": "1d328e38f8f3c4bd17157e7750022a411331598765a02c6c1b6aed9baf0f6916",
+    "research/stream_records.py": "9c2492b5c0ab7d4f3373d2cbd47b551e450e5851e1a8332decee3c3d7c4bbb1f",
+    "research/streaming.py": "a063f3298e322125ba8d91bb4787b3e953cc0284910611d0d002fedd65024a39",
+    "research/transition_metrics.py": "6a529ace99be4457174c688d38f5cbb868aea92bde3044984be51ea66e30ae59"
+  },
+  "stages": [
+    {
+      "args": [
+        "--parent-run",
+        "continuous-evaluation-20260930T054843355823",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "expectation": "completed_run",
+      "module": "research.stream_ablations"
+    },
+    {
+      "args": [
+        "--parent-run",
+        "continuous-evaluation-20260930T055003951653",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "expectation": "completed_run",
+      "module": "research.stream_ablations"
+    },
+    {
+      "args": [
+        "--parent-run",
+        "continuous-evaluation-20260930T055142375113",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "expectation": "completed_run",
+      "module": "research.stream_ablations"
+    },
+    {
+      "args": [
+        "--parent-run",
+        "continuous-evaluation-20260930T055324723376",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "expectation": "completed_run",
+      "module": "research.stream_ablations"
+    },
+    {
+      "args": [
+        "--parent-run",
+        "continuous-evaluation-20260930T055506255083",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "expectation": "completed_run",
+      "module": "research.stream_ablations"
+    },
+    {
+      "args": [
+        "--parent-run",
+        "continuous-evaluation-20260930T055648804227",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "expectation": "completed_run",
+      "module": "research.stream_ablations"
+    },
+    {
+      "args": [
+        "--parent-run",
+        "continuous-evaluation-20260930T055831044547",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "expectation": "completed_run",
+      "module": "research.stream_ablations"
+    },
+    {
+      "args": [
+        "--parent-run",
+        "continuous-evaluation-20260930T060013336998",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "expectation": "completed_run",
+      "module": "research.stream_ablations"
+    }
+  ],
+  "wait_for_run": "continuous-evaluation-20260930T060013336998"
+}

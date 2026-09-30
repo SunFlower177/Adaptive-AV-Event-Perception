@@ -1,0 +1,40 @@
+D:\PythonProgram\AV2A-main\.venv\lib\site-packages\torchvision\transforms\_functional_video.py:6: UserWarning: The 'torchvision.transforms._functional_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms.functional' module instead.
+  warnings.warn(
+D:\PythonProgram\AV2A-main\.venv\lib\site-packages\torchvision\transforms\_transforms_video.py:22: UserWarning: The 'torchvision.transforms._transforms_video' module is deprecated since 0.12 and will be removed in the future. Please use the 'torchvision.transforms' module instead.
+  warnings.warn(
+D:\PythonProgram\AV2A-main\languagebind\languagebindmodel\languagebind\audio\processing_audio.py:17: UserWarning: torchaudio._backend.set_audio_backend has been deprecated. With dispatcher enabled, this function is no-op. You can remove the function call.
+  torchaudio.set_audio_backend("soundfile")
+D:\PythonProgram\AV2A-main\.venv\lib\site-packages\huggingface_hub\file_download.py:1150: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+D:\PythonProgram\AV2A-main\.venv\lib\site-packages\torch\functional.py:554: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\TensorShape.cpp:4316.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+D:\PythonProgram\AV2A-main\.venv\lib\site-packages\huggingface_hub\file_download.py:1150: FutureWarning: `resume_download` is deprecated and will be removed in version 1.0.0. Downloads always resume when possible. If you want to force a new download, use `force_download=True`.
+  warnings.warn(
+Load the specified checkpoint D:\PythonProgram\AV2A-main\.cache\huggingface\hub\models--lukewys--laion_clap\snapshots\b3708341862f581175dba5c356a4ebf74a9b6651\630k-audioset-best.pt from users.
+Load Checkpoint...
+{"stream_id": "confirmation-007", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-008", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-009", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-010", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-011", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-012", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-013", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-014", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-015", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-016", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-017", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-018", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-019", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-020", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-021", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-022", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-023", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-024", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-025", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-026", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-027", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-028", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-029", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-030", "status": "completed", "emissions": 100}
+{"stream_id": "confirmation-031", "status": "completed", "emissions": 100}
+{"run_id": "continuous-evaluation-20260930T054843355823", "status": "completed", "streams": 32}

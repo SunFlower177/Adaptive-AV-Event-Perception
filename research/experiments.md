@@ -1674,3 +1674,40 @@ check, launch:
 Do not restart the original queue. The failed journal and all results remain
 preserved. Review all eight completed runs together, then generate the complete
 stream report and required saved-prefix controls. P0 and October 31 remain.
+
+## 30 September: complete raw streaming block; required simpler controls next
+
+All eight declared confirmation runs completed: 32 groups, 320 unique clips,
+256 stream files and 25,600 emissions. The seven recovered streams and all
+copied timings are identical to their preserved parent. Complete-block integrity
+passes 95 terminal records and 11,458 child files, with no errors/unmanifested
+runs; the 66 legacy hash limitations remain. The previous integrity report is
+preserved as an immutable copy. Gate:
+results/processed/continuous-confirmation-integrity-20260930.json.
+
+The complete report is results/processed/streaming/continuous-60adc240d77fdfeb.json.
+The predeclared staged-profile original clip Type@segment contrast is
+A5 minus A4 = +10.58842 percentage points
+[pointwise paired 95% CI +9.43079, +11.96879],
+using 32 stream groups and averaging order/seed replicates before
+bootstrap. This supports the A5-versus-A4 contrast in this synthetic continuous
+setting; it does not reverse the negative isolated-clip result, establish
+natural long-video generalization or identify which proposed component is
+necessary. Oracle resets strongly improve A4, consistent with a state-carryover
+problem; they reset both candidate and threshold state, so they do not isolate
+history error by themselves. Full latency/recovery review remains in progress.
+The generated PNG was inspected and is readable; PDF and all tables are saved.
+
+The six predeclared streaming controls (W=4/16 for A4 and A5; fixed fusion and
+static threshold for A5) are now the next required analysis. Every one of the
+eight parent-specific preflights passes 32 groups, two copied anchors and six
+new CPU controls. No encoder inference is required. The existing queue accepts
+research.stream_ablations; its regression test passes. Launch after input/source
+identity guards:
+
+    .venv/Scripts/python.exe -m research.followup_queue --spec configs/stream_ablation_queue_20260930.json
+
+After eight successful stages, run research.report_stream_ablations --runs with
+the eight child IDs, without inspecting partial quality. Keep all settings
+fixed. These controls decide whether the complex A5 is needed or a simpler
+threshold/fusion rule explains the gain. Other P0 tasks and October 31 remain.
