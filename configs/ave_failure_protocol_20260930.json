@@ -1,0 +1,20 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.illustrate_ave_transfer",
+    "--run-id",
+    "matrix-ave-test-20260930T063934423413"
+  ],
+  "metric_convention_diagnostic": "All evaluated groups/cells: per-clip canonical minus historical first-event accuracy; no causal attribution of this combined target/decoder difference",
+  "paired_counts": "All three cells: A1 versus A0-segment, A2 versus static, A3 versus A1; canonical changed labels, gained/lost correct bins and wrong-to-wrong changes",
+  "parent_run": "matrix-ave-test-20260930T063934423413",
+  "plot_selection": "Clean A1-versus-A0 and A2-versus-static largest positive/negative canonical-accuracy clip changes, nonempty joint targets, clip-ID ties; no zero change cases invented",
+  "recorded_utc": "2026-09-30T07:07:02.443977+00:00",
+  "scope": "No encoder/detector inference, new statistical test or setting selection; AVE audio/visual outputs share joint-event targets",
+  "source_sha256": {
+    "research/illustrate_ave_transfer.py": "a54f42ea544f71d387a6317da907eac384dd8539f3a32fc1914a132b3c158742"
+  },
+  "status": "Declared while AVE was running, before whole-block quality review; descriptive analysis",
+  "verification": "Complete terminal parent/output/child identities and exact per-head accuracy/segment-F1/event-F1 reconstruction from saved canonical decisions"
+}

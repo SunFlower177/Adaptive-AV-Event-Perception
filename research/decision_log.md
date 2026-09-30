@@ -2144,3 +2144,14 @@ selected-class decisions pass. Four PNGs were visually inspected and four PDFs
 saved. [Failure analysis](failure_analysis.md) gives the exact cases and
 selection rule; [review](../results/processed/continuous-failure-review-20260930.json)
 indexes artifacts. No encoder/detector rerun or setting change occurred.
+
+## 30 September: AVE saved-decoding diagnostic rule declared
+
+While the three-cell transfer was still running and before its quality review,
+recorded configs/ave_failure_protocol_20260930.json. On the complete run, count
+canonical gained/lost correct bins for A1/A0, A2/static and A3/A1; illustrate
+the largest clean signed changes for the first two pairs, with nonempty joint
+targets and clip-ID ties. Inspect canonical-versus-historical metric differences
+for every group/cell. This is descriptive, with no new confirmatory endpoint
+or setting selection. Saved canonical decisions must reconstruct all per-head
+accuracy/segment-F1/event-F1 records. Do not review partial transfer quality.
