@@ -1518,3 +1518,26 @@ Audit: results/processed/test-progress-integrity-20260930-cell27.json.
 No quality values were inspected. The same worker continues with the final
 cell, audio_shift_plus1-seed13. This cell, full test reports, cached causal
 evaluation and final integrity check remain incomplete.
+
+
+## 2026-09-30: full offline test matrix completed and verified
+
+matrix-llp-test-20260929T231354821493 completed all 28 cells, 947 clips
+and 11 frozen groups: 308 trial-cell results. All 616 trial files and fourteen
+current-run encoded-cell files match their indexed hashes. The feature index
+covers 26,516 clip/cell records; all 947 final-cell segment-cache hashes pass.
+The reconstructed prior 27-cell progress matches its recorded SHA-256.
+Earlier result entries, source archive and all 11 frozen semantic hashes are
+unchanged. The terminal record matches the manifest, all eight terminal output
+hashes pass, and the final trial index equals the progress index.
+
+Audit: results/processed/test-progress-integrity-20260930-cell28.json.
+Original interrupted histories, completed cells and recovered caches remain
+preserved. Resumed runtime is not a live-latency measurement.
+
+The driver completed primary, duration, shift-boundary and reliability reports
+and started cached causal test matrix-causal-test-20260930T050419445614,
+without new encoder inference. Its report and final integrity stage remain
+pending. No test quality was inspected. Review the whole block before the
+unchanged fixed CPU failure protocol, then raw continuous latency/recovery.
+No frozen setting, hypothesis, case-selection rule or P0 scope changed.

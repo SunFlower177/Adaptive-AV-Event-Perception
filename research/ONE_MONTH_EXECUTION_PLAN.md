@@ -611,3 +611,20 @@ cell reuse and unchanged frozen settings. Finish the full test/report block
 before raw streaming, transfer, mechanism and required ablations. The October 31
 deadline, P0/P1/P2 order and no-partial-test-review rule remain unchanged.
 See CURRENT_EXECUTION_STATUS.md and the dated recovery evidence.
+
+
+## 30 September: full offline test saved; cached causal block running
+
+The frozen independent offline test completed all 28 cells on 947 clips and
+11 groups. The complete-matrix audit verifies 308 trial-cell results and
+preservation of previous cells; both interrupted histories remain intact.
+Primary, duration, shift-boundary and reliability reports were generated.
+Cached A4/A5 test evaluation is running with saved features; its report and
+global integrity check must finish before whole-block quality review.
+
+Then execute the fixed saved-output failure protocol before the raw continuous
+smoke and declared latency/recovery experiment. All remaining P0 transfer,
+mechanism, ablation, baseline-reproduction and final reporting/archive tasks
+remain required. The October 31 deadline and P0/P1/P2 policy are unchanged.
+No test quality was inspected and no method or setting was promoted.
+See CURRENT_EXECUTION_STATUS.md and the cell-28 integrity audit.

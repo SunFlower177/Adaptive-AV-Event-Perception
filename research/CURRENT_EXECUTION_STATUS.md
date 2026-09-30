@@ -1,17 +1,24 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T04:09:18.234001+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T05:07:00.900720+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
 ## Current workers and recovery
 
-The frozen test is live as matrix-llp-test-20260929T231354821493. Worker
-PID 13204 (launcher 10148) and driver PID 16668 (launcher 14784) run in tool
-session 60143. Journal:
+The frozen offline test matrix-llp-test-20260929T231354821493 is completed.
+Its encoder worker exited successfully. Driver PID 16668 (launcher 14784)
+remains live in tool session 60143. Journal:
 results/processed/queues/core-test-20260929T231217122280.json.
-Test log: results/logs/core-test-20260929T231217122280-2.log.
+Offline test log: results/logs/core-test-20260929T231217122280-2.log.
 Outer log: results/logs/core-test-continuation-20260930.log.
+
+Primary, 922-clip duration, temporal-shift and reliability reports completed
+successfully. Cached causal test matrix-causal-test-20260930T050419445614
+is now running under worker PID 10268 (launcher 1644), without encoder inference.
+Its log is results/logs/core-test-20260929T231217122280-8.log.
+The causal report and final global integrity check follow in the same driver.
+No test quality has been reviewed; wait for the entire block to complete.
 
 All 21 inherited cells (231 trial-cell results), 462 copied trial files,
 19,887 feature records and progress/metric index bytes match the interrupted
@@ -20,12 +27,13 @@ parent preserves 30 encoded-cell files; its parent preserves 12 earlier ones.
 Inherited-result verification:
 results/processed/resumption/test-resume-verification-20260930.json.
 
-Twenty-seven of 28 test cells are complete (297 trial-cell results);
-audio_shift_plus1-seed13 is running. All 594 trial files and the successor's
-twelve encoded-cell files pass their hashes. The feature index covers 25,569
-clip/cell records. All 947 new segment-cache hashes for the twenty-seventh cell
-pass; earlier progress/metric entries are unchanged.
-Latest audit: results/processed/test-progress-integrity-20260930-cell27.json.
+All 28 offline test cells are complete (308 trial-cell results, 947 clips,
+11 groups). All 616 trial files and the successor's fourteen encoded-cell files
+pass their hashes. The feature index covers 26,516 clip/cell records. All 947
+new segment-cache hashes for the final cell pass; earlier progress/metric entries
+are unchanged. The completed terminal record matches the manifest, all eight
+recorded terminal output hashes pass, and its final trial index matches progress.
+Latest audit: results/processed/test-progress-integrity-20260930-cell28.json.
 
 The previously recovered twenty-second cell reused 268 segment and 8,394
 interval caches, with retained hashes verified, and encoded 679 missing segment
@@ -222,10 +230,18 @@ The twenty-seventh cell (audio_shift_minus1-seed13) passes all artifact and
 947 new segment-cache hashes. Coverage is complete for 25,569 clip/cell
 records. Reconstructing the previous 26-cell progress bytes matches the prior
 SHA-256, confirming earlier index/metric entries are unchanged. Source archive
-and all 11 semantic hashes pass. Latest audit:
+and all 11 semantic hashes pass. Twenty-seventh-cell audit:
 results/processed/test-progress-integrity-20260930-cell27.json.
-The final temporal-shift cell, full test reports, cached causal evaluation
-and final integrity check remain incomplete.
+
+The final cell (audio_shift_plus1-seed13) passes all artifact and 947 new
+segment-cache hashes. Coverage is complete for 26,516 clip/cell records.
+Reconstructing the previous 27-cell progress bytes matches the prior SHA-256,
+confirming earlier index/metric entries are unchanged. Source archive and
+all 11 semantic hashes pass. The offline terminal manifest and eight output
+hashes also pass. Latest audit:
+results/processed/test-progress-integrity-20260930-cell28.json.
+The cached causal test, causal report, final global integrity check and
+complete-block quality review remain pending.
 
 No partial test quality was reviewed. Resumed runtime mixes cache and fresh work;
 the interrupted unflushed timings remain unknown and are not reconstructed.
@@ -395,7 +411,8 @@ was found invalid or rerun.
 
 ## Remaining P0 work
 
-1. Finish frozen 947-clip test and its existing reports/causal follow-ups.
+1. Finish cached causal test/report/integrity, review full frozen test evidence,
+   then execute the fixed CPU failure protocol before raw latency workloads.
 2. Raw continuous smoke and full declared latency/recovery protocol.
 3. AVE 402 clean/noise0/blur transfer; 394-clip source-disjoint sensitivity.
 4. Representative LanguageBind GPU compatibility/confirmation, timeboxed.
