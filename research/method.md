@@ -1,4 +1,6 @@
-# Method specification (implementation draft, 24 September 2026)
+# Method specification (historical implementation record)
+
+For the current equations, frozen settings and qualifications use [thesis_method.md](thesis_method.md). This file preserves earlier implementation decisions; its default settings do not supersede the immutable development freezes.
 
 This document describes implemented rules, not an established contribution.
 All encoders are frozen. Scalar validation is permitted; no encoder, gate or

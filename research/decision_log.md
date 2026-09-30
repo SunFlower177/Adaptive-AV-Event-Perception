@@ -2508,3 +2508,33 @@ results/processed/final-evidence-review-20260930.json.
 Next P0: coherent final thesis/report synthesis, complete reproduction index,
 exact-byte archive, restoration/relocation and17-criterion completion audit.
 No new robustness/streaming/transfer/ablation inference is required.
+
+## 30 September: scientific synthesis and complete source index
+
+The final report and Experiments chapter are consolidated into a coherent
+negative/conditional finding, with all headline comparison rows rendered from
+the reviewed reports. Earlier chronological drafts are preserved byte-for-byte.
+All54 main-chapter local links resolve. The novelty matrix now reflects complete
+mechanism, transfer and factor evidence; no full-method promotion is justified.
+
+The final reproduction index covers112 terminal runs,29 main completed runs,
+four queues,15 block reviews and352 derived tables/figures. Commands resolve
+to existing modules; no inference/statistical rerun occurred. A Windows path
+reader error in the initial index attempt was corrected; the failed log remains.
+
+All17 goal criteria were reconciled. Scientific evidence is complete within
+the approved scope; criterion15 and associated archival verification remain
+unproved. Next: committed safe snapshot, Git bundle, exact-byte archive,
+restoration/readback, relocated CPU verification and final completion audit.
+The ongoing archive-size collector is read-only preparation, not an experiment.
+
+## 30 September: archive capacity and frozen handoff boundary
+
+The read-only estimate completed:1,382,219 files,75,214,800,924 payload bytes
+before the final Git bundle/metadata. Archive plus restored payload is about
+150.43GB with830.49GB free; additional filesystem/ZIP overhead fits.
+All required scientific experiments are complete. No new encoder work is planned.
+Packaging progress is logged every10,000 files; no archived content is rewritten.
+The large embedded inventory is excluded from Git, with detached hashes retained.
+Scientific snapshot and subsequent archival verification have separate identities;
+the final closure must not claim an archive contains its own later receipts.

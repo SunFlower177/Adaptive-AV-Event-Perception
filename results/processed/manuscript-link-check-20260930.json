@@ -1,0 +1,15 @@
+{
+  "broken_links": [],
+  "files_sha256": {
+    "research/final_report.md": "cc70bf067021a7ca800513ab50e249bd4aac29c86a7b8ca84970007c71c8c445",
+    "research/thesis_experiments.md": "464f08684cf35a1ec121c506ed972a8a559334eac09362e604d4cbe71defe2f3",
+    "research/thesis_method.md": "0d52869fe0c3d6df8ccef202efd1fa2c59468018b283cfa26e66088241f5cb47"
+  },
+  "final_format_review": "Only terminal blank-line normalization since the reviewed generated content; all scientific rows unchanged.",
+  "handoff_wording_review": "Neutral archival-status references replace outdated source-indexing/pending prose; no scientific claim or numeric row changed.",
+  "initial_reader_correction": "Ignored indented/fenced equations after a naive regex interpreted clip-bound notation as Markdown links.",
+  "limits": "Local target existence; editorial scope and numerical provenance reviewed separately.",
+  "local_link_occurrences_checked": 54,
+  "review_updated_utc": "2026-09-30T11:28:57.085203+00:00",
+  "status": "passed"
+}

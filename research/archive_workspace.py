@@ -10,6 +10,11 @@ OMIT_PARTS={"__pycache__", ".git", ".pytest_cache"}
 OMIT_SUFFIXES={".pyc",".pyo",".tmp",".partial"}
 MANIFEST_MEMBER="ARCHIVE_MANIFEST.json"
 
+def progress(stage,completed,total=None):
+    if completed == 0 or completed % 10000 == 0 or completed == total:
+        print(json.dumps({"archive_stage":stage,"completed_files":completed,
+                          "total_files":total,"utc":dt.datetime.now(dt.timezone.utc).isoformat()}),flush=True)
+
 def safe_path(root,name):
     normalized=str(name).replace("\\","/")
     path=PurePosixPath(normalized)
@@ -96,12 +101,14 @@ def inventory(root,include_inputs=False,excluded=()):
     paths=collect_paths(root,include_inputs)
     for name in excluded:paths.pop(name,None)
     files=[]
-    for name,category in sorted(paths.items()):
+    progress("inventory",0,len(paths))
+    for index,(name,category) in enumerate(sorted(paths.items()),1):
         path=safe_path(root,name);before=path.stat()
         digest=sha256(path);after=path.stat()
         if (before.st_size,before.st_mtime_ns)!=(after.st_size,after.st_mtime_ns):
             raise ValueError("Input changed during inventory: "+name)
         files.append({"path":name,"bytes":after.st_size,"sha256":digest,"category":category})
+        progress("inventory",index,len(paths))
     terminal_guard(root)
     return {"schema_version":1,"created_utc":dt.datetime.now(dt.timezone.utc).isoformat(),
         "git_commit":output(["rev-parse","HEAD"]),"git_status":output(["status","--porcelain"]),
@@ -135,13 +142,15 @@ def verify_archive(path,expected_manifest=None):
             raise ValueError("Embedded inventory changed")
         if set(names)!={MANIFEST_MEMBER,*[r["path"] for r in manifest["files"]]}:
             raise ValueError("Unexpected or missing archive members")
-        for row in manifest["files"]:
+        progress("archive_readback",0,manifest["file_count"])
+        for index,row in enumerate(manifest["files"],1):
             digest=hashlib.sha256();size=0
             with archive.open(row["path"]) as stream:
                 for block in iter(lambda:stream.read(1024*1024),b""):
                     digest.update(block);size+=len(block)
             if digest.hexdigest()!=row["sha256"] or size!=row["bytes"]:
                 raise ValueError("Archived file identity mismatch: "+row["path"])
+            progress("archive_readback",index,manifest["file_count"])
     return {"verified_files":len(manifest["files"]),"uncompressed_bytes":manifest["total_bytes"],
             "archive_bytes":path.stat().st_size,"archive_sha256":sha256(path)}
 
@@ -156,7 +165,8 @@ def build_archive(root,manifest,destination):
     # Store bytes once: no expensive recompression of media, arrays or source ZIPs.
     with zipfile.ZipFile(partial,"x",compression=zipfile.ZIP_STORED,allowZip64=True) as archive:
         archive.writestr(MANIFEST_MEMBER,json.dumps(manifest,indent=2,sort_keys=True).encode("utf-8"))
-        for row in manifest["files"]:
+        progress("archive_write",0,manifest["file_count"])
+        for index,row in enumerate(manifest["files"],1):
             source=safe_path(root,row["path"])
             if not source.is_file():raise ValueError("Missing inventoried file")
             digest=hashlib.sha256();size=0
@@ -165,6 +175,7 @@ def build_archive(root,manifest,destination):
                     digest.update(block);size+=len(block);outgoing.write(block)
             if digest.hexdigest()!=row["sha256"] or size!=row["bytes"]:
                 raise ValueError("Input changed since inventory: "+row["path"])
+            progress("archive_write",index,manifest["file_count"])
     terminal_guard(root)
     verified=verify_archive(partial,manifest)
     # Publish only after every member has passed byte-identity verification.

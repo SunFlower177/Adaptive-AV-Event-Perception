@@ -1,0 +1,27 @@
+{
+  "checks": [
+    "All headline tables rendered from reviewed stored rows; no new inference or intervals",
+    "Negative primary A2/A3 and cached A5 findings retained",
+    "A1 and transfer unresolved, not equivalent",
+    "Static threshold explains most continuous gain; small positive CI endpoint retained",
+    "Mechanism accuracy distinguished from structural immunity and state recovery",
+    "Original ridge, inactive outer clip, metric matching and normalization counterexamples retained",
+    "Repeated sources, multiplicity, annotation eligibility, LanguageBind exposure and execution failures disclosed",
+    "30 September prior-art scope and provisional publication language retained",
+    "Main chapters' local targets resolve; all source figures previously visually reviewed"
+  ],
+  "completion_limit": "Source indexing is complete; archive bytes, restored execution and the final goal audit are still required.",
+  "files_sha256": {
+    "research/final_report.md": "cc70bf067021a7ca800513ab50e249bd4aac29c86a7b8ca84970007c71c8c445",
+    "research/novelty_matrix.md": "c6040133a9a5b844e5bc058b04f82735c105c4785e70d0b5af02fe4dfacf17c6",
+    "research/thesis_experiments.md": "464f08684cf35a1ec121c506ed972a8a559334eac09362e604d4cbe71defe2f3",
+    "research/thesis_method.md": "0d52869fe0c3d6df8ccef202efd1fa2c59468018b283cfa26e66088241f5cb47"
+  },
+  "final_format_review": "Only terminal blank-line normalization since the reviewed generated content; all scientific rows unchanged.",
+  "handoff_wording_review": "Neutral archival-status references replace outdated source-indexing/pending prose; no scientific claim or numeric row changed.",
+  "recorded_utc": "2026-09-30T11:15:57.471135+00:00",
+  "review_updated_utc": "2026-09-30T11:28:57.083203+00:00",
+  "source_report": "results/processed/final-evidence-20260930.json",
+  "source_report_sha256": "6a2894fc543569481fa3f91d542eb8054da9914ed1a48f225d5763b47b521aec",
+  "status": "scientific_synthesis_reviewed_handoff_pending"
+}

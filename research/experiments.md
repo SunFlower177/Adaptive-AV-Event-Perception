@@ -1,6 +1,6 @@
 # Experiment protocol and completion gates
 
-Status: frozen development selection and full offline/cached-causal confirmation are complete; independent 947-clip test is running. Raw streaming, transfer, required ablations and final reproduction remain incomplete.
+Current status: all required scientific inference and reports are complete and reviewed. Final archival handoff remains pending. This file preserves the chronological protocol log; use [thesis_experiments.md](thesis_experiments.md) for the consolidated current experiment description and findings.
 
 ## Populations and selection
 
@@ -2248,3 +2248,22 @@ results/processed/final-evidence-review-20260930.json.
 Next P0: coherent final thesis/report synthesis, complete reproduction index,
 exact-byte archive, restoration/relocation and17-criterion completion audit.
 No new robustness/streaming/transfer/ablation inference is required.
+
+## 30 September: scientific synthesis and complete source index
+
+The final report and Experiments chapter are consolidated into a coherent
+negative/conditional finding, with all headline comparison rows rendered from
+the reviewed reports. Earlier chronological drafts are preserved byte-for-byte.
+All54 main-chapter local links resolve. The novelty matrix now reflects complete
+mechanism, transfer and factor evidence; no full-method promotion is justified.
+
+The final reproduction index covers112 terminal runs,29 main completed runs,
+four queues,15 block reviews and352 derived tables/figures. Commands resolve
+to existing modules; no inference/statistical rerun occurred. A Windows path
+reader error in the initial index attempt was corrected; the failed log remains.
+
+All17 goal criteria were reconciled. Scientific evidence is complete within
+the approved scope; criterion15 and associated archival verification remain
+unproved. Next: committed safe snapshot, Git bundle, exact-byte archive,
+restoration/readback, relocated CPU verification and final completion audit.
+The ongoing archive-size collector is read-only preparation, not an experiment.

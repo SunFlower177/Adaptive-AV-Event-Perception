@@ -4,16 +4,20 @@ This is the current handoff guide, updated 30 September 2026. The historical
 [reproducibility log](reproducibility.md) preserves earlier commands and
 failures; its old populations and queued continuations are not current
 instructions. All currently required inference blocks are complete and reviewed.
-Final synthesis, full source indexing and archive restoration remain pending. See [current status](CURRENT_EXECUTION_STATUS.md).
+Scientific synthesis and the complete run index are prepared; final archival
+restoration and completion verification remain pending. See [current status](CURRENT_EXECUTION_STATUS.md).
 
-The [machine-readable index](../results/processed/reproduction-index-20260930.json)
-records completed run identities through LanguageBind, source archives,
-configurations, historical commands, queue stages and lock hashes. The subsequent
-[mechanism review](../results/processed/frozen-mechanism-review-20260930.json)
-indexes that completed study; the final index will combine all P0 blocks. Historical commands record
-what happened, including strict resumes. Do not execute completed experiments
-again in this workspace. The inference examples below are for a separate
-restored workspace when an independent replication is intended.
+The [complete machine-readable index](../results/processed/reproduction-index-final-20260930.json)
+covers all 112 terminal runs, 29 curated completed runs, four completed queues,
+15 block reviews and 352 tables/figures. It records exact commands, resolved-config
+references, environment/checkpoint/population locations, source archives and
+hashes. The earlier 25-run index is preserved as a historical snapshot.
+
+Historical commands record what happened, including strict resumes. Do not
+execute completed experiments again in this workspace. Inference examples are
+for a separate restored workspace when an independent replication is intended.
+Legacy hash limitations and the fixed-export wrapper's unrecorded child exit
+status remain explicit; a new index does not retroactively authenticate them.
 
 ## Files required
 
@@ -156,6 +160,9 @@ changes and the historical A0-release path are separate engineering comparisons.
 | AVE transfer | matrix-ave-test-20260930T063934423413 |
 | LanguageBind transfer | matrix-llp-confirmation-20260930T082344905904 |
 | Frozen mechanism | mechanism-confirmation-20260930T094714994684 |
+| Required A2 factors | ablations-a2-20260930T102233573699 |
+| Historical A0-release | a0-release-evaluation-20260930T104126931727 |
+| Historical A0-fixed re-export | a0-fixed-reexport-20260930T105259579571 |
 | Raw continuous streams and six controls | results/processed/streaming-review-20260930.json |
 
 To regenerate reports from complete saved outputs in a separate analysis copy:
@@ -246,7 +253,7 @@ recovered output does not mean correct output. Synthetic 100-second splices
 are not naturally occurring long videos. Report encoder/init/I/O timing,
 resident memory and bounded state with their distinct measured scopes.
 
-## Outstanding rows before final handoff
+## Completed follow-up blocks and remaining handoff
 
 The frozen mechanism study is complete:
 mechanism-confirmation-20260930T094714994684, governed by
@@ -270,7 +277,7 @@ The report-only continuation completed successfully.
 
 Fresh package reconstruction is verified on this host. Final archive names,
 size/hash receipts, relocation/restoration evidence, final source
-commit and those outstanding run IDs must be added here before completion.
+commit and detached verification receipts must be added here before completion.
 The current guide/index are not an archive-restoration certificate.
 
 
@@ -299,3 +306,35 @@ verified separately; do not checkout Git over restored source bytes.
 Five existing archive tests and four restoration tests pass. Actual archive
 and restoration have not yet been run. Readiness:
 results/processed/final-evidence-restoration-readiness-20260930.json.
+
+
+## Consolidated manuscript sources
+
+research.synthesize_manuscript reads the unchanged final evidence, streaming
+summary, frozen mechanism summary and preserved protocol draft, then renders
+research/final_report.md and research/thesis_experiments.md. It does not run
+encoders or estimate intervals. Its input/output identities are in
+results/processed/manuscript-synthesis-20260930.json. The original chronological
+drafts are preserved with hashes. Run it only in a separate analysis copy if
+regeneration is needed; current reviewed manuscripts should remain intact.
+
+research.index_reproduction records historical invocation syntax, including
+resume arguments. It is an index, not a batch command queue. All 112 commands
+resolve to existing repository modules. Some historical source versions differ
+from the current worktree; use the recorded source archive for that run when
+reproducing historical behavior. Final matched predictions retain their frozen
+scientific source identities, even though later reporting helpers were added.
+
+## Snapshot and detached verification boundary
+
+The pre-freeze estimate is75.21GB across1,382,219 explicit files. Allow at least
+151GB plus filesystem/ZIP overhead for the archive and a full restore; the
+measured workspace has830.49GB free. The installed environment is excluded.
+
+The archive embeds its exact-byte inventory and the verified Git bundle.
+Its commit is the scientific snapshot before packaging. The inventory itself
+is not committed as a giant Git blob; its detached hash and archive receipt
+identify it. Archive/restore/relocation receipts and final closure documentation
+necessarily follow this frozen snapshot. Preserve those detached files beside
+the archive; they cannot be included in the archive whose final hash they attest.
+Do not rebuild a verified archive merely to embed its own verification receipt.

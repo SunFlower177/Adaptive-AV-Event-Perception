@@ -1,0 +1,16 @@
+{
+  "generator_sha256": "9f86afa7bc4b4d951c22306786a2c6d7f05a4c90619bf276737c345211e09090",
+  "inputs_sha256": {
+    "research/archived_draft_thesis_experiments_20260930.md": "af9cfd862878d97e2fb1b379bc74ed5ecb11521d5c904af87f28adce463d235c",
+    "results/processed/final-evidence-20260930.json": "6a2894fc543569481fa3f91d542eb8054da9914ed1a48f225d5763b47b521aec",
+    "results/processed/mechanism/mechanism-confirmation-20260930T094714994684-summary.json": "484e6d8084043bb97af3478b8b4a8c757aa72f89e4b7defef73a7ac0cde9c836",
+    "results/processed/streaming-evidence-20260930.json": "cc2b0cc62e8a8981f38e90952a40d542702cfb3a903cea851e188caccb228292"
+  },
+  "new_inference": false,
+  "new_intervals": false,
+  "outputs_sha256": {
+    "research/final_report.md": "cc70bf067021a7ca800513ab50e249bd4aac29c86a7b8ca84970007c71c8c445",
+    "research/thesis_experiments.md": "464f08684cf35a1ec121c506ed972a8a559334eac09362e604d4cbe71defe2f3"
+  },
+  "status": "generated_requires_editorial_and_link_review"
+}

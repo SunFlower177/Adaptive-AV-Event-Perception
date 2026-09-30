@@ -1,6 +1,6 @@
 # Baseline reproduction record
 
-Status: historical pilots and clean development searches completed; full benchmark reproduction remains incomplete. Explicitly resumed on 25 September 2026.
+Current status: historical A0-release/A0-fixed test reproduction and matched A0-segment evaluation are complete on the same 947 annotation-valid available clips. Exact published-population reproduction is not claimed. The final historical review is linked below; earlier entries preserve the execution history.
 
 ## Source provenance
 

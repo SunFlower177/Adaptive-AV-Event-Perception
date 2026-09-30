@@ -8,7 +8,7 @@ import os
 from pathlib import Path, PurePosixPath
 import zipfile
 from research.artifacts import ROOT,sha256,write_json
-from research.archive_workspace import MANIFEST_MEMBER,safe_path,validate_manifest
+from research.archive_workspace import MANIFEST_MEMBER,safe_path,validate_manifest,progress
 
 def restore(archive_path,destination,workspace=ROOT):
     archive_path=Path(archive_path).resolve();destination=Path(destination).resolve()
@@ -31,7 +31,8 @@ def restore(archive_path,destination,workspace=ROOT):
             safe_path(partial,name)
         partial.mkdir(parents=True,exist_ok=False)
         (partial/MANIFEST_MEMBER).write_bytes(manifest_bytes)
-        for row in manifest["files"]:
+        progress("restoration_write_and_readback",0,manifest["file_count"])
+        for index,row in enumerate(manifest["files"],1):
             target=safe_path(partial,row["path"]);target.parent.mkdir(parents=True,exist_ok=True)
             digest=hashlib.sha256();size=0
             with archive.open(row["path"]) as source,target.open("xb") as output:
@@ -45,6 +46,7 @@ def restore(archive_path,destination,workspace=ROOT):
             # Read back the closed output, including line-ending sensitive source bytes.
             if target.stat().st_size!=row["bytes"] or sha256(target)!=row["sha256"]:
                 raise ValueError("Restored file readback differs: "+row["path"])
+            progress("restoration_write_and_readback",index,manifest["file_count"])
     after=archive_path.stat()
     if (before.st_size,before.st_mtime_ns)!=(after.st_size,after.st_mtime_ns):
         raise ValueError("Archive changed while restoring")

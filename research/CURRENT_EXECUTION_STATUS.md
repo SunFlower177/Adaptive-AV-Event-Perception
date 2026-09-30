@@ -66,13 +66,18 @@ new inference or confidence intervals. Do not overwrite it to change a claim.
 
 ## Exact next task
 
-Consolidate research/final_report.md and research/thesis_experiments.md into
-coherent current findings, preserving the chronological draft in Git or a
-hashed archival copy. Integrate all completed evidence, negative findings,
-metric/causal scopes and protocol deviations. Finalize the complete reproduction
-index and update all17 rows of research/completion_evidence.md.
+Scientific synthesis and the complete reproduction index are reviewed. The final
+report and Experiments chapter render all headline comparison rows from saved
+reports. Earlier chronological drafts remain byte-identical archival copies.
+All54 local chapter links resolve;112 terminal runs,29 main runs,four queues,
+15 reviews and352 derived tables/figures are indexed.
 
-Then take a committed safe snapshot and create/verify the Git bundle BEFORE
+The read-only size collector has completed:1,382,219 files,75,214,800,924 bytes
+before the final Git bundle/metadata. Archive plus restored payload is about
+150.43GB against830.49GB free. Filesystem/ZIP overhead is additional and fits
+the available headroom. No experiment or encoder remains active.
+
+Take a committed safe snapshot and create/verify the Git bundle BEFORE
 the exact-byte archive inventory:
 
     git -c safe.directory=D:/PythonProgram/AV2A-main bundle create results/processed/final-history.bundle --branches --tags

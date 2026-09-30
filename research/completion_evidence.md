@@ -1,67 +1,56 @@
-# Completion evidence map - updated 30 September 2026
+# Completion evidence audit: scientific synthesis and pending handoff
 
-This is an interim map of the exact 17 criteria in
-[goal_objective.md](goal_objective.md), not a final completion audit.
-The project is active and incomplete. Existing tests, source reviews and
-partial populations support only their stated scopes. No row below changes
-the objective or turns a task-specific result into a universal improvement. The latest operational state and
-next commands remain in [CURRENT_EXECUTION_STATUS.md](CURRENT_EXECUTION_STATUS.md).
+Updated30September2026. This map preserves all17 goal criteria and the named P0 obligations.
+All scientific blocks are complete and reviewed within their declared scope. The project remains
+ACTIVE and incomplete because archive/restoration/relocation verification is not yet proved.
+Neither a green test suite nor an absence of detected errors is treated as completion.
 
-| # | Goal criterion | Available evidence | Remaining verification |
-| --- | --- | --- | --- |
-| 1 | A reproducible matched AV2A baseline exists | Preserved upstream snapshot; pinned environment/checkpoints; complete baseline development search and matched confirmation. [Reproduction record](baseline_reproduction.md), [baseline freeze](../configs/frozen/static_baseline.json). | Complete historical A0-release/A0-fixed test comparison, discrepancy report and final archive/rerun check. Matched performance is not exact published-number reproduction. |
-| 2 | A1 and A2 work independently | Separate configurations and frozen development choices; both evaluated across complete confirmation. [Component freeze](../configs/frozen/components.json), [confirmation review](../results/processed/confirmation-review-20260928.json). | Independent test is reviewed; mechanism/AVE/LanguageBind are reviewed; required offline ablations are reviewed; complete final synthesis. Implementation success is not an accuracy-improvement claim. |
-| 3 | A3 works | Combined implementation and separate frozen settings; all confirmation cells complete. [Method](thesis_method.md), [primary evidence](../results/tables/primary-evidence.md). | Independent test and fixed attribution review are complete; transfer evidence is reviewed. Conditional extra A3 ablation is not triggered by current incremental evidence; the main A3 test comparison is complete and negative against A1. |
-| 4 | A4/A5 pass strict causality tests | Real-encoder suffix tests at 2/4/8 seconds passed for one development clip/default scalars; all 192 frozen raw-stream future-corruption pairs preserve earlier observations, predictions and saved state. [Earlier provenance](../results/processed/causality-evidence-review-20260928.json), [frozen prefix audit](../results/processed/streaming/continuous-60adc240d77fdfeb-prefix-audit.json). | Complete frozen stream records, latency/recovery and controls are reviewed. Finite-test scope and representative saved-output failure illustrations are documented. Finite prefix checks, timestamp consistency, latency and drift are different claims. |
-| 5 | LLP clean experiments are complete | Development/confirmation clean results complete; test clean outputs are durably saved and hash-checked. [Test artifact audit](../results/processed/test-progress-integrity-20260928T092039.json). | Complete-matrix clean quality is reviewed; historical baseline test reproduction remains. |
-| 6 | Core robustness experiments are complete | Development, 28-cell confirmation and all 28 frozen offline test cells are complete. Test covers 947 clips, 11 groups and 308 trial-cell results; the terminal manifest, eight outputs, 616 trial files, fourteen current-run encoded files and new final-cell caches pass the [complete-matrix audit](../results/processed/test-progress-integrity-20260930-cell28.json). Both interrupted histories and inherited results remain preserved. | Cached causal test/report/integrity and whole-block review are complete: [test review](../results/processed/test-review-20260930.json). Fixed failure analysis is complete; integrate the remaining P0 evidence. |
-| 7 | Error-propagation experiments are complete | Synthetic and 100-clip default-scalar raw-burst pilots; corrected restored-input analysis; confirmation and independent test threshold-activity diagnostics. [Failure analysis](failure_analysis.md). | Frozen339-clip study is complete with five controls/rules, all 6,330 effect rows reconciled, two inspected PNGs/PDFs and conditional accuracy/censored recovery. [Review](../results/processed/frozen-mechanism-review-20260930.json). State stability improves, incremental adaptation over static remains unresolved; retain scope limits in final synthesis. |
-| 8 | AVE transfer evaluated | Complete 402-clip, three-condition frozen transfer and 394-clip source-disjoint sensitivity reviewed; 33 trial cells, 39,798 metric reconstructions and seven inspected PNGs. [AVE review](../results/processed/ave-review-20260930.json). | Primary effects unresolved with negative point estimates; retain canonical/historical and joint-target qualifications. Integrate with remaining LanguageBind and final synthesis; no AVE rerun or tuning. |
-| 9 | Required controls and ablations exist | Static, safeguarded, hard, unimodal and normalization controls completed in development/confirmation; A2 ablation preflight passed; all six fixed streaming controls are complete. [Streaming review](../results/processed/streaming-review-20260930.json), [follow-up readiness](../results/processed/frozen-followup-readiness-20260928.json). | Registered offline A2 ablations are complete: 40 trial results, exact controls, metric/count reconstruction and two inspected figures. [Review](../results/processed/a2-ablation-review-20260930.json). No reduced-Type factor interval excludes zero; retain the conditional A3 rule and pointwise limits. Completed causal controls remain fixed diagnostics, not additional tuning. |
-| 10 | Results generated automatically | Source-indexed report scripts generated paired tables, intervals, robustness curves, threshold activity and failure summaries. [Primary evidence](../results/tables/primary-evidence.md). | Apply those generators to all remaining complete runs, check numerical provenance and render final figures. |
-| 11 | Negative results retained | Unresolved A1, negative specified A2/A3 test contrasts and negative cached A5 comparisons are reported; original failures and the metadata erratum remain preserved. [Report](final_report.md), [erratum](../results/processed/reporting-errata-20260928.json). | Preserve future outcomes and final adjudication, including negative transfer/ablation findings. Never replace the primary metric with a favorable secondary aggregation. |
-| 12 | Failure cases analyzed | Exact saved-output comparisons, stage counts and seven figures each for confirmation and independent test. [Confirmation review](../results/processed/confirmation-failure-review-20260928.json), [test review](../results/processed/test-failure-review-20260930.json). | Continuous and AVE illustrations are complete with exact reconstruction; LanguageBind failures are now reviewed; integrate frozen mechanism/ablation diagnostics and distinguish selection from prevalence. |
-| 13 | Literature/novelty matrix current | Primary-source review including 2025/2026 task, adaptation, calibration and streaming work. [Literature](literature_review.md), [novelty matrix](novelty_matrix.md), [latest source review](../results/processed/literature-review-20260930.json). | 30 September targeted refresh complete; recheck versions if manuscript freeze is later. Preserve review-depth qualifications and provisional novelty. No exhaustive-search claim. |
-| 14 | Final figures and tables exist | Complete development/confirmation exports and visual QA are available. [Figure/artifact index](../results/processed/confirmation-review-20260928.json). | Complete test/continuous figures and tables are now source-indexed and reviewed. Add remaining transfer, mechanism and offline ablation sources; verify final figures and cross-references. Current exports are not the final thesis set. |
-| 15 | Another researcher can rerun reported experiments | Commands, exact configs, source archives, model/media identities and environment locks are recorded. [Current reproduction guide](REPRODUCE_RESULTS.md), [25-run/four-queue index](../results/processed/reproduction-index-20260930.json). Static command/path/hash checks and fresh same-host package reconstruction pass (101 packages, 13 CPU imports, 156 tests). Source relocation/archive restoration remains unverified. | Build and verify the exact-byte archive; reconcile every reported number to commands/artifacts; disclose unavailable videos, legacy hashes and dataset access/licensing limits. A clean Git tree alone is insufficient. |
-| 16 | Final report states supported hypotheses | Offline reviews retain unresolved A1, specified A2/A3 deficits and the isolated-clip A5 deficit. Raw streaming supports A5 versus A4, while its incremental threshold benefit remains unresolved and event misses increase. [Research report](final_report.md). | Adjudicate against all completed P0 evidence and state unresolved hypotheses without post-hoc equivalence margins or test tuning. |
-| 17 | No unsupported novelty/publication claim | Current Method, literature audit and report qualify reused ideas, supplied vocabularies and synthetic streams. | Review every final claim against its actual evidence; do not infer novelty from a missing paper or publication suitability from a positive metric. |
+| # | Requirement | Current assessment | Authoritative evidence | Scope / remaining work |
+| --- | --- | --- | --- | --- |
+| 1 | Matched and historical baselines | Scientific evidence complete; handoff pending | Frozen A0-segment selection and matched main matrices; historical A0-release and exact audio re-export on947 identical sources. [Historical review](../results/processed/historical-baseline-review-20260930.json), [baseline freeze](../configs/frozen/static_baseline.json). | Exact published-population numbers are not claimed: missing media, eligibility and the environment port are characterized under the approved stop-loss. Archive/relocation remains required. |
+| 2 | Independent A1/A2 implementations | Complete scientific evidence | Separate source/config switches, frozen grids, confirmation/test and transfer matrices. [Method](thesis_method.md), [test review](../results/processed/test-review-20260930.json), [A2 factors](../results/processed/a2-ablation-review-20260930.json). | Implementation success is not improvement: A1 unresolved; specified A2 contrasts negative; static comparison unresolved. |
+| 3 | A3 implementation and comparison | Complete scientific evidence | Combined arm and separate frozen settings in every main offline cell; primary A3-minus-A1 test contrast retained. [Consolidated table](../results/tables/final-evidence-20260930.md). | The selected combined configuration is not supported. Conditional extra A3 factor experiments are not triggered. |
+| 4 | Strict A4/A5 causality | Complete within tested scope | Raw push-interface/source audit; real-encoder suffix checks at2/4/8s; all192 frozen continuous-prefix pairs preserve earlier observations/outputs/state. [Earlier provenance](../results/processed/causality-evidence-review-20260928.json), [prefix audit](../results/processed/streaming/continuous-60adc240d77fdfeb-prefix-audit.json). | Finite tests plus inspected information access; no universal empirical proof or new-label discovery claim. |
+| 5 | LLP clean experiments | Complete scientific evidence | 166 development,339 confirmation,947 test annotation-valid sources; historical947 reproduction and matched clean results. [Test review](../results/processed/test-review-20260930.json), [historical review](../results/processed/historical-baseline-review-20260930.json). | Availability and annotation-valid populations remain explicit; clean scores cannot replace the declared robustness endpoint. |
+| 6 | Core robustness | Complete scientific evidence | 14 conditions/28 cells, fixed stochastic seeds, all main arms and required controls; cached causal matrices complete.308 offline trial-cell results on947 test sources. [Test audit](../results/processed/test-block-integrity-20260930.json), [table](../results/tables/final-evidence-20260930.md). | Sensor-recovery versus delivered-content targets, transformed shift labels, asymmetric modality cases and duration sensitivities are documented. |
+| 7 | Error propagation | Complete scientific evidence | Synthetic/fixed-score and100-clip pilots plus frozen339-clip history/burst study with original, safeguarded, bounded, oracle-clean-history and static rules.6330 trajectory effect rows reconcile. [Mechanism review](../results/processed/frozen-mechanism-review-20260930.json). | Structural immunity and lower state drift are supported; incremental conditional accuracy over static is unresolved. Eligibility, oracle-state scope and recovery censoring remain explicit. |
+| 8 | AVE transfer | Complete scientific evidence | 402 canonical sources,11 arms,3 representative cells;394-source sensitivity without encoder rerun;39,798 reconstructed metric records. [AVE review](../results/processed/ave-review-20260930.json). | No tuning; all five primary intervals include zero. Joint-target and historical-decoder distinctions retained. |
+| 9 | Required controls and ablations | Complete scientific evidence | Tuned fixed fusion/static thresholds, unimodal/hard/safeguarded/normalization controls; A2 seven factors over5 cells; six continuous controls over8 parents. [A2 review](../results/processed/a2-ablation-review-20260930.json), [stream review](../results/processed/streaming-review-20260930.json). | No factor winner is promoted. Static largely retains continuous gains; inactive outer clip is a copied identity. |
+| 10 | Automatic results | Complete scientific evidence | RunRecord outputs and source-indexed generators; final consolidation retains18 held-out,18 continuous,7 A2 and30 historical contrasts. [Final review](../results/processed/final-evidence-review-20260930.json), [generator](report_final_evidence.py). | Final report tables are rendered from stored rows by synthesize_manuscript; no newly selected statistics. |
+| 11 | Negative results and failures | Complete scientific evidence | Unresolved fusion/transfer, negative A2/A3/cached-A5, favorable/negative controls, interrupted producers and execution failures retained. [Report](final_report.md), [decision log](decision_log.md), [failure log](failure_analysis.md). | Includes the earlier pooled-F1 metadata erratum, LanguageBind clean-row exposure, import-cache side effect and unrecorded fixed-export child exit code. |
+| 12 | Failure analysis | Complete scientific evidence | Exact saved-output reconstruction and figures for development, confirmation, test, streams, AVE and LanguageBind; mechanism and factor diagnostics. [Test failures](../results/processed/test-failure-review-20260930.json), [continuous failures](../results/processed/continuous-failure-review-20260930.json), [LanguageBind review](../results/processed/languagebind-review-20260930.json). | Selected extremes are examples, not prevalence or causal proof; verifier precision/recall tradeoffs and helpful feedback are retained. |
+| 13 | Current literature/novelty | Complete as of30September2026 | Targeted primary-source2025/2026 audit and latest refresh, versions/training fields and close negative-fusion precedent. [Literature](literature_review.md), [latest review](../results/processed/literature-review-20260930.json), [novelty](novelty_matrix.md). | No exhaustive-search or first-method claim. Recheck versions if manuscript freeze advances to a later date. |
+| 14 | Figures and tables | Complete scientific evidence | 352 indexed derived artifacts, including source-indexed final tables, original metrics, robustness, per-head/event, streaming latency/recovery, mechanisms, ablations and failure figures. All final block PNGs visually reviewed; PDFs saved. [Final index](../results/processed/reproduction-index-final-20260930.json). | Derived artifacts include exploratory and historical outputs, not352 independent studies. Final-source indexes distinguish them. |
+| 15 | Reproducible handoff | INCOMPLETE: archive/relocation required | 112 terminal runs,29 curated runs,4 queues and15 reviews indexed; all commands resolve to existing modules. Same-host fresh101-package environment passes156 tests; four new restoration tests separately pass. [Guide](REPRODUCE_RESULTS.md), [index](../results/processed/reproduction-index-final-20260930.json), [environment review](../results/processed/environment-rebuild-review-20260930.json). | Must create/verify exact-byte archive and Git bundle, restore and read back all bytes, verify relocated CPU configuration/report execution. Preserve66 legacy output-hash limitations and media licensing/access restrictions. |
+| 16 | Explicit supported hypotheses | Complete scientific synthesis | [Final report](final_report.md) and [Experiments chapter](thesis_experiments.md) adjudicate every research question against complete P0 evidence. [Editorial review](../results/processed/manuscript-editorial-review-20260930.json). | Offline extensions are not promoted; context-specific continuous benefit and static-control explanation are central. The archival handoff remains separate. |
+| 17 | No unsupported novelty/publication claim | Complete scientific review | Method attribution, current novelty matrix and report mark dynamic fusion/gates/forgetting as prior ingredients; empirical paper narrative explicitly provisional. [Method](thesis_method.md), [novelty matrix](novelty_matrix.md), [report](final_report.md). | Supplied vocabularies and synthetic100-second streams do not prove unseen-category or natural long-video performance. No publication guarantee. |
 
-## Additional named P0 obligations
+## Additional named obligations
 
-The numbered checklist does not supersede the rest of the goal file.
-Representative LanguageBind confirmation is complete and reviewed:
-339 sources, A0-segment/A1, three conditions, frozen scalars, strict clean-cell
-reuse, full artifact gate and seven-stage diagnostics. Primary effect +0.03369 pp
-[-0.09367,+0.16104] is unresolved; no benefit or equivalence established.
-Five PNGs checked, 2,034 clean head outputs exactly reconstructed.
-[Review](../results/processed/languagebind-review-20260930.json).
-Prior clean-row exposure, post-CLIP group selection, repeated sources and
-interval-writer hash limitations remain explicit; no wider LanguageBind task
-is required or triggered.
+Representative LanguageBind confirmation is complete:339 sources,A0/A1,three conditions;
+all original failed/clean artifacts are preserved. Its primary effect is unresolved.
+The earlier clean-row exposure and post-CLIP group scope remain disclosed.
 
-Strict streaming additionally requires the raw development smoke and the fixed
-eight-run, 32-group confirmation protocol, including both stream orders,
-latency, memory, transitions, reset controls and finite-horizon recovery.
-Cached causal clips do not substitute for this experiment. The preserved
-100-second splices do not demonstrate naturally occurring long-video behavior.
+The raw continuous protocol, development smoke, eight complete runs, six controls,
+memory/latency/transition/recovery records and future-suffix tests are complete.
+Cached replay does not substitute for raw processing timing. Reports separate one-second
+observation accumulation, model/init/I/O, shared memory and growing logs.
 
-Final deliverables include thesis Method/Experiments sections, full manifests,
-logs, exact configs, metrics, plots, source/environment identities, negative
-findings and the final requirement audit. The 31 October deadline and P0/P1/P2
-policy remain unchanged. OV-AVEBench, learned calibration, wider grids and
-optional longer streams stay deferred while P0 is incomplete.
+Original source and checkpoint731625a/tag phase-checkpoint-2026-09-24 remain preserved;
+270 paused trial results and830 feature caches were reused exactly. Data are
+1456 acquired/1452 annotation-valid LLP clips and402 AVE clips, with missingness
+and the394-source AVE sensitivity disclosed. No failed source was replaced.
 
-## Review procedure at final completion
+Thesis Method/Experiments and final report are consolidated; the previous chronological
+drafts remain as hashed copies. The October31deadline/P0/P1/P2 policy is unchanged.
+Optional OV-AVEBench, learned calibration, wider grids/backbones and natural long videos
+are not prerequisites under the approved deadline scope.
 
-Verify actual terminal runs and indexed artifacts, then confirm that the
-relevant analysis uses the correct population, metric, comparison and unit
-of resampling. Match each claim's breadth to the experiment's scope.
-Inspect rendered outputs as well as numerical files. Missing, indirect or
-uncertain evidence stays unresolved. Update this map after substantive
-milestones; do not rerun completed experiments simply to obtain newer logs.
+## Final handoff gate
 
-The historical suffix-test review catalogues existing outputs at review time.
-It does not retroactively supply their missing original hashes. Differences
-in two containing files were inspected and found confined to offline outputs
-and verification; no completed causality result was proved invalid.
+Freeze and commit the source/docs; create and verify a Git bundle; inventory/build the
+local private archive; read back every ZIP member; restore to a new contained directory
+and verify each closed file. Check Git references separately, then run relocated CPU
+source/config/report checks without repeating a completed encoder experiment.
+Record exact artifact hashes, scope and limitations in detached handoff receipts.
+Only then reconcile this map against those actual results and mark the goal complete.

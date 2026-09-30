@@ -27,3 +27,4 @@ cropped_files/
 *.npy
 /results/archives/
 /results/processed/*.bundle
+/results/processed/final-archive-inventory.json

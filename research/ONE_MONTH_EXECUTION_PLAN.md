@@ -7,7 +7,7 @@ identities, guarded continuation and the latest eligible populations. Historical
 entries below preserve the sequence of decisions and may contain earlier counts.
 
 
-Status: active execution. Frozen LLP confirmation/test, raw continuous streaming and AVE transfer are complete and reviewed. No offline A1/A2/A3 superiority is established; raw A5 gains are largely retained by a static-threshold control. Representative LanguageBind confirmation is complete and reviewed; its A1 primary effect remains unresolved. Frozen mechanism and required A2 ablations are complete and reviewed; historical baseline test reproduction is complete; final synthesis/archive remain. See CURRENT_EXECUTION_STATUS.md.
+Status: active execution. Frozen LLP confirmation/test, raw continuous streaming and AVE transfer are complete and reviewed. No offline A1/A2/A3 superiority is established; raw A5 gains are largely retained by a static-threshold control. Representative LanguageBind confirmation is complete and reviewed; its A1 primary effect remains unresolved. Frozen mechanism and required A2 ablations are complete and reviewed; historical baseline test reproduction is complete; the consolidated scientific report and complete source index are prepared; archive/restoration verification remain. See CURRENT_EXECUTION_STATUS.md.
 
 The accepted thread plan defines the science. `goal_objective.md` is the
 deadline-specific scope and takes precedence on priorities, budget and stopping
@@ -22,7 +22,7 @@ rules. The project does not count baseline corrections as research contributions
 | 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | 100-clip real-burst pilot and full 339-clip confirmation/947-clip test complete; frozen 339-clip mechanism complete and reviewed |
 | 21 Oct | Strict A4/A5, suffix invariance, streaming and AVE transfer | Raw-observation causality tests, latency/memory logs, transfer results | Frozen raw A4/A5 streams, latency/recovery, six controls and 192 prefix pairs complete; AVE transfer reviewed |
 | 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | LLP/AVE/stream/LanguageBind failure analysis complete; representative LanguageBind and required offline A2 ablations reviewed |
-| 31 Oct | Frozen reproducible repository, final report, thesis sections, figures/tables | Requirement-by-requirement completion audit and rerun commands | Pending |
+| 31 Oct | Frozen reproducible repository, final report, thesis sections, figures/tables | Requirement-by-requirement completion audit and rerun commands | Scientific report, thesis sections, tables/figures and complete run index prepared; final archive/restoration audit pending |
 
 ## P0 scientific core
 
@@ -1107,3 +1107,33 @@ results/processed/final-evidence-review-20260930.json.
 Next P0: coherent final thesis/report synthesis, complete reproduction index,
 exact-byte archive, restoration/relocation and17-criterion completion audit.
 No new robustness/streaming/transfer/ablation inference is required.
+
+## 30 September: scientific synthesis and complete source index
+
+The final report and Experiments chapter are consolidated into a coherent
+negative/conditional finding, with all headline comparison rows rendered from
+the reviewed reports. Earlier chronological drafts are preserved byte-for-byte.
+All54 main-chapter local links resolve. The novelty matrix now reflects complete
+mechanism, transfer and factor evidence; no full-method promotion is justified.
+
+The final reproduction index covers112 terminal runs,29 main completed runs,
+four queues,15 block reviews and352 derived tables/figures. Commands resolve
+to existing modules; no inference/statistical rerun occurred. A Windows path
+reader error in the initial index attempt was corrected; the failed log remains.
+
+All17 goal criteria were reconciled. Scientific evidence is complete within
+the approved scope; criterion15 and associated archival verification remain
+unproved. Next: committed safe snapshot, Git bundle, exact-byte archive,
+restoration/readback, relocated CPU verification and final completion audit.
+The ongoing archive-size collector is read-only preparation, not an experiment.
+
+## 30 September: archive capacity and frozen handoff boundary
+
+The read-only estimate completed:1,382,219 files,75,214,800,924 payload bytes
+before the final Git bundle/metadata. Archive plus restored payload is about
+150.43GB with830.49GB free; additional filesystem/ZIP overhead fits.
+All required scientific experiments are complete. No new encoder work is planned.
+Packaging progress is logged every10,000 files; no archived content is rewritten.
+The large embedded inventory is excluded from Git, with detached hashes retained.
+Scientific snapshot and subsequent archival verification have separate identities;
+the final closure must not claim an archive contains its own later receipts.

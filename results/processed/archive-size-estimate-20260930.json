@@ -1,0 +1,39 @@
+{
+  "archive_plus_restore_estimate_bytes": 150429601848,
+  "bytes": 75214800924,
+  "files": 1382219,
+  "free_bytes": 830487629824,
+  "groups": {
+    "literature_source_asset": {
+      "bytes": 14020528,
+      "files": 31
+    },
+    "media_or_derived_input": {
+      "bytes": 56726453554,
+      "files": 1366381
+    },
+    "pinned_encoder_asset": {
+      "bytes": 8273185004,
+      "files": 38
+    },
+    "pinned_encoder_reference": {
+      "bytes": 160,
+      "files": 4
+    },
+    "result": {
+      "bytes": 10188467110,
+      "files": 15197
+    },
+    "source": {
+      "bytes": 12631280,
+      "files": 567
+    },
+    "terminal_manifest": {
+      "bytes": 43288,
+      "files": 1
+    }
+  },
+  "margin_note": "Git bundle and later handoff metadata are not included yet.",
+  "recorded_utc": "2026-09-30T11:23:07.971332+00:00",
+  "scope": "Pre-freeze size estimate, not an archival identity certificate"
+}

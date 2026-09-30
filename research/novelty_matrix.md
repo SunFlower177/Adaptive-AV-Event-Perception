@@ -1,5 +1,13 @@
 # Provisional novelty and contribution matrix
 
+Final scientific adjudication (30 September 2026): the studies listed below
+are complete within the approved P0 scope. Offline A1 efficacy is unresolved;
+specified A2/A3 contrasts are negative. Bounded state is less sensitive in the
+controlled intervention, but incremental accuracy over static remains unresolved.
+Synthetic continuous A5 gains do not establish that bounded adaptation is needed.
+The table's evidence requirements are conditions for stronger contribution
+claims, not a request to keep experimenting until a positive result appears.
+
 | Idea | Status | Relevant prior art | What could be task-specific here | Evidence still required |
 | --- | --- | --- | --- | --- |
 | Input-dependent modality weights | Established | DaWin, CoRiM, EVACap, UDML, CL-DMDF | A minimal frozen-score gate evaluated under AVEP degradation | Beat tuned static and hard-selection controls; diagnose proxy reliability |
@@ -84,5 +92,7 @@ independent LLP test does not support the primary A1 gain, and specified A2/A3
 contrasts are negative. Raw continuous A5-versus-A4 improves, but a static
 threshold retains most of the gain and misses increase. The thesis can analyze
 this context dependence and precision/recall tradeoff; bounded state alone is
-not established as the necessary cause. Remaining mechanism and transfer
-evidence must decide the final claim. The paper narrative remains provisional.
+not established as the necessary cause. Completed mechanism, transfer and A2
+factor evidence likewise does not establish incremental adaptation accuracy.
+The consolidated final_report.md states the supported scopes. The paper narrative
+remains provisional; no novel or universally superior replacement is claimed.

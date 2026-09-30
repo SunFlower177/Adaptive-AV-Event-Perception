@@ -1,0 +1,14 @@
+{
+  "command": ".venv/Scripts/python.exe -m pytest tests/test_archive_workspace.py tests/test_restore_archive.py -q",
+  "elapsed_test_seconds": 0.15,
+  "log": "results/logs/archive-progress-validation-20260930.log",
+  "log_sha256": "d38067e93a20fde3e4390b91c64c096c3f72656dc3ef086e0951af28322c2c57",
+  "passed": 9,
+  "recorded_utc": "2026-09-30T11:29:25.722207+00:00",
+  "scope": "Packaging progress only; no experiment semantics or archived inputs changed.",
+  "source_sha256": {
+    "research/archive_workspace.py": "f397ab2f51855e46ab4ec8a6986fd6695c261464660150a38fb06dd6281a1685",
+    "research/restore_archive.py": "fd265138a80bf5ec00e684f5836ea72dd3ccff24e7cc92a53d0dd2999ff9fa42"
+  },
+  "status": "passed"
+}
