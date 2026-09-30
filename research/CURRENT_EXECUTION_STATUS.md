@@ -164,7 +164,16 @@ All seven reduced-Type factor intervals contain zero. No tuning, equivalence
 claim or additional A3 block follows. Global integrity is 110 terminal records /
 12,227 child files, zero errors/unmanifested runs; 66 legacy hash limitations.
 
-Next exclusive encoder command (preflight already passed, no inference):
+CURRENT LIVE ENCODER: a0-release-evaluation-20260930T104126931727.
+Session 8096; actual encoder PID 3684, launcher PID 18264.
+Launched after complete A2 review and commit 7c6ad03. Startup confirms all947
+population/protocol/source identities and durable per-clip checkpoint hashes.
+Do not inspect partial quality or launch a duplicate.
+Receipt: results/processed/historical-baseline-test-20260930-launch.json.
+Startup: results/processed/historical-baseline-startup-review-20260930.json.
+Log: results/logs/historical-baseline-test-20260930.log.
+
+Exact running command:
 
     .venv/Scripts/python.exe -m research.run_baseline --config configs/a0_release_test.yaml --population configs/llp_test_annotation_valid.json --purpose evaluation
 
@@ -608,7 +617,7 @@ job. Evidence: results/processed/ablation-cache-coverage-probe-20260930.json.
 
 1. LanguageBind is complete and reviewed; no rerun or expansion.
 2. Mechanism and required A2 ablation are complete and reviewed; no repeat.
-3. Historical A0-release/A0-fixed test reproduction and discrepancy report.
+3. Finish active historical A0-release; complete A0-fixed re-export and discrepancy report.
    Use configs/a0_release_test.yaml and configs/llp_test_annotation_valid.json
    with research.run_baseline --purpose evaluation; derive fixed audio via
    research.reexport_baseline --parent <release-run>. The new

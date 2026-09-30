@@ -1,0 +1,22 @@
+{
+  "ablation_review_sha256": "66d304f36791022745a867b1a48958554fee819460e2b2138e1f3c4beff9d321",
+  "command": [
+    "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+    "-m",
+    "research.run_baseline",
+    "--config",
+    "configs/a0_release_test.yaml",
+    "--population",
+    "configs/llp_test_annotation_valid.json",
+    "--purpose",
+    "evaluation"
+  ],
+  "log": "results/logs/historical-baseline-test-20260930.log",
+  "preflight_sha256": "82ec7f3969d32f9723119cb202495d59a8efc4f6ed3a08a33c8365734d445235",
+  "protocol_sha256": "eedb939cbb4195dc24c3b777f3c450ae815cc6405037b15363c7e2f53b5d548e",
+  "scope": "947 annotation-valid LLP test sources, original whole-video A0-release once. No partial quality review. Derive A0-fixed from saved raw parser audio with no encoder rerun.",
+  "source_commit": "7c6ad0397e994c7848b3c21fe0700c35199a97da",
+  "started_utc": "2026-09-30T10:41:22.775847+00:00",
+  "status": "running",
+  "worker_pid": 18264
+}

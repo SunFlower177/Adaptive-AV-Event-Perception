@@ -1,0 +1,22 @@
+{
+  "fixture_correction": "Initial combined nine-test pass used literal backslash sequences in the new restore fixture; corrected to actual CRLF bytes and reran only the four affected restore tests, all pass.",
+  "held_out_contrasts_reconciled_to_original_report_sources": 18,
+  "new_inference": false,
+  "new_statistics": false,
+  "pending": "Historical result required by final consolidation; actual final archive/restoration/relocated execution remains pending.",
+  "recorded_utc": "2026-09-30T10:49:47.109104+00:00",
+  "source_sha256": {
+    "research/report_final_evidence.py": "39084463febd31ac4907ca0aacd0e729c45bae4114218c70863e87fc82f38bf6",
+    "research/restore_archive.py": "fa3fba31a22ec420a71a5f4b550e0fb7636802ec8502d2419fa4a17d43a69888",
+    "tests/test_restore_archive.py": "029526425a814add88343dd81ba8ee330e39031e968ffaff30d8d5f3744023da"
+  },
+  "status": "prepared_not_final_archive",
+  "tests": {
+    "log_sha256": {
+      "results/logs/archive-restoration-crlf-tests-20260930.log": "6ea83ce513b4878eb6797a4b30fbe045fa0bae26a72dd0d04194a3613f93a540",
+      "results/logs/archive-restoration-tests-20260930.log": "04b69974e40eb25178d2e1b947430f4119b553cd8b24834a445ea15a185404c2"
+    },
+    "original_archive_collector": 5,
+    "restore_archive": 4
+  }
+}

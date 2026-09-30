@@ -7,7 +7,7 @@ identities, guarded continuation and the latest eligible populations. Historical
 entries below preserve the sequence of decisions and may contain earlier counts.
 
 
-Status: active execution. Frozen LLP confirmation/test, raw continuous streaming and AVE transfer are complete and reviewed. No offline A1/A2/A3 superiority is established; raw A5 gains are largely retained by a static-threshold control. Representative LanguageBind confirmation is complete and reviewed; its A1 primary effect remains unresolved. Frozen mechanism is complete; offline A2 ablations are running; see CURRENT_EXECUTION_STATUS.md.
+Status: active execution. Frozen LLP confirmation/test, raw continuous streaming and AVE transfer are complete and reviewed. No offline A1/A2/A3 superiority is established; raw A5 gains are largely retained by a static-threshold control. Representative LanguageBind confirmation is complete and reviewed; its A1 primary effect remains unresolved. Frozen mechanism and required A2 ablations are complete and reviewed; historical baseline test reproduction is running. See CURRENT_EXECUTION_STATUS.md.
 
 The accepted thread plan defines the science. `goal_objective.md` is the
 deadline-specific scope and takes precedence on priorities, budget and stopping
@@ -21,7 +21,7 @@ rules. The project does not count baseline corrections as research contributions
 | 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | A1/A2/A3 and controls smoke-tested; 54-trial clean/robust baseline searches complete and frozen; 73-setting component robustness complete; component and causal scalars frozen |
 | 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | 100-clip real-burst pilot and full 339-clip confirmation/947-clip test complete; frozen 339-clip mechanism complete and reviewed |
 | 21 Oct | Strict A4/A5, suffix invariance, streaming and AVE transfer | Raw-observation causality tests, latency/memory logs, transfer results | Frozen raw A4/A5 streams, latency/recovery, six controls and 192 prefix pairs complete; AVE transfer reviewed |
-| 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | LLP/AVE/stream/LanguageBind failure analysis complete; representative LanguageBind reviewed; offline A2 ablations pending |
+| 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | LLP/AVE/stream/LanguageBind failure analysis complete; representative LanguageBind and required offline A2 ablations reviewed |
 | 31 Oct | Frozen reproducible repository, final report, thesis sections, figures/tables | Requirement-by-requirement completion audit and rerun commands | Pending |
 
 ## P0 scientific core
@@ -1073,3 +1073,14 @@ Historical947 baseline preflight passes with no encoder inference.
 Next: original whole-video A0-release on the same 947 annotation-valid test
 sources, exact A0-fixed re-export, and frozen engineering comparison report.
 The original reader-import failure/log is preserved; no output was modified.
+
+## 30 September: historical test baseline started
+
+a0-release-evaluation-20260930T104126931727 is the sole encoder worker,
+session8096/PID3684. It follows complete A2 review/commit7c6ad03 and the
+passing947-clip preflight. The original whole-video inputs are scientifically
+different from segment caches. Source/protocol/population identities and initial
+durable clip checkpoints pass. No partial quality review. Let it finish, gate
+all artifacts, derive fixed audio from preserved parser outputs with no new
+encoder, then execute the frozen historical discrepancy report. If interrupted,
+validate and resume this exact run; do not restart completed clips.

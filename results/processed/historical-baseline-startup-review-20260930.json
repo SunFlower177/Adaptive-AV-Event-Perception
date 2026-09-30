@@ -1,0 +1,13 @@
+{
+  "clips": 947,
+  "durable_clip_records_checked": 143,
+  "partial_quality_displayed": false,
+  "process_id": 3684,
+  "protocol_sha256": "eedb939cbb4195dc24c3b777f3c450ae815cc6405037b15363c7e2f53b5d548e",
+  "recorded_utc": "2026-09-30T10:43:06.150048+00:00",
+  "run_id": "a0-release-evaluation-20260930T104126931727",
+  "run_sha256_at_startup": "b579a0cb7f5784a294fb1e793f2c3bd6c4044b889aaec7869a7e268f3e0d06f9",
+  "session_id": 8096,
+  "source_archive_sha256": "2b425bffb82399ae727c56b0a5120bc1c790b0237d73f95672eb78694d18c66b",
+  "status": "passed_startup_only"
+}

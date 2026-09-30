@@ -2474,3 +2474,14 @@ Historical947 baseline preflight passes with no encoder inference.
 Next: original whole-video A0-release on the same 947 annotation-valid test
 sources, exact A0-fixed re-export, and frozen engineering comparison report.
 The original reader-import failure/log is preserved; no output was modified.
+
+## 30 September: historical test baseline started
+
+a0-release-evaluation-20260930T104126931727 is the sole encoder worker,
+session8096/PID3684. It follows complete A2 review/commit7c6ad03 and the
+passing947-clip preflight. The original whole-video inputs are scientifically
+different from segment caches. Source/protocol/population identities and initial
+durable clip checkpoints pass. No partial quality review. Let it finish, gate
+all artifacts, derive fixed audio from preserved parser outputs with no new
+encoder, then execute the frozen historical discrepancy report. If interrupted,
+validate and resume this exact run; do not restart completed clips.

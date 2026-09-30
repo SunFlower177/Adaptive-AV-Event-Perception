@@ -267,3 +267,30 @@ Fresh package reconstruction is verified on this host. Final archive names,
 size/hash receipts, relocation/restoration evidence, final source
 commit and those outstanding run IDs must be added here before completion.
 The current guide/index are not an archive-restoration certificate.
+
+
+## Final packaging utilities (prepared, actual archive pending)
+
+The fixed final evidence consolidation command is:
+
+    .venv/Scripts/python.exe -m research.report_final_evidence --historical-report results/processed/baseline/<completed-release-run>-comparison.json
+
+It requires the completed historical report, preserves all18 held-out contrasts,
+all declared continuous controls, all seven A2 removals and the historical
+engineering rows, and computes no new inference or intervals. All existing
+primary source rows reconcile; actual combined export still awaits historical
+completion.
+
+After a terminal, committed snapshot, create and verify the Git bundle before
+archive inventory. The byte-preserving restoration command is:
+
+    .venv/Scripts/python.exe -m research.restore_archive --archive results/archives/av2a-final-local.zip --destination .tools/final-restoration --receipt results/processed/final-archive-restoration.json
+
+The target and partial-target must not exist; failures preserve partial data.
+Every member must stay within the new directory, match its recorded byte count
+and hash, and pass closed-file readback before the directory is published.
+This restores bytes only. Git references and relocated CPU execution must be
+verified separately; do not checkout Git over restored source bytes.
+Five existing archive tests and four restoration tests pass. Actual archive
+and restoration have not yet been run. Readiness:
+results/processed/final-evidence-restoration-readiness-20260930.json.
