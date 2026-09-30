@@ -1,0 +1,8 @@
+﻿{
+    "started_utc":  "2026-09-30T05:34:36.1681420Z",
+    "finished_utc":  "2026-09-30T05:34:52.6200625Z",
+    "exit_code":  1,
+    "log":  "results/logs/continuous-development-smoke-20260930.log",
+    "log_sha256":  "eedb294d1717dffb73cca74d63c1213cd73d97d3912d9b8a67c5ccce72d01a7b",
+    "scope":  "One development stream; frozen A4/A5; clean forward seed13; exclusive research worker"
+}

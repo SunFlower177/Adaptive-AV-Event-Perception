@@ -21,3 +21,21 @@ def test_always_positive_detector_is_preactive_and_not_credited_as_reactive():
     assert summary["n_detected_nonpreactive"]==0
     assert summary["detected_nonpreactive_mean_onset_delay_bins"] is None
     assert summary["negative_bin_false_positive_rate"]==1
+
+
+def test_transition_outputs_write_strict_json_for_detected_offsets(tmp_path):
+    import json
+    from research.artifacts import write_json
+
+    truth = np.array([[0, 1], [1, 1], [1, 0], [0, 0], [0, 1]], dtype=bool)
+    prediction = np.array([[0, 1], [1, 1], [1, 1], [1, 1], [0, 1]], dtype=bool)
+    rows = transition_records(prediction, truth, prediction)
+    assert [r["offset_eligible"] for r in rows] == [True, True, False]
+    assert all(type(r["offset_eligible"]) is bool for r in rows)
+    summary = transition_summary(prediction, truth, rows)
+    assert summary["n_offset_eligible"] == 2
+    assert summary["n_offset_censored"] == 1
+    path = tmp_path / "progress.json"
+    payload = {"transition_events": rows, "transition_summaries": [summary]}
+    write_json(path, payload)
+    assert json.loads(path.read_text(encoding="utf-8")) == payload

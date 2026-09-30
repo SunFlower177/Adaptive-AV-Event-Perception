@@ -479,3 +479,22 @@ Source identities, all-metric tables and the full-test quality gate are indexed
 in results/processed/test-review-20260930.json. Raw media counts and annotation
 eligibility remain 166/340/950 available and 166/339/947 eligible for LLP,
 and 402 available AVE test clips; no replacement or new exclusion occurred.
+
+## 30 September: raw continuous smoke found a serialization defect
+
+The first actual raw smoke, continuous-smoke-20260930T053440610705, failed after
+saving all 100 emissions. Its progress write rejected numpy.bool_ in the
+transition diagnostic offset_eligible field. The one-line correction explicitly
+casts this report field to Python bool; predictive code, scalars and frozen
+source hashes remain unchanged. Reconstructing all 168 transition records from
+the saved outputs confirms exact old/new value equality and strict JSON writing.
+Fifteen targeted transition/continuous/resume/report/statistics tests pass.
+
+Preserve the failed terminal record, manifest, source archive, logs and complete
+100-emission file. Evidence:
+results/processed/continuous-smoke-serialization-failure-20260930.json.
+The failed run has no completed progress/metrics/diagnostics; per-emission
+timings were never flushed and cannot be reconstructed. Do not claim a
+successful experiment or use it for latency. Retry one development smoke with
+the identical frozen settings after this reporting fix, under a new run/log ID.
+No completed experiment or feature cache is invalidated.

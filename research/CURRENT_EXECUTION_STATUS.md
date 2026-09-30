@@ -31,7 +31,14 @@ cache hashes were checked. Verifier and threshold stage counts reconcile.
 The expired final shell session has no retained exit code; complete final
 outputs and the successful log summary were verified without any rerun.
 Review: results/processed/test-failure-review-20260930.json.
-Next GPU task: raw continuous development smoke, exact command below.
+The first actual raw development smoke failed at progress serialization after
+all 100 emissions: continuous-smoke-20260930T053440610705. No worker remains.
+All outputs are preserved; per-emission timings were not flushed and are unknown.
+Evidence: results/processed/continuous-smoke-serialization-failure-20260930.json.
+The reporting-only bool conversion passes fifteen targeted tests and exact
+saved-output transition-value checks. Frozen predictive hashes are unchanged.
+Next: retry this failed one-stream smoke using the identical command below,
+a fresh log, and a new run ID; then review before confirmation.
 
 All 21 inherited cells (231 trial-cell results), 462 copied trial files,
 19,887 feature records and progress/metric index bytes match the interrupted
@@ -416,8 +423,9 @@ The development stream-spec path exists and its read-only preflight passed.
 Full confirmation uses
 configs/streams_llp_confirmation_annotation_valid.json, 32 groups / 320 clips:
 clean both orders at seed 13; staged_noise_blur both orders at seeds 13/37/73.
-No competing workload during live latency measurements. No raw continuous run
-has started yet; cached causal accuracy does not establish live performance.
+No competing workload during live latency measurements. The first raw smoke
+failed only at diagnostic serialization; its retry is pending. Cached causal
+accuracy and the failed run do not establish live performance.
 
 The [completion evidence map](completion_evidence.md) tracks all 17 goal
 criteria and the additional named P0 obligations. It is an interim inventory,

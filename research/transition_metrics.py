@@ -23,7 +23,7 @@ def transition_records(prediction,truth,candidates=None):
             gap_end=next_onset
             clear=np.flatnonzero(~p[end:gap_end,c])
             on_at_end=bool(p[end-1,c])
-            offset_eligible=on_at_end and gap_end>end
+            offset_eligible=bool(on_at_end and gap_end>end)
             row={"category_index":c,"start_bin":int(start),"end_bin":int(end),
                 "event_length_bins":int(end-start),"first_detected_bin":hit,
                 "missed_during_event":hit is None,"event_positive_bin_recall":float(p[start:end,c].mean()),

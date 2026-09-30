@@ -662,3 +662,22 @@ Proceed to the declared raw continuous development smoke, then the eight-run
 confirmation protocol with exclusive inference/latency measurement. AVE,
 representative LanguageBind, frozen mechanism, required ablations, historical
 baseline and final reporting/archive remain P0. Deadline: 31 October 2026.
+
+## 30 September: raw continuous smoke found a serialization defect
+
+The first actual raw smoke, continuous-smoke-20260930T053440610705, failed after
+saving all 100 emissions. Its progress write rejected numpy.bool_ in the
+transition diagnostic offset_eligible field. The one-line correction explicitly
+casts this report field to Python bool; predictive code, scalars and frozen
+source hashes remain unchanged. Reconstructing all 168 transition records from
+the saved outputs confirms exact old/new value equality and strict JSON writing.
+Fifteen targeted transition/continuous/resume/report/statistics tests pass.
+
+Preserve the failed terminal record, manifest, source archive, logs and complete
+100-emission file. Evidence:
+results/processed/continuous-smoke-serialization-failure-20260930.json.
+The failed run has no completed progress/metrics/diagnostics; per-emission
+timings were never flushed and cannot be reconstructed. Do not claim a
+successful experiment or use it for latency. Retry one development smoke with
+the identical frozen settings after this reporting fix, under a new run/log ID.
+No completed experiment or feature cache is invalidated.

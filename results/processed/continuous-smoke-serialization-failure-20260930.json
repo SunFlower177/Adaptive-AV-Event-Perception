@@ -1,0 +1,34 @@
+{
+  "cause": "offset_eligible used gap_end > end where end is numpy.int64, yielding numpy.bool_ when detected; progress serialization failed after 100 raw emissions",
+  "emissions_preserved": 100,
+  "failed_run": "continuous-smoke-20260930T053440610705",
+  "failed_run_sha256": "29f9f510d3f915c0a28368d440adfaabc9fe57abc2229d8b4bff711ed60b54f6",
+  "fix": "Explicit bool cast at transition-report field construction only",
+  "frozen_predictive_sources_unchanged": true,
+  "limitations": [
+    "No completed progress/metrics/diagnostics; per-bin timings existed only in memory and are unavailable",
+    "Preserved predictions are failed-smoke diagnostics, not final latency evidence",
+    "Do not relabel failed run as completed or synthesize missing timing"
+  ],
+  "log_sha256": "eedb294d1717dffb73cca74d63c1213cd73d97d3912d9b8a67c5ccce72d01a7b",
+  "models": 4,
+  "next": "Retry the one development smoke with identical frozen settings after committing reporting fix; keep failed artifacts",
+  "numpy_boolean_values_in_old_records": 118,
+  "old_new_transition_value_equality": true,
+  "preserved_files_sha256": {
+    "results/raw/continuous-smoke-20260930T053440610705/config.json": "94ad4a13faa98c7f16616c6058f2c4974f086e8cb1bfa0ef19f95c788e50715c",
+    "results/raw/continuous-smoke-20260930T053440610705/population.json": "17354273409325b275ed64a8e92da588294943edc826eeac023a11623940eab8",
+    "results/raw/continuous-smoke-20260930T053440610705/run.json": "29f9f510d3f915c0a28368d440adfaabc9fe57abc2229d8b4bff711ed60b54f6",
+    "results/raw/continuous-smoke-20260930T053440610705/source.zip": "c8abbfd099581d5d72b883a5d1580c0591d3fa53c83449655dedd8e0525c26d5",
+    "results/raw/continuous-smoke-20260930T053440610705/stderr.log": "6183cd412b6051e51d642f03e6262d4e691d7440f23c4d8c95eabdd2cdb931ca",
+    "results/raw/continuous-smoke-20260930T053440610705/stdout.log": "aef7d1f8d055fb48c4cbe72f1c35c10cd27f0584e59b5ffec1e95a939e41df1d",
+    "results/raw/continuous-smoke-20260930T053440610705/streams/development-000.jsonl": "f75aae08cedffc7dcb48914f0b1f59497a49735f17fa3788d939fb2bc8c38fa8"
+  },
+  "recorded_utc": "2026-09-30T05:37:28.283996+00:00",
+  "shell_receipt_sha256": "4972d16b32dcaa56ff361679c4e6b474d4086a0ffe355bc65fdabde7e0501bee",
+  "status": "failed",
+  "strict_json_serialization_passed": true,
+  "test_log_sha256": "da9024d0b02f444b42f5833494f08a7bb9ec846082999a4155e1e654af0a9e35",
+  "transition_records_checked": 168,
+  "validation": "15 targeted tests passed, including a strict-JSON event/censoring regression"
+}
