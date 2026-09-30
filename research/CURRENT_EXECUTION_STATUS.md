@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T06:32:40.533282+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T06:42:32.769186+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -70,13 +70,33 @@ W4 sensitivity is favorable but W8 remains frozen. More events are missed under
 A5 despite fewer false positives. No offline finding is overturned.
 Full 146-test suite passed; the new prefix audit additionally passes six focused
 tests. Main predictive/evaluation source hashes and scalar freezes are unchanged.
-Next encoder task (no worker launched yet): all 11 frozen groups on AVE 402,
-representative clean/noise 0 dB/severe blur, then 394-clip source-disjoint reporting:
+AVE transfer is running in tool session 14300, worker PID 22288
+(launcher 21996): matrix-ave-test-20260930T063934423413.
+Verified population: 402 clips / 402 unique sources, 11 frozen groups, 3 conditions.
+Log: results/logs/ave-frozen-transfer-20260930.log.
+Launch guards verified all frozen transfer inputs and no competing research
+worker. No AVE quality has been opened; review after all three cells complete.
+The final shell receipt will be
+results/processed/ave-frozen-transfer-20260930-launch.json.
+Exact launched command:
 
     .venv/Scripts/python.exe -m research.evaluate_matrix --component-freeze configs/frozen/components.json --dataset AVE --split test --population configs/ave_test_available.json --condition-scope representative
 
-Do not repeat any completed queue or tune on AVE. The goal remains ACTIVE and
-incomplete; remaining P0 work is listed below.
+When it completes, verify terminal/child/cache identities before quality review,
+then generate both reports without another encoder run:
+
+    .venv/Scripts/python.exe -m research.report_matrix --run-id matrix-ave-test-20260930T063934423413
+    .venv/Scripts/python.exe -m research.report_matrix --run-id matrix-ave-test-20260930T063934423413 --population-filter configs/ave_test_disjoint_llp.json
+
+The sensitivity is 394 source-disjoint clips. Save logs, inspect figures and
+report canonical versus historical metrics with the AVE modality-label caveat.
+The prior 103-record global integrity snapshot is preserved in
+results/processed/integrity/artifact-integrity-before-ave-20260930.json.
+After AVE review, run the recorded LanguageBind GPU compatibility task, then its
+declared representative baseline/final-candidate confirmation; keep its timebox.
+Do not repeat a completed cell/run or tune on AVE. If interrupted, preserve
+completed cells and caches and use strict --resume-from after recovery.
+The goal remains ACTIVE and incomplete; remaining P0 work is listed below.
 
 All 21 inherited cells (231 trial-cell results), 462 copied trial files,
 19,887 feature records and progress/metric index bytes match the interrupted
