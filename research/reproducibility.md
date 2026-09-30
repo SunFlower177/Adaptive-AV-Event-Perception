@@ -835,3 +835,15 @@ The fixed failure-analysis successor is research/test_failure_protocol_20260930.
 its original declaration remains preserved. It may run only after the entire
 new test/report/cached-causal/integrity block succeeds. Quality remains unread
 during the partial test.
+
+
+## Separate independent-test evidence export
+
+The report exporter accepts --output-name primary-evidence-test-20260930 to
+write a dated summary JSON/CSV/Markdown while retaining the earlier
+primary-evidence files and their recorded hashes. Only the output basename
+changed; contrast extraction and per-source figure calculations are unchanged.
+The four existing primary-evidence tests passed on 30 September.
+The exact command and 28 new reviewed artifacts are indexed in
+results/processed/test-review-20260930.json. Reuse verified completed exports;
+do not rerun old sources just to extend the summary.

@@ -1,24 +1,36 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T05:07:00.900720+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T05:22:01.392799+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
 ## Current workers and recovery
 
-The frozen offline test matrix-llp-test-20260929T231354821493 is completed.
-Its encoder worker exited successfully. Driver PID 16668 (launcher 14784)
-remains live in tool session 60143. Journal:
+The complete frozen offline/cached-causal test block finished successfully.
+Offline: matrix-llp-test-20260929T231354821493.
+Cached causal: matrix-causal-test-20260930T050419445614.
+The 11-stage driver and tool session 60143 exited successfully; do not poll
+its old worker PIDs. Journal:
 results/processed/queues/core-test-20260929T231217122280.json.
-Offline test log: results/logs/core-test-20260929T231217122280-2.log.
-Outer log: results/logs/core-test-continuation-20260930.log.
+Global integrity passed 84 terminal records / 11,194 child files, zero errors
+and no unmanifested runs. The 66 legacy output-hash limitations remain.
+All 26,516 causal cache identities match the offline parent.
 
-Primary, 922-clip duration, temporal-shift and reliability reports completed
-successfully. Cached causal test matrix-causal-test-20260930T050419445614
-is now running under worker PID 10268 (launcher 1644), without encoder inference.
-Its log is results/logs/core-test-20260929T231217122280-8.log.
-The causal report and final global integrity check follow in the same driver.
-No test quality has been reviewed; wait for the entire block to complete.
+Whole-block test review is complete:
+results/processed/test-review-20260930.json.
+No A1/A2/A3/A5 innovation is promoted. A1's primary effect is unresolved;
+A2 is negative versus A0-segment/safeguarded BBSE and unresolved versus static;
+A3 is negative versus A1; A5 is negative versus A4. The 922-clip duration
+sensitivity preserves all five offline primary signs. No setting changed.
+
+The fixed CPU failure protocol has produced all outputs; no analysis worker
+remains. All 13 offline stages completed in
+results/processed/queues/queue-20260930T051415576305.json.
+The final threshold report covers all 28 cells. Tool session 66750 is no longer
+available; its shell exit code was not retained at this review. The final log
+contains the successful report summary and the complete JSON/CSV are present.
+Review output identities/counts and all selected figures before raw latency work.
+Exact guarded commands: research/test_failure_protocol_20260930.md.
 
 All 21 inherited cells (231 trial-cell results), 462 copied trial files,
 19,887 feature records and progress/metric index bytes match the interrupted
@@ -241,7 +253,8 @@ all 11 semantic hashes pass. The offline terminal manifest and eight output
 hashes also pass. Latest audit:
 results/processed/test-progress-integrity-20260930-cell28.json.
 The cached causal test, causal report, final global integrity check and
-complete-block quality review remain pending.
+complete-block quality review subsequently completed. Gate:
+results/processed/test-block-integrity-20260930.json.
 
 No partial test quality was reviewed. Resumed runtime mixes cache and fresh work;
 the interrupted unflushed timings remain unknown and are not reconstructed.
@@ -371,8 +384,8 @@ results/processed/frozen-transfer-readiness-20260928.json.
 
 ## Guarded continuation and following P0 task
 
-The guarded continuation is already live. Monitor session 60143 and the current
-driver journal/test log above; do not launch a duplicate. Its invocation was:
+The guarded continuation has completed; do not launch it again.
+Its invocation was:
 
     .venv/Scripts/python.exe -m research.core_continuation --spec configs/continue_frozen_llp_test_20260930.json
 
@@ -380,14 +393,16 @@ The driver selected --resume-from matrix-llp-test-20260929T021704961641.
 Integrity passed 82 terminal records / 10,452 child files, no errors or
 unmanifested runs; 66 legacy records lack original output hashes as previously
 documented. Strict resume preflight passed 947 clips / 11 groups / 28 cells /
-21 reused cells. The full test/report/cached-causal/integrity block continues.
-Wait for the complete block before reviewing test quality; no retuning.
+21 reused cells. The full test/report/cached-causal/integrity block subsequently
+completed; the final check passed 84 terminal records / 11,194 child files.
+The complete-block quality gate was honored; no retuning occurred.
 
-After the block, review full results and execute the unchanged fixed CPU
-failure analysis in [test_failure_protocol_20260930.md](test_failure_protocol_20260930.md).
+The full test evidence is reviewed. Complete and inspect the unchanged fixed
+CPU failure analysis in [test_failure_protocol_20260930.md](test_failure_protocol_20260930.md).
 The original 29 September protocol/spec/readiness remain preserved. Its
 13-stage successor changes parent run/driver references only, passes source and
-PowerShell syntax validation, and is not launched. Readiness:
+PowerShell syntax validation, and was launched only after the complete driver
+and full-test review gate. Readiness:
 results/processed/test-failure-readiness-20260930.json.
 Complete this CPU analysis before raw continuous latency workloads.
 
@@ -411,8 +426,8 @@ was found invalid or rerun.
 
 ## Remaining P0 work
 
-1. Finish cached causal test/report/integrity, review full frozen test evidence,
-   then execute the fixed CPU failure protocol before raw latency workloads.
+1. Finish and review the fixed CPU failure protocol, including all figures
+   and threshold activity, before raw latency workloads.
 2. Raw continuous smoke and full declared latency/recovery protocol.
 3. AVE 402 clean/noise0/blur transfer; 394-clip source-disjoint sensitivity.
 4. Representative LanguageBind GPU compatibility/confirmation, timeboxed.

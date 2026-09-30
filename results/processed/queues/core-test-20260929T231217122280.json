@@ -1,4 +1,5 @@
 {
+  "causal_test_run": "matrix-causal-test-20260930T050419445614",
   "confirmation_review": {
     "clean_contrasts": [
       {
@@ -165,7 +166,9 @@
     "report_sha256": "a05d9d1222d802e65aa5e71081b3b1a10d63a1f1f3583214b6c182011029fc9f",
     "supported_method": null
   },
+  "finished_utc": "2026-09-30T05:11:39.381204+00:00",
   "generator_sha256": "ed1e1ec1c90f8d0a7c5891a2ddc3bd0d0703b42759dae94acb7067b5c6b7e458",
+  "next_task": "Review full frozen test evidence, then raw continuous smoke and declared 8-run confirmation protocol; no automatic retuning",
   "prerequisite_queue_sha256": "39ca060f26d879ccb4fa233c8c34abfa355b7e88a949ef5711d5d002583f9d61",
   "process_id": 16668,
   "spec": {
@@ -240,11 +243,167 @@
         "matrix-llp-test-20260929T021704961641"
       ],
       "log": "results/logs/core-test-20260929T231217122280-2.log",
+      "log_sha256": "91442c219e7581768ecca9711ec5ddba8138885377e88c13ef58424c6f500cfa",
       "module": "research.evaluate_matrix",
       "process_id": 10148,
-      "status": "running"
+      "returncode": 0,
+      "runs": [
+        {
+          "run_id": "matrix-llp-test-20260929T231354821493",
+          "run_sha256": "8b33beb45d41465bb562fa4b99295cd401533770ec30593804a2bede8e82da80"
+        }
+      ],
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.report_matrix",
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493"
+      ],
+      "log": "results/logs/core-test-20260929T231217122280-3.log",
+      "log_sha256": "38687122467972ddda1eef61dc447f16f3e57f38d28c866c86c8b7ea08fdd577",
+      "module": "research.report_matrix",
+      "process_id": 2484,
+      "returncode": 0,
+      "runs": [],
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.report_matrix",
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493",
+        "--population-filter",
+        "configs/llp_test_annotation_valid_duration985.json"
+      ],
+      "log": "results/logs/core-test-20260929T231217122280-4.log",
+      "log_sha256": "935792ab3331c726f3b2e9da33ecefdcbfa4572cfb353a0a7dd34c23aeef6b28",
+      "module": "research.report_matrix",
+      "process_id": 3088,
+      "returncode": 0,
+      "runs": [],
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.report_shift_boundaries",
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493",
+        "--trials",
+        "A0-segment",
+        "A1",
+        "A2",
+        "A3",
+        "--reference",
+        "A0-segment"
+      ],
+      "log": "results/logs/core-test-20260929T231217122280-5.log",
+      "log_sha256": "6677999e41ef958bd4aa4da43ed6fbd1cc615633c7a9617682d6616ea6e83a78",
+      "module": "research.report_shift_boundaries",
+      "process_id": 2792,
+      "returncode": 0,
+      "runs": [],
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.reliability_audit",
+        "--sweep-run",
+        "matrix-llp-test-20260929T231354821493",
+        "--trial-id",
+        "A1"
+      ],
+      "log": "results/logs/core-test-20260929T231217122280-6.log",
+      "log_sha256": "2b92b5a6b1f93f68c408ca76d57e7b81f495efaebc16ef512585a0937015ab52",
+      "module": "research.reliability_audit",
+      "process_id": 3720,
+      "returncode": 0,
+      "runs": [],
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.causal_matrix",
+        "--parent-run",
+        "matrix-llp-test-20260929T231354821493",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--check-only"
+      ],
+      "log": "results/logs/core-test-20260929T231217122280-7.log",
+      "log_sha256": "c18b04481ccef42f2887f7f4ee76c50d8b76e489a89078b624a76dc98744c12d",
+      "module": "research.causal_matrix",
+      "process_id": 13604,
+      "returncode": 0,
+      "runs": [],
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.causal_matrix",
+        "--parent-run",
+        "matrix-llp-test-20260929T231354821493",
+        "--causal-freeze",
+        "configs/frozen/causal.json"
+      ],
+      "log": "results/logs/core-test-20260929T231217122280-8.log",
+      "log_sha256": "e1daf71970596af77e08ec94bdbbda57c4cd9729e2c8a204d4b5a25ff53b4bdd",
+      "module": "research.causal_matrix",
+      "process_id": 1644,
+      "returncode": 0,
+      "runs": [
+        {
+          "run_id": "matrix-causal-test-20260930T050419445614",
+          "run_sha256": "7738607be983be5b1f29ae53062066b4e711dda50cedb7401b25f48216d0b2cb"
+        }
+      ],
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.report_causal_matrix",
+        "--run-id",
+        "matrix-causal-test-20260930T050419445614"
+      ],
+      "log": "results/logs/core-test-20260929T231217122280-9.log",
+      "log_sha256": "232538ea4c72747903d0a3439ee7b66b1012754d96d881a026d66b06ee8b0fc5",
+      "module": "research.report_causal_matrix",
+      "process_id": 19936,
+      "returncode": 0,
+      "runs": [],
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.check_integrity"
+      ],
+      "log": "results/logs/core-test-20260929T231217122280-10.log",
+      "log_sha256": "38d38b2f50788d5fb117b29a12d899e507bc31197fd79e94772825a723105dfa",
+      "module": "research.check_integrity",
+      "process_id": 9828,
+      "returncode": 0,
+      "runs": [],
+      "status": "completed"
     }
   ],
   "started_utc": "2026-09-29T23:12:17.122280+00:00",
-  "status": "running"
+  "status": "completed",
+  "test_run": "matrix-llp-test-20260929T231354821493"
 }

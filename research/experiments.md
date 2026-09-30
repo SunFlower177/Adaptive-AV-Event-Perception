@@ -1541,3 +1541,37 @@ without new encoder inference. Its report and final integrity stage remain
 pending. No test quality was inspected. Review the whole block before the
 unchanged fixed CPU failure protocol, then raw continuous latency/recovery.
 No frozen setting, hypothesis, case-selection rule or P0 scope changed.
+
+
+## 2026-09-30: complete independent test reviewed; no innovation promoted
+
+The full 11-stage offline/report/cached-causal/integrity driver completed before
+quality review. Gate: results/processed/test-block-integrity-20260930.json.
+Global integrity verifies 84 terminal records / 11,194 child files, no errors;
+26,516 cached causal identities match the offline parent. Both interrupted
+histories and all inherited results remain preserved.
+
+The five primary offline family-mean intervals show unresolved A1 versus
+A0-segment, negative A2 versus A0-segment and safeguarded BBSE, unresolved
+A2 versus static thresholds, and negative A3 versus A1. Cached A5 is negative
+versus A4 on family mean and clean. The 922-clip duration sensitivity preserves
+the five offline signs. Shift metrics have mixed secondary effects; A1's
+score-error proxy improves without a resolved primary detection gain.
+No superiority for A1, equivalence/noninferiority, retuning or method promotion
+is claimed. Conditional extra A3 ablation is not triggered; required P0 work
+remains unchanged.
+
+Exact effects, intervals, 28 artifact hashes and four-figure visual QA:
+results/processed/test-review-20260930.json and
+results/tables/primary-evidence-test-20260930.md.
+The exporter gained --output-name only; four existing tests pass. All 33
+earlier indexed confirmation artifacts remain unchanged. Reproduce the new
+summary with:
+
+    .venv/Scripts/python.exe -m research.report_primary_evidence --reports results/processed/evaluation/matrix-llp-test-20260929T231354821493.json results/processed/evaluation/matrix-causal-test-20260930T050419445614.json --output-name primary-evidence-test-20260930
+
+The fixed CPU failure protocol was launched with its existing gate/source-hash
+checks in session 66750. Queue queue-20260930T051415576305.json completed all
+13 offline stages; the final threshold-activity command is active. Inspect and
+index its complete outputs before raw continuous latency/recovery. Commands
+remain in research/test_failure_protocol_20260930.md.

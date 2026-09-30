@@ -1,0 +1,25 @@
+{
+  "all_stage_logs_verified": true,
+  "cached_causal_encoder_inference": false,
+  "causal_groups": 2,
+  "cells_per_run": 28,
+  "checked_child_files": 11194,
+  "completed_stages": 11,
+  "integrity_path": "results/processed/artifact_integrity.json",
+  "integrity_sha256": "1c6ef50e6d6e964d42e3e2693d2f1651b0a6057e487449c0445ef221083dabbe",
+  "legacy_outputs_without_original_hashes": 66,
+  "matched_parent_cache_identities": 26516,
+  "n_clips": 947,
+  "not_live_latency_evidence": true,
+  "offline_groups": 11,
+  "prior_confirmation_artifacts_unchanged": 33,
+  "quality_reviewed_at_gate": false,
+  "queue": "results/processed/queues/core-test-20260929T231217122280.json",
+  "queue_sha256": "a7b97dc4ff09fc90e94b73ef515c5062ca06ab8a813c70ca5cc48c100ae13ac4",
+  "recorded_utc": "2026-09-30T05:12:43.278993+00:00",
+  "source_runs": {
+    "matrix-causal-test-20260930T050419445614": "7738607be983be5b1f29ae53062066b4e711dda50cedb7401b25f48216d0b2cb",
+    "matrix-llp-test-20260929T231354821493": "8b33beb45d41465bb562fa4b99295cd401533770ec30593804a2bede8e82da80"
+  },
+  "terminal_records": 84
+}

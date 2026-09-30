@@ -1,0 +1,182 @@
+{
+  "figures": [
+    {
+      "format": "png",
+      "path": "results/figures/primary-evidence-matrix-llp-test-20260929T231354821493.png",
+      "sha256": "7909bec231ab4d207825961fcff90aa6da7f5381f66d22233a80534082d5aea6",
+      "source_run": "matrix-llp-test-20260929T231354821493"
+    },
+    {
+      "format": "pdf",
+      "path": "results/figures/primary-evidence-matrix-llp-test-20260929T231354821493.pdf",
+      "sha256": "60a4e8faf9b03912903b0d5f2c1f61bf07d821a7b39249dc073774eb64520306",
+      "source_run": "matrix-llp-test-20260929T231354821493"
+    },
+    {
+      "format": "png",
+      "path": "results/figures/primary-evidence-matrix-causal-test-20260930T050419445614.png",
+      "sha256": "ed99f8991fd4f2dc75325cc1223946bc3bf6fd07516dda840365177ef4e2b3d9",
+      "source_run": "matrix-causal-test-20260930T050419445614"
+    },
+    {
+      "format": "pdf",
+      "path": "results/figures/primary-evidence-matrix-causal-test-20260930T050419445614.pdf",
+      "sha256": "79ee7feb39e8f8d32c1cbefe4b9a8ab9aff6c1120eceeadd4d8e588be7659088",
+      "source_run": "matrix-causal-test-20260930T050419445614"
+    }
+  ],
+  "generated_utc": "2026-09-30T05:12:51.404615+00:00",
+  "generator_sha256": "fb50af8280cd36144f59a19da62f91bda8512d87f898f96659c2ca543c78c7c6",
+  "interpretation": "Explicit completed sources only; no pooling across splits, no automatic method promotion",
+  "limits": [
+    "Development estimates exclude selection uncertainty",
+    "Offline held-out primary intervals are simultaneous only within each declared contrast family",
+    "Clean tradeoff intervals are pointwise; absence of resolved harm is not proof of noninferiority",
+    "Representative conditions do not establish full-matrix robustness",
+    "Cached causal prefix comparisons do not measure live latency",
+    "Support also requires mechanism, static-control, transfer and streaming evidence as applicable",
+    "Missing experiments are absent, not assigned zero or inferred from available runs"
+  ],
+  "rows": [
+    {
+      "backbone": "clip_clap",
+      "candidate": "A1",
+      "ci95_high_pp": 0.015252553765463878,
+      "ci95_low_pp": -0.047459932368887944,
+      "clean_ci95_high_pp": 0.1521791588678303,
+      "clean_ci95_low_pp": -0.010767401868025986,
+      "clean_effect_pp": 0.05732686375648833,
+      "condition_scope": "robust",
+      "dataset": "LLP",
+      "effect_pp": -0.01610368930171203,
+      "interval_kind": "approximate simultaneous 95%; declared offline contrast family",
+      "interval_sign": "unresolved",
+      "metric": "avg_type",
+      "n_clips": 947,
+      "reference": "A0-segment",
+      "setting": "offline",
+      "source_run": "matrix-llp-test-20260929T231354821493",
+      "split": "test",
+      "support_decision": "not adjudicated by this table"
+    },
+    {
+      "backbone": "clip_clap",
+      "candidate": "A2",
+      "ci95_high_pp": -0.08930001765021764,
+      "ci95_low_pp": -0.5132641274388161,
+      "clean_ci95_high_pp": 0.19073719580301357,
+      "clean_ci95_low_pp": -0.45408188813309996,
+      "clean_effect_pp": -0.1308578130010866,
+      "condition_scope": "robust",
+      "dataset": "LLP",
+      "effect_pp": -0.3012820725445169,
+      "interval_kind": "approximate simultaneous 95%; declared offline contrast family",
+      "interval_sign": "negative",
+      "metric": "avg_type",
+      "n_clips": 947,
+      "reference": "A0-segment",
+      "setting": "offline",
+      "source_run": "matrix-llp-test-20260929T231354821493",
+      "split": "test",
+      "support_decision": "not adjudicated by this table"
+    },
+    {
+      "backbone": "clip_clap",
+      "candidate": "A2",
+      "ci95_high_pp": 0.13190220815941545,
+      "ci95_low_pp": -0.07400739573584708,
+      "clean_ci95_high_pp": 0.16235837889765403,
+      "clean_ci95_low_pp": -0.14556310778520834,
+      "clean_effect_pp": -0.0017812117588392041,
+      "condition_scope": "robust",
+      "dataset": "LLP",
+      "effect_pp": 0.028947406211784182,
+      "interval_kind": "approximate simultaneous 95%; declared offline contrast family",
+      "interval_sign": "unresolved",
+      "metric": "avg_type",
+      "n_clips": 947,
+      "reference": "control_static_threshold",
+      "setting": "offline",
+      "source_run": "matrix-llp-test-20260929T231354821493",
+      "split": "test",
+      "support_decision": "not adjudicated by this table"
+    },
+    {
+      "backbone": "clip_clap",
+      "candidate": "A2",
+      "ci95_high_pp": -0.11942675460199559,
+      "ci95_low_pp": -0.49991965622986634,
+      "clean_ci95_high_pp": 0.08626388772831162,
+      "clean_ci95_low_pp": -0.48665469856780774,
+      "clean_effect_pp": -0.20002615203853594,
+      "condition_scope": "robust",
+      "dataset": "LLP",
+      "effect_pp": -0.30967320541593096,
+      "interval_kind": "approximate simultaneous 95%; declared offline contrast family",
+      "interval_sign": "negative",
+      "metric": "avg_type",
+      "n_clips": 947,
+      "reference": "control_safeguarded_bbse",
+      "setting": "offline",
+      "source_run": "matrix-llp-test-20260929T231354821493",
+      "split": "test",
+      "support_decision": "not adjudicated by this table"
+    },
+    {
+      "backbone": "clip_clap",
+      "candidate": "A3",
+      "ci95_high_pp": -0.07681126704269217,
+      "ci95_low_pp": -0.5405880452366572,
+      "clean_ci95_high_pp": 0.21536686998700122,
+      "clean_ci95_low_pp": -0.46053015647548184,
+      "clean_effect_pp": -0.12364821828987096,
+      "condition_scope": "robust",
+      "dataset": "LLP",
+      "effect_pp": -0.30869965613967465,
+      "interval_kind": "approximate simultaneous 95%; declared offline contrast family",
+      "interval_sign": "negative",
+      "metric": "avg_type",
+      "n_clips": 947,
+      "reference": "A1",
+      "setting": "offline",
+      "source_run": "matrix-llp-test-20260929T231354821493",
+      "split": "test",
+      "support_decision": "not adjudicated by this table"
+    },
+    {
+      "backbone": "clip_clap",
+      "candidate": "A5",
+      "ci95_high_pp": -1.8945760631533575,
+      "ci95_low_pp": -2.393938969126659,
+      "clean_ci95_high_pp": -1.8443818686922935,
+      "clean_ci95_low_pp": -2.6192008382674694,
+      "clean_effect_pp": -2.2222129923574974,
+      "condition_scope": "robust",
+      "dataset": "LLP",
+      "effect_pp": -2.131836224273562,
+      "interval_kind": "pointwise 95%; separate single causal contrast",
+      "interval_sign": "negative",
+      "metric": "avg_type",
+      "n_clips": 947,
+      "reference": "A4",
+      "setting": "cached causal prefix",
+      "source_run": "matrix-causal-test-20260930T050419445614",
+      "split": "test",
+      "support_decision": "not adjudicated by this table"
+    }
+  ],
+  "sources": [
+    {
+      "path": "results/processed/evaluation/matrix-llp-test-20260929T231354821493.json",
+      "sha256": "7ac91ae0f87d94f938f937d7d1427826c90db52410d41dece4e8aebfb3d482de",
+      "source_run": "matrix-llp-test-20260929T231354821493",
+      "source_run_sha256": "8b33beb45d41465bb562fa4b99295cd401533770ec30593804a2bede8e82da80"
+    },
+    {
+      "path": "results/processed/evaluation/matrix-causal-test-20260930T050419445614.json",
+      "sha256": "3dab30c33b0e7daf77e10f8e1dc04b6f3a1e722f8b2a14cc032bebfc74b88a40",
+      "source_run": "matrix-causal-test-20260930T050419445614",
+      "source_run_sha256": "7738607be983be5b1f29ae53062066b4e711dda50cedb7401b25f48216d0b2cb"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 """Generate primary-comparison tables and figures from complete saved reports."""
 from __future__ import annotations
-import argparse, csv, datetime as dt, json, math
+import argparse, csv, datetime as dt, json, math, re
 from pathlib import Path
 from research.artifacts import ROOT, sha256, write_json
 from research.report_matrix import primary_contrasts
@@ -183,7 +183,11 @@ def render_figures(identities, rows):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--reports", nargs="+", type=Path, required=True)
+    parser.add_argument("--output-name", default="primary-evidence",
+                        help="Basename for summary JSON/CSV/Markdown; use a new name to preserve earlier reviews")
     args = parser.parse_args()
+    if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", args.output_name):
+        parser.error("--output-name must be a simple alphanumeric basename")
     identities, rows = [], []
     for path in args.reports:
         identity, values = load_report(path)
@@ -203,8 +207,8 @@ def main():
                   "Support also requires mechanism, static-control, transfer and streaming evidence as applicable",
                   "Missing experiments are absent, not assigned zero or inferred from available runs"]}
     result["figures"] = render_figures(identities, rows)
-    write_json(ROOT / "results/processed/primary-evidence.json", result)
-    target = ROOT / "results/tables/primary-evidence.csv"
+    write_json(ROOT / "results/processed" / (args.output_name + ".json"), result)
+    target = ROOT / "results/tables" / (args.output_name + ".csv")
     target.parent.mkdir(parents=True, exist_ok=True)
     with target.open("w", newline="", encoding="utf-8") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
@@ -227,9 +231,9 @@ def main():
             if figure["source_run"] == identity["source_run"]:
                 lines += ["[" + figure["format"].upper() + " figure](../figures/" + Path(figure["path"]).name + ")", ""]
     lines += ["## Interpretation limits", "", *["- " + item for item in result["limits"]], ""]
-    (ROOT / "results/tables/primary-evidence.md").write_text("\n".join(lines), encoding="utf-8")
+    (ROOT / "results/tables" / (args.output_name + ".md")).write_text("\n".join(lines), encoding="utf-8")
     print(json.dumps({"sources": len(identities), "comparisons": len(rows),
-                      "output": "results/tables/primary-evidence.md", "model_inference": False}))
+                      "output": "results/tables/" + args.output_name + ".md", "model_inference": False}))
 
 
 if __name__ == "__main__":

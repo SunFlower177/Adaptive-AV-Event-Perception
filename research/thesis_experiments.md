@@ -373,8 +373,9 @@ A5-minus-A4 causal comparison resolves an accuracy decrease. See the generated
 primary evidence table and final_report.md for source-derived effect sizes,
 interval types and clean tradeoffs. The 330-clip duration sensitivity preserves
 unresolved primary signs. No held-out result changes settings; the independent
-947-clip test is running. Raw continuous latency/recovery and transfer remain
-pending and cannot be inferred from these cached-prefix comparisons.
+947-clip test was still running at the confirmation checkpoint. It is now
+complete and reviewed below. Raw continuous latency/recovery and transfer remain
+pending and cannot be inferred from cached-prefix comparisons.
 
 ## 28 September: completed confirmation failure audit
 
@@ -398,3 +399,79 @@ matrix cell. It is stored only by separate count diagnostics. Original report
 bytes/hashes and all numbers are preserved:
 [erratum](../results/processed/reporting-errata-20260928.json).
 No new method revision, held-out tuning or experiment rerun occurred.
+
+
+## Independent frozen test completed on 30 September
+
+The complete 947-clip offline test contains 28 cells, 11 groups and 308
+trial-cell results. Matched cached A4/A5 evaluation contains 28 cells and
+56 trial-cell results on the same clips. The full 11-stage driver finished
+before test quality review. Global integrity passed 84 terminal records and
+11,194 indexed child files with no errors or unmanifested runs. All 26,516
+causal feature identities match the offline parent; causal replay performed
+no encoder inference. These are accuracy results, not live-latency measurements.
+
+The five offline family-mean intervals are the predeclared approximate
+simultaneous 95% intervals from 2,000 paired video-bootstrap draws (seed 42).
+The separate A5-minus-A4 interval and all clean intervals are pointwise.
+The family mean averages the declared eight condition families, including
+clean, with the existing seed aggregation. No scalar or comparison was changed.
+
+| Candidate minus reference | Family mean effect [95% interval], pp | Clean effect [95% pointwise interval], pp |
+| --- | ---: | ---: |
+| A1 minus A0-segment | -0.01610 [-0.04746, +0.01525] | +0.05733 [-0.01077, +0.15218] |
+| A2 minus A0-segment | -0.30128 [-0.51326, -0.08930] | -0.13086 [-0.45408, +0.19074] |
+| A2 minus control_static_threshold | +0.02895 [-0.07401, +0.13190] | -0.00178 [-0.14556, +0.16236] |
+| A2 minus control_safeguarded_bbse | -0.30967 [-0.49992, -0.11943] | -0.20003 [-0.48665, +0.08626] |
+| A3 minus A1 | -0.30870 [-0.54059, -0.07681] | -0.12365 [-0.46053, +0.21537] |
+| A5 minus A4 | -2.13184 [-2.39394, -1.89458] | -2.22221 [-2.61920, -1.84438] |
+
+A1's primary effect remains unresolved. A2 has a resolved deficit against
+A0-segment and safeguarded BBSE, but no resolved difference from matched
+static thresholds. A3 has a resolved deficit against its predeclared A1
+comparator. Cached A5 again has a resolved deficit against A4, including clean.
+There is no supported innovation to promote; intervals containing zero do not
+establish equivalence or noninferiority. Keep the frozen settings and A4
+accuracy preference, and retain the remaining P0 studies.
+
+The 922-clip duration sensitivity preserves all five primary interval signs.
+Shift-interior Type@segment contrasts remain unresolved for A1/A2/A3.
+Some secondary shift metrics move in opposite directions: A2's joint segment
+score improves while audio and event metrics decline. Those pointwise findings
+do not override the primary family comparison.
+
+A1's dynamic-minus-static squared-score proxy is lower in all 27 nontrivial
+cells, with pointwise intervals below zero; known audio absence is identical.
+These uncalibrated score diagnostics do not establish calibrated uncertainty
+or a detection gain. Full head/segment/event results and controls remain in
+the source CSVs. Absolute primary scores are:
+
+| Method/control | Family mean Type@segment F1 | Clean Type@segment F1 |
+| --- | ---: | ---: |
+| A0-default | 27.77555 | 32.31608 |
+| A0-segment | 43.96748 | 50.87828 |
+| A1 | 43.95138 | 50.93561 |
+| A2 | 43.66620 | 50.74743 |
+| A3 | 43.64268 | 50.81196 |
+| control_audio_only | 39.13480 | 45.43446 |
+| control_hard_selection | 43.33548 | 50.34949 |
+| control_safeguarded_bbse | 43.97587 | 50.94745 |
+| control_static_threshold | 43.63725 | 50.74921 |
+| control_visual_only | 41.67209 | 47.94436 |
+| engineering_candidate_normalization | 42.70522 | 49.96967 |
+| A4 | 35.02410 | 42.20830 |
+| A5 | 32.89227 | 39.98609 |
+
+Sources: [test primary table](../results/tables/primary-evidence-test-20260930.md),
+[offline all-metric scores](../results/tables/matrix-llp-test-20260929T231354821493-scores.csv),
+[causal all-metric scores](../results/tables/matrix-causal-test-20260930T050419445614-scores.csv),
+and [hashed test review](../results/processed/test-review-20260930.json).
+All four new primary/robustness PNGs were checked; PDFs are retained. The
+earlier development/confirmation summary and 33 indexed confirmation artifacts
+remain byte-identical. A named-output option prevents overwriting that history.
+
+The fixed saved-output failure protocol is executing, with all 13 offline
+stages complete and its final threshold-activity step active at this update.
+Raw continuous latency/recovery, AVE, representative LanguageBind, the frozen
+mechanism study, required ablations and historical baseline reproduction still
+remain. These negative and unresolved results do not shrink those obligations.

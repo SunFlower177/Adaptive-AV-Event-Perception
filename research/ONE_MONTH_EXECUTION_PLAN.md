@@ -628,3 +628,19 @@ mechanism, ablation, baseline-reproduction and final reporting/archive tasks
 remain required. The October 31 deadline and P0/P1/P2 policy are unchanged.
 No test quality was inspected and no method or setting was promoted.
 See CURRENT_EXECUTION_STATUS.md and the cell-28 integrity audit.
+
+
+## 30 September: independent test review gate passed
+
+Offline and cached causal test matrices and all reports/integrity stages are
+complete. The independent evidence does not support promoting A1/A2/A3/A5:
+A1 remains unresolved; A2/A3 have specified primary deficits and cached A5
+again trails A4. Keep all settings frozen and preserve the negative findings.
+The duration sensitivity retains the primary signs. Full effects and source
+hashes are in test-review-20260930.json and the dated primary-evidence table.
+
+The fixed CPU failure protocol is executing before raw continuous latency
+work. Then proceed with the declared raw stream protocol, AVE, representative
+LanguageBind, mechanism, required ablations, historical baseline reproduction,
+final reporting and archive. No additional A3 ablation is triggered by its
+negative incremental result. The October 31 deadline and P0/P1/P2 policy remain.

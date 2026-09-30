@@ -458,3 +458,24 @@ The strict resume preflight passes and surviving partial-cell encoder caches
 will be reused. Historical A0-release/A0-fixed full-test execution remains pending.
 No baseline normalization finding or efficacy conclusion changes. Recovery:
 results/processed/resumption/orphan-20260929T020636273311/readiness.json.
+
+
+## 30 September: complete independent matched test
+
+The frozen 947-clip, 28-cell test completed without changing development-selected
+settings. A0-segment Type@segment F1 is 50.87828% clean and 43.96748% for the
+equal-family robustness mean. The matched A0-default control is 32.31608%
+clean and 27.77555% family mean. These compare matched segment-input controls;
+they are not exact published-number or original-release reproduction.
+
+The separately retained candidate-relative normalization control gives 49.96967%
+clean and 42.70522% family mean. These descriptive test means do not isolate
+every baseline discrepancy or add a new confirmatory contrast. The matched
+full-vocabulary baseline remains primary under the predeclared protocol.
+Historical A0-release/A0-fixed full-test execution and its discrepancy report
+are still required. No completed cell is rerun.
+
+Source identities, all-metric tables and the full-test quality gate are indexed
+in results/processed/test-review-20260930.json. Raw media counts and annotation
+eligibility remain 166/340/950 available and 166/339/947 eligible for LLP,
+and 402 available AVE test clips; no replacement or new exclusion occurred.
