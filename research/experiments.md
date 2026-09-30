@@ -1503,3 +1503,18 @@ All three visual-dropout realizations are saved. No quality values were
 inspected. The same worker continues with audio_shift_minus1-seed13.
 The two temporal-shift cells, full test reports, cached causal evaluation
 and final integrity check remain incomplete.
+
+
+## 2026-09-30: twenty-seventh test cell verified
+
+audio_shift_minus1-seed13 completed: 27/28 cells and 297 trial-cell results.
+All 594 trial files and twelve encoded-cell files in the latest successor pass
+their indexed hashes; all 947 new segment-cache hashes pass. The feature index
+covers 25,569 records. Reconstructed 26-cell progress bytes match the prior
+SHA-256, confirming earlier index and metric entries unchanged. The source
+archive and all 11 frozen semantic hashes also match.
+
+Audit: results/processed/test-progress-integrity-20260930-cell27.json.
+No quality values were inspected. The same worker continues with the final
+cell, audio_shift_plus1-seed13. This cell, full test reports, cached causal
+evaluation and final integrity check remain incomplete.

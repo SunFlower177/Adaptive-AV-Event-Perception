@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T03:13:52.515780+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T04:09:18.234001+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -20,12 +20,12 @@ parent preserves 30 encoded-cell files; its parent preserves 12 earlier ones.
 Inherited-result verification:
 results/processed/resumption/test-resume-verification-20260930.json.
 
-Twenty-six of 28 test cells are complete (286 trial-cell results);
-audio_shift_minus1-seed13 is running. All 572 trial files and the successor's
-ten encoded-cell files pass their hashes. The feature index covers 24,622
-clip/cell records. All 947 new segment-cache hashes for the twenty-sixth cell
+Twenty-seven of 28 test cells are complete (297 trial-cell results);
+audio_shift_plus1-seed13 is running. All 594 trial files and the successor's
+twelve encoded-cell files pass their hashes. The feature index covers 25,569
+clip/cell records. All 947 new segment-cache hashes for the twenty-seventh cell
 pass; earlier progress/metric entries are unchanged.
-Latest audit: results/processed/test-progress-integrity-20260930-cell26.json.
+Latest audit: results/processed/test-progress-integrity-20260930-cell27.json.
 
 The previously recovered twenty-second cell reused 268 segment and 8,394
 interval caches, with retained hashes verified, and encoded 679 missing segment
@@ -214,11 +214,18 @@ The twenty-sixth cell (visual_dropout_30-seed73) passes all artifact and
 947 new segment-cache hashes. Coverage is complete for 24,622 clip/cell
 records. Reconstructing the previous 25-cell progress bytes matches the prior
 SHA-256, confirming earlier index/metric entries are unchanged. Source archive
-and all 11 semantic hashes pass. Latest audit:
+and all 11 semantic hashes pass. Twenty-sixth-cell audit:
 results/processed/test-progress-integrity-20260930-cell26.json.
-All three visual-dropout realizations are saved. The two temporal-shift cells,
-full test reports, cached causal evaluation and final integrity check remain
-incomplete.
+All three visual-dropout realizations are saved.
+
+The twenty-seventh cell (audio_shift_minus1-seed13) passes all artifact and
+947 new segment-cache hashes. Coverage is complete for 25,569 clip/cell
+records. Reconstructing the previous 26-cell progress bytes matches the prior
+SHA-256, confirming earlier index/metric entries are unchanged. Source archive
+and all 11 semantic hashes pass. Latest audit:
+results/processed/test-progress-integrity-20260930-cell27.json.
+The final temporal-shift cell, full test reports, cached causal evaluation
+and final integrity check remain incomplete.
 
 No partial test quality was reviewed. Resumed runtime mixes cache and fresh work;
 the interrupted unflushed timings remain unknown and are not reconstructed.
