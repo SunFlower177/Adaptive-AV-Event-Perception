@@ -1,0 +1,39 @@
+{
+  "frozen_window_and_verification_labels_verified": true,
+  "generator_sha256": "a8da08625a5ecf805e55013f895b5a68f2d2f213729be371b030de77b3bc95e5",
+  "limits": [
+    "Not evidence of efficacy or an unrestricted open-vocabulary discovery claim",
+    "All declared state/admissibility details remain in the complete equations and code",
+    "The historical A0-release pipeline is not substituted for the matched A0-segment diagram"
+  ],
+  "new_experiment": false,
+  "new_statistical_inference": false,
+  "outputs": [
+    {
+      "path": "results/figures/method/information-access.png",
+      "sha256": "a042a82865c1c814763ef1041e6d4d5dd5dc38abd7ed30dcf94c57c31437a865"
+    },
+    {
+      "path": "results/figures/method/information-access.pdf",
+      "sha256": "aca88f91e494f1e8b3fac60667abc8a91f49d2e464122fddbcb06aa53ab990e9"
+    },
+    {
+      "path": "results/figures/method/threshold-update-order.png",
+      "sha256": "615eafcebb4c5acad35fd1c56ca7d3b15def2085b3a689c3a015a3c1a0d3453f"
+    },
+    {
+      "path": "results/figures/method/threshold-update-order.pdf",
+      "sha256": "4d80b932f09c5ca57bd2c6fc5cce4663ede0d81f15deabe04d44ccff7018a3d8"
+    }
+  ],
+  "scope": "Source-indexed schematic of the implemented matched offline, strict causal and threshold-state protocols.",
+  "source_sha256": {
+    "configs/frozen/causal.json": "f5863cf91aa193ca113db91e0c9a8fdb947ddcb357150ac37fa45c422d220ec8",
+    "configs/frozen/components.json": "e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997",
+    "research/causal_features.py": "4000f96af9237bb79b70a50832a05f09b723c7daaafe2f69b70041cf0d1ff557",
+    "research/engine.py": "4e42425dc484051662b7e0ba679e22b2e35cceb0b810fa730215e2db12cd706d",
+    "research/features.py": "9955119d696614fcc0b8d9015fe4da5e55fde1db489bda5181dd7cef5917abf4",
+    "research/streaming.py": "a063f3298e322125ba8d91bb4787b3e953cc0284910611d0d002fedd65024a39",
+    "research/temporal.py": "f519b7b22fc91e05f73db7addde05438d7f5bbdf759bdc6ce6cdbb43bceff5e7"
+  }
+}

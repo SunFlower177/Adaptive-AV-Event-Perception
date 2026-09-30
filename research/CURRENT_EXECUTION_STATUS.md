@@ -177,6 +177,9 @@ research.plot_ablations --report results/processed/ablations/<completed-run-id>.
 It preserves stored pointwise intervals and the reduced three-family scope;
 actual-data rendering awaits the ablation. Readiness:
 results/processed/ablation-figure-readiness-20260930.json.
+Two source-indexed method schematics are generated, visually reviewed and linked
+from thesis_method.md. Review: results/processed/method-schematics-review-20260930.json.
+They add no empirical evidence or method change.
 The goal remains ACTIVE and incomplete; remaining P0 work is listed below.
 
 All 21 inherited cells (231 trial-cell results), 462 copied trial files,

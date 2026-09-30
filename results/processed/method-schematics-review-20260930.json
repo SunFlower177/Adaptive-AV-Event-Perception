@@ -1,0 +1,35 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.plot_method_protocols"
+  ],
+  "exit_code": 0,
+  "index": "results/processed/method-schematics-20260930.json",
+  "index_sha256": "968651dceda0d41eac7136289609aeb828737fb2cafee5efe2b5f0ce7d9eeb1d",
+  "log_sha256": {
+    "results/logs/method-schematics-20260930.log": "48d3ca4a66a8a221235a5ce5b81d4b32bf63beb141f76c022dad215ad0a74c95",
+    "results/logs/method-schematics-final-20260930.log": "3e62a4ac7077b7e7e32712da090ba2d3466d98d0de228d73e7a7e798bf4c7809"
+  },
+  "new_empirical_or_novelty_claim": false,
+  "new_experiment": false,
+  "pdfs_saved_from_same_figures": [
+    "results/figures/method/information-access.pdf",
+    "results/figures/method/threshold-update-order.pdf"
+  ],
+  "pngs_visually_inspected": [
+    "results/figures/method/information-access.png",
+    "results/figures/method/threshold-update-order.png"
+  ],
+  "recorded_utc": "2026-09-30T08:51:47.736439+00:00",
+  "source_and_output_hashes_verified": true,
+  "source_review": [
+    "Offline full-clip candidates and multi-proposal interval verifier; zero/one proposal bypass",
+    "Causal observed-prefix inputs, fixed supplied vocabulary, two-second audio window and W=8 verified against scalar freezes",
+    "Original pseudo-label feedback already regularized; harm requires evidence",
+    "Bounded readout uses previous state; update uses fixed-anchor score evidence, not adaptive binary decisions",
+    "Finite state is separate from diagnostic log/runtime memory growth"
+  ],
+  "status": "complete_schematic_review",
+  "visual_review": "Final PNG text, arrows, math, boundaries and captions readable without overlaps/clipping. Explicit clamp ranges and verifier bypass added after first rendering."
+}

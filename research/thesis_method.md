@@ -72,6 +72,13 @@ contributions of A1 or A2. Stage-1 and final-output diagnostics distinguish
 their effects. Implementation: [offline engine](engine.py) and
 [feature extraction](features.py).
 
+The [information-access figure](../results/figures/method/information-access.pdf)
+summarizes these boundaries and the strict causal counterpart. It depicts
+A0-segment and the matched research arms, not the historical A0-release input
+pipeline. The fixed supplied vocabulary and retained-state limits are explicit.
+
+![Matched offline and causal information access](../results/figures/method/information-access.png)
+
 ## A1: segment reliability fusion
 
 For each score define an entropy-based decisiveness proxy,
@@ -170,6 +177,15 @@ properties of exponential forgetting are not novelty claims. They guarantee
 neither correctness nor finite binary-decision recovery near a decision
 boundary. Task accuracy, clean recall, false positives/negatives and censored
 recovery must therefore be measured together.
+
+The [update-order figure](../results/figures/method/threshold-update-order.pdf)
+shows the original prediction-to-history feedback and the bounded state's
+separate readout and update. It depicts one head; the equations above and
+causal details below specify the different similarity and admissibility rules.
+The presence or removal of a feedback path is an implementation property,
+not an empirical accuracy result.
+
+![Original feedback and fixed-anchor score-state update order](../results/figures/method/threshold-update-order.png)
 
 ## Controls and causal projection
 

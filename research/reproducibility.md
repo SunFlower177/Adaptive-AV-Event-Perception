@@ -1014,3 +1014,20 @@ mismatched media/scalars/parent identity and altered export heads. Existing
 pilot files satisfy the same re-export contract. CLI import passes. No historical
 test accuracy, derived report, figure or visual QA exists yet.
 Readiness: results/processed/historical-baseline-report-readiness-20260930.json.
+
+
+## Source-indexed method schematics
+
+    .venv/Scripts/python.exe -m research.plot_method_protocols
+
+Two PNG/PDF figures now document information access and threshold update order.
+The source index is results/processed/method-schematics-20260930.json; final
+PNG visual review and output/source hashes are recorded in
+results/processed/method-schematics-review-20260930.json. Both are linked from
+thesis_method.md. Frozen two-second audio and eight-bin candidate labels are
+checked by the generator. Verifier bypass, fixed supplied vocabulary, prior-state
+readout and score-only bounded-state update are explicit.
+
+These are implementation schematics, not experiments or efficacy/novelty
+evidence. The historical A0-release pipeline and all per-head admissibility
+details remain separately specified in the text and source.
