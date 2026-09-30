@@ -606,7 +606,10 @@ job. Evidence: results/processed/ablation-cache-coverage-probe-20260930.json.
    At the final committed safe checkpoint, create/verify the ignored
    results/processed/final-history.bundle (--branches --tags) before inventory.
    Verify working-byte restoration separately from Git history/line endings.
-   Actual final bundle/archive and current consolidated rerun guide remain pending;
+   Actual final bundle/archive remains pending. REPRODUCE_RESULTS.md and its
+   25-run/four-queue index now consolidate current commands and populations;
+   static CLI/path/hash checks pass, but environment/archive restoration and
+   pending P0 run integration still require final verification;
    the live-workspace guard and five archive tests pass. Review:
    results/processed/archive-coverage-review-20260930.json.
 

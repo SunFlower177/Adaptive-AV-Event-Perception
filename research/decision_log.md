@@ -2361,3 +2361,24 @@ results/processed/frozen-mechanism-confirmation-20260930-launch.json.
 Let it finish, verify terminal/children/cache identities, generate the frozen
 report/figures and assess structural versus task effects. Then run registered
 A2 ablations. This launch is not completion or evidence for an improvement.
+
+
+## 30 September: consolidated reproduction guide prepared
+
+The current [REPRODUCE_RESULTS.md](REPRODUCE_RESULTS.md) separates current
+populations and frozen commands from superseded chronological instructions.
+Its machine-readable index verifies 25 completed run records/source archives,
+four completed queues and the immutable environment/checkpoint/population
+files. Eleven module commands pass static CLI/path checks; eight relative
+links resolve. The LanguageBind CLI delegates to evaluate_matrix, and the
+package freeze requires explicit UTF-8-BOM handling in audit readers.
+
+No environment was installed, model loaded, metric recomputed or experiment
+rerun. Final clean-environment and archive restoration remain unverified;
+the guide explicitly requires their receipts and the pending mechanism,
+offline A2 and historical test results before handoff. Exact source/cache
+bytes and development parent artifacts remain necessary beyond a Git checkout.
+
+Evidence: results/processed/reproduction-guide-review-20260930.json and
+results/processed/reproduction-index-20260930.json. This closes documentation
+ambiguity, not the final reproducibility criterion.

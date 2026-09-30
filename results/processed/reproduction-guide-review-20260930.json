@@ -1,0 +1,218 @@
+{
+  "archive_restoration_executed": false,
+  "completed_queue_records_verified": 4,
+  "completed_run_records_and_source_archives_verified": 25,
+  "environment_rebuild_executed": false,
+  "experiment_package_lock_entries": 101,
+  "guide_sha256": "359288437ede4ebf04dcb9249720d3c877d8220fe1f0a5f92c988c5ebdfd8e81",
+  "index_sha256": "046da4f8fcbd12c018bf878542a28a38841d35ab9134d71c85ea33194a360be4",
+  "limits": "Static CLI/identity/path checks are not a fresh-environment or relocated full-execution test. Final guide must incorporate pending mechanism/A2-ablation/historical results and archive evidence.",
+  "model_inference_or_metric_recomputation": false,
+  "module_commands_static_CLI_and_file_path_validation": [
+    {
+      "argument_parser_sha256": "ad3cb0fa073f57776055d50320bea5d16d14a1fcaaef4f47e216e9a5cd44f76c",
+      "argument_parser_source": "research/check_integrity.py",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.check_integrity"
+      ],
+      "source": "research/check_integrity.py",
+      "source_sha256": "ad3cb0fa073f57776055d50320bea5d16d14a1fcaaef4f47e216e9a5cd44f76c"
+    },
+    {
+      "argument_parser_sha256": "93d4e023ea04c31783f953c7a9a6b580ec2f4384dffebba1c0da5aa0806411a6",
+      "argument_parser_source": "research/report_matrix.py",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.report_matrix",
+        "--run-id",
+        "matrix-llp-test-20260929T231354821493"
+      ],
+      "source": "research/report_matrix.py",
+      "source_sha256": "93d4e023ea04c31783f953c7a9a6b580ec2f4384dffebba1c0da5aa0806411a6"
+    },
+    {
+      "argument_parser_sha256": "43a412eb5cff6cfdb111759762b3475e7c7781627c626d49290083e480f5a8b0",
+      "argument_parser_source": "research/report_causal_matrix.py",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.report_causal_matrix",
+        "--run-id",
+        "matrix-causal-test-20260930T050419445614"
+      ],
+      "source": "research/report_causal_matrix.py",
+      "source_sha256": "43a412eb5cff6cfdb111759762b3475e7c7781627c626d49290083e480f5a8b0"
+    },
+    {
+      "argument_parser_sha256": "93d4e023ea04c31783f953c7a9a6b580ec2f4384dffebba1c0da5aa0806411a6",
+      "argument_parser_source": "research/report_matrix.py",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.report_matrix",
+        "--run-id",
+        "matrix-ave-test-20260930T063934423413",
+        "--population-filter",
+        "configs/ave_test_disjoint_llp.json"
+      ],
+      "source": "research/report_matrix.py",
+      "source_sha256": "93d4e023ea04c31783f953c7a9a6b580ec2f4384dffebba1c0da5aa0806411a6"
+    },
+    {
+      "argument_parser_sha256": "005d92c7da8c38d38dc0f0843ed82694daf2237f0f7340c4b1f22e9be9c5b0b8",
+      "argument_parser_source": "research/report_primary_evidence.py",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.report_primary_evidence",
+        "--reports",
+        "results/processed/evaluation/matrix-llp-test-20260929T231354821493.json",
+        "--output-name",
+        "replicated-primary-test"
+      ],
+      "source": "research/report_primary_evidence.py",
+      "source_sha256": "005d92c7da8c38d38dc0f0843ed82694daf2237f0f7340c4b1f22e9be9c5b0b8"
+    },
+    {
+      "argument_parser_sha256": "c6684e24bd55befb34de2644d148e59ee4625c961b581f489ab5136268437a6d",
+      "argument_parser_source": "research/audit_languagebind_confirmation.py",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.audit_languagebind_confirmation"
+      ],
+      "source": "research/audit_languagebind_confirmation.py",
+      "source_sha256": "c6684e24bd55befb34de2644d148e59ee4625c961b581f489ab5136268437a6d"
+    },
+    {
+      "argument_parser_sha256": "827ba5326cb9062788aee0c4863acfa2059e0361c58c25940de002b738a40649",
+      "argument_parser_source": "research/evaluate_matrix.py",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.evaluate_matrix",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--split",
+        "confirmation",
+        "--population",
+        "configs/llp_confirmation_annotation_valid.json",
+        "--condition-scope",
+        "robust",
+        "--check-only"
+      ],
+      "source": "research/evaluate_matrix.py",
+      "source_sha256": "827ba5326cb9062788aee0c4863acfa2059e0361c58c25940de002b738a40649"
+    },
+    {
+      "argument_parser_sha256": "827ba5326cb9062788aee0c4863acfa2059e0361c58c25940de002b738a40649",
+      "argument_parser_source": "research/evaluate_matrix.py",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.evaluate_matrix",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--split",
+        "test",
+        "--population",
+        "configs/llp_test_annotation_valid.json",
+        "--condition-scope",
+        "robust",
+        "--check-only"
+      ],
+      "source": "research/evaluate_matrix.py",
+      "source_sha256": "827ba5326cb9062788aee0c4863acfa2059e0361c58c25940de002b738a40649"
+    },
+    {
+      "argument_parser_sha256": "0166dabaab221c6643df0718c3e5cdeaca452b037d020616f466c9ced469adbc",
+      "argument_parser_source": "research/causal_matrix.py",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.causal_matrix",
+        "--parent-run",
+        "matrix-llp-test-20260929T231354821493",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--check-only"
+      ],
+      "source": "research/causal_matrix.py",
+      "source_sha256": "0166dabaab221c6643df0718c3e5cdeaca452b037d020616f466c9ced469adbc"
+    },
+    {
+      "argument_parser_sha256": "827ba5326cb9062788aee0c4863acfa2059e0361c58c25940de002b738a40649",
+      "argument_parser_source": "research/evaluate_matrix.py",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.evaluate_matrix",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--dataset",
+        "AVE",
+        "--split",
+        "test",
+        "--population",
+        "configs/ave_test_available.json",
+        "--condition-scope",
+        "representative",
+        "--check-only"
+      ],
+      "source": "research/evaluate_matrix.py",
+      "source_sha256": "827ba5326cb9062788aee0c4863acfa2059e0361c58c25940de002b738a40649"
+    },
+    {
+      "argument_parser_sha256": "827ba5326cb9062788aee0c4863acfa2059e0361c58c25940de002b738a40649",
+      "argument_parser_source": "research/evaluate_matrix.py",
+      "command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.languagebind_matrix",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--dataset",
+        "LLP",
+        "--split",
+        "confirmation",
+        "--population",
+        "configs/llp_confirmation_annotation_valid.json",
+        "--condition-scope",
+        "representative",
+        "--backbone",
+        "language_bind",
+        "--groups",
+        "A0-segment",
+        "A1",
+        "--check-only"
+      ],
+      "source": "research/languagebind_matrix.py",
+      "source_sha256": "16cf02a4b01eb759d794ba9d36dda3f375547ae46f46a8b139774ac59e53d066"
+    }
+  ],
+  "population_counts_verified": {
+    "ave_test_available": 402,
+    "llp_confirmation_annotation_valid": 339,
+    "llp_development_annotation_valid": 166,
+    "llp_test_annotation_valid": 947
+  },
+  "recorded_utc": "2026-09-30T09:57:10.141888+00:00",
+  "relative_links_checked": [
+    "reproducibility.md",
+    "CURRENT_EXECUTION_STATUS.md",
+    "../results/processed/reproduction-index-20260930.json",
+    "datasets.md",
+    "../configs/environment-windows-cu128.lock.txt",
+    "../configs/environment-media.lock.txt",
+    "final_report.md",
+    "failure_analysis.md"
+  ],
+  "uv_help_checked": "Installed uv 0.8.22 exposes extra-index-url and unsafe-best-match; no install invoked.",
+  "validation_adjustments": [
+    "Initial static checker failed on LanguageBind forwarding wrapper; inspected unchanged evaluate_matrix delegation and checked delegated parser. No runner change.",
+    "Initial lock text count used Windows default cp932 and rejected the existing UTF8 BOM; explicit utf-8-sig read succeeds without changing lock bytes."
+  ]
+}

@@ -1,0 +1,2598 @@
+{
+  "completed_queues": {
+    "continuous": {
+      "path": "results/processed/queues/queue-20260930T054840150733.json",
+      "sha256": "3132b6b5415455b66c7e1b3e039c8d0d64267ac91934cf32e87e2028845706ea",
+      "spec": {
+        "derived_from": "configs/continuous_confirmation_queue_20260930.json",
+        "derived_from_sha256": "f7128a49734723517d13458c95ca63cd02a553e827d8a82a1cb8360b4b4deb7e",
+        "exclusive_latency_workload": true,
+        "failed_queue": "results/processed/queues/queue-20260930T054154006017.json",
+        "failed_queue_sha256": "54a7b4533427b53b92a00ed251c7dc8434d1ea0d94e486b03bb4679db4672405",
+        "input_sha256": {
+          "configs/frozen/a4_frozen.yaml": "6ea0f0e97f2c2b26e22bc8a7043616c7fe5419882e47d010651fef7cefe590d6",
+          "configs/frozen/a5_frozen.yaml": "fbdf44eb7db923a0024637752c2d48b2277279b6a3464b33a711e35158756929",
+          "configs/frozen/causal.json": "f5863cf91aa193ca113db91e0c9a8fdb947ddcb357150ac37fa45c422d220ec8",
+          "configs/streams_llp_confirmation_annotation_valid.json": "37c8a1b50aa22944fc7c09492f80b714a331bb6972d59d08e7d81921f0e7d55f",
+          "results/processed/continuous-development-smoke-review-20260930.json": "24cc0befe34d0ead45747668d318fee7f9c8d4c1539db47de44d0524a104496b",
+          "results/processed/resumption/continuous-evaluation-20260930T054156901648-progress-recovery/recovery.json": "d56daca329435e0ec65d7ccbf8ea072d6396d3b9eed845eeac53f31586d98a33",
+          "results/raw/continuous-evaluation-20260930T054156901648/progress.json": "900003e194d242cc1b70cad3d2e1719d15a69fd7b54209a24a5507096b851161",
+          "results/raw/continuous-evaluation-20260930T054156901648/run.json": "d052046994409883b04433035f77663110616f3dea0b9d1957aa6b8df4a94f12"
+        },
+        "launch_gate": "Explicitly verify source/input hashes and no active research worker before followup_queue; generic queue does not enforce metadata fields",
+        "max_wait_hours": 1,
+        "no_partial_quality_review": true,
+        "post_queue": "Validate every completed run/stream and call research.report_continuous --runs with all eight saved run IDs; do not use --allow-partial. Preserve transition censoring and exact-input-restored recovery. Then required CPU stream controls.",
+        "primary": "A5 minus A4 staged-profile original Type@segment F1, averaged across ten clip slices per group and across order/seed before paired group bootstrap",
+        "recorded_utc": "2026-09-30T05:47:05.281843+00:00",
+        "recovery_note": "First queue failed replacing progress.json after stream7; complete pending checkpoint verified/promoted. Copy all seven completed streams/timings. Later seven stages were never launched. Preserve failed queue and run.",
+        "scope": "Previously declared eight-run P0 raw continuous confirmation, 32 disjoint 100-second groups / 320 clips; no new scalar or method selection",
+        "source_sha256": {
+          "backbones.py": "e8752b916716ab274e488e2c2bdc668c52a238220556055ed9bb989cc3f46a5f",
+          "data_transforms.py": "9ea58eaa04f1f0b40d1fd45f38bf43bcdbd02b2a16383ce85f7f48d5bc539596",
+          "eval_metrics.py": "3d0771097e3e0e5c81e1bc1104d2fb902dd693b448128e0d15491acf96f06035",
+          "research/artifacts.py": "ca1311db15b827e3b659dc784dc21c841f04b5d3876ae1ec914bcd1264f701f7",
+          "research/causal_features.py": "4000f96af9237bb79b70a50832a05f09b723c7daaafe2f69b70041cf0d1ff557",
+          "research/continuous_resume.py": "f03ae5bc27f72ce00cb3c2dbea740cc6505ed9ef834d42ef30cf0b0eb7ebf1fa",
+          "research/corruptions.py": "836b97fc01450da0de510b6ad07f682a5eb6e86c0af9b1b977bbb7b5db5e200d",
+          "research/encoders.py": "bdb82dfa786950ca3d63248c2a5d9af7d161adf1c35f1a4ea8eef43c415405f6",
+          "research/engine.py": "4e42425dc484051662b7e0ba679e22b2e35cceb0b810fa730215e2db12cd706d",
+          "research/evaluate.py": "65810a921d844764eb767045cdf3801a6118e684276b5f3646af7eb18a8fa843",
+          "research/evaluate_ave.py": "791a7a202a884fa4c6400545f026097074f917cf4fee06739c0aa5aedea231ff",
+          "research/features.py": "9955119d696614fcc0b8d9015fe4da5e55fde1db489bda5181dd7cef5917abf4",
+          "research/recover_continuous_progress.py": "780c43665c04b3c057fb530efee62315996a5210ca3ab7e0c64bf72e7e31027b",
+          "research/run_continuous.py": "cc0d88facfb7c6999aa6dc3e953fda22e1296ce2f627895af24fdfd15cf3b373",
+          "research/stream_records.py": "9c2492b5c0ab7d4f3373d2cbd47b551e450e5851e1a8332decee3c3d7c4bbb1f",
+          "research/streaming.py": "a063f3298e322125ba8d91bb4787b3e953cc0284910611d0d002fedd65024a39",
+          "research/temporal.py": "f519b7b22fc91e05f73db7addde05438d7f5bbdf759bdc6ce6cdbb43bceff5e7",
+          "research/transition_metrics.py": "6a529ace99be4457174c688d38f5cbb868aea92bde3044984be51ea66e30ae59"
+        },
+        "stages": [
+          {
+            "args": [
+              "--streams",
+              "configs/streams_llp_confirmation_annotation_valid.json",
+              "--a4-config",
+              "configs/frozen/a4_frozen.yaml",
+              "--a5-config",
+              "configs/frozen/a5_frozen.yaml",
+              "--causal-freeze",
+              "configs/frozen/causal.json",
+              "--purpose",
+              "evaluation",
+              "--profile",
+              "clean",
+              "--order",
+              "forward",
+              "--realization-seed",
+              "13",
+              "--resume-from",
+              "continuous-evaluation-20260930T054156901648"
+            ],
+            "expectation": "completed_run",
+            "module": "research.run_continuous"
+          },
+          {
+            "args": [
+              "--streams",
+              "configs/streams_llp_confirmation_annotation_valid.json",
+              "--a4-config",
+              "configs/frozen/a4_frozen.yaml",
+              "--a5-config",
+              "configs/frozen/a5_frozen.yaml",
+              "--causal-freeze",
+              "configs/frozen/causal.json",
+              "--purpose",
+              "evaluation",
+              "--profile",
+              "clean",
+              "--order",
+              "reverse",
+              "--realization-seed",
+              "13"
+            ],
+            "expectation": "completed_run",
+            "module": "research.run_continuous"
+          },
+          {
+            "args": [
+              "--streams",
+              "configs/streams_llp_confirmation_annotation_valid.json",
+              "--a4-config",
+              "configs/frozen/a4_frozen.yaml",
+              "--a5-config",
+              "configs/frozen/a5_frozen.yaml",
+              "--causal-freeze",
+              "configs/frozen/causal.json",
+              "--purpose",
+              "evaluation",
+              "--profile",
+              "staged_noise_blur",
+              "--order",
+              "forward",
+              "--realization-seed",
+              "13"
+            ],
+            "expectation": "completed_run",
+            "module": "research.run_continuous"
+          },
+          {
+            "args": [
+              "--streams",
+              "configs/streams_llp_confirmation_annotation_valid.json",
+              "--a4-config",
+              "configs/frozen/a4_frozen.yaml",
+              "--a5-config",
+              "configs/frozen/a5_frozen.yaml",
+              "--causal-freeze",
+              "configs/frozen/causal.json",
+              "--purpose",
+              "evaluation",
+              "--profile",
+              "staged_noise_blur",
+              "--order",
+              "reverse",
+              "--realization-seed",
+              "13"
+            ],
+            "expectation": "completed_run",
+            "module": "research.run_continuous"
+          },
+          {
+            "args": [
+              "--streams",
+              "configs/streams_llp_confirmation_annotation_valid.json",
+              "--a4-config",
+              "configs/frozen/a4_frozen.yaml",
+              "--a5-config",
+              "configs/frozen/a5_frozen.yaml",
+              "--causal-freeze",
+              "configs/frozen/causal.json",
+              "--purpose",
+              "evaluation",
+              "--profile",
+              "staged_noise_blur",
+              "--order",
+              "forward",
+              "--realization-seed",
+              "37"
+            ],
+            "expectation": "completed_run",
+            "module": "research.run_continuous"
+          },
+          {
+            "args": [
+              "--streams",
+              "configs/streams_llp_confirmation_annotation_valid.json",
+              "--a4-config",
+              "configs/frozen/a4_frozen.yaml",
+              "--a5-config",
+              "configs/frozen/a5_frozen.yaml",
+              "--causal-freeze",
+              "configs/frozen/causal.json",
+              "--purpose",
+              "evaluation",
+              "--profile",
+              "staged_noise_blur",
+              "--order",
+              "reverse",
+              "--realization-seed",
+              "37"
+            ],
+            "expectation": "completed_run",
+            "module": "research.run_continuous"
+          },
+          {
+            "args": [
+              "--streams",
+              "configs/streams_llp_confirmation_annotation_valid.json",
+              "--a4-config",
+              "configs/frozen/a4_frozen.yaml",
+              "--a5-config",
+              "configs/frozen/a5_frozen.yaml",
+              "--causal-freeze",
+              "configs/frozen/causal.json",
+              "--purpose",
+              "evaluation",
+              "--profile",
+              "staged_noise_blur",
+              "--order",
+              "forward",
+              "--realization-seed",
+              "73"
+            ],
+            "expectation": "completed_run",
+            "module": "research.run_continuous"
+          },
+          {
+            "args": [
+              "--streams",
+              "configs/streams_llp_confirmation_annotation_valid.json",
+              "--a4-config",
+              "configs/frozen/a4_frozen.yaml",
+              "--a5-config",
+              "configs/frozen/a5_frozen.yaml",
+              "--causal-freeze",
+              "configs/frozen/causal.json",
+              "--purpose",
+              "evaluation",
+              "--profile",
+              "staged_noise_blur",
+              "--order",
+              "reverse",
+              "--realization-seed",
+              "73"
+            ],
+            "expectation": "completed_run",
+            "module": "research.run_continuous"
+          }
+        ],
+        "wait_for_run": "continuous-smoke-20260930T053828347601"
+      },
+      "stage_commands": [
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.run_continuous",
+          "--streams",
+          "configs/streams_llp_confirmation_annotation_valid.json",
+          "--a4-config",
+          "configs/frozen/a4_frozen.yaml",
+          "--a5-config",
+          "configs/frozen/a5_frozen.yaml",
+          "--causal-freeze",
+          "configs/frozen/causal.json",
+          "--purpose",
+          "evaluation",
+          "--profile",
+          "clean",
+          "--order",
+          "forward",
+          "--realization-seed",
+          "13",
+          "--resume-from",
+          "continuous-evaluation-20260930T054156901648"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.run_continuous",
+          "--streams",
+          "configs/streams_llp_confirmation_annotation_valid.json",
+          "--a4-config",
+          "configs/frozen/a4_frozen.yaml",
+          "--a5-config",
+          "configs/frozen/a5_frozen.yaml",
+          "--causal-freeze",
+          "configs/frozen/causal.json",
+          "--purpose",
+          "evaluation",
+          "--profile",
+          "clean",
+          "--order",
+          "reverse",
+          "--realization-seed",
+          "13"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.run_continuous",
+          "--streams",
+          "configs/streams_llp_confirmation_annotation_valid.json",
+          "--a4-config",
+          "configs/frozen/a4_frozen.yaml",
+          "--a5-config",
+          "configs/frozen/a5_frozen.yaml",
+          "--causal-freeze",
+          "configs/frozen/causal.json",
+          "--purpose",
+          "evaluation",
+          "--profile",
+          "staged_noise_blur",
+          "--order",
+          "forward",
+          "--realization-seed",
+          "13"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.run_continuous",
+          "--streams",
+          "configs/streams_llp_confirmation_annotation_valid.json",
+          "--a4-config",
+          "configs/frozen/a4_frozen.yaml",
+          "--a5-config",
+          "configs/frozen/a5_frozen.yaml",
+          "--causal-freeze",
+          "configs/frozen/causal.json",
+          "--purpose",
+          "evaluation",
+          "--profile",
+          "staged_noise_blur",
+          "--order",
+          "reverse",
+          "--realization-seed",
+          "13"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.run_continuous",
+          "--streams",
+          "configs/streams_llp_confirmation_annotation_valid.json",
+          "--a4-config",
+          "configs/frozen/a4_frozen.yaml",
+          "--a5-config",
+          "configs/frozen/a5_frozen.yaml",
+          "--causal-freeze",
+          "configs/frozen/causal.json",
+          "--purpose",
+          "evaluation",
+          "--profile",
+          "staged_noise_blur",
+          "--order",
+          "forward",
+          "--realization-seed",
+          "37"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.run_continuous",
+          "--streams",
+          "configs/streams_llp_confirmation_annotation_valid.json",
+          "--a4-config",
+          "configs/frozen/a4_frozen.yaml",
+          "--a5-config",
+          "configs/frozen/a5_frozen.yaml",
+          "--causal-freeze",
+          "configs/frozen/causal.json",
+          "--purpose",
+          "evaluation",
+          "--profile",
+          "staged_noise_blur",
+          "--order",
+          "reverse",
+          "--realization-seed",
+          "37"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.run_continuous",
+          "--streams",
+          "configs/streams_llp_confirmation_annotation_valid.json",
+          "--a4-config",
+          "configs/frozen/a4_frozen.yaml",
+          "--a5-config",
+          "configs/frozen/a5_frozen.yaml",
+          "--causal-freeze",
+          "configs/frozen/causal.json",
+          "--purpose",
+          "evaluation",
+          "--profile",
+          "staged_noise_blur",
+          "--order",
+          "forward",
+          "--realization-seed",
+          "73"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.run_continuous",
+          "--streams",
+          "configs/streams_llp_confirmation_annotation_valid.json",
+          "--a4-config",
+          "configs/frozen/a4_frozen.yaml",
+          "--a5-config",
+          "configs/frozen/a5_frozen.yaml",
+          "--causal-freeze",
+          "configs/frozen/causal.json",
+          "--purpose",
+          "evaluation",
+          "--profile",
+          "staged_noise_blur",
+          "--order",
+          "reverse",
+          "--realization-seed",
+          "73"
+        ]
+      ]
+    },
+    "languagebind_diagnostics": {
+      "path": "results/processed/queues/queue-20260930T093930293631.json",
+      "sha256": "f0ddc32ffe898701f030198a5870d754e6de714e50ee7cf511afe565f3c7ba24",
+      "spec": {
+        "integrity_gate_sha256": "cf26b1ac19cf536cca2c30d9e31a7791e45e880935172d9e0ad74875a0ac8370",
+        "max_wait_hours": 1,
+        "stages": [
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-confirmation-20260930T082344905904",
+              "--reference",
+              "A0-segment",
+              "--candidate",
+              "A1",
+              "--plot-cell",
+              "clean-seed13",
+              "--plot-per-direction",
+              "1"
+            ],
+            "expectation": "command_success",
+            "module": "research.compare_saved_predictions"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-confirmation-20260930T082344905904",
+              "--trial-id",
+              "A0-segment",
+              "--cell-id",
+              "clean-seed13",
+              "--plot-cases",
+              "1"
+            ],
+            "expectation": "command_success",
+            "module": "research.diagnose_run"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-confirmation-20260930T082344905904",
+              "--trial-id",
+              "A1",
+              "--cell-id",
+              "clean-seed13",
+              "--plot-cases",
+              "0"
+            ],
+            "expectation": "command_success",
+            "module": "research.diagnose_run"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-confirmation-20260930T082344905904",
+              "--trial-id",
+              "A0-segment",
+              "--cell-id",
+              "clean-seed13"
+            ],
+            "expectation": "command_success",
+            "module": "research.audit_detection_stages"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-confirmation-20260930T082344905904",
+              "--trial-id",
+              "A1",
+              "--cell-id",
+              "clean-seed13"
+            ],
+            "expectation": "command_success",
+            "module": "research.audit_detection_stages"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-confirmation-20260930T082344905904",
+              "--trials",
+              "A0-segment",
+              "A1",
+              "--cell",
+              "clean-seed13"
+            ],
+            "expectation": "command_success",
+            "module": "research.audit_verification_modes"
+          },
+          {
+            "args": [
+              "--comparison-report",
+              "results/processed/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment.json"
+            ],
+            "expectation": "command_success",
+            "module": "research.trace_verification"
+          }
+        ],
+        "template": "configs/languagebind_failure_audit_20260930.json",
+        "template_sha256": "6983fcba21836e6ca7fd11db6eb928bd6d1a2f8c10496c0c6737da6cdf4da368",
+        "wait_for_run": "matrix-llp-confirmation-20260930T082344905904"
+      },
+      "stage_commands": [
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.compare_saved_predictions",
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--reference",
+          "A0-segment",
+          "--candidate",
+          "A1",
+          "--plot-cell",
+          "clean-seed13",
+          "--plot-per-direction",
+          "1"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.diagnose_run",
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trial-id",
+          "A0-segment",
+          "--cell-id",
+          "clean-seed13",
+          "--plot-cases",
+          "1"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.diagnose_run",
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trial-id",
+          "A1",
+          "--cell-id",
+          "clean-seed13",
+          "--plot-cases",
+          "0"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.audit_detection_stages",
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trial-id",
+          "A0-segment",
+          "--cell-id",
+          "clean-seed13"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.audit_detection_stages",
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trial-id",
+          "A1",
+          "--cell-id",
+          "clean-seed13"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.audit_verification_modes",
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trials",
+          "A0-segment",
+          "A1",
+          "--cell",
+          "clean-seed13"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.trace_verification",
+          "--comparison-report",
+          "results/processed/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment.json"
+        ]
+      ]
+    },
+    "stream_controls": {
+      "path": "results/processed/queues/queue-20260930T060927431006.json",
+      "sha256": "b0865c720971221a696733bd97072ea92d21bfb001c0599d319ebc59b1af3c41",
+      "spec": {
+        "declared_utc": "2026-09-30T06:07:18.434461+00:00",
+        "inputs_sha256": {
+          "results/raw/continuous-evaluation-20260930T054843355823/run.json": "51cddfc1dc12678fa8ddd95bd1001265b9def519b1619588012c4d34031d062c",
+          "results/raw/continuous-evaluation-20260930T055003951653/run.json": "82e5c76e7400ef86e1712e9a5db2b63b9f594b921aa0148832a021dcf6565db7",
+          "results/raw/continuous-evaluation-20260930T055142375113/run.json": "d48513a5bdd7a3ef07abed7b0ffcb83d23ab15abc210593b608ccaea3b9c30d4",
+          "results/raw/continuous-evaluation-20260930T055324723376/run.json": "c5af77c5a28024412a480ed385cadb6fb85e9050331b48883a62902ecfaad7ac",
+          "results/raw/continuous-evaluation-20260930T055506255083/run.json": "ca0aee9ea71f85010b075090bc67debe76a02032a53fb9fea52a9ed9f77ac488",
+          "results/raw/continuous-evaluation-20260930T055648804227/run.json": "9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375",
+          "results/raw/continuous-evaluation-20260930T055831044547/run.json": "be419d807a54bb2dc1b20e1fac597e10d7969efe07b528f513330972034c3076",
+          "results/raw/continuous-evaluation-20260930T060013336998/run.json": "0270a70738d4488b781a8c1576887f4b61fcd928c2baed4c5cfdd69ead9f4bc8"
+        },
+        "max_wait_hours": 1,
+        "post_queue": "Require eight completed child runs, then research.report_stream_ablations --runs with all child IDs; no partial quality review",
+        "scientific_protocol": "configs/ablation_annotation_valid_protocol.json",
+        "scientific_protocol_sha256": "88e558a99beb7148d9cee9b3ffb160eac3383f136e3c07d0e53f403649bb6a44",
+        "scope": "Required six fixed stream controls on all eight completed raw-prefix parents; A4/A5 anchor outputs copied, no encoders, no tuning, no new latency claims",
+        "source_sha256": {
+          "research/artifacts.py": "ca1311db15b827e3b659dc784dc21c841f04b5d3876ae1ec914bcd1264f701f7",
+          "research/followup_queue.py": "3446b56a59c78299d4ae6ce8e73f93c22d79d701297b1d34fe43e29095194fb7",
+          "research/report_stream_ablations.py": "c0feda968247d6a89ab19a9fb5f61c1c68081a81ab4f763a98af9577ff174b50",
+          "research/stream_ablations.py": "1d328e38f8f3c4bd17157e7750022a411331598765a02c6c1b6aed9baf0f6916",
+          "research/stream_records.py": "9c2492b5c0ab7d4f3373d2cbd47b551e450e5851e1a8332decee3c3d7c4bbb1f",
+          "research/streaming.py": "a063f3298e322125ba8d91bb4787b3e953cc0284910611d0d002fedd65024a39",
+          "research/transition_metrics.py": "6a529ace99be4457174c688d38f5cbb868aea92bde3044984be51ea66e30ae59"
+        },
+        "stages": [
+          {
+            "args": [
+              "--parent-run",
+              "continuous-evaluation-20260930T054843355823",
+              "--protocol",
+              "configs/ablation_annotation_valid_protocol.json"
+            ],
+            "expectation": "completed_run",
+            "module": "research.stream_ablations"
+          },
+          {
+            "args": [
+              "--parent-run",
+              "continuous-evaluation-20260930T055003951653",
+              "--protocol",
+              "configs/ablation_annotation_valid_protocol.json"
+            ],
+            "expectation": "completed_run",
+            "module": "research.stream_ablations"
+          },
+          {
+            "args": [
+              "--parent-run",
+              "continuous-evaluation-20260930T055142375113",
+              "--protocol",
+              "configs/ablation_annotation_valid_protocol.json"
+            ],
+            "expectation": "completed_run",
+            "module": "research.stream_ablations"
+          },
+          {
+            "args": [
+              "--parent-run",
+              "continuous-evaluation-20260930T055324723376",
+              "--protocol",
+              "configs/ablation_annotation_valid_protocol.json"
+            ],
+            "expectation": "completed_run",
+            "module": "research.stream_ablations"
+          },
+          {
+            "args": [
+              "--parent-run",
+              "continuous-evaluation-20260930T055506255083",
+              "--protocol",
+              "configs/ablation_annotation_valid_protocol.json"
+            ],
+            "expectation": "completed_run",
+            "module": "research.stream_ablations"
+          },
+          {
+            "args": [
+              "--parent-run",
+              "continuous-evaluation-20260930T055648804227",
+              "--protocol",
+              "configs/ablation_annotation_valid_protocol.json"
+            ],
+            "expectation": "completed_run",
+            "module": "research.stream_ablations"
+          },
+          {
+            "args": [
+              "--parent-run",
+              "continuous-evaluation-20260930T055831044547",
+              "--protocol",
+              "configs/ablation_annotation_valid_protocol.json"
+            ],
+            "expectation": "completed_run",
+            "module": "research.stream_ablations"
+          },
+          {
+            "args": [
+              "--parent-run",
+              "continuous-evaluation-20260930T060013336998",
+              "--protocol",
+              "configs/ablation_annotation_valid_protocol.json"
+            ],
+            "expectation": "completed_run",
+            "module": "research.stream_ablations"
+          }
+        ],
+        "wait_for_run": "continuous-evaluation-20260930T060013336998"
+      },
+      "stage_commands": [
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.stream_ablations",
+          "--parent-run",
+          "continuous-evaluation-20260930T054843355823",
+          "--protocol",
+          "configs/ablation_annotation_valid_protocol.json"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.stream_ablations",
+          "--parent-run",
+          "continuous-evaluation-20260930T055003951653",
+          "--protocol",
+          "configs/ablation_annotation_valid_protocol.json"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.stream_ablations",
+          "--parent-run",
+          "continuous-evaluation-20260930T055142375113",
+          "--protocol",
+          "configs/ablation_annotation_valid_protocol.json"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.stream_ablations",
+          "--parent-run",
+          "continuous-evaluation-20260930T055324723376",
+          "--protocol",
+          "configs/ablation_annotation_valid_protocol.json"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.stream_ablations",
+          "--parent-run",
+          "continuous-evaluation-20260930T055506255083",
+          "--protocol",
+          "configs/ablation_annotation_valid_protocol.json"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.stream_ablations",
+          "--parent-run",
+          "continuous-evaluation-20260930T055648804227",
+          "--protocol",
+          "configs/ablation_annotation_valid_protocol.json"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.stream_ablations",
+          "--parent-run",
+          "continuous-evaluation-20260930T055831044547",
+          "--protocol",
+          "configs/ablation_annotation_valid_protocol.json"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.stream_ablations",
+          "--parent-run",
+          "continuous-evaluation-20260930T060013336998",
+          "--protocol",
+          "configs/ablation_annotation_valid_protocol.json"
+        ]
+      ]
+    },
+    "test_diagnostics": {
+      "path": "results/processed/queues/queue-20260930T051415576305.json",
+      "sha256": "a004291b60300e076599738578352f574d0e1ad6d02fe25df7c627279d42e287",
+      "spec": {
+        "analysis_kind": "Descriptive test failure analysis, fixed before test quality review; no model selection or new confirmatory claim",
+        "compute_scope": "CPU saved outputs and cached arrays; no encoder inference. Run after completed core-test block and before raw continuous latency workloads",
+        "declared_utc": "2026-09-29T02:26:57.697411+00:00",
+        "derived_from": "configs/confirmation_failure_audit_20260928.json",
+        "derived_from_sha256": "7e2522d1ac78b2e1a06d489e5ccb49fffa688c5e51c7e392dff50ce3781a41c7",
+        "followup_after_queue": "Apply identical A4/A5 comparison and clean diagnostics to the completed causal_test_run from the core-test journal; then report_failure_evidence and A2 threshold activity. No new quality-based case rule.",
+        "interpretation": "Diagnostic selection after complete confirmation; no confirmatory inference or result-based retuning; no claim all held-out failures share one cause",
+        "manual_launch_gate": "Require results/processed/queues/core-test-20260929T231217122280.json status completed. followup_queue itself waits only for wait_for_run, so do not launch this spec until the stronger gate passes.",
+        "max_wait_hours": 1,
+        "quality_reviewed": false,
+        "resolution_note": "Second interrupted parent recovered; only parent run/driver references rebound. Original rules, stage arguments apart from parent IDs, and analysis sources unchanged. No test quality inspected or analysis executed.",
+        "resolved_from": "configs/test_failure_audit_20260929.json",
+        "resolved_from_sha256": "9359e115aa90f3147afcb92590d42ce82faad39e1bfbc4ebf6d488fa861610ad",
+        "resolved_utc": "2026-09-29T23:16:29.189661+00:00",
+        "selection": "Same confirmation rules: all 28 cells for A1 vs A0-segment and A2 vs static paired changes; clean stage/verifier attribution; largest positive and negative joint-F1 examples with nonempty targets and clip-ID ties; worst strict joint-event A0 example; original per-class/duration diagnostics A0/A1/A2/A3",
+        "source_code_commit": "aa37d6261276c7c043977b49143f42f55826cb98",
+        "source_sha256": {
+          "research/audit_detection_stages.py": "8556741fd7d603fc3f234594abe9d1ec9480c1be36244f69912e610e00e86f17",
+          "research/audit_verification_modes.py": "ad7cbae545e800df4f82935900c9a1fbb0f1acbaa55d1c68aeae9226a1791068",
+          "research/compare_saved_predictions.py": "cca041ec1d220e5cbbdc220571d635b4a66bdad1b940129f53c5876234f087ab",
+          "research/diagnose_run.py": "f9112d7e924a54859af1558ec176ef8955195b69af373ac41a8e5c275cb4e9fe",
+          "research/trace_verification.py": "3a6f07924e3c0f208acc5e0b02bad23d8c5673d16dffaf00d261e21013e49974"
+        },
+        "stages": [
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-test-20260929T231354821493",
+              "--reference",
+              "A0-segment",
+              "--candidate",
+              "A1",
+              "--plot-cell",
+              "clean-seed13",
+              "--plot-per-direction",
+              "1"
+            ],
+            "expectation": "command_success",
+            "module": "research.compare_saved_predictions"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-test-20260929T231354821493",
+              "--reference",
+              "control_static_threshold",
+              "--candidate",
+              "A2",
+              "--plot-cell",
+              "clean-seed13",
+              "--plot-per-direction",
+              "1"
+            ],
+            "expectation": "command_success",
+            "module": "research.compare_saved_predictions"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-test-20260929T231354821493",
+              "--trial-id",
+              "A0-segment",
+              "--cell-id",
+              "clean-seed13",
+              "--plot-cases",
+              "1"
+            ],
+            "expectation": "command_success",
+            "module": "research.diagnose_run"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-test-20260929T231354821493",
+              "--trial-id",
+              "A1",
+              "--cell-id",
+              "clean-seed13",
+              "--plot-cases",
+              "0"
+            ],
+            "expectation": "command_success",
+            "module": "research.diagnose_run"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-test-20260929T231354821493",
+              "--trial-id",
+              "A2",
+              "--cell-id",
+              "clean-seed13",
+              "--plot-cases",
+              "0"
+            ],
+            "expectation": "command_success",
+            "module": "research.diagnose_run"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-test-20260929T231354821493",
+              "--trial-id",
+              "A3",
+              "--cell-id",
+              "clean-seed13",
+              "--plot-cases",
+              "0"
+            ],
+            "expectation": "command_success",
+            "module": "research.diagnose_run"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-test-20260929T231354821493",
+              "--trial-id",
+              "A0-segment",
+              "--cell-id",
+              "clean-seed13"
+            ],
+            "expectation": "command_success",
+            "module": "research.audit_detection_stages"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-test-20260929T231354821493",
+              "--trial-id",
+              "A1",
+              "--cell-id",
+              "clean-seed13"
+            ],
+            "expectation": "command_success",
+            "module": "research.audit_detection_stages"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-test-20260929T231354821493",
+              "--trial-id",
+              "A2",
+              "--cell-id",
+              "clean-seed13"
+            ],
+            "expectation": "command_success",
+            "module": "research.audit_detection_stages"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-test-20260929T231354821493",
+              "--trial-id",
+              "control_static_threshold",
+              "--cell-id",
+              "clean-seed13"
+            ],
+            "expectation": "command_success",
+            "module": "research.audit_detection_stages"
+          },
+          {
+            "args": [
+              "--run-id",
+              "matrix-llp-test-20260929T231354821493",
+              "--trials",
+              "A0-segment",
+              "A1",
+              "A2",
+              "A3",
+              "control_static_threshold",
+              "--cell",
+              "clean-seed13"
+            ],
+            "expectation": "command_success",
+            "module": "research.audit_verification_modes"
+          },
+          {
+            "args": [
+              "--comparison-report",
+              "results/processed/failures/matrix-llp-test-20260929T231354821493-compare-A1-vs-A0-segment.json"
+            ],
+            "expectation": "command_success",
+            "module": "research.trace_verification"
+          },
+          {
+            "args": [
+              "--comparison-report",
+              "results/processed/failures/matrix-llp-test-20260929T231354821493-compare-A2-vs-control_static_threshold.json"
+            ],
+            "expectation": "command_success",
+            "module": "research.trace_verification"
+          }
+        ],
+        "wait_for_run": "matrix-llp-test-20260929T231354821493"
+      },
+      "stage_commands": [
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.compare_saved_predictions",
+          "--run-id",
+          "matrix-llp-test-20260929T231354821493",
+          "--reference",
+          "A0-segment",
+          "--candidate",
+          "A1",
+          "--plot-cell",
+          "clean-seed13",
+          "--plot-per-direction",
+          "1"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.compare_saved_predictions",
+          "--run-id",
+          "matrix-llp-test-20260929T231354821493",
+          "--reference",
+          "control_static_threshold",
+          "--candidate",
+          "A2",
+          "--plot-cell",
+          "clean-seed13",
+          "--plot-per-direction",
+          "1"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.diagnose_run",
+          "--run-id",
+          "matrix-llp-test-20260929T231354821493",
+          "--trial-id",
+          "A0-segment",
+          "--cell-id",
+          "clean-seed13",
+          "--plot-cases",
+          "1"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.diagnose_run",
+          "--run-id",
+          "matrix-llp-test-20260929T231354821493",
+          "--trial-id",
+          "A1",
+          "--cell-id",
+          "clean-seed13",
+          "--plot-cases",
+          "0"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.diagnose_run",
+          "--run-id",
+          "matrix-llp-test-20260929T231354821493",
+          "--trial-id",
+          "A2",
+          "--cell-id",
+          "clean-seed13",
+          "--plot-cases",
+          "0"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.diagnose_run",
+          "--run-id",
+          "matrix-llp-test-20260929T231354821493",
+          "--trial-id",
+          "A3",
+          "--cell-id",
+          "clean-seed13",
+          "--plot-cases",
+          "0"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.audit_detection_stages",
+          "--run-id",
+          "matrix-llp-test-20260929T231354821493",
+          "--trial-id",
+          "A0-segment",
+          "--cell-id",
+          "clean-seed13"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.audit_detection_stages",
+          "--run-id",
+          "matrix-llp-test-20260929T231354821493",
+          "--trial-id",
+          "A1",
+          "--cell-id",
+          "clean-seed13"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.audit_detection_stages",
+          "--run-id",
+          "matrix-llp-test-20260929T231354821493",
+          "--trial-id",
+          "A2",
+          "--cell-id",
+          "clean-seed13"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.audit_detection_stages",
+          "--run-id",
+          "matrix-llp-test-20260929T231354821493",
+          "--trial-id",
+          "control_static_threshold",
+          "--cell-id",
+          "clean-seed13"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.audit_verification_modes",
+          "--run-id",
+          "matrix-llp-test-20260929T231354821493",
+          "--trials",
+          "A0-segment",
+          "A1",
+          "A2",
+          "A3",
+          "control_static_threshold",
+          "--cell",
+          "clean-seed13"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.trace_verification",
+          "--comparison-report",
+          "results/processed/failures/matrix-llp-test-20260929T231354821493-compare-A1-vs-A0-segment.json"
+        ],
+        [
+          "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+          "-m",
+          "research.trace_verification",
+          "--comparison-report",
+          "results/processed/failures/matrix-llp-test-20260929T231354821493-compare-A2-vs-control_static_threshold.json"
+        ]
+      ]
+    }
+  },
+  "completed_runs": {
+    "ave_transfer": {
+      "kind": "frozen_evaluation_matrix",
+      "n_clips": 402,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.evaluate_matrix",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--dataset",
+        "AVE",
+        "--split",
+        "test",
+        "--population",
+        "configs/ave_test_available.json",
+        "--condition-scope",
+        "representative"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\evaluate_matrix.py",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--dataset",
+        "AVE",
+        "--split",
+        "test",
+        "--population",
+        "configs/ave_test_available.json",
+        "--condition-scope",
+        "representative"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "matrix-ave-test-20260930T063934423413",
+      "run_json": "results/raw/matrix-ave-test-20260930T063934423413/run.json",
+      "run_sha256": "12e3cc8ca146546c0da3982953029495860170527e8f75ebb9d733948a1b1360",
+      "source_archive_sha256": "6667de44b52434559c50353b91074527ba3858d4829228c111bfb9fe7a89bec3",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "54edbeb8e07eee5c9900e64a89528ad7b0c2654b"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      }
+    },
+    "causal_confirmation": {
+      "kind": "frozen_causal_matrix",
+      "n_clips": 339,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.causal_matrix",
+        "--parent-run",
+        "matrix-llp-confirmation-20260928T024627560649",
+        "--causal-freeze",
+        "configs/frozen/causal.json"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\causal_matrix.py",
+        "--parent-run",
+        "matrix-llp-confirmation-20260928T024627560649",
+        "--causal-freeze",
+        "configs/frozen/causal.json"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "matrix-causal-confirmation-20260928T072631160958",
+      "run_json": "results/raw/matrix-causal-confirmation-20260928T072631160958/run.json",
+      "run_sha256": "41157d406900d3732263e209fa441abbc0ebbd3c39aa6a36c8b336eba36ce365",
+      "source_archive_sha256": "0307d4ac98bfab3ae1674a049bc5ec8731ca3c74cf49e4ca722e24c785510879",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'results/processed/queues/queue-20260928T024731318464.json', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex d2f9bf4..e35fdfa 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -76,3 +76,4 @@\n {\"finished_utc\": \"2026-09-25T06:57:35.795940+00:00\", \"kind\": \"frozen_causal_matrix\", \"path\": \"raw/matrix-causal-development-20260925T065628901706\", \"run_id\": \"matrix-causal-development-20260925T065628901706\", \"run_sha256\": \"a1642af8b06f030d684afa2c8217228bada11809189106987de75150d98856dd\", \"runtime_seconds\": 66.90362950000053, \"started_utc\": \"2026-09-25T06:56:29.107537+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-25T07:24:05.166475+00:00\", \"kind\": \"frozen_evaluation_matrix\", \"path\": \"raw/matrix-llp-confirmation-20260925T065616897176\", \"run_id\": \"matrix-llp-confirmation-20260925T065616897176\", \"run_sha256\": \"43ae551e67d3cff91b3f4930eaec7ba043608555da225a1a18b27caf0d9a67ab\", \"runtime_seconds\": 1668.423136100002, \"started_utc\": \"2026-09-25T06:56:17.047065+00:00\", \"status\": \"failed\"}\n {\"finished_utc\": \"2026-09-28T02:42:10.920017+00:00\", \"kind\": \"frozen_evaluation_matrix\", \"path\": \"raw/matrix-llp-confirmation-20260925T073854199922\", \"run_id\": \"matrix-llp-confirmation-20260925T073854199922\", \"run_sha256\": \"f04b6578fa13ec40ac206bd97f401bc0ffa7a96ced6aa8e76758664f10b7b913\", \"runtime_seconds\": null, \"started_utc\": \"2026-09-25T07:38:54.349023+00:00\", \"status\": \"interrupted\"}\n+{\"finished_utc\": \"2026-09-28T07:25:38.912830+00:00\", \"kind\": \"frozen_evaluation_matrix\", \"path\": \"raw/matrix-llp-confirmation-20260928T024627560649\", \"run_id\": \"matrix-llp-confirmation-20260928T024627560649\", \"run_sha256\": \"b7289e808935d7a3eca1f93303cd4552113a51f11a4e2e1da0420f3ff8cc248d\", \"runtime_seconds\": 16751.352865700002, \"started_utc\": \"2026-09-28T02:46:28.494116+00:00\", \"status\": \"completed\"}\ndiff --git a/results/processed/queues/queue-20260928T024731318464.json b/results/processed/queues/queue-20260928T024731318464.json\nindex 629cd6e..e8de193 100644\n--- a/results/processed/queues/queue-20260928T024731318464.json\n+++ b/results/processed/queues/queue-20260928T024731318464.json\n@@ -1,4 +1,5 @@\n {\n+  \"parent_run_sha256\": \"b7289e808935d7a3eca1f93303cd4552113a51f11a4e2e1da0420f3ff8cc248d\",\n   \"process_id\": 14064,\n   \"spec\": {\n     \"max_wait_hours\": 24,\n@@ -75,7 +76,146 @@\n     \"wait_for_run\": \"matrix-llp-confirmation-20260928T024627560649\"\n   },\n   \"spec_sha256\": \"02b740e2d4f586a7e2a76923b586c6dfd486dc00fd3fff3e07ac1ef695f89e27\",\n-  \"stages\": [],\n+  \"stages\": [\n+    {\n+      \"command\": [\n+        \"D:\\\\PythonProgram\\\\AV2A-main\\\\.venv\\\\Scripts\\\\python.exe\",\n+        \"-m\",\n+        \"research.report_matrix\",\n+        \"--run-id\",\n+        \"matrix-llp-confirmation-20260928T024627560649\"\n+      ],\n+      \"log\": \"results/logs/queue-20260928T024731318464-0.log\",\n+      \"log_sha256\": \"8520f960bbce2f19c4c37f70a8956340d663de73ba5b6b3db0200e880a6580a8\",\n+      \"process_id\": 3012,\n+      \"returncode\": 0,\n+      \"runtime_seconds\": 5.868965000001481,\n+      \"stage\": {\n+        \"args\": [\n+          \"--run-id\",\n+          \"matrix-llp-confirmation-20260928T024627560649\"\n+        ],\n+        \"expectation\": \"command_success\",\n+        \"module\": \"research.report_matrix\"\n+      },\n+      \"status\": \"completed\"\n+    },\n+    {\n+      \"command\": [\n+        \"D:\\\\PythonProgram\\\\AV2A-main\\\\.venv\\\\Scripts\\\\python.exe\",\n+        \"-m\",\n+        \"research.report_matrix\",\n+        \"--run-id\",\n+        \"matrix-llp-confirmation-20260928T024627560649\",\n+        \"--population-filter\",\n+        \"configs/llp_confirmation_annotation_valid_duration985.json\"\n+      ],\n+      \"log\": \"results/logs/queue-20260928T024731318464-1.log\",\n+      \"log_sha256\": \"4953274d3981a0e35dd2b030e481e7bbda899da4109cc9c19a5a628a755b2530\",\n+      \"process_id\": 18132,\n+      \"returncode\": 0,\n+      \"runtime_seconds\": 5.812699300000531,\n+      \"stage\": {\n+        \"args\": [\n+          \"--run-id\",\n+          \"matrix-llp-confirmation-20260928T024627560649\",\n+          \"--population-filter\",\n+          \"configs/llp_confirmation_annotation_valid_duration985.json\"\n+        ],\n+        \"expectation\": \"command_success\",\n+        \"module\": \"research.report_matrix\"\n+      },\n+      \"status\": \"completed\"\n+    },\n+    {\n+      \"command\": [\n+        \"D:\\\\PythonProgram\\\\AV2A-main\\\\.venv\\\\Scripts\\\\python.exe\",\n+        \"-m\",\n+        \"research.report_shift_boundaries\",\n+        \"--run-id\",\n+        \"matrix-llp-confirmation-20260928T024627560649\",\n+        \"--trials\",\n+        \"A0-segment\",\n+        \"A1\",\n+        \"A2\",\n+        \"A3\",\n+        \"--reference\",\n+        \"A0-segment\"\n+      ],\n+      \"log\": \"results/logs/queue-20260928T024731318464-2.log\",\n+      \"log_sha256\": \"f490a4fa079dcebedb818b387253742d70531749f845a7f6b85aee538552f1cc\",\n+      \"process_id\": 5640,\n+      \"returncode\": 0,\n+      \"runtime_seconds\": 3.012656300001254,\n+      \"stage\": {\n+        \"args\": [\n+          \"--run-id\",\n+          \"matrix-llp-confirmation-20260928T024627560649\",\n+          \"--trials\",\n+          \"A0-segment\",\n+          \"A1\",\n+          \"A2\",\n+          \"A3\",\n+          \"--reference\",\n+          \"A0-segment\"\n+        ],\n+        \"expectation\": \"command_success\",\n+        \"module\": \"research.report_shift_boundaries\"\n+      },\n+      \"status\": \"completed\"\n+    },\n+    {\n+      \"command\": [\n+        \"D:\\\\PythonProgram\\\\AV2A-main\\\\.venv\\\\Scripts\\\\python.exe\",\n+        \"-m\",\n+        \"research.reliability_audit\",\n+        \"--sweep-run\",\n+        \"matrix-llp-confirmation-20260928T024627560649\",\n+        \"--trial-id\",\n+        \"A1\"\n+      ],\n+      \"log\": \"results/logs/queue-20260928T024731318464-3.log\",\n+      \"log_sha256\": \"5adfc774228a1361106e673180d34a2a5908bb9e8ebeb24813fa8e9207c00226\",\n+      \"process_id\": 2852,\n+      \"returncode\": 0,\n+      \"runtime_seconds\": 32.001937900000485,\n+      \"stage\": {\n+        \"args\": [\n+          \"--sweep-run\",\n+          \"matrix-llp-confirmation-20260928T024627560649\",\n+          \"--trial-id\",\n+          \"A1\"\n+        ],\n+        \"expectation\": \"command_success\",\n+        \"module\": \"research.reliability_audit\"\n+      },\n+      \"status\": \"completed\"\n+    },\n+    {\n+      \"command\": [\n+        \"D:\\\\PythonProgram\\\\AV2A-main\\\\.venv\\\\Scripts\\\\python.exe\",\n+        \"-m\",\n+        \"research.causal_matrix\",\n+        \"--parent-run\",\n+        \"matrix-llp-confirmation-20260928T024627560649\",\n+        \"--causal-freeze\",\n+        \"configs/frozen/causal.json\"\n+      ],\n+      \"log\": \"results/logs/queue-20260928T024731318464-4.log\",\n+      \"process_id\": 16216,\n+      \"stage\": {\n+        \"args\": [\n+          \"--parent-run\",\n+          \"matrix-llp-confirmation-20260928T024627560649\",\n+          \"--causal-freeze\",\n+          \"configs/frozen/causal.json\"\n+        ],\n+        \"expectation\": \"completed_run\",\n+        \"module\": \"research.causal_matrix\"\n+      },\n+      \"status\": \"running\"\n+    }\n+  ],\n   \"started_utc\": \"2026-09-28T02:47:31.318464+00:00\",\n-  \"status\": \"waiting\"\n+  \"status\": \"running\"\n }"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "68709cf531438339a97cf272072b97c2a400eec6"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n M results/processed/queues/queue-20260928T024731318464.json\n?? results/figures/matrix-llp-confirmation-20260928T024627560649-conditions.pdf\n?? results/figures/matrix-llp-confirmation-20260928T024627560649-conditions.png\n?? results/figures/matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1-conditions.pdf\n?? results/figures/matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1-conditions.png\n?? results/processed/evaluation/matrix-llp-confirmation-20260928T024627560649-shift-boundaries-824d4d4a43.json\n?? results/processed/evaluation/matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1.json\n?? results/processed/evaluation/matrix-llp-confirmation-20260928T024627560649.json\n?? results/processed/reliability/matrix-llp-confirmation-20260928T024627560649-trial-A1.json\n?? results/tables/matrix-llp-confirmation-20260928T024627560649-paired.csv\n?? results/tables/matrix-llp-confirmation-20260928T024627560649-scores.csv\n?? results/tables/matrix-llp-confirmation-20260928T024627560649-shift-boundaries-824d4d4a43-counts.csv\n?? results/tables/matrix-llp-confirmation-20260928T024627560649-shift-boundaries-824d4d4a43-interior.csv\n?? results/tables/matrix-llp-confirmation-20260928T024627560649-shift-boundaries-824d4d4a43-paired.csv\n?? results/tables/matrix-llp-confirmation-20260928T024627560649-simultaneous.csv\n?? results/tables/matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1-paired.csv\n?? results/tables/matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1-scores.csv\n?? results/tables/matrix-llp-confirmation-20260928T024627560649-subset-d3cb0eed13c1-simultaneous.csv\n?? results/tables/matrix-llp-confirmation-20260928T024627560649-trial-A1-reliability.csv"
+        }
+      }
+    },
+    "causal_development": {
+      "kind": "causal_validation_sweep",
+      "n_clips": 166,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.causal_sweep",
+        "--spec",
+        "configs/search_causal_robust.json",
+        "--parent-run",
+        "sweep-static-robust-20260925T013740189165",
+        "--reuse-completed",
+        "sweep-causal-clean-20260924T144830074686"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\causal_sweep.py",
+        "--spec",
+        "configs/search_causal_robust.json",
+        "--parent-run",
+        "sweep-static-robust-20260925T013740189165",
+        "--reuse-completed",
+        "sweep-causal-clean-20260924T144830074686"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "sweep-causal-robust-20260925T052021369662",
+      "run_json": "results/raw/sweep-causal-robust-20260925T052021369662/run.json",
+      "run_sha256": "1cddb8599ac9d4aac26dceccbd49d60bf00050bf0e0b2b3b70babac6890a09c3",
+      "source_archive_sha256": "363b6477eb2469dcf4e76914899284241edbc6b6dae56fd852a0017a4ece22fc",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex e429571..7dab8a2 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -69,3 +69,4 @@\n {\"finished_utc\": \"2026-09-24T14:48:41.101910+00:00\", \"kind\": \"causal_validation_sweep\", \"path\": \"raw/sweep-causal-clean-20260924T144830074686\", \"run_id\": \"sweep-causal-clean-20260924T144830074686\", \"run_sha256\": \"a067ef7f266804927372474111b04fe9712ab083f45c6e7043eea9bdac3fae5b\", \"runtime_seconds\": 11.02792380000028, \"started_utc\": \"2026-09-24T14:48:30.140985+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-24T15:02:07.992526+00:00\", \"kind\": \"validation_sweep\", \"path\": \"raw/sweep-static-robust-20260924T141444984283\", \"run_id\": \"sweep-static-robust-20260924T141444984283\", \"run_sha256\": \"59e08228e6ca7ad3501713e124bf3e99cdeb867fe837cb1bef5721be09c228d5\", \"runtime_seconds\": null, \"started_utc\": \"2026-09-24T14:14:45.042692+00:00\", \"status\": \"paused_by_user\"}\n {\"finished_utc\": \"2026-09-25T02:15:52.363988+00:00\", \"kind\": \"mechanism_reanalysis\", \"path\": \"raw/mechanism-static-reanalysis-20260925T021550583952\", \"run_id\": \"mechanism-static-reanalysis-20260925T021550583952\", \"run_sha256\": \"11fad58514def2e8c48a5accfcc044ff59e0d645865bbddb39f134894c70ed41\", \"runtime_seconds\": 1.7795860999999604, \"started_utc\": \"2026-09-25T02:15:50.679061+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-25T05:20:09.501982+00:00\", \"kind\": \"validation_sweep\", \"path\": \"raw/sweep-static-robust-20260925T013740189165\", \"run_id\": \"sweep-static-robust-20260925T013740189165\", \"run_sha256\": \"0de6b59d41f6eaa65b6bdd97395e59954f3de93c32038def2657bf2cb23c1af9\", \"runtime_seconds\": 13349.3074443, \"started_utc\": \"2026-09-25T01:37:40.282259+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "297ffb58c75f2944b9178cfb2b84aff58fb6878c"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n?? results/figures/sweep-static-robust-20260925T013740189165.pdf\n?? results/figures/sweep-static-robust-20260925T013740189165.png\n?? results/processed/queues/queue-20260925T021126394733.json\n?? results/processed/selection/sweep-static-robust-20260925T013740189165-paired-family.json\n?? results/processed/selection/sweep-static-robust-20260925T013740189165.json\n?? results/tables/sweep-static-robust-20260925T013740189165-paired-family.csv\n?? results/tables/sweep-static-robust-20260925T013740189165.csv"
+        }
+      }
+    },
+    "causal_test": {
+      "kind": "frozen_causal_matrix",
+      "n_clips": 947,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.causal_matrix",
+        "--parent-run",
+        "matrix-llp-test-20260929T231354821493",
+        "--causal-freeze",
+        "configs/frozen/causal.json"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\causal_matrix.py",
+        "--parent-run",
+        "matrix-llp-test-20260929T231354821493",
+        "--causal-freeze",
+        "configs/frozen/causal.json"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "matrix-causal-test-20260930T050419445614",
+      "run_json": "results/raw/matrix-causal-test-20260930T050419445614/run.json",
+      "run_sha256": "7738607be983be5b1f29ae53062066b4e711dda50cedb7401b25f48216d0b2cb",
+      "source_archive_sha256": "80d305190502bb92ac582e8ca49fbad1499c9088fb6b9c2d1a2e27c70480def8",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'results/processed/queues/core-test-20260929T231217122280.json', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex abd9897..ad383a4 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -80,3 +80,4 @@\n {\"finished_utc\": \"2026-09-28T07:28:48.126847+00:00\", \"kind\": \"frozen_causal_matrix\", \"path\": \"raw/matrix-causal-confirmation-20260928T072631160958\", \"run_id\": \"matrix-causal-confirmation-20260928T072631160958\", \"run_sha256\": \"41157d406900d3732263e209fa441abbc0ebbd3c39aa6a36c8b336eba36ce365\", \"runtime_seconds\": 136.97493190000023, \"started_utc\": \"2026-09-28T07:26:31.319179+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-29T02:06:36.273311+00:00\", \"kind\": \"frozen_evaluation_matrix\", \"path\": \"raw/matrix-llp-test-20260928T072948119542\", \"run_id\": \"matrix-llp-test-20260928T072948119542\", \"run_sha256\": \"ed7920f1581741277091914b576d877c4b17f687c2d8fff067ee958ada2355dc\", \"runtime_seconds\": null, \"started_utc\": \"2026-09-28T07:29:48.280641+00:00\", \"status\": \"interrupted\"}\n {\"finished_utc\": \"2026-09-29T23:07:41.115372+00:00\", \"kind\": \"frozen_evaluation_matrix\", \"path\": \"raw/matrix-llp-test-20260929T021704961641\", \"run_id\": \"matrix-llp-test-20260929T021704961641\", \"run_sha256\": \"e42c30c47591a0794da67d4ae4ba3fac0f6cf4e8d3878de7c71ca6c855de3be5\", \"runtime_seconds\": null, \"started_utc\": \"2026-09-29T02:17:05.951888+00:00\", \"status\": \"interrupted\"}\n+{\"finished_utc\": \"2026-09-30T05:00:58.060679+00:00\", \"kind\": \"frozen_evaluation_matrix\", \"path\": \"raw/matrix-llp-test-20260929T231354821493\", \"run_id\": \"matrix-llp-test-20260929T231354821493\", \"run_sha256\": \"8b33beb45d41465bb562fa4b99295cd401533770ec30593804a2bede8e82da80\", \"runtime_seconds\": 20822.9703674, \"started_utc\": \"2026-09-29T23:13:55.908895+00:00\", \"status\": \"completed\"}\ndiff --git a/results/processed/queues/core-test-20260929T231217122280.json b/results/processed/queues/core-test-20260929T231217122280.json\nindex a4a5d5c..aa500f7 100644\n--- a/results/processed/queues/core-test-20260929T231217122280.json\n+++ b/results/processed/queues/core-test-20260929T231217122280.json\n@@ -240,11 +240,129 @@\n         \"matrix-llp-test-20260929T021704961641\"\n       ],\n       \"log\": \"results/logs/core-test-20260929T231217122280-2.log\",\n+      \"log_sha256\": \"91442c219e7581768ecca9711ec5ddba8138885377e88c13ef58424c6f500cfa\",\n       \"module\": \"research.evaluate_matrix\",\n       \"process_id\": 10148,\n+      \"returncode\": 0,\n+      \"runs\": [\n+        {\n+          \"run_id\": \"matrix-llp-test-20260929T231354821493\",\n+          \"run_sha256\": \"8b33beb45d41465bb562fa4b99295cd401533770ec30593804a2bede8e82da80\"\n+        }\n+      ],\n+      \"status\": \"completed\"\n+    },\n+    {\n+      \"command\": [\n+        \"D:\\\\PythonProgram\\\\AV2A-main\\\\.venv\\\\Scripts\\\\python.exe\",\n+        \"-m\",\n+        \"research.report_matrix\",\n+        \"--run-id\",\n+        \"matrix-llp-test-20260929T231354821493\"\n+      ],\n+      \"log\": \"results/logs/core-test-20260929T231217122280-3.log\",\n+      \"log_sha256\": \"38687122467972ddda1eef61dc447f16f3e57f38d28c866c86c8b7ea08fdd577\",\n+      \"module\": \"research.report_matrix\",\n+      \"process_id\": 2484,\n+      \"returncode\": 0,\n+      \"runs\": [],\n+      \"status\": \"completed\"\n+    },\n+    {\n+      \"command\": [\n+        \"D:\\\\PythonProgram\\\\AV2A-main\\\\.venv\\\\Scripts\\\\python.exe\",\n+        \"-m\",\n+        \"research.report_matrix\",\n+        \"--run-id\",\n+        \"matrix-llp-test-20260929T231354821493\",\n+        \"--population-filter\",\n+        \"configs/llp_test_annotation_valid_duration985.json\"\n+      ],\n+      \"log\": \"results/logs/core-test-20260929T231217122280-4.log\",\n+      \"log_sha256\": \"935792ab3331c726f3b2e9da33ecefdcbfa4572cfb353a0a7dd34c23aeef6b28\",\n+      \"module\": \"research.report_matrix\",\n+      \"process_id\": 3088,\n+      \"returncode\": 0,\n+      \"runs\": [],\n+      \"status\": \"completed\"\n+    },\n+    {\n+      \"command\": [\n+        \"D:\\\\PythonProgram\\\\AV2A-main\\\\.venv\\\\Scripts\\\\python.exe\",\n+        \"-m\",\n+        \"research.report_shift_boundaries\",\n+        \"--run-id\",\n+        \"matrix-llp-test-20260929T231354821493\",\n+        \"--trials\",\n+        \"A0-segment\",\n+        \"A1\",\n+        \"A2\",\n+        \"A3\",\n+        \"--reference\",\n+        \"A0-segment\"\n+      ],\n+      \"log\": \"results/logs/core-test-20260929T231217122280-5.log\",\n+      \"log_sha256\": \"6677999e41ef958bd4aa4da43ed6fbd1cc615633c7a9617682d6616ea6e83a78\",\n+      \"module\": \"research.report_shift_boundaries\",\n+      \"process_id\": 2792,\n+      \"returncode\": 0,\n+      \"runs\": [],\n+      \"status\": \"completed\"\n+    },\n+    {\n+      \"command\": [\n+        \"D:\\\\PythonProgram\\\\AV2A-main\\\\.venv\\\\Scripts\\\\python.exe\",\n+        \"-m\",\n+        \"research.reliability_audit\",\n+        \"--sweep-run\",\n+        \"matrix-llp-test-20260929T231354821493\",\n+        \"--trial-id\",\n+        \"A1\"\n+      ],\n+      \"log\": \"results/logs/core-test-20260929T231217122280-6.log\",\n+      \"log_sha256\": \"2b92b5a6b1f93f68c408ca76d57e7b81f495efaebc16ef512585a0937015ab52\",\n+      \"module\": \"research.reliability_audit\",\n+      \"process_id\": 3720,\n+      \"returncode\": 0,\n+      \"runs\": [],\n+      \"status\": \"completed\"\n+    },\n+    {\n+      \"command\": [\n+        \"D:\\\\PythonProgram\\\\AV2A-main\\\\.venv\\\\Scripts\\\\python.exe\",\n+        \"-m\",\n+        \"research.causal_matrix\",\n+        \"--parent-run\",\n+        \"matrix-llp-test-20260929T231354821493\",\n+        \"--causal-freeze\",\n+        \"configs/frozen/causal.json\",\n+        \"--check-only\"\n+      ],\n+      \"log\": \"results/logs/core-test-20260929T231217122280-7.log\",\n+      \"log_sha256\": \"c18b04481ccef42f2887f7f4ee76c50d8b76e489a89078b624a76dc98744c12d\",\n+      \"module\": \"research.causal_matrix\",\n+      \"process_id\": 13604,\n+      \"returncode\": 0,\n+      \"runs\": [],\n+      \"status\": \"completed\"\n+    },\n+    {\n+      \"command\": [\n+        \"D:\\\\PythonProgram\\\\AV2A-main\\\\.venv\\\\Scripts\\\\python.exe\",\n+        \"-m\",\n+        \"research.causal_matrix\",\n+        \"--parent-run\",\n+        \"matrix-llp-test-20260929T231354821493\",\n+        \"--causal-freeze\",\n+        \"configs/frozen/causal.json\"\n+      ],\n+      \"log\": \"results/logs/core-test-20260929T231217122280-8.log\",\n+      \"module\": \"research.causal_matrix\",\n+      \"process_id\": 1644,\n       \"status\": \"running\"\n     }\n   ],\n   \"started_utc\": \"2026-09-29T23:12:17.122280+00:00\",\n-  \"status\": \"running\"\n+  \"status\": \"running\",\n+  \"test_run\": \"matrix-llp-test-20260929T231354821493\"\n }"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "4c33be97e4586db6c7b5968857d32712c3223ffa"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n M results/processed/queues/core-test-20260929T231217122280.json\n?? results/figures/matrix-llp-test-20260929T231354821493-conditions.pdf\n?? results/figures/matrix-llp-test-20260929T231354821493-conditions.png\n?? results/figures/matrix-llp-test-20260929T231354821493-subset-2c992a530b9c-conditions.pdf\n?? results/figures/matrix-llp-test-20260929T231354821493-subset-2c992a530b9c-conditions.png\n?? results/processed/evaluation/matrix-llp-test-20260929T231354821493-shift-boundaries-824d4d4a43.json\n?? results/processed/evaluation/matrix-llp-test-20260929T231354821493-subset-2c992a530b9c.json\n?? results/processed/evaluation/matrix-llp-test-20260929T231354821493.json\n?? results/processed/reliability/matrix-llp-test-20260929T231354821493-trial-A1.json\n?? results/processed/test-progress-integrity-20260930-cell28.json\n?? results/tables/matrix-llp-test-20260929T231354821493-paired.csv\n?? results/tables/matrix-llp-test-20260929T231354821493-scores.csv\n?? results/tables/matrix-llp-test-20260929T231354821493-shift-boundaries-824d4d4a43-counts.csv\n?? results/tables/matrix-llp-test-20260929T231354821493-shift-boundaries-824d4d4a43-interior.csv\n?? results/tables/matrix-llp-test-20260929T231354821493-shift-boundaries-824d4d4a43-paired.csv\n?? results/tables/matrix-llp-test-20260929T231354821493-simultaneous.csv\n?? results/tables/matrix-llp-test-20260929T231354821493-subset-2c992a530b9c-paired.csv\n?? results/tables/matrix-llp-test-20260929T231354821493-subset-2c992a530b9c-scores.csv\n?? results/tables/matrix-llp-test-20260929T231354821493-subset-2c992a530b9c-simultaneous.csv\n?? results/tables/matrix-llp-test-20260929T231354821493-trial-A1-reliability.csv"
+        }
+      }
+    },
+    "components_development": {
+      "kind": "component_validation_sweep",
+      "n_clips": 166,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.component_search",
+        "--baseline-freeze",
+        "configs/frozen/static_baseline.json",
+        "--condition-scope",
+        "robust"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\component_search.py",
+        "--baseline-freeze",
+        "configs/frozen/static_baseline.json",
+        "--condition-scope",
+        "robust"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "sweep-components-robust-20260925T052737642474",
+      "run_json": "results/raw/sweep-components-robust-20260925T052737642474/run.json",
+      "run_sha256": "a2f1b2089e01185f00ed2b32d00d8234646e42b41e083b5d961c403b18a9390a",
+      "source_archive_sha256": "b82a86d16c43ac55ecd72314c705f5177fe7d1abf4ce547d0b274fd7047a7105",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "05c9dc0591b3bac3081d4cf16686ceccf1806fc0"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      }
+    },
+    "continuous_continuous-evaluation-20260930T054843355823": {
+      "kind": "continuous_stream_evaluation",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.run_continuous",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "clean",
+        "--order",
+        "forward",
+        "--realization-seed",
+        "13",
+        "--resume-from",
+        "continuous-evaluation-20260930T054156901648"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\run_continuous.py",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "clean",
+        "--order",
+        "forward",
+        "--realization-seed",
+        "13",
+        "--resume-from",
+        "continuous-evaluation-20260930T054156901648"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "continuous-evaluation-20260930T054843355823",
+      "run_json": "results/raw/continuous-evaluation-20260930T054843355823/run.json",
+      "run_sha256": "51cddfc1dc12678fa8ddd95bd1001265b9def519b1619588012c4d34031d062c",
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "4b31bd3a2e4e480e99e44ebc0501e2ce6267b95a"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "?? results/processed/queues/queue-20260930T054840150733.json"
+        }
+      }
+    },
+    "continuous_continuous-evaluation-20260930T055003951653": {
+      "kind": "continuous_stream_evaluation",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.run_continuous",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "clean",
+        "--order",
+        "reverse",
+        "--realization-seed",
+        "13"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\run_continuous.py",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "clean",
+        "--order",
+        "reverse",
+        "--realization-seed",
+        "13"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "continuous-evaluation-20260930T055003951653",
+      "run_json": "results/raw/continuous-evaluation-20260930T055003951653/run.json",
+      "run_sha256": "82e5c76e7400ef86e1712e9a5db2b63b9f594b921aa0148832a021dcf6565db7",
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/research/CURRENT_EXECUTION_STATUS.md b/research/CURRENT_EXECUTION_STATUS.md\nindex cc9a5e6..ea147d3 100644\n--- a/research/CURRENT_EXECUTION_STATUS.md\n+++ b/research/CURRENT_EXECUTION_STATUS.md\n@@ -1,6 +1,6 @@\n # Current execution status: 30 September 2026\n \n-Recorded 2026-09-30T05:33:14.416174+00:00. The goal is active and incomplete.\n+Recorded 2026-09-30T05:49:54.199508+00:00. The goal is active and incomplete.\n The user's explicit resume supersedes the historical pause in the platform\n objective. Deadline: 31 October 2026. P0 first; no optional expansion.\n \n@@ -49,8 +49,15 @@ Resume preflight: 32 groups / 320 clips / seven copied streams.\n No partial quality review or completed-stream re-encoding occurred.\n Bounded atomic-write retry and recovery tests pass; full suite:146 tests.\n Review: results/processed/continuous-checkpoint-recovery-review-20260930.json.\n-Next: launch configs/continuous_confirmation_resume_queue_20260930.json with\n-source/input guards and exclusive latency execution. Do not restart the old queue.\n+The guarded successor queue is running in tool session 44393:\n+results/processed/queues/queue-20260930T054840150733.json.\n+Queue worker PID 4408 (launcher 3296); first resumed run continuous-evaluation-20260930T054843355823,\n+worker PID 5924 (launcher 3096). It copies the seven saved streams.\n+Log: results/logs/continuous-confirmation-resume-queue-20260930.log;\n+stage logs: results/logs/queue-20260930T054840150733-N.log.\n+Inspect existing journal/worker state before any launch; never start either\n+queue again blindly. Keep other experiments idle during latency measurement.\n+Review all eight runs only after the complete block. The goal remains ACTIVE.\n \n All 21 inherited cells (231 trial-cell results), 462 copied trial files,\n 19,887 feature records and progress/metric index bytes match the interrupted\ndiff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex 3eeb5a8..2040edc 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -85,3 +85,4 @@\n {\"finished_utc\": \"2026-09-30T05:34:51.959836+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053440610705\", \"run_id\": \"continuous-smoke-20260930T053440610705\", \"run_sha256\": \"29f9f510d3f915c0a28368d440adfaabc9fe57abc2229d8b4bff711ed60b54f6\", \"runtime_seconds\": 11.348750199998904, \"started_utc\": \"2026-09-30T05:34:40.770949+00:00\", \"status\": \"failed\"}\n {\"finished_utc\": \"2026-09-30T05:38:39.438630+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053828347601\", \"run_id\": \"continuous-smoke-20260930T053828347601\", \"run_sha256\": \"df827f68c70c198bf9d8b88943e1ada9b09e74e0d3d236414859254810ba1820\", \"runtime_seconds\": 11.090899500002706, \"started_utc\": \"2026-09-30T05:38:28.509600+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T05:42:24.305707+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054156901648\", \"run_id\": \"continuous-evaluation-20260930T054156901648\", \"run_sha256\": \"d052046994409883b04433035f77663110616f3dea0b9d1957aa6b8df4a94f12\", \"runtime_seconds\": 27.40386220000073, \"started_utc\": \"2026-09-30T05:41:57.067882+00:00\", \"status\": \"failed\"}\n+{\"finished_utc\": \"2026-09-30T05:50:00.373256+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054843355823\", \"run_id\": \"continuous-evaluation-20260930T054843355823\", \"run_sha256\": \"51cddfc1dc12678fa8ddd95bd1001265b9def519b1619588012c4d34031d062c\", \"runtime_seconds\": 77.01590020000003, \"started_utc\": \"2026-09-30T05:48:43.515821+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "4b31bd3a2e4e480e99e44ebc0501e2ce6267b95a"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M research/CURRENT_EXECUTION_STATUS.md\n M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T054840150733.json"
+        }
+      }
+    },
+    "continuous_continuous-evaluation-20260930T055142375113": {
+      "kind": "continuous_stream_evaluation",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.run_continuous",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "forward",
+        "--realization-seed",
+        "13"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\run_continuous.py",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "forward",
+        "--realization-seed",
+        "13"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "continuous-evaluation-20260930T055142375113",
+      "run_json": "results/raw/continuous-evaluation-20260930T055142375113/run.json",
+      "run_sha256": "d48513a5bdd7a3ef07abed7b0ffcb83d23ab15abc210593b608ccaea3b9c30d4",
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/research/CURRENT_EXECUTION_STATUS.md b/research/CURRENT_EXECUTION_STATUS.md\nindex cc9a5e6..ea147d3 100644\n--- a/research/CURRENT_EXECUTION_STATUS.md\n+++ b/research/CURRENT_EXECUTION_STATUS.md\n@@ -1,6 +1,6 @@\n # Current execution status: 30 September 2026\n \n-Recorded 2026-09-30T05:33:14.416174+00:00. The goal is active and incomplete.\n+Recorded 2026-09-30T05:49:54.199508+00:00. The goal is active and incomplete.\n The user's explicit resume supersedes the historical pause in the platform\n objective. Deadline: 31 October 2026. P0 first; no optional expansion.\n \n@@ -49,8 +49,15 @@ Resume preflight: 32 groups / 320 clips / seven copied streams.\n No partial quality review or completed-stream re-encoding occurred.\n Bounded atomic-write retry and recovery tests pass; full suite:146 tests.\n Review: results/processed/continuous-checkpoint-recovery-review-20260930.json.\n-Next: launch configs/continuous_confirmation_resume_queue_20260930.json with\n-source/input guards and exclusive latency execution. Do not restart the old queue.\n+The guarded successor queue is running in tool session 44393:\n+results/processed/queues/queue-20260930T054840150733.json.\n+Queue worker PID 4408 (launcher 3296); first resumed run continuous-evaluation-20260930T054843355823,\n+worker PID 5924 (launcher 3096). It copies the seven saved streams.\n+Log: results/logs/continuous-confirmation-resume-queue-20260930.log;\n+stage logs: results/logs/queue-20260930T054840150733-N.log.\n+Inspect existing journal/worker state before any launch; never start either\n+queue again blindly. Keep other experiments idle during latency measurement.\n+Review all eight runs only after the complete block. The goal remains ACTIVE.\n \n All 21 inherited cells (231 trial-cell results), 462 copied trial files,\n 19,887 feature records and progress/metric index bytes match the interrupted\ndiff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex 3eeb5a8..3de26a3 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -85,3 +85,5 @@\n {\"finished_utc\": \"2026-09-30T05:34:51.959836+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053440610705\", \"run_id\": \"continuous-smoke-20260930T053440610705\", \"run_sha256\": \"29f9f510d3f915c0a28368d440adfaabc9fe57abc2229d8b4bff711ed60b54f6\", \"runtime_seconds\": 11.348750199998904, \"started_utc\": \"2026-09-30T05:34:40.770949+00:00\", \"status\": \"failed\"}\n {\"finished_utc\": \"2026-09-30T05:38:39.438630+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053828347601\", \"run_id\": \"continuous-smoke-20260930T053828347601\", \"run_sha256\": \"df827f68c70c198bf9d8b88943e1ada9b09e74e0d3d236414859254810ba1820\", \"runtime_seconds\": 11.090899500002706, \"started_utc\": \"2026-09-30T05:38:28.509600+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T05:42:24.305707+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054156901648\", \"run_id\": \"continuous-evaluation-20260930T054156901648\", \"run_sha256\": \"d052046994409883b04433035f77663110616f3dea0b9d1957aa6b8df4a94f12\", \"runtime_seconds\": 27.40386220000073, \"started_utc\": \"2026-09-30T05:41:57.067882+00:00\", \"status\": \"failed\"}\n+{\"finished_utc\": \"2026-09-30T05:50:00.373256+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054843355823\", \"run_id\": \"continuous-evaluation-20260930T054843355823\", \"run_sha256\": \"51cddfc1dc12678fa8ddd95bd1001265b9def519b1619588012c4d34031d062c\", \"runtime_seconds\": 77.01590020000003, \"started_utc\": \"2026-09-30T05:48:43.515821+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:51:38.805786+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055003951653\", \"run_id\": \"continuous-evaluation-20260930T055003951653\", \"run_sha256\": \"82e5c76e7400ef86e1712e9a5db2b63b9f594b921aa0148832a021dcf6565db7\", \"runtime_seconds\": 94.85208449999845, \"started_utc\": \"2026-09-30T05:50:04.117827+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "4b31bd3a2e4e480e99e44ebc0501e2ce6267b95a"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M research/CURRENT_EXECUTION_STATUS.md\n M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T054840150733.json"
+        }
+      }
+    },
+    "continuous_continuous-evaluation-20260930T055324723376": {
+      "kind": "continuous_stream_evaluation",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.run_continuous",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "reverse",
+        "--realization-seed",
+        "13"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\run_continuous.py",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "reverse",
+        "--realization-seed",
+        "13"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "continuous-evaluation-20260930T055324723376",
+      "run_json": "results/raw/continuous-evaluation-20260930T055324723376/run.json",
+      "run_sha256": "c5af77c5a28024412a480ed385cadb6fb85e9050331b48883a62902ecfaad7ac",
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/research/CURRENT_EXECUTION_STATUS.md b/research/CURRENT_EXECUTION_STATUS.md\nindex cc9a5e6..ea147d3 100644\n--- a/research/CURRENT_EXECUTION_STATUS.md\n+++ b/research/CURRENT_EXECUTION_STATUS.md\n@@ -1,6 +1,6 @@\n # Current execution status: 30 September 2026\n \n-Recorded 2026-09-30T05:33:14.416174+00:00. The goal is active and incomplete.\n+Recorded 2026-09-30T05:49:54.199508+00:00. The goal is active and incomplete.\n The user's explicit resume supersedes the historical pause in the platform\n objective. Deadline: 31 October 2026. P0 first; no optional expansion.\n \n@@ -49,8 +49,15 @@ Resume preflight: 32 groups / 320 clips / seven copied streams.\n No partial quality review or completed-stream re-encoding occurred.\n Bounded atomic-write retry and recovery tests pass; full suite:146 tests.\n Review: results/processed/continuous-checkpoint-recovery-review-20260930.json.\n-Next: launch configs/continuous_confirmation_resume_queue_20260930.json with\n-source/input guards and exclusive latency execution. Do not restart the old queue.\n+The guarded successor queue is running in tool session 44393:\n+results/processed/queues/queue-20260930T054840150733.json.\n+Queue worker PID 4408 (launcher 3296); first resumed run continuous-evaluation-20260930T054843355823,\n+worker PID 5924 (launcher 3096). It copies the seven saved streams.\n+Log: results/logs/continuous-confirmation-resume-queue-20260930.log;\n+stage logs: results/logs/queue-20260930T054840150733-N.log.\n+Inspect existing journal/worker state before any launch; never start either\n+queue again blindly. Keep other experiments idle during latency measurement.\n+Review all eight runs only after the complete block. The goal remains ACTIVE.\n \n All 21 inherited cells (231 trial-cell results), 462 copied trial files,\n 19,887 feature records and progress/metric index bytes match the interrupted\ndiff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex 3eeb5a8..abb5268 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -85,3 +85,6 @@\n {\"finished_utc\": \"2026-09-30T05:34:51.959836+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053440610705\", \"run_id\": \"continuous-smoke-20260930T053440610705\", \"run_sha256\": \"29f9f510d3f915c0a28368d440adfaabc9fe57abc2229d8b4bff711ed60b54f6\", \"runtime_seconds\": 11.348750199998904, \"started_utc\": \"2026-09-30T05:34:40.770949+00:00\", \"status\": \"failed\"}\n {\"finished_utc\": \"2026-09-30T05:38:39.438630+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053828347601\", \"run_id\": \"continuous-smoke-20260930T053828347601\", \"run_sha256\": \"df827f68c70c198bf9d8b88943e1ada9b09e74e0d3d236414859254810ba1820\", \"runtime_seconds\": 11.090899500002706, \"started_utc\": \"2026-09-30T05:38:28.509600+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T05:42:24.305707+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054156901648\", \"run_id\": \"continuous-evaluation-20260930T054156901648\", \"run_sha256\": \"d052046994409883b04433035f77663110616f3dea0b9d1957aa6b8df4a94f12\", \"runtime_seconds\": 27.40386220000073, \"started_utc\": \"2026-09-30T05:41:57.067882+00:00\", \"status\": \"failed\"}\n+{\"finished_utc\": \"2026-09-30T05:50:00.373256+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054843355823\", \"run_id\": \"continuous-evaluation-20260930T054843355823\", \"run_sha256\": \"51cddfc1dc12678fa8ddd95bd1001265b9def519b1619588012c4d34031d062c\", \"runtime_seconds\": 77.01590020000003, \"started_utc\": \"2026-09-30T05:48:43.515821+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:51:38.805786+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055003951653\", \"run_id\": \"continuous-evaluation-20260930T055003951653\", \"run_sha256\": \"82e5c76e7400ef86e1712e9a5db2b63b9f594b921aa0148832a021dcf6565db7\", \"runtime_seconds\": 94.85208449999845, \"started_utc\": \"2026-09-30T05:50:04.117827+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:53:21.166237+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055142375113\", \"run_id\": \"continuous-evaluation-20260930T055142375113\", \"run_sha256\": \"d48513a5bdd7a3ef07abed7b0ffcb83d23ab15abc210593b608ccaea3b9c30d4\", \"runtime_seconds\": 98.78855560000011, \"started_utc\": \"2026-09-30T05:51:42.539225+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "4b31bd3a2e4e480e99e44ebc0501e2ce6267b95a"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M research/CURRENT_EXECUTION_STATUS.md\n M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T054840150733.json"
+        }
+      }
+    },
+    "continuous_continuous-evaluation-20260930T055506255083": {
+      "kind": "continuous_stream_evaluation",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.run_continuous",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "forward",
+        "--realization-seed",
+        "37"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\run_continuous.py",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "forward",
+        "--realization-seed",
+        "37"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "continuous-evaluation-20260930T055506255083",
+      "run_json": "results/raw/continuous-evaluation-20260930T055506255083/run.json",
+      "run_sha256": "ca0aee9ea71f85010b075090bc67debe76a02032a53fb9fea52a9ed9f77ac488",
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/research/CURRENT_EXECUTION_STATUS.md b/research/CURRENT_EXECUTION_STATUS.md\nindex cc9a5e6..ea147d3 100644\n--- a/research/CURRENT_EXECUTION_STATUS.md\n+++ b/research/CURRENT_EXECUTION_STATUS.md\n@@ -1,6 +1,6 @@\n # Current execution status: 30 September 2026\n \n-Recorded 2026-09-30T05:33:14.416174+00:00. The goal is active and incomplete.\n+Recorded 2026-09-30T05:49:54.199508+00:00. The goal is active and incomplete.\n The user's explicit resume supersedes the historical pause in the platform\n objective. Deadline: 31 October 2026. P0 first; no optional expansion.\n \n@@ -49,8 +49,15 @@ Resume preflight: 32 groups / 320 clips / seven copied streams.\n No partial quality review or completed-stream re-encoding occurred.\n Bounded atomic-write retry and recovery tests pass; full suite:146 tests.\n Review: results/processed/continuous-checkpoint-recovery-review-20260930.json.\n-Next: launch configs/continuous_confirmation_resume_queue_20260930.json with\n-source/input guards and exclusive latency execution. Do not restart the old queue.\n+The guarded successor queue is running in tool session 44393:\n+results/processed/queues/queue-20260930T054840150733.json.\n+Queue worker PID 4408 (launcher 3296); first resumed run continuous-evaluation-20260930T054843355823,\n+worker PID 5924 (launcher 3096). It copies the seven saved streams.\n+Log: results/logs/continuous-confirmation-resume-queue-20260930.log;\n+stage logs: results/logs/queue-20260930T054840150733-N.log.\n+Inspect existing journal/worker state before any launch; never start either\n+queue again blindly. Keep other experiments idle during latency measurement.\n+Review all eight runs only after the complete block. The goal remains ACTIVE.\n \n All 21 inherited cells (231 trial-cell results), 462 copied trial files,\n 19,887 feature records and progress/metric index bytes match the interrupted\ndiff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex 3eeb5a8..7783c84 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -85,3 +85,7 @@\n {\"finished_utc\": \"2026-09-30T05:34:51.959836+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053440610705\", \"run_id\": \"continuous-smoke-20260930T053440610705\", \"run_sha256\": \"29f9f510d3f915c0a28368d440adfaabc9fe57abc2229d8b4bff711ed60b54f6\", \"runtime_seconds\": 11.348750199998904, \"started_utc\": \"2026-09-30T05:34:40.770949+00:00\", \"status\": \"failed\"}\n {\"finished_utc\": \"2026-09-30T05:38:39.438630+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053828347601\", \"run_id\": \"continuous-smoke-20260930T053828347601\", \"run_sha256\": \"df827f68c70c198bf9d8b88943e1ada9b09e74e0d3d236414859254810ba1820\", \"runtime_seconds\": 11.090899500002706, \"started_utc\": \"2026-09-30T05:38:28.509600+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T05:42:24.305707+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054156901648\", \"run_id\": \"continuous-evaluation-20260930T054156901648\", \"run_sha256\": \"d052046994409883b04433035f77663110616f3dea0b9d1957aa6b8df4a94f12\", \"runtime_seconds\": 27.40386220000073, \"started_utc\": \"2026-09-30T05:41:57.067882+00:00\", \"status\": \"failed\"}\n+{\"finished_utc\": \"2026-09-30T05:50:00.373256+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054843355823\", \"run_id\": \"continuous-evaluation-20260930T054843355823\", \"run_sha256\": \"51cddfc1dc12678fa8ddd95bd1001265b9def519b1619588012c4d34031d062c\", \"runtime_seconds\": 77.01590020000003, \"started_utc\": \"2026-09-30T05:48:43.515821+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:51:38.805786+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055003951653\", \"run_id\": \"continuous-evaluation-20260930T055003951653\", \"run_sha256\": \"82e5c76e7400ef86e1712e9a5db2b63b9f594b921aa0148832a021dcf6565db7\", \"runtime_seconds\": 94.85208449999845, \"started_utc\": \"2026-09-30T05:50:04.117827+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:53:21.166237+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055142375113\", \"run_id\": \"continuous-evaluation-20260930T055142375113\", \"run_sha256\": \"d48513a5bdd7a3ef07abed7b0ffcb83d23ab15abc210593b608ccaea3b9c30d4\", \"runtime_seconds\": 98.78855560000011, \"started_utc\": \"2026-09-30T05:51:42.539225+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:55:02.674705+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055324723376\", \"run_id\": \"continuous-evaluation-20260930T055324723376\", \"run_sha256\": \"c5af77c5a28024412a480ed385cadb6fb85e9050331b48883a62902ecfaad7ac\", \"runtime_seconds\": 97.94994289999886, \"started_utc\": \"2026-09-30T05:53:24.883594+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "4b31bd3a2e4e480e99e44ebc0501e2ce6267b95a"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M research/CURRENT_EXECUTION_STATUS.md\n M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T054840150733.json"
+        }
+      }
+    },
+    "continuous_continuous-evaluation-20260930T055648804227": {
+      "kind": "continuous_stream_evaluation",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.run_continuous",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "reverse",
+        "--realization-seed",
+        "37"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\run_continuous.py",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "reverse",
+        "--realization-seed",
+        "37"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "continuous-evaluation-20260930T055648804227",
+      "run_json": "results/raw/continuous-evaluation-20260930T055648804227/run.json",
+      "run_sha256": "9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375",
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex 3eeb5a8..81a79fa 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -85,3 +85,8 @@\n {\"finished_utc\": \"2026-09-30T05:34:51.959836+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053440610705\", \"run_id\": \"continuous-smoke-20260930T053440610705\", \"run_sha256\": \"29f9f510d3f915c0a28368d440adfaabc9fe57abc2229d8b4bff711ed60b54f6\", \"runtime_seconds\": 11.348750199998904, \"started_utc\": \"2026-09-30T05:34:40.770949+00:00\", \"status\": \"failed\"}\n {\"finished_utc\": \"2026-09-30T05:38:39.438630+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053828347601\", \"run_id\": \"continuous-smoke-20260930T053828347601\", \"run_sha256\": \"df827f68c70c198bf9d8b88943e1ada9b09e74e0d3d236414859254810ba1820\", \"runtime_seconds\": 11.090899500002706, \"started_utc\": \"2026-09-30T05:38:28.509600+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T05:42:24.305707+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054156901648\", \"run_id\": \"continuous-evaluation-20260930T054156901648\", \"run_sha256\": \"d052046994409883b04433035f77663110616f3dea0b9d1957aa6b8df4a94f12\", \"runtime_seconds\": 27.40386220000073, \"started_utc\": \"2026-09-30T05:41:57.067882+00:00\", \"status\": \"failed\"}\n+{\"finished_utc\": \"2026-09-30T05:50:00.373256+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054843355823\", \"run_id\": \"continuous-evaluation-20260930T054843355823\", \"run_sha256\": \"51cddfc1dc12678fa8ddd95bd1001265b9def519b1619588012c4d34031d062c\", \"runtime_seconds\": 77.01590020000003, \"started_utc\": \"2026-09-30T05:48:43.515821+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:51:38.805786+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055003951653\", \"run_id\": \"continuous-evaluation-20260930T055003951653\", \"run_sha256\": \"82e5c76e7400ef86e1712e9a5db2b63b9f594b921aa0148832a021dcf6565db7\", \"runtime_seconds\": 94.85208449999845, \"started_utc\": \"2026-09-30T05:50:04.117827+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:53:21.166237+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055142375113\", \"run_id\": \"continuous-evaluation-20260930T055142375113\", \"run_sha256\": \"d48513a5bdd7a3ef07abed7b0ffcb83d23ab15abc210593b608ccaea3b9c30d4\", \"runtime_seconds\": 98.78855560000011, \"started_utc\": \"2026-09-30T05:51:42.539225+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:55:02.674705+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055324723376\", \"run_id\": \"continuous-evaluation-20260930T055324723376\", \"run_sha256\": \"c5af77c5a28024412a480ed385cadb6fb85e9050331b48883a62902ecfaad7ac\", \"runtime_seconds\": 97.94994289999886, \"started_utc\": \"2026-09-30T05:53:24.883594+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:56:45.216345+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055506255083\", \"run_id\": \"continuous-evaluation-20260930T055506255083\", \"run_sha256\": \"ca0aee9ea71f85010b075090bc67debe76a02032a53fb9fea52a9ed9f77ac488\", \"runtime_seconds\": 98.9594825000022, \"started_utc\": \"2026-09-30T05:55:06.418082+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "c4780f1d4493231726d92cc715a2b68d910342e9"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T054840150733.json"
+        }
+      }
+    },
+    "continuous_continuous-evaluation-20260930T055831044547": {
+      "kind": "continuous_stream_evaluation",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.run_continuous",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "forward",
+        "--realization-seed",
+        "73"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\run_continuous.py",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "forward",
+        "--realization-seed",
+        "73"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "continuous-evaluation-20260930T055831044547",
+      "run_json": "results/raw/continuous-evaluation-20260930T055831044547/run.json",
+      "run_sha256": "be419d807a54bb2dc1b20e1fac597e10d7969efe07b528f513330972034c3076",
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex 3eeb5a8..52ee82d 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -85,3 +85,9 @@\n {\"finished_utc\": \"2026-09-30T05:34:51.959836+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053440610705\", \"run_id\": \"continuous-smoke-20260930T053440610705\", \"run_sha256\": \"29f9f510d3f915c0a28368d440adfaabc9fe57abc2229d8b4bff711ed60b54f6\", \"runtime_seconds\": 11.348750199998904, \"started_utc\": \"2026-09-30T05:34:40.770949+00:00\", \"status\": \"failed\"}\n {\"finished_utc\": \"2026-09-30T05:38:39.438630+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053828347601\", \"run_id\": \"continuous-smoke-20260930T053828347601\", \"run_sha256\": \"df827f68c70c198bf9d8b88943e1ada9b09e74e0d3d236414859254810ba1820\", \"runtime_seconds\": 11.090899500002706, \"started_utc\": \"2026-09-30T05:38:28.509600+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T05:42:24.305707+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054156901648\", \"run_id\": \"continuous-evaluation-20260930T054156901648\", \"run_sha256\": \"d052046994409883b04433035f77663110616f3dea0b9d1957aa6b8df4a94f12\", \"runtime_seconds\": 27.40386220000073, \"started_utc\": \"2026-09-30T05:41:57.067882+00:00\", \"status\": \"failed\"}\n+{\"finished_utc\": \"2026-09-30T05:50:00.373256+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054843355823\", \"run_id\": \"continuous-evaluation-20260930T054843355823\", \"run_sha256\": \"51cddfc1dc12678fa8ddd95bd1001265b9def519b1619588012c4d34031d062c\", \"runtime_seconds\": 77.01590020000003, \"started_utc\": \"2026-09-30T05:48:43.515821+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:51:38.805786+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055003951653\", \"run_id\": \"continuous-evaluation-20260930T055003951653\", \"run_sha256\": \"82e5c76e7400ef86e1712e9a5db2b63b9f594b921aa0148832a021dcf6565db7\", \"runtime_seconds\": 94.85208449999845, \"started_utc\": \"2026-09-30T05:50:04.117827+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:53:21.166237+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055142375113\", \"run_id\": \"continuous-evaluation-20260930T055142375113\", \"run_sha256\": \"d48513a5bdd7a3ef07abed7b0ffcb83d23ab15abc210593b608ccaea3b9c30d4\", \"runtime_seconds\": 98.78855560000011, \"started_utc\": \"2026-09-30T05:51:42.539225+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:55:02.674705+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055324723376\", \"run_id\": \"continuous-evaluation-20260930T055324723376\", \"run_sha256\": \"c5af77c5a28024412a480ed385cadb6fb85e9050331b48883a62902ecfaad7ac\", \"runtime_seconds\": 97.94994289999886, \"started_utc\": \"2026-09-30T05:53:24.883594+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:56:45.216345+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055506255083\", \"run_id\": \"continuous-evaluation-20260930T055506255083\", \"run_sha256\": \"ca0aee9ea71f85010b075090bc67debe76a02032a53fb9fea52a9ed9f77ac488\", \"runtime_seconds\": 98.9594825000022, \"started_utc\": \"2026-09-30T05:55:06.418082+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:58:27.451914+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055648804227\", \"run_id\": \"continuous-evaluation-20260930T055648804227\", \"run_sha256\": \"9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375\", \"runtime_seconds\": 98.64582479999808, \"started_utc\": \"2026-09-30T05:56:48.967227+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "c4780f1d4493231726d92cc715a2b68d910342e9"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T054840150733.json"
+        }
+      }
+    },
+    "continuous_continuous-evaluation-20260930T060013336998": {
+      "kind": "continuous_stream_evaluation",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.run_continuous",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "reverse",
+        "--realization-seed",
+        "73"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\run_continuous.py",
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "reverse",
+        "--realization-seed",
+        "73"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "continuous-evaluation-20260930T060013336998",
+      "run_json": "results/raw/continuous-evaluation-20260930T060013336998/run.json",
+      "run_sha256": "0270a70738d4488b781a8c1576887f4b61fcd928c2baed4c5cfdd69ead9f4bc8",
+      "source_archive_sha256": "926e5c261014972bda10c3e6293c7028c1599b8d5c28d83698a275a1445bf1de",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex 3eeb5a8..a0546a4 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -85,3 +85,10 @@\n {\"finished_utc\": \"2026-09-30T05:34:51.959836+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053440610705\", \"run_id\": \"continuous-smoke-20260930T053440610705\", \"run_sha256\": \"29f9f510d3f915c0a28368d440adfaabc9fe57abc2229d8b4bff711ed60b54f6\", \"runtime_seconds\": 11.348750199998904, \"started_utc\": \"2026-09-30T05:34:40.770949+00:00\", \"status\": \"failed\"}\n {\"finished_utc\": \"2026-09-30T05:38:39.438630+00:00\", \"kind\": \"continuous_stream_smoke\", \"path\": \"raw/continuous-smoke-20260930T053828347601\", \"run_id\": \"continuous-smoke-20260930T053828347601\", \"run_sha256\": \"df827f68c70c198bf9d8b88943e1ada9b09e74e0d3d236414859254810ba1820\", \"runtime_seconds\": 11.090899500002706, \"started_utc\": \"2026-09-30T05:38:28.509600+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T05:42:24.305707+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054156901648\", \"run_id\": \"continuous-evaluation-20260930T054156901648\", \"run_sha256\": \"d052046994409883b04433035f77663110616f3dea0b9d1957aa6b8df4a94f12\", \"runtime_seconds\": 27.40386220000073, \"started_utc\": \"2026-09-30T05:41:57.067882+00:00\", \"status\": \"failed\"}\n+{\"finished_utc\": \"2026-09-30T05:50:00.373256+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T054843355823\", \"run_id\": \"continuous-evaluation-20260930T054843355823\", \"run_sha256\": \"51cddfc1dc12678fa8ddd95bd1001265b9def519b1619588012c4d34031d062c\", \"runtime_seconds\": 77.01590020000003, \"started_utc\": \"2026-09-30T05:48:43.515821+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:51:38.805786+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055003951653\", \"run_id\": \"continuous-evaluation-20260930T055003951653\", \"run_sha256\": \"82e5c76e7400ef86e1712e9a5db2b63b9f594b921aa0148832a021dcf6565db7\", \"runtime_seconds\": 94.85208449999845, \"started_utc\": \"2026-09-30T05:50:04.117827+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:53:21.166237+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055142375113\", \"run_id\": \"continuous-evaluation-20260930T055142375113\", \"run_sha256\": \"d48513a5bdd7a3ef07abed7b0ffcb83d23ab15abc210593b608ccaea3b9c30d4\", \"runtime_seconds\": 98.78855560000011, \"started_utc\": \"2026-09-30T05:51:42.539225+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:55:02.674705+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055324723376\", \"run_id\": \"continuous-evaluation-20260930T055324723376\", \"run_sha256\": \"c5af77c5a28024412a480ed385cadb6fb85e9050331b48883a62902ecfaad7ac\", \"runtime_seconds\": 97.94994289999886, \"started_utc\": \"2026-09-30T05:53:24.883594+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:56:45.216345+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055506255083\", \"run_id\": \"continuous-evaluation-20260930T055506255083\", \"run_sha256\": \"ca0aee9ea71f85010b075090bc67debe76a02032a53fb9fea52a9ed9f77ac488\", \"runtime_seconds\": 98.9594825000022, \"started_utc\": \"2026-09-30T05:55:06.418082+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T05:58:27.451914+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055648804227\", \"run_id\": \"continuous-evaluation-20260930T055648804227\", \"run_sha256\": \"9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375\", \"runtime_seconds\": 98.64582479999808, \"started_utc\": \"2026-09-30T05:56:48.967227+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:00:09.756081+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055831044547\", \"run_id\": \"continuous-evaluation-20260930T055831044547\", \"run_sha256\": \"be419d807a54bb2dc1b20e1fac597e10d7969efe07b528f513330972034c3076\", \"runtime_seconds\": 98.71023219999915, \"started_utc\": \"2026-09-30T05:58:31.211915+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "c4780f1d4493231726d92cc715a2b68d910342e9"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T054840150733.json"
+        }
+      }
+    },
+    "languagebind_transfer": {
+      "kind": "frozen_evaluation_matrix",
+      "n_clips": 339,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.languagebind_matrix",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--dataset",
+        "LLP",
+        "--split",
+        "confirmation",
+        "--population",
+        "configs/llp_confirmation_annotation_valid.json",
+        "--condition-scope",
+        "representative",
+        "--backbone",
+        "language_bind",
+        "--groups",
+        "A0-segment",
+        "A1",
+        "--resume-from",
+        "matrix-llp-confirmation-20260930T074548528123"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\languagebind_matrix.py",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--dataset",
+        "LLP",
+        "--split",
+        "confirmation",
+        "--population",
+        "configs/llp_confirmation_annotation_valid.json",
+        "--condition-scope",
+        "representative",
+        "--backbone",
+        "language_bind",
+        "--groups",
+        "A0-segment",
+        "A1",
+        "--resume-from",
+        "matrix-llp-confirmation-20260930T074548528123"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "matrix-llp-confirmation-20260930T082344905904",
+      "run_json": "results/raw/matrix-llp-confirmation-20260930T082344905904/run.json",
+      "run_sha256": "8f390c92964225fbbcaf4e4f9e7cd97c77789b335290a8962c83cb44b735f262",
+      "source_archive_sha256": "7eb4193f1243a8b5804dc80a4e4150a9f86c62458e8c79312c2feb263e8c48ff",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it\nwarning: in the working copy of 'results/processed/languagebind-confirmation-20260930-launch.json', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex cc4b3f2..f20c464 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -103,3 +103,5 @@\n {\"finished_utc\": \"2026-09-30T06:12:06.101347+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061146890722\", \"run_id\": \"stream-ablations-20260930T061146890722\", \"run_sha256\": \"f944b28273761d83316a4ef8f14fd09f0e9954cc81110fc4cf39b7d9a605bb79\", \"runtime_seconds\": 19.20624619999944, \"started_utc\": \"2026-09-30T06:11:47.059730+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T07:29:57.886054+00:00\", \"kind\": \"frozen_evaluation_matrix\", \"path\": \"raw/matrix-ave-test-20260930T063934423413\", \"run_id\": \"matrix-ave-test-20260930T063934423413\", \"run_sha256\": \"12e3cc8ca146546c0da3982953029495860170527e8f75ebb9d733948a1b1360\", \"runtime_seconds\": 3023.452742999998, \"started_utc\": \"2026-09-30T06:39:34.585089+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T07:42:48.776747+00:00\", \"kind\": \"backbone_smoke\", \"path\": \"raw/languagebind-cuda-smoke-20260930T074237993249\", \"run_id\": \"languagebind-cuda-smoke-20260930T074237993249\", \"run_sha256\": \"d597990e28a8ebe4ec0ea5a8ea23728bd23fcd7be76c30acbb34afa6556ccf43\", \"runtime_seconds\": 10.779753200000414, \"started_utc\": \"2026-09-30T07:42:38.176292+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T08:19:00.459623+00:00\", \"kind\": \"frozen_evaluation_matrix\", \"path\": \"raw/matrix-llp-confirmation-20260930T074548528123\", \"run_id\": \"matrix-llp-confirmation-20260930T074548528123\", \"run_sha256\": \"21512e4b0de010dbf534ce9b4cf60685357c02fcd778f94da781d707d5e92175\", \"runtime_seconds\": 1991.9424561000014, \"started_utc\": \"2026-09-30T07:45:48.696227+00:00\", \"status\": \"failed\"}\n+{\"finished_utc\": \"2026-09-30T08:22:07.382506+00:00\", \"kind\": \"backbone_sharing_smoke\", \"path\": \"raw/languagebind-sharing-smoke-20260930T082158669019\", \"run_id\": \"languagebind-sharing-smoke-20260930T082158669019\", \"run_sha256\": \"76e116245acbdf292f4aa2fd4be387af43a0adcf823f6b8d78db4d4c22899cbb\", \"runtime_seconds\": 8.71351329999743, \"started_utc\": \"2026-09-30T08:21:58.847766+00:00\", \"status\": \"completed\"}\ndiff --git a/results/processed/languagebind-confirmation-20260930-launch.json b/results/processed/languagebind-confirmation-20260930-launch.json\nindex bcd8fd0..29d57a9 100644\n--- a/results/processed/languagebind-confirmation-20260930-launch.json\n+++ b/results/processed/languagebind-confirmation-20260930-launch.json\n@@ -19,10 +19,13 @@\n     \"A0-segment\",\n     \"A1\"\n   ],\n+  \"exit_code\": 1,\n+  \"finished_utc\": \"2026-09-30T08:19:01.161894+00:00\",\n   \"log\": \"results/logs/languagebind-confirmation-20260930.log\",\n+  \"log_sha256\": \"9d9ede09e4b0c8b05140e5f832aa4db537d58ca946a36be3fb46a31de800e695\",\n   \"protocol_sha256\": \"b73ca8c646e199685f6081c4dd50852ef00271ce9b533e033f1cd3981cf8c18d\",\n   \"quality_review_gate\": \"All three cells complete with artifact integrity before quality review\",\n   \"scope\": \"339 LLP confirmation clips, A0-segment/A1, clean/noise0dB/severe-blur seed13; no LanguageBind tuning\",\n   \"started_utc\": \"2026-09-30T07:45:43.233997+00:00\",\n-  \"status\": \"running\"\n+  \"status\": \"failed\"\n }"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "067c226a8b851875f0f0c3e812561e6dd4513921"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n M results/processed/languagebind-confirmation-20260930-launch.json\n?? results/processed/languagebind-confirmation-resume-20260930-launch.json\n?? results/processed/languagebind-failed-clean-cache-catalog-20260930.json\n?? results/processed/languagebind-resume-preflight-20260930.json\n?? results/processed/languagebind-sharing-failure-review-20260930.json\n?? results/processed/languagebind-sharing-gpu-smoke-20260930-launch.json\n?? results/processed/languagebind-sharing-gpu-smoke-review-20260930.json"
+        }
+      }
+    },
+    "matched_confirmation": {
+      "kind": "frozen_evaluation_matrix",
+      "n_clips": 339,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.evaluate_matrix",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--split",
+        "confirmation",
+        "--population",
+        "configs/llp_confirmation_annotation_valid.json",
+        "--condition-scope",
+        "robust",
+        "--resume-from",
+        "matrix-llp-confirmation-20260925T073854199922"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\evaluate_matrix.py",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--split",
+        "confirmation",
+        "--population",
+        "configs/llp_confirmation_annotation_valid.json",
+        "--condition-scope",
+        "robust",
+        "--resume-from",
+        "matrix-llp-confirmation-20260925T073854199922"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "matrix-llp-confirmation-20260928T024627560649",
+      "run_json": "results/raw/matrix-llp-confirmation-20260928T024627560649/run.json",
+      "run_sha256": "b7289e808935d7a3eca1f93303cd4552113a51f11a4e2e1da0420f3ff8cc248d",
+      "source_archive_sha256": "55aada7044d2488ec0e8e7ba3f853bee85e3f890e2c5832970825d07a2fec744",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "4b451817ebe70aa5752a22f91bdb6397a62a3f7d"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      }
+    },
+    "matched_test": {
+      "kind": "frozen_evaluation_matrix",
+      "n_clips": 947,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.evaluate_matrix",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--split",
+        "test",
+        "--population",
+        "configs/llp_test_annotation_valid.json",
+        "--condition-scope",
+        "robust",
+        "--resume-from",
+        "matrix-llp-test-20260929T021704961641"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\evaluate_matrix.py",
+        "--component-freeze",
+        "configs/frozen/components.json",
+        "--split",
+        "test",
+        "--population",
+        "configs/llp_test_annotation_valid.json",
+        "--condition-scope",
+        "robust",
+        "--resume-from",
+        "matrix-llp-test-20260929T021704961641"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "matrix-llp-test-20260929T231354821493",
+      "run_json": "results/raw/matrix-llp-test-20260929T231354821493/run.json",
+      "run_sha256": "8b33beb45d41465bb562fa4b99295cd401533770ec30593804a2bede8e82da80",
+      "source_archive_sha256": "647dd5755978eb076df6c553f5c638efbfa3cf9d60eead1933869ae191cf85b0",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/processed/artifact_integrity.json', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/processed/artifact_integrity.json b/results/processed/artifact_integrity.json\nindex e0e0d58..2288355 100644\n--- a/results/processed/artifact_integrity.json\n+++ b/results/processed/artifact_integrity.json\n@@ -1,5 +1,5 @@\n {\n-  \"checked_child_files\": 9960,\n+  \"checked_child_files\": 10452,\n   \"errors\": [],\n   \"legacy_limit\": \"Terminal record and available source archive checked; old output contents lack recorded hashes\",\n   \"legacy_runs_without_output_hashes\": [\n@@ -70,6 +70,6 @@\n     \"sweep-static-clean-20260924T140210094570\",\n     \"sweep-static-clean-20260924T140255421225\"\n   ],\n-  \"terminal_records\": 81,\n+  \"terminal_records\": 82,\n   \"unmanifested_runs\": []\n }"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "322c254bf0fd1203e268795e531f028996a3ee71"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/processed/artifact_integrity.json\n?? results/processed/queues/core-test-20260929T231217122280.json"
+        }
+      }
+    },
+    "static_baseline_development": {
+      "kind": "validation_sweep",
+      "n_clips": 166,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.sweep",
+        "--spec",
+        "configs/search_static_robust.json",
+        "--resume-from",
+        "sweep-static-robust-20260924T141444984283"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\sweep.py",
+        "--spec",
+        "configs/search_static_robust.json",
+        "--resume-from",
+        "sweep-static-robust-20260924T141444984283"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "sweep-static-robust-20260925T013740189165",
+      "run_json": "results/raw/sweep-static-robust-20260925T013740189165/run.json",
+      "run_sha256": "0de6b59d41f6eaa65b6bdd97395e59954f3de93c32038def2657bf2cb23c1af9",
+      "source_archive_sha256": "cc37a0fc8614a7a07fd27bc304ae3d2af6e37aa911b565b9545f59f7bfde43f2",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "731625aa73983c4322e8e32b5b63ff10a6cf27e3"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        }
+      }
+    },
+    "stream_controls_stream-ablations-20260930T060927987106": {
+      "kind": "continuous_ablation_replay",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.stream_ablations",
+        "--parent-run",
+        "continuous-evaluation-20260930T054843355823",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\stream_ablations.py",
+        "--parent-run",
+        "continuous-evaluation-20260930T054843355823",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "stream-ablations-20260930T060927987106",
+      "run_json": "results/raw/stream-ablations-20260930T060927987106/run.json",
+      "run_sha256": "203c6042df06450ddca1684827fa6c2147bbf9166214a5493ae840bb479d5281",
+      "source_archive_sha256": "5a889959ff1a3bc613c2636056249132d8d2df5bf139645118cdff893baa3142",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": ""
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "a1ca1019db8e192a3dd63259a0c5fcc85f718ab9"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "?? results/processed/queues/queue-20260930T060927431006.json"
+        }
+      }
+    },
+    "stream_controls_stream-ablations-20260930T060947839444": {
+      "kind": "continuous_ablation_replay",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.stream_ablations",
+        "--parent-run",
+        "continuous-evaluation-20260930T055003951653",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\stream_ablations.py",
+        "--parent-run",
+        "continuous-evaluation-20260930T055003951653",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "stream-ablations-20260930T060947839444",
+      "run_json": "results/raw/stream-ablations-20260930T060947839444/run.json",
+      "run_sha256": "ebaa296b36160bc726c0ad9d224441f5935bfd3ad46c1dd1bdc488a675bab8fa",
+      "source_archive_sha256": "5a889959ff1a3bc613c2636056249132d8d2df5bf139645118cdff893baa3142",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex b9f6c63..c5d5cc1 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -93,3 +93,4 @@\n {\"finished_utc\": \"2026-09-30T05:58:27.451914+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055648804227\", \"run_id\": \"continuous-evaluation-20260930T055648804227\", \"run_sha256\": \"9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375\", \"runtime_seconds\": 98.64582479999808, \"started_utc\": \"2026-09-30T05:56:48.967227+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:00:09.756081+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055831044547\", \"run_id\": \"continuous-evaluation-20260930T055831044547\", \"run_sha256\": \"be419d807a54bb2dc1b20e1fac597e10d7969efe07b528f513330972034c3076\", \"runtime_seconds\": 98.71023219999915, \"started_utc\": \"2026-09-30T05:58:31.211915+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:01:51.436092+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T060013336998\", \"run_id\": \"continuous-evaluation-20260930T060013336998\", \"run_sha256\": \"0270a70738d4488b781a8c1576887f4b61fcd928c2baed4c5cfdd69ead9f4bc8\", \"runtime_seconds\": 98.09788680000202, \"started_utc\": \"2026-09-30T06:00:13.501007+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:09:47.193273+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T060927987106\", \"run_id\": \"stream-ablations-20260930T060927987106\", \"run_sha256\": \"203c6042df06450ddca1684827fa6c2147bbf9166214a5493ae840bb479d5281\", \"runtime_seconds\": 19.20508340000015, \"started_utc\": \"2026-09-30T06:09:28.154116+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "a1ca1019db8e192a3dd63259a0c5fcc85f718ab9"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T060927431006.json"
+        }
+      }
+    },
+    "stream_controls_stream-ablations-20260930T061007793037": {
+      "kind": "continuous_ablation_replay",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.stream_ablations",
+        "--parent-run",
+        "continuous-evaluation-20260930T055142375113",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\stream_ablations.py",
+        "--parent-run",
+        "continuous-evaluation-20260930T055142375113",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "stream-ablations-20260930T061007793037",
+      "run_json": "results/raw/stream-ablations-20260930T061007793037/run.json",
+      "run_sha256": "1cf9ca1a617c1a25ca9416ef3fbcb8218a7802aebf5f8ec2fa0fae13d8f814ba",
+      "source_archive_sha256": "5a889959ff1a3bc613c2636056249132d8d2df5bf139645118cdff893baa3142",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex b9f6c63..a08f50a 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -93,3 +93,5 @@\n {\"finished_utc\": \"2026-09-30T05:58:27.451914+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055648804227\", \"run_id\": \"continuous-evaluation-20260930T055648804227\", \"run_sha256\": \"9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375\", \"runtime_seconds\": 98.64582479999808, \"started_utc\": \"2026-09-30T05:56:48.967227+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:00:09.756081+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055831044547\", \"run_id\": \"continuous-evaluation-20260930T055831044547\", \"run_sha256\": \"be419d807a54bb2dc1b20e1fac597e10d7969efe07b528f513330972034c3076\", \"runtime_seconds\": 98.71023219999915, \"started_utc\": \"2026-09-30T05:58:31.211915+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:01:51.436092+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T060013336998\", \"run_id\": \"continuous-evaluation-20260930T060013336998\", \"run_sha256\": \"0270a70738d4488b781a8c1576887f4b61fcd928c2baed4c5cfdd69ead9f4bc8\", \"runtime_seconds\": 98.09788680000202, \"started_utc\": \"2026-09-30T06:00:13.501007+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:09:47.193273+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T060927987106\", \"run_id\": \"stream-ablations-20260930T060927987106\", \"run_sha256\": \"203c6042df06450ddca1684827fa6c2147bbf9166214a5493ae840bb479d5281\", \"runtime_seconds\": 19.20508340000015, \"started_utc\": \"2026-09-30T06:09:28.154116+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:07.150537+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T060947839444\", \"run_id\": \"stream-ablations-20260930T060947839444\", \"run_sha256\": \"ebaa296b36160bc726c0ad9d224441f5935bfd3ad46c1dd1bdc488a675bab8fa\", \"runtime_seconds\": 19.3113889999986, \"started_utc\": \"2026-09-30T06:09:48.002445+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "a1ca1019db8e192a3dd63259a0c5fcc85f718ab9"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T060927431006.json"
+        }
+      }
+    },
+    "stream_controls_stream-ablations-20260930T061027641316": {
+      "kind": "continuous_ablation_replay",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.stream_ablations",
+        "--parent-run",
+        "continuous-evaluation-20260930T055324723376",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\stream_ablations.py",
+        "--parent-run",
+        "continuous-evaluation-20260930T055324723376",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "stream-ablations-20260930T061027641316",
+      "run_json": "results/raw/stream-ablations-20260930T061027641316/run.json",
+      "run_sha256": "e53062a3da0b1c038c5ce7adb8dc57335d5b4f6a69843c87dcd42bf2438cd542",
+      "source_archive_sha256": "5a889959ff1a3bc613c2636056249132d8d2df5bf139645118cdff893baa3142",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex b9f6c63..59dfbf8 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -93,3 +93,6 @@\n {\"finished_utc\": \"2026-09-30T05:58:27.451914+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055648804227\", \"run_id\": \"continuous-evaluation-20260930T055648804227\", \"run_sha256\": \"9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375\", \"runtime_seconds\": 98.64582479999808, \"started_utc\": \"2026-09-30T05:56:48.967227+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:00:09.756081+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055831044547\", \"run_id\": \"continuous-evaluation-20260930T055831044547\", \"run_sha256\": \"be419d807a54bb2dc1b20e1fac597e10d7969efe07b528f513330972034c3076\", \"runtime_seconds\": 98.71023219999915, \"started_utc\": \"2026-09-30T05:58:31.211915+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:01:51.436092+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T060013336998\", \"run_id\": \"continuous-evaluation-20260930T060013336998\", \"run_sha256\": \"0270a70738d4488b781a8c1576887f4b61fcd928c2baed4c5cfdd69ead9f4bc8\", \"runtime_seconds\": 98.09788680000202, \"started_utc\": \"2026-09-30T06:00:13.501007+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:09:47.193273+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T060927987106\", \"run_id\": \"stream-ablations-20260930T060927987106\", \"run_sha256\": \"203c6042df06450ddca1684827fa6c2147bbf9166214a5493ae840bb479d5281\", \"runtime_seconds\": 19.20508340000015, \"started_utc\": \"2026-09-30T06:09:28.154116+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:07.150537+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T060947839444\", \"run_id\": \"stream-ablations-20260930T060947839444\", \"run_sha256\": \"ebaa296b36160bc726c0ad9d224441f5935bfd3ad46c1dd1bdc488a675bab8fa\", \"runtime_seconds\": 19.3113889999986, \"started_utc\": \"2026-09-30T06:09:48.002445+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:26.998257+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061007793037\", \"run_id\": \"stream-ablations-20260930T061007793037\", \"run_sha256\": \"1cf9ca1a617c1a25ca9416ef3fbcb8218a7802aebf5f8ec2fa0fae13d8f814ba\", \"runtime_seconds\": 19.204539499998646, \"started_utc\": \"2026-09-30T06:10:07.957967+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "a1ca1019db8e192a3dd63259a0c5fcc85f718ab9"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T060927431006.json"
+        }
+      }
+    },
+    "stream_controls_stream-ablations-20260930T061047439043": {
+      "kind": "continuous_ablation_replay",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.stream_ablations",
+        "--parent-run",
+        "continuous-evaluation-20260930T055506255083",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\stream_ablations.py",
+        "--parent-run",
+        "continuous-evaluation-20260930T055506255083",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "stream-ablations-20260930T061047439043",
+      "run_json": "results/raw/stream-ablations-20260930T061047439043/run.json",
+      "run_sha256": "3d0d5e2ea71b1174e48b67dba1164136bcedbba4d29d082bc346e31f8cb4357a",
+      "source_archive_sha256": "5a889959ff1a3bc613c2636056249132d8d2df5bf139645118cdff893baa3142",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex b9f6c63..e352a84 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -93,3 +93,7 @@\n {\"finished_utc\": \"2026-09-30T05:58:27.451914+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055648804227\", \"run_id\": \"continuous-evaluation-20260930T055648804227\", \"run_sha256\": \"9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375\", \"runtime_seconds\": 98.64582479999808, \"started_utc\": \"2026-09-30T05:56:48.967227+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:00:09.756081+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055831044547\", \"run_id\": \"continuous-evaluation-20260930T055831044547\", \"run_sha256\": \"be419d807a54bb2dc1b20e1fac597e10d7969efe07b528f513330972034c3076\", \"runtime_seconds\": 98.71023219999915, \"started_utc\": \"2026-09-30T05:58:31.211915+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:01:51.436092+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T060013336998\", \"run_id\": \"continuous-evaluation-20260930T060013336998\", \"run_sha256\": \"0270a70738d4488b781a8c1576887f4b61fcd928c2baed4c5cfdd69ead9f4bc8\", \"runtime_seconds\": 98.09788680000202, \"started_utc\": \"2026-09-30T06:00:13.501007+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:09:47.193273+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T060927987106\", \"run_id\": \"stream-ablations-20260930T060927987106\", \"run_sha256\": \"203c6042df06450ddca1684827fa6c2147bbf9166214a5493ae840bb479d5281\", \"runtime_seconds\": 19.20508340000015, \"started_utc\": \"2026-09-30T06:09:28.154116+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:07.150537+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T060947839444\", \"run_id\": \"stream-ablations-20260930T060947839444\", \"run_sha256\": \"ebaa296b36160bc726c0ad9d224441f5935bfd3ad46c1dd1bdc488a675bab8fa\", \"runtime_seconds\": 19.3113889999986, \"started_utc\": \"2026-09-30T06:09:48.002445+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:26.998257+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061007793037\", \"run_id\": \"stream-ablations-20260930T061007793037\", \"run_sha256\": \"1cf9ca1a617c1a25ca9416ef3fbcb8218a7802aebf5f8ec2fa0fae13d8f814ba\", \"runtime_seconds\": 19.204539499998646, \"started_utc\": \"2026-09-30T06:10:07.957967+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:46.792037+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061027641316\", \"run_id\": \"stream-ablations-20260930T061027641316\", \"run_sha256\": \"e53062a3da0b1c038c5ce7adb8dc57335d5b4f6a69843c87dcd42bf2438cd542\", \"runtime_seconds\": 19.150557499997376, \"started_utc\": \"2026-09-30T06:10:27.799248+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "a1ca1019db8e192a3dd63259a0c5fcc85f718ab9"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T060927431006.json"
+        }
+      }
+    },
+    "stream_controls_stream-ablations-20260930T061107237312": {
+      "kind": "continuous_ablation_replay",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.stream_ablations",
+        "--parent-run",
+        "continuous-evaluation-20260930T055648804227",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\stream_ablations.py",
+        "--parent-run",
+        "continuous-evaluation-20260930T055648804227",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "stream-ablations-20260930T061107237312",
+      "run_json": "results/raw/stream-ablations-20260930T061107237312/run.json",
+      "run_sha256": "00deb477b3b688693502ed1f1547fadbe8a12da3b23cc2b63354a549277c429b",
+      "source_archive_sha256": "5a889959ff1a3bc613c2636056249132d8d2df5bf139645118cdff893baa3142",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex b9f6c63..8307b91 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -93,3 +93,8 @@\n {\"finished_utc\": \"2026-09-30T05:58:27.451914+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055648804227\", \"run_id\": \"continuous-evaluation-20260930T055648804227\", \"run_sha256\": \"9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375\", \"runtime_seconds\": 98.64582479999808, \"started_utc\": \"2026-09-30T05:56:48.967227+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:00:09.756081+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055831044547\", \"run_id\": \"continuous-evaluation-20260930T055831044547\", \"run_sha256\": \"be419d807a54bb2dc1b20e1fac597e10d7969efe07b528f513330972034c3076\", \"runtime_seconds\": 98.71023219999915, \"started_utc\": \"2026-09-30T05:58:31.211915+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:01:51.436092+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T060013336998\", \"run_id\": \"continuous-evaluation-20260930T060013336998\", \"run_sha256\": \"0270a70738d4488b781a8c1576887f4b61fcd928c2baed4c5cfdd69ead9f4bc8\", \"runtime_seconds\": 98.09788680000202, \"started_utc\": \"2026-09-30T06:00:13.501007+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:09:47.193273+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T060927987106\", \"run_id\": \"stream-ablations-20260930T060927987106\", \"run_sha256\": \"203c6042df06450ddca1684827fa6c2147bbf9166214a5493ae840bb479d5281\", \"runtime_seconds\": 19.20508340000015, \"started_utc\": \"2026-09-30T06:09:28.154116+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:07.150537+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T060947839444\", \"run_id\": \"stream-ablations-20260930T060947839444\", \"run_sha256\": \"ebaa296b36160bc726c0ad9d224441f5935bfd3ad46c1dd1bdc488a675bab8fa\", \"runtime_seconds\": 19.3113889999986, \"started_utc\": \"2026-09-30T06:09:48.002445+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:26.998257+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061007793037\", \"run_id\": \"stream-ablations-20260930T061007793037\", \"run_sha256\": \"1cf9ca1a617c1a25ca9416ef3fbcb8218a7802aebf5f8ec2fa0fae13d8f814ba\", \"runtime_seconds\": 19.204539499998646, \"started_utc\": \"2026-09-30T06:10:07.957967+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:46.792037+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061027641316\", \"run_id\": \"stream-ablations-20260930T061027641316\", \"run_sha256\": \"e53062a3da0b1c038c5ce7adb8dc57335d5b4f6a69843c87dcd42bf2438cd542\", \"runtime_seconds\": 19.150557499997376, \"started_utc\": \"2026-09-30T06:10:27.799248+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:11:06.595308+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061047439043\", \"run_id\": \"stream-ablations-20260930T061047439043\", \"run_sha256\": \"3d0d5e2ea71b1174e48b67dba1164136bcedbba4d29d082bc346e31f8cb4357a\", \"runtime_seconds\": 19.15566410000247, \"started_utc\": \"2026-09-30T06:10:47.598045+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "a1ca1019db8e192a3dd63259a0c5fcc85f718ab9"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T060927431006.json"
+        }
+      }
+    },
+    "stream_controls_stream-ablations-20260930T061127127813": {
+      "kind": "continuous_ablation_replay",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.stream_ablations",
+        "--parent-run",
+        "continuous-evaluation-20260930T055831044547",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\stream_ablations.py",
+        "--parent-run",
+        "continuous-evaluation-20260930T055831044547",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "stream-ablations-20260930T061127127813",
+      "run_json": "results/raw/stream-ablations-20260930T061127127813/run.json",
+      "run_sha256": "7d95da8c967fef80f99665d6007a191564661f122c4c61f0e08f71193cda6fc7",
+      "source_archive_sha256": "5a889959ff1a3bc613c2636056249132d8d2df5bf139645118cdff893baa3142",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex b9f6c63..1f063b7 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -93,3 +93,9 @@\n {\"finished_utc\": \"2026-09-30T05:58:27.451914+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055648804227\", \"run_id\": \"continuous-evaluation-20260930T055648804227\", \"run_sha256\": \"9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375\", \"runtime_seconds\": 98.64582479999808, \"started_utc\": \"2026-09-30T05:56:48.967227+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:00:09.756081+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055831044547\", \"run_id\": \"continuous-evaluation-20260930T055831044547\", \"run_sha256\": \"be419d807a54bb2dc1b20e1fac597e10d7969efe07b528f513330972034c3076\", \"runtime_seconds\": 98.71023219999915, \"started_utc\": \"2026-09-30T05:58:31.211915+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:01:51.436092+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T060013336998\", \"run_id\": \"continuous-evaluation-20260930T060013336998\", \"run_sha256\": \"0270a70738d4488b781a8c1576887f4b61fcd928c2baed4c5cfdd69ead9f4bc8\", \"runtime_seconds\": 98.09788680000202, \"started_utc\": \"2026-09-30T06:00:13.501007+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:09:47.193273+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T060927987106\", \"run_id\": \"stream-ablations-20260930T060927987106\", \"run_sha256\": \"203c6042df06450ddca1684827fa6c2147bbf9166214a5493ae840bb479d5281\", \"runtime_seconds\": 19.20508340000015, \"started_utc\": \"2026-09-30T06:09:28.154116+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:07.150537+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T060947839444\", \"run_id\": \"stream-ablations-20260930T060947839444\", \"run_sha256\": \"ebaa296b36160bc726c0ad9d224441f5935bfd3ad46c1dd1bdc488a675bab8fa\", \"runtime_seconds\": 19.3113889999986, \"started_utc\": \"2026-09-30T06:09:48.002445+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:26.998257+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061007793037\", \"run_id\": \"stream-ablations-20260930T061007793037\", \"run_sha256\": \"1cf9ca1a617c1a25ca9416ef3fbcb8218a7802aebf5f8ec2fa0fae13d8f814ba\", \"runtime_seconds\": 19.204539499998646, \"started_utc\": \"2026-09-30T06:10:07.957967+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:46.792037+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061027641316\", \"run_id\": \"stream-ablations-20260930T061027641316\", \"run_sha256\": \"e53062a3da0b1c038c5ce7adb8dc57335d5b4f6a69843c87dcd42bf2438cd542\", \"runtime_seconds\": 19.150557499997376, \"started_utc\": \"2026-09-30T06:10:27.799248+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:11:06.595308+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061047439043\", \"run_id\": \"stream-ablations-20260930T061047439043\", \"run_sha256\": \"3d0d5e2ea71b1174e48b67dba1164136bcedbba4d29d082bc346e31f8cb4357a\", \"runtime_seconds\": 19.15566410000247, \"started_utc\": \"2026-09-30T06:10:47.598045+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:11:26.476476+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061107237312\", \"run_id\": \"stream-ablations-20260930T061107237312\", \"run_sha256\": \"00deb477b3b688693502ed1f1547fadbe8a12da3b23cc2b63354a549277c429b\", \"runtime_seconds\": 19.23941840000043, \"started_utc\": \"2026-09-30T06:11:07.401316+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "a1ca1019db8e192a3dd63259a0c5fcc85f718ab9"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T060927431006.json"
+        }
+      }
+    },
+    "stream_controls_stream-ablations-20260930T061146890722": {
+      "kind": "continuous_ablation_replay",
+      "n_clips": 320,
+      "portable_historical_command": [
+        ".venv/Scripts/python.exe",
+        "-m",
+        "research.stream_ablations",
+        "--parent-run",
+        "continuous-evaluation-20260930T060013336998",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recorded_command": [
+        "D:\\PythonProgram\\AV2A-main\\research\\stream_ablations.py",
+        "--parent-run",
+        "continuous-evaluation-20260930T060013336998",
+        "--protocol",
+        "configs/ablation_annotation_valid_protocol.json"
+      ],
+      "recovery_warning": "Historical command may contain resume-from. Never launch it against a live or completed producer; reproduce predictions in a separate restored workspace only.",
+      "run_id": "stream-ablations-20260930T061146890722",
+      "run_json": "results/raw/stream-ablations-20260930T061146890722/run.json",
+      "run_sha256": "f944b28273761d83316a4ef8f14fd09f0e9954cc81110fc4cf39b7d9a605bb79",
+      "source_archive_sha256": "5a889959ff1a3bc613c2636056249132d8d2df5bf139645118cdff893baa3142",
+      "source_commit": {
+        "branch": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "research/reliability-causal-av2a"
+        },
+        "diff": {
+          "returncode": 0,
+          "stderr": "warning: in the working copy of 'results/manifest.jsonl', CRLF will be replaced by LF the next time Git touches it",
+          "stdout": "diff --git a/results/manifest.jsonl b/results/manifest.jsonl\nindex b9f6c63..1598c16 100644\n--- a/results/manifest.jsonl\n+++ b/results/manifest.jsonl\n@@ -93,3 +93,10 @@\n {\"finished_utc\": \"2026-09-30T05:58:27.451914+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055648804227\", \"run_id\": \"continuous-evaluation-20260930T055648804227\", \"run_sha256\": \"9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375\", \"runtime_seconds\": 98.64582479999808, \"started_utc\": \"2026-09-30T05:56:48.967227+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:00:09.756081+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T055831044547\", \"run_id\": \"continuous-evaluation-20260930T055831044547\", \"run_sha256\": \"be419d807a54bb2dc1b20e1fac597e10d7969efe07b528f513330972034c3076\", \"runtime_seconds\": 98.71023219999915, \"started_utc\": \"2026-09-30T05:58:31.211915+00:00\", \"status\": \"completed\"}\n {\"finished_utc\": \"2026-09-30T06:01:51.436092+00:00\", \"kind\": \"continuous_stream_evaluation\", \"path\": \"raw/continuous-evaluation-20260930T060013336998\", \"run_id\": \"continuous-evaluation-20260930T060013336998\", \"run_sha256\": \"0270a70738d4488b781a8c1576887f4b61fcd928c2baed4c5cfdd69ead9f4bc8\", \"runtime_seconds\": 98.09788680000202, \"started_utc\": \"2026-09-30T06:00:13.501007+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:09:47.193273+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T060927987106\", \"run_id\": \"stream-ablations-20260930T060927987106\", \"run_sha256\": \"203c6042df06450ddca1684827fa6c2147bbf9166214a5493ae840bb479d5281\", \"runtime_seconds\": 19.20508340000015, \"started_utc\": \"2026-09-30T06:09:28.154116+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:07.150537+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T060947839444\", \"run_id\": \"stream-ablations-20260930T060947839444\", \"run_sha256\": \"ebaa296b36160bc726c0ad9d224441f5935bfd3ad46c1dd1bdc488a675bab8fa\", \"runtime_seconds\": 19.3113889999986, \"started_utc\": \"2026-09-30T06:09:48.002445+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:26.998257+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061007793037\", \"run_id\": \"stream-ablations-20260930T061007793037\", \"run_sha256\": \"1cf9ca1a617c1a25ca9416ef3fbcb8218a7802aebf5f8ec2fa0fae13d8f814ba\", \"runtime_seconds\": 19.204539499998646, \"started_utc\": \"2026-09-30T06:10:07.957967+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:10:46.792037+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061027641316\", \"run_id\": \"stream-ablations-20260930T061027641316\", \"run_sha256\": \"e53062a3da0b1c038c5ce7adb8dc57335d5b4f6a69843c87dcd42bf2438cd542\", \"runtime_seconds\": 19.150557499997376, \"started_utc\": \"2026-09-30T06:10:27.799248+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:11:06.595308+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061047439043\", \"run_id\": \"stream-ablations-20260930T061047439043\", \"run_sha256\": \"3d0d5e2ea71b1174e48b67dba1164136bcedbba4d29d082bc346e31f8cb4357a\", \"runtime_seconds\": 19.15566410000247, \"started_utc\": \"2026-09-30T06:10:47.598045+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:11:26.476476+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061107237312\", \"run_id\": \"stream-ablations-20260930T061107237312\", \"run_sha256\": \"00deb477b3b688693502ed1f1547fadbe8a12da3b23cc2b63354a549277c429b\", \"runtime_seconds\": 19.23941840000043, \"started_utc\": \"2026-09-30T06:11:07.401316+00:00\", \"status\": \"completed\"}\n+{\"finished_utc\": \"2026-09-30T06:11:46.252037+00:00\", \"kind\": \"continuous_ablation_replay\", \"path\": \"raw/stream-ablations-20260930T061127127813\", \"run_id\": \"stream-ablations-20260930T061127127813\", \"run_sha256\": \"7d95da8c967fef80f99665d6007a191564661f122c4c61f0e08f71193cda6fc7\", \"runtime_seconds\": 19.12328400000115, \"started_utc\": \"2026-09-30T06:11:27.296321+00:00\", \"status\": \"completed\"}"
+        },
+        "revision": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "a1ca1019db8e192a3dd63259a0c5fcc85f718ab9"
+        },
+        "status": {
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "M results/manifest.jsonl\n?? results/processed/queues/queue-20260930T060927431006.json"
+        }
+      }
+    }
+  },
+  "locks_and_populations_sha256": {
+    "configs/ave_test_available.json": "c27fca921e348bd0a64b1b797adfc97f65bafb7352554dfb300f9bc85191284a",
+    "configs/checkpoints.lock.json": "1c6f818eb200df0bb3108eaff844e29b78dc596388a2bd4619e1528ad42b029b",
+    "configs/environment-media.lock.txt": "e58b74bde76e08ad845bd39378e0960c6c2972d93dc85070c98c591861c129c4",
+    "configs/environment-windows-cu128.lock.txt": "1cc1c41795e41cd8b34a036edad3501a98b2ecab4517457a41797a0a2f6b2135",
+    "configs/frozen/causal.json": "f5863cf91aa193ca113db91e0c9a8fdb947ddcb357150ac37fa45c422d220ec8",
+    "configs/frozen/components.json": "e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997",
+    "configs/frozen/static_baseline.json": "9b88060149011a7c276e0ceb55e49f0a089d35305ac55c1e64ae45073d4c1c24",
+    "configs/languagebind-checkpoints.lock.json": "5ead8d658f4772792be79c14085221dd4a5101986bdc876806decad3384a3149",
+    "configs/llp_confirmation_annotation_valid.json": "e035dbc1f9991482b5c3d5ae05226c4a954441878bfa03bd4dd71982777f6eed",
+    "configs/llp_development_annotation_valid.json": "d683e8a7c04aab30702b9a0a4170adac6a04c845ef633e9f3582444ce26949d5",
+    "configs/llp_test_annotation_valid.json": "a4654880bd69d142629152cb200e8948eaf810ff6eba8b1dfcb2d238d863aea3"
+  },
+  "pending": {
+    "final_archive_restore": "not performed",
+    "historical_test_baseline": "not started",
+    "mechanism_live": "mechanism-confirmation-20260930T094714994684",
+    "offline_A2_ablation": "not started"
+  },
+  "recorded_utc": "2026-09-30T09:53:54.587435+00:00",
+  "scope": "Authoritative command/identity map from saved complete records; no experiment, environment installation, metric recomputation or archive restoration was executed.",
+  "status": "interim_reproduction_index"
+}

@@ -1,5 +1,9 @@
 # Reproducibility status
 
+For current commands and populations use [REPRODUCE_RESULTS.md](REPRODUCE_RESULTS.md).
+This file preserves the chronological engineering record; earlier pending states
+and commands may be superseded. Final archive/restoration evidence is still pending.
+
 The repository is under version control. Root AV2A implementation files remain
 unchanged. All additions live under research/, configs/, scripts/, tests/ and results/.
 
