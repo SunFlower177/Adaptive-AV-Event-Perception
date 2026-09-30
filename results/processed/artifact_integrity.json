@@ -1,5 +1,5 @@
 {
-  "checked_child_files": 12147,
+  "checked_child_files": 12227,
   "errors": [],
   "legacy_limit": "Terminal record and available source archive checked; old output contents lack recorded hashes",
   "legacy_runs_without_output_hashes": [
@@ -70,6 +70,6 @@
     "sweep-static-clean-20260924T140210094570",
     "sweep-static-clean-20260924T140255421225"
   ],
-  "terminal_records": 109,
+  "terminal_records": 110,
   "unmanifested_runs": []
 }

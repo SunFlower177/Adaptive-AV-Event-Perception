@@ -1,0 +1,16 @@
+{
+  "clips": 947,
+  "command": ".venv/Scripts/python.exe -m research.run_baseline --config configs/a0_release_test.yaml --population configs/llp_test_annotation_valid.json --purpose evaluation --check-only",
+  "encoder_inference": false,
+  "input_sha256": {
+    "configs/a0_release_test.yaml": "9659be61e4d4694bb783b6dc81101ed93bc35000e05eecc93f1b3ca7e659513f",
+    "configs/llp_test_annotation_valid.json": "a4654880bd69d142629152cb200e8948eaf810ff6eba8b1dfcb2d238d863aea3",
+    "results/raw/matrix-llp-test-20260929T231354821493/run.json": "8b33beb45d41465bb562fa4b99295cd401533770ec30593804a2bede8e82da80"
+  },
+  "log": "results/logs/historical-baseline-test-preflight-20260930.log",
+  "log_sha256": "dc3c228c87030d9bac8f2a6eab0053b7c7cc62b16224106a5dee231df1374713",
+  "next": "Run once after A2 review commit; no completed historical947 evaluation exists",
+  "protocol_sha256": "eedb939cbb4195dc24c3b777f3c450ae815cc6405037b15363c7e2f53b5d548e",
+  "recorded_utc": "2026-09-30T10:40:09.866021+00:00",
+  "status": "passed"
+}

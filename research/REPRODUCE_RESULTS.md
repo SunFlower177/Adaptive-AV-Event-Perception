@@ -4,7 +4,7 @@ This is the current handoff guide, updated 30 September 2026. The historical
 [reproducibility log](reproducibility.md) preserves earlier commands and
 failures; its old populations and queued continuations are not current
 instructions. The project is still incomplete: the frozen mechanism study is reviewed;
-offline A2 ablations, historical test reproduction and final archive
+historical test reproduction and final archive
 restoration remain pending. See [current status](CURRENT_EXECUTION_STATUS.md).
 
 The [machine-readable index](../results/processed/reproduction-index-20260930.json)
@@ -253,8 +253,15 @@ The frozen mechanism study is complete:
 mechanism-confirmation-20260930T094714994684, governed by
 configs/mechanism_confirmation_annotation_valid_protocol.json. Its complete
 artifact/trajectory review and both figures are indexed above; do not rerun it.
-The registered A2 ablation and historical A0 test reproduction have prepared
-commands in CURRENT_EXECUTION_STATUS.md but no completed results yet.
+The registered A2 ablation is complete and reviewed:
+ablations-a2-20260930T102233573699, indexed by
+results/processed/a2-ablation-review-20260930.json. To regenerate its report in a
+separate analysis copy, use research.report_ablations --run-id with that ID,
+then research.plot_ablations --report with its processed report path.
+research.audit_threshold_ablations and research.review_threshold_ablations
+verify saved identities/metrics with --run-id; neither performs inference.
+Historical A0 test reproduction has a passing preflight but no completed test
+result yet. Its exact command is in CURRENT_EXECUTION_STATUS.md.
 
 Fresh package reconstruction is verified on this host. Final archive names,
 size/hash receipts, relocation/restoration evidence, final source

@@ -896,3 +896,68 @@ output-hash limitations remain. No scientific protocol or scalar changed.
 The complete-detector negative/unresolved conclusions remain unchanged.
 Proceed with the predeclared A2 ablations; no additional A3 experiment or
 held-out scalar revision is triggered.
+
+## 30 September: frozen A2 factor ablations complete
+
+Run ablations-a2-20260930T102233573699 evaluates the predeclared seven removals/controls
+against A2 on all 339 unique confirmation sources. The five cells are clean
+(seed 13), noise at 0 dB (seeds 13/37/73), and severe Gaussian blur (seed 13).
+All scalars remain frozen. The anchor, analytically inactive outer-clip removal,
+and matched static arm copy existing parent outputs exactly. All 80 trial files,
+30 copied-control files, 1,695 original segment identities, 35,921 verifier
+interval references and 37,616 distinct caches pass the artifact gate. No
+completed inference was rerun. Current interval digests cannot recover missing
+original interval-writer hashes.
+
+The report averages noise realizations within each video, then weights these
+three diagnostic families equally. It is not the main eight-family robustness
+endpoint. Removal/control minus A2, original Type@segment percentage points:
+
+| Removed factor / control | Type difference (pp) | Pointwise 95% interval |
+| --- | ---: | --- |
+| without_uncertainty | +0.03952 | [-0.30192, +0.39077] |
+| without_agreement | -0.00415 | [-0.01036, +0.00029] |
+| visual_similarity | -0.00325 | [-0.00885, +0.00000] |
+| without_temporal_similarity | +0.10783 | [-0.02958, +0.25091] |
+| one_step_evidence | +0.07962 | [-0.05906, +0.22671] |
+| without_outer_threshold_clip | +0.00000 | [+0.00000, +0.00000] |
+| matched_static_threshold | +0.07628 | [-0.14175, +0.30700] |
+
+All seven intervals include zero. The A2 anchor mean is 46.61772; the static
+control is 46.69400. These pointwise paired-video percentile intervals use
+2,000 resamples and seed 42. They neither establish equivalence nor support
+retaining the complete gate complexity. The confirmation population was already
+used by other frozen analyses; this is mechanistic evidence, not another
+independent replication. No extra A3 block, scalar change or ablation-winner
+promotion follows.
+
+The agreement and combined-similarity factors have very sparse observable
+effects after verification: removing agreement changes seven joint bins across
+five clip/cell instances, while visual-only similarity changes sixteen bins
+across seven instances. All are in the three noise realizations. Both factors
+leave every clean/blur joint output and all audio/visual outputs identical.
+These are clip/cell counts, not counts of unique source videos, and do not show
+that the gates or internal thresholds are universally identical.
+
+Secondary differences cut in different directions. Removing temporal similarity
+improves blur Type by +0.28427 pp [0.08783, 0.53103], while removing uncertainty
+reduces the reduced-family visual segment F1 by -0.55558 pp
+[-1.17451, -0.03062]. These are descriptive pointwise results among many
+comparisons; they do not replace the unresolved reduced Type endpoint or the
+negative independent-test A2 contrasts. The one-step arm sets eta=1 but still
+reads the previous state; it does not use the current update for the current
+decision. The outer-clip identity is structural, not empirical evidence of
+safety under other settings.
+
+All 135,600 original per-clip metric values and 40,680 per-clip/head error-count
+rows reconstruct exactly from saved predictions; both figures were inspected
+and two PDFs saved. A missing Path import in the first audit helper caused an
+early reader failure; original log/source retained, corrected gate passed,
+and no experiment artifact changed.
+
+Evidence: [review](../results/processed/a2-ablation-review-20260930.json),
+[complete table](../results/tables/ablations-a2-20260930T102233573699-summary.md),
+[Type panels](../results/figures/ablations/ablations-a2-20260930T102233573699-type.png),
+[per-head panels](../results/figures/ablations/ablations-a2-20260930T102233573699-heads.png).
+Historical A0-release/A0-fixed test reproduction and final synthesis/archive
+remain required.

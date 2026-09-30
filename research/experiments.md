@@ -2202,3 +2202,26 @@ triggered. Continue this worker through all five cells, then check every
 artifact and copied-arm identity before reporting/plotting and whole-block
 review. Historical A0-release/A0-fixed test reproduction follows.
 Receipt and exact command are in CURRENT_EXECUTION_STATUS.md.
+
+## 30 September: A2 ablation complete and reviewed
+
+ablations-a2-20260930T102233573699 completed 339 sources, five cells and 40 trial results
+with exit 0. All 80 trial files/30 copied-control files, 1,695 original segment
+records and 37,616 distinct caches pass. All 135,600 per-clip metric values and
+40,680 error-count rows reconstruct. Two PNGs inspected/two PDFs saved.
+Global integrity: 110 terminal records/12,227 child files, no errors or
+unmanifested runs; 66 legacy output-hash limitations remain.
+
+Every reduced-three-family Type contrast includes zero. Static minus A2 is
++0.07628 pp [-0.14175,+0.30700]. Agreement and combined temporal similarity
+affect very few final bins; favorable secondary removals do not justify tuning
+or a new selected method. No equivalence or incremental adaptation benefit is
+established. Preserve the simpler-static explanation and negative main-test
+findings. No additional A3 or optional expansion follows.
+
+Review: results/processed/a2-ablation-review-20260930.json.
+Full table/interpretation: final_report.md and thesis_experiments.md.
+Historical947 baseline preflight passes with no encoder inference.
+Next: original whole-video A0-release on the same 947 annotation-valid test
+sources, exact A0-fixed re-export, and frozen engineering comparison report.
+The original reader-import failure/log is preserved; no output was modified.

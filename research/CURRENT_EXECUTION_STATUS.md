@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T10:20:45.855348+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T10:40:09.859023+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -156,30 +156,22 @@ suffix-F1 intervals include 0. No incremental adaptation benefit or equivalence
 is established. Fixed clean candidates/no verifier and pointwise inference
 limit conclusions. The main task findings are unchanged; no new tuning.
 
-CURRENT LIVE ENCODER: ablations-a2-20260930T102233573699.
-Tool session 71601, actual encoder PID 18008, launcher PID 15572.
-Launched after complete mechanism review and commit 8763666. Startup source,
-parent/protocol identities and 339-clip/five-cell/eight-arm scope pass.
-Three arms are declared exact parent copies; no partial quality is reviewed.
-Continue this worker; do not launch a duplicate.
-Receipt: results/processed/a2-ablation-confirmation-20260930-launch.json.
-Startup: results/processed/a2-ablation-startup-review-20260930.json.
-Log: results/logs/a2-ablation-confirmation-20260930.log.
+The registered A2 ablation ablations-a2-20260930T102233573699 is COMPLETE and reviewed.
+Session 71601 exited 0; no encoder remains. Full gate, report/figures and exact
+saved-event reconstruction pass. Review:
+results/processed/a2-ablation-review-20260930.json.
+All seven reduced-Type factor intervals contain zero. No tuning, equivalence
+claim or additional A3 block follows. Global integrity is 110 terminal records /
+12,227 child files, zero errors/unmanifested runs; 66 legacy hash limitations.
 
-Exact running command:
+Next exclusive encoder command (preflight already passed, no inference):
 
-    .venv/Scripts/python.exe -m research.ablation_matrix --parent-run matrix-llp-confirmation-20260928T024627560649 --group A2 --protocol configs/ablation_annotation_valid_protocol.json
+    .venv/Scripts/python.exe -m research.run_baseline --config configs/a0_release_test.yaml --population configs/llp_test_annotation_valid.json --purpose evaluation
 
-This uses 339 clips/five cells/eight arms. Three identical arms copy completed
-parent outputs; segment caches are reused. The cache probe established that
-some changed verifier intervals require encoding. Do not duplicate this task
-if a live ablation producer already exists. After terminal integrity:
-
-    .venv/Scripts/python.exe -m research.report_ablations --run-id <completed-ablation>
-    .venv/Scripts/python.exe -m research.plot_ablations --report results/processed/ablations/<completed-ablation>.json
-
-Then review all factors/figures, followed by historical baseline reproduction.
-No completed experiment is rerun; keep the existing resume/provenance guards.
+After its complete gate, derive A0-fixed with research.reexport_baseline --parent
+<release-run>, then invoke the frozen research.report_historical_baseline.
+No completed experiment is rerun; whole-video historical inputs differ from
+the segment caches and cannot be substituted without changing the baseline.
 
 A manuscript/source audit reconciles completed-task wording and separates task
 support, structural properties, repeated-source inference and pending evidence.
@@ -198,7 +190,7 @@ inference or statistical comparisons. The earlier 100-clip plot has a different 
 The offline A2 ablation figure exporter is also prepared:
 research.plot_ablations --report results/processed/ablations/<completed-run-id>.json.
 It preserves stored pointwise intervals and the reduced three-family scope;
-actual-data rendering awaits the ablation. Readiness:
+actual-data rendering and both-PNG review are complete. Readiness:
 results/processed/ablation-figure-readiness-20260930.json.
 Two source-indexed method schematics are generated, visually reviewed and linked
 from thesis_method.md. Review: results/processed/method-schematics-review-20260930.json.
@@ -615,7 +607,7 @@ job. Evidence: results/processed/ablation-cache-coverage-probe-20260930.json.
 ## Remaining P0 work
 
 1. LanguageBind is complete and reviewed; no rerun or expansion.
-2. Mechanism complete; finish active required A2 ablation, full gate/report/figure review.
+2. Mechanism and required A2 ablation are complete and reviewed; no repeat.
 3. Historical A0-release/A0-fixed test reproduction and discrepancy report.
    Use configs/a0_release_test.yaml and configs/llp_test_annotation_valid.json
    with research.run_baseline --purpose evaluation; derive fixed audio via
