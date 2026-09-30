@@ -503,3 +503,77 @@ Command:
 The JSON and full-precision CSV share the run ID plus A2-threshold-activity;
 the completed log is results/logs/confirmation-threshold-activity-20260928.log.
 No parameter revision follows this post-hoc diagnostic.
+
+## 30 September: independent test failure analysis completed
+
+The fixed saved-output protocol covers 947 test clips and all 28
+conditions, without encoder inference, new intervals, case-rule changes or
+retuning. The source/hash review verifies 336 paired
+child files, 48,827 distinct cache files and all
+14,205 clean verifier outputs
+(947 clips x 5 trials x 3 heads). All seven selected PNGs were
+visually inspected; their PDFs and the nineteen logs are preserved.
+Evidence: [test-failure-review-20260930.json](../results/processed/test-failure-review-20260930.json).
+The original queue records thirteen successful stages. The final shell session
+expired before its exit code was retained; the final success-summary log and
+complete threshold JSON/CSV passed output/count checks. No stage was rerun.
+
+The following joint-head counts are descriptive. The final column is original
+video-averaged joint segment F1 in percentage points, not the primary Type
+family-mean contrast.
+
+| Candidate - reference | Changed bins | Changed clips | TP gained/lost | FP added/removed | Joint segment F1 change |
+| --- | ---: | ---: | --- | --- | ---: |
+| A1 - A0-segment | 173 | 30 | 26/15 | 61/71 | +0.1720 |
+| A2 - control_static_threshold | 93 | 20 | 27/10 | 34/22 | +0.1272 |
+| A5 - A4 | 3017 | 617 | 23/801 | 58/2135 | -3.1139 |
+
+A1's audio/visual outputs remain identical to A0-segment. For baseline joint
+targets, 7,633 bins partition into 33
+candidate exclusions, 210 threshold misses,
+1,704 true bins removed by verification, and
+5,686 detected bins. Verification also reduces
+false positives from 40,079 to
+4,081. Its recall cost alone does not justify
+removing it.
+
+The A2 stage-1 diagnostic reconstructs 26,516
+clip/condition records. Clean joint decisions change in 181 bins
+across 164 clips: TP gained/lost 3/0,
+FP added/removed 135/43.
+Absolute threshold displacement among candidate-admissible, physically available
+bins has median 0.00039581,
+95th percentile 0.01948639 and maximum
+0.07926481. These descriptive pooled quantiles are not
+confidence intervals. Relative to static thresholds, final joint TP changes by
++17 and FP by +12; stage-1 TP changes by +3 and FP by +92.
+The verifier removes 14 fewer true bins under A2. The paired stage counts reconcile exactly. This
+illustrates why threshold displacement or stage-1 improvement cannot stand in
+for end-to-end accuracy or the still-required history-injection experiment.
+
+Selected traces expose interval-verification effects in both directions.
+For BkUdwj5JR0Q_20_30, A1 fragments the blender proposal; the fallback retains
+[5,7) instead of [3,7), losing two target bins. For ClDte4kdW6E_0_10, changing
+the accordion interval from [2,10) to [1,10) changes its verifier rank, and the
+fallback switches from fire alarm to accordion. For B52GT8H-Xh8_70_80, A2
+merges speech proposals and the fallback switches to an incorrect fire alarm.
+For 4iJQqql5fNo_30_40, A2 merges cello proposals; they no longer pass
+verification, and the fallback picks the correct violin event. These examples
+follow the predeclared maximum-loss/maximum-gain selection rule and do not
+estimate the prevalence of a mechanism. The worst baseline joint-event case,
+5zLQNFQ2cFI_220_230, misses most annotated musical-event bins.
+
+Cached A5 again improves pooled segment F1 while lowering the original
+video-averaged segment/event scores and pooled event F1. Its selected gain
+removes six accordion false positives; its selected loss drops six speech
+target bins. Do not replace the primary estimand with the favorable pooled
+one. No A1/A2/A3/A5 method is promoted. Primary simultaneous/paired intervals
+and the complete independent test assessment remain in the
+[dated primary evidence](../results/tables/primary-evidence-test-20260930.md);
+this descriptive analysis does not change them.
+
+Full-precision metrics/counts, duration summaries and selected-case links:
+[test failure evidence](../results/tables/test-failure-evidence-20260930.md).
+Run definitions and all commands:
+[test failure protocol](test_failure_protocol_20260930.md).
+Next: the declared exclusive raw continuous smoke and latency/recovery block.

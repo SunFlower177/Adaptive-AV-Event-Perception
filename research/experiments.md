@@ -1575,3 +1575,21 @@ checks in session 66750. Queue queue-20260930T051415576305.json completed all
 13 offline stages; the final threshold-activity command is active. Inspect and
 index its complete outputs before raw continuous latency/recovery. Commands
 remain in research/test_failure_protocol_20260930.md.
+
+## 30 September: saved-output test failure review complete
+
+The fixed protocol and its output review are complete: 947 clips, all 28 cells,
+14,205 exact clean verifier reconstructions, 48,827 distinct cache hashes,
+336 paired child files, seven inspected PNGs/PDFs and nineteen indexed logs.
+Evidence: results/processed/test-failure-review-20260930.json.
+Stage-count identities and A2 threshold-activity counts reconcile. The expired
+final shell session has no retained exit code; its complete output and success
+summary were verified without rerunning a stage. Gains and losses mediated by
+interval verification are documented in failure_analysis.md and the report.
+Pooled A5 segment gains do not override original-metric losses.
+No frozen setting, case rule, method promotion or scope changed.
+
+Proceed to the declared raw continuous development smoke, then the eight-run
+confirmation protocol with exclusive inference/latency measurement. AVE,
+representative LanguageBind, frozen mechanism, required ablations, historical
+baseline and final reporting/archive remain P0. Deadline: 31 October 2026.
