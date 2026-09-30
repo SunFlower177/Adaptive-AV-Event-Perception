@@ -978,3 +978,39 @@ The GPU smoke is still pending at this record. Keep one encoder workload and
 the one-working-day compatibility timebox. Then frozen mechanism, offline
 A2 ablations, historical baseline, final report/archive remain. October 31
 and P0/P1/P2 priorities are unchanged.
+
+
+### Historical test report ready; inference still pending
+
+The old report_baseline module is specific to the 100-clip development pilot.
+A separate saved-output test report and protocol are now prepared:
+
+    python -m research.run_baseline --config configs/a0_release_test.yaml --population configs/llp_test_annotation_valid.json --purpose evaluation
+    python -m research.reexport_baseline --parent RELEASE_TEST_RUN
+    python -m research.report_historical_baseline --release RELEASE_TEST_RUN --fixed FIXED_REEXPORT_RUN --matrix matrix-llp-test-20260929T231354821493
+
+Do not execute the first command while another encoder is running. This remains
+after LanguageBind, frozen mechanism and the required offline A2 ablation.
+The 947-clip historical parser experiment has not yet run. Whole-video original
+inputs are not equivalent to the cached segment inputs; corrected audio reuses
+saved raw parser outputs and must not trigger a second encoder run.
+
+The reporting protocol is configs/historical_baseline_test_protocol_20260930.json.
+It was declared after matched-test review and before historical test inference.
+All ten original LLP metrics and three engineering contrasts are reported:
+fixed minus release, segment minus fixed, candidate-relative minus full.
+Intervals are descriptive pointwise paired-video intervals (2,000, seed 42),
+with no multiplicity-adjusted efficacy or between-seed claim.
+
+Only release-to-fixed isolates the export correction. Fixed-to-segment bundles
+inputs, decoding, normalization and scalar changes. The normalization pair
+has identical scalar/config values except its explicit scope/variant; a source
+check of the completed matrix verifies this without recomputing any metric.
+Exact saved-event metric reconstruction, source/media/checkpoint identity and
+unaltered joint/visual re-export heads are required before report output.
+
+Three regression tests pass, including rejection of duplicate sources,
+mismatched media/scalars/parent identity and altered export heads. Existing
+pilot files satisfy the same re-export contract. CLI import passes. No historical
+test accuracy, derived report, figure or visual QA exists yet.
+Readiness: results/processed/historical-baseline-report-readiness-20260930.json.

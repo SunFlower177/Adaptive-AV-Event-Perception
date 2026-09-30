@@ -1,0 +1,32 @@
+{
+  "cli_import_check": "research.report_historical_baseline --help: exit 0",
+  "current_encoder_scope": "Continue only existing LanguageBind successor; historical inference remains after frozen mechanism and offline A2 ablation.",
+  "existing_data_contract_checks": {
+    "exact_reexport_config_and_heads": true,
+    "matched_test": "matrix-llp-test-20260929T231354821493",
+    "no_metric_recomputation": true,
+    "normalization_config_differences_only": [
+      "variant",
+      "score_scope"
+    ],
+    "pilot_fixed": "a0-fixed-reexport-20260924T134526306346",
+    "pilot_release": "a0-release-pilot-20260924T134241005265"
+  },
+  "new_experiment_started": false,
+  "recorded_utc": "2026-09-30T08:35:23.634065+00:00",
+  "source_sha256": {
+    "configs/historical_baseline_test_protocol_20260930.json": "eedb939cbb4195dc24c3b777f3c450ae815cc6405037b15363c7e2f53b5d548e",
+    "research/report_historical_baseline.py": "19b62d29df8233fa9d7ccbec4ee67c5047ba6ece603c785eda383995f0392a8a",
+    "tests/test_historical_baseline_report.py": "24025e529a4022add4bc246d0b17a0b982738a7dcfa2606b46757dfe6b857544"
+  },
+  "status": "prepared; historical test inference, report and rendering pending",
+  "test_logs_sha256": {
+    "results/logs/historical-baseline-report-final-tests-20260930.log": "682a9393b2bc5016458a6bd7a70f5d9b114e0a351fb12411701c020bfae2e21b",
+    "results/logs/historical-baseline-report-tests-20260930.log": "90af6042cc2a7abd5ae11c1a85b7b2cac7562911adbfdcdc5aecb8b7f8c2a5d5"
+  },
+  "tests": {
+    "exit_code": 0,
+    "final_seconds": 0.12,
+    "passed": 3
+  }
+}

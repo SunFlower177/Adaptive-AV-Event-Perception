@@ -2262,3 +2262,20 @@ languagebind-resume-preflight-20260930.json and
 languagebind-resume-copy-review-20260930.json. These names after the first
 share the same results/processed directory. Exact continuation/report commands
 are in CURRENT_EXECUTION_STATUS.md. Failed and completed artifacts are retained.
+
+
+### 30 September: historical test reporting frozen before its inference
+
+The existing pilot exporter has hardcoded development IDs and cannot represent
+the remaining 947-clip historical run. Prepare a separate source-checked
+saved-output report. Report all original metrics, with release-to-fixed
+isolating only the audio-export correction and fixed-to-segment explicitly
+bundling several engineering differences. Reuse the already completed clean
+matched normalization pair; no repeated segment inference or extra method arm.
+
+The three contrasts and pointwise bootstrap scope are declared after matched
+test review, before historical parser inference; they are descriptive engineering
+evidence. Provenance and export-contract tests pass, and existing pilot bytes
+confirm the contract. The report requires exact event-to-metric reconstruction.
+Actual historical task inference/report/render remain pending. Evidence:
+results/processed/historical-baseline-report-readiness-20260930.json.

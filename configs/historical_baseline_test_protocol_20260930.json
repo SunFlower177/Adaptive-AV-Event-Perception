@@ -1,0 +1,57 @@
+{
+  "condition": "clean",
+  "contrasts": [
+    [
+      "A0-release",
+      "A0-fixed"
+    ],
+    [
+      "A0-fixed",
+      "A0-segment"
+    ],
+    [
+      "A0-segment",
+      "Candidate-relative"
+    ]
+  ],
+  "dataset": "LLP",
+  "declared_utc": "2026-09-30T08:33:04.467896+00:00",
+  "fixed_derivation": "research.reexport_baseline from saved original audio; no encoder rerun",
+  "input_sha256": {
+    "configs/a0_release_test.yaml": "9659be61e4d4694bb783b6dc81101ed93bc35000e05eecc93f1b3ca7e659513f",
+    "configs/llp_test_annotation_valid.json": "a4654880bd69d142629152cb200e8948eaf810ff6eba8b1dfcb2d238d863aea3",
+    "results/raw/matrix-llp-test-20260929T231354821493/run.json": "8b33beb45d41465bb562fa4b99295cd401533770ec30593804a2bede8e82da80"
+  },
+  "intervals": {
+    "kind": "pointwise percentile, descriptive engineering contrasts",
+    "samples": 2000,
+    "seed": 42,
+    "unit": "unique source video"
+  },
+  "limits": [
+    "This is a clean availability-conditioned historical comparison, not exact published-number reproduction",
+    "Release-to-fixed isolates the audio-export correction; fixed-to-segment bundles input, normalization, decoder and scalar differences",
+    "Candidate-relative versus full normalization has matched frozen scalar values verified explicitly, but normalization changes later event proposals/verifier selection",
+    "Pointwise intervals are not a multiplicity-adjusted efficacy family; no tuning follows",
+    "One preserved parser seed; paired-video intervals do not measure between-seed variation",
+    "Do not rerun completed matched trials or reuse segment encoder caches for scientifically different historical whole-video inputs"
+  ],
+  "matched_matrix": "matrix-llp-test-20260929T231354821493",
+  "matrix_trials": [
+    "A0-segment",
+    "engineering_candidate_normalization"
+  ],
+  "metrics": "All ten existing original LLP per-video metrics, without selective replacement",
+  "population": "configs/llp_test_annotation_valid.json",
+  "release_config": "configs/a0_release_test.yaml",
+  "required_checks": [
+    "Complete terminal/source/output/child identities",
+    "Identical source/media populations and encoder checkpoints",
+    "A0-fixed is exact recorded parent re-export; joint/visual unchanged; audio equals saved original parser audio",
+    "Every saved per-clip and aggregate metric reconstructs from saved events",
+    "Explicit release versus selected segment scalar/config differences"
+  ],
+  "schema_version": 1,
+  "split": "test",
+  "status": "reporting plan declared before historical test inference; after matched CLIP+CLAP test quality review"
+}

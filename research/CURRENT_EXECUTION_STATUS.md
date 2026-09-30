@@ -581,6 +581,13 @@ job. Evidence: results/processed/ablation-cache-coverage-probe-20260930.json.
 1. Finish active representative LanguageBind confirmation, full integrity/report/failure review; compatibility and clean reuse gates passed.
 2. Frozen 339-clip mechanism and required annotation-eligible ablations.
 3. Historical A0-release/A0-fixed test reproduction and discrepancy report.
+   Use configs/a0_release_test.yaml and configs/llp_test_annotation_valid.json
+   with research.run_baseline --purpose evaluation; derive fixed audio via
+   research.reexport_baseline --parent <release-run>. The new
+   research.report_historical_baseline --release <release-run> --fixed <fixed-run>
+   --matrix matrix-llp-test-20260929T231354821493 exports the fixed saved-output
+   engineering comparisons. Its protocol is frozen before historical inference;
+   source/CLI checks and three provenance tests pass, actual report/render pending.
 4. Final statistics, remaining transfer failure cases, hypothesis assessment, thesis/report,
    exact-byte archive and requirement-by-requirement completion audit.
 
