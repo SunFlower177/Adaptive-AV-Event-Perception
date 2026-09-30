@@ -1455,3 +1455,19 @@ All six 30%/50% occlusion realizations are saved. No quality values were
 inspected. The same worker continues with visual_dropout_30-seed13.
 The three visual-dropout and two temporal-shift cells, full test reports,
 cached causal evaluation and final integrity check remain incomplete.
+
+
+## 2026-09-30: twenty-fourth test cell verified
+
+visual_dropout_30-seed13 completed: 24/28 cells and 264 trial-cell results.
+All 528 trial files and six encoded-cell files in the latest successor pass
+their indexed hashes; all 947 new segment-cache hashes pass. The feature index
+covers 22,728 records. Reconstructed 23-cell progress bytes match the prior
+SHA-256, confirming earlier index and metric entries unchanged. The source
+archive and all 11 frozen semantic hashes also match.
+
+Audit: results/processed/test-progress-integrity-20260930-cell24.json.
+No quality values were inspected. The same worker continues with
+visual_dropout_30-seed37. The two remaining visual-dropout and two temporal-shift
+cells, full test reports, cached causal evaluation and final integrity check
+remain incomplete.
