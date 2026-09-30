@@ -68,3 +68,21 @@ robustness and causality study unless independent evidence supports an
 effective replacement. Do not present standard calibration, forgetting,
 dynamic fusion, frozen encoders or the absence of a matched prior paper as
 novel algorithmic contributions.
+
+## 30 September: additional close prior art and current evidence
+
+The targeted refresh in literature_review.md adds a direct diagnostic precedent
+for negative quality-fusion findings, plus training-free AV generation and
+spatial-refinement gates. Learned geometric reliability and restoration methods
+also reinforce that confidence is not automatically sensor quality.
+Do not claim any of these general ideas, or simply obtaining a negative fusion
+result, as new. The exact inspected versions and training requirements are
+recorded in results/processed/literature-review-20260930.json.
+
+Current evidence is narrower than an effective universal A1/A2/A3 replacement:
+independent LLP test does not support the primary A1 gain, and specified A2/A3
+contrasts are negative. Raw continuous A5-versus-A4 improves, but a static
+threshold retains most of the gain and misses increase. The thesis can analyze
+this context dependence and precision/recall tradeoff; bounded state alone is
+not established as the necessary cause. Remaining mechanism and transfer
+evidence must decide the final claim. The paper narrative remains provisional.

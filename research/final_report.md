@@ -618,3 +618,14 @@ selected-class decisions pass. Four PNGs were visually inspected and four PDFs
 saved. [Failure analysis](failure_analysis.md) gives the exact cases and
 selection rule; [review](../results/processed/continuous-failure-review-20260930.json)
 indexes artifacts. No encoder/detector rerun or setting change occurred.
+
+## 30 September: literature scope refreshed
+
+The primary-source refresh adds five relevant 2026 papers, including a close
+precedent for negative quality-fusion diagnostics. Version, venue, training and
+access qualifications are in [literature_review.md](literature_review.md) and
+[the source-indexed review](../results/processed/literature-review-20260930.json).
+The [novelty matrix](novelty_matrix.md) now limits both algorithmic and negative
+finding claims accordingly. An unchanged aggregate score is distinguished from
+unchanged decisions. No permutation experiment, method revision, additional
+benchmark or superiority claim is introduced by this review.

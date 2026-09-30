@@ -1,0 +1,115 @@
+{
+  "coverage_limits": "Targeted refresh, not exhaustive review. Four new method texts inspected; PRIME is abstract-only. Search absence is not novelty evidence.",
+  "excluded_search_hits": "Unrelated medical/thermal fusion, generation models and secondary summaries were not used as method evidence.",
+  "next_refresh": "Check versions again if final manuscript freeze occurs after this recorded date.",
+  "own_inference": "An unchanged aggregate metric does not imply identical decisions; our saved decision-change audit remains necessary. No permutation experiment is claimed.",
+  "queries": [
+    {
+      "domains": [
+        "arxiv.org",
+        "openaccess.thecvf.com",
+        "openreview.net"
+      ],
+      "q": "\"audio visual\" \"training-free\" \"2026\" event perception reliability"
+    },
+    {
+      "domains": [
+        "arxiv.org",
+        "openaccess.thecvf.com",
+        "openreview.net",
+        "proceedings.mlr.press"
+      ],
+      "q": "\"reliability\" \"multimodal fusion\" \"2026\""
+    },
+    {
+      "domains": [
+        "arxiv.org",
+        "openaccess.thecvf.com",
+        "openreview.net",
+        "proceedings.neurips.cc"
+      ],
+      "q": "\"audio-visual\" \"streaming\" \"2026\" event"
+    },
+    {
+      "domains": [
+        "openaccess.thecvf.com",
+        "proceedings.mlr.press",
+        "openreview.net",
+        "aclanthology.org"
+      ],
+      "q": "\"uncertainty\" \"modality\" \"2025\" fusion robustness training free"
+    },
+    {
+      "domains": [
+        "arxiv.org",
+        "openaccess.thecvf.com",
+        "openreview.net"
+      ],
+      "q": "\"audio-visual event\" \"training-free\" 2026"
+    },
+    {
+      "domains": [
+        "arxiv.org",
+        "openreview.net",
+        "openaccess.thecvf.com"
+      ],
+      "q": "\"streaming\" \"audio-visual\" \"causal\" 2026"
+    }
+  ],
+  "recorded_utc": "2026-09-30T07:14:19.815870+00:00",
+  "reviewed": [
+    {
+      "id": "moon26-v1",
+      "sections": [
+        "2",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "venue_evidence": "Official ISCA 2026 index title; versioned method text"
+    },
+    {
+      "id": "mad26-v2",
+      "sections": [
+        "3.2",
+        "4.1.4"
+      ],
+      "venue_evidence": "Official CVF indexed proceedings entry and arXiv acceptance/version record; v2 dated 11 September"
+    },
+    {
+      "id": "gmf26-v1",
+      "sections": [
+        "3",
+        "appendix B implementation"
+      ],
+      "venue_evidence": "Official PMLR indexed ICML entry and arXiv acceptance record"
+    },
+    {
+      "id": "gar26-v1",
+      "sections": [
+        "3",
+        "implementation",
+        "threshold appendix"
+      ],
+      "venue_evidence": "Official CVF indexed proceedings entry"
+    },
+    {
+      "id": "prime26-abstract",
+      "sections": [
+        "abstract only"
+      ],
+      "venue_evidence": "arXiv 4 August; no proceedings venue verified"
+    },
+    {
+      "id": "scope26-abstract",
+      "sections": [
+        "submission/version metadata"
+      ],
+      "venue_evidence": "v1 remains sole listed version; no proceedings venue verified"
+    }
+  ],
+  "scientific_action": "Qualify novelty and negative-fusion narrative; no new experimental arm, scalar revision or post-hoc confirmatory endpoint.",
+  "source_inventory": "results/processed/literature-refresh-sources-20260930.json",
+  "source_inventory_sha256": "93c5e057f55bcaf94cee972c4c3c3b8090b946fca778e952a35314fb77451de4"
+}

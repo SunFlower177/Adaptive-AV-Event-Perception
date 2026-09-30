@@ -1,6 +1,6 @@
 # Literature audit (living record)
 
-Last checked: 25 September 2026. Primary proceedings, author papers and official
+Last checked: 30 September 2026. Primary proceedings, author papers and official
 arXiv versions are preferred. Search results are not evidence of absence. This
 execution record carries forward the accepted planning audit; the priority
 papers below were revisited during implementation. This is not an exhaustive
@@ -132,3 +132,42 @@ pp.2/4/5 were visually inspected to confirm algorithm/data-flow details.
 The publisher-hosted bytes were accessible through a direct HTTP reader when
 the web text tool rejected the content type or returned HTTP 403. No access
 control, credential or paywall was bypassed.
+
+
+## Targeted literature refresh, 30 September 2026
+
+Six domain-restricted searches revisited reliability, uncertainty, training-free
+AVEP and causal streaming. Follow-up title/version checks used primary sources.
+This expands the prior audit; it is not an exhaustive literature search.
+The new method comparisons below use versioned arXiv text when the CVF/PMLR
+web reader failed. Indexed official proceedings entries support the stated
+venues. Local primary HTML and access limits are hashed in
+[refresh sources](../results/processed/literature-refresh-sources-20260930.json);
+[review record](../results/processed/literature-review-20260930.json) identifies
+the inspected sections and search scope.
+
+| Paper | Year / venue | Problem and method | Training required? | Overlap and remaining distinction |
+| --- | --- | --- | --- | --- |
+| [When Does Quality-Aware Multimodal Fusion Matter? A Leakage-Safe Diagnostic for Decision-Level Dependence](https://arxiv.org/html/2606.26473v1), Moon, Pillai and Campbell | 2026, Interspeech; title also verified in the [official index](https://www.isca-archive.org/interspeech_2026/index.html) | Permutes reliability-to-input alignment with experts fixed; evaluates stress/sentiment and aligned positive controls | Classifiers/router trained; diagnostic itself needs no further fitting | Close precedent for a negative reliability-fusion narrative. Does not evaluate AVEP threshold histories or strict raw-prefix event outputs. |
+| [MAD: Modality-Adaptive Decoding for Mitigating Cross-Modal Hallucinations in Multimodal Large Language Models](https://arxiv.org/html/2601.21181v2), Chung et al. | 2026, CVPR; reviewed v2, 11 September | Prompted modality relevance weights contrastive generation branches | No network update; contrastive strength selected using sampled benchmark examples | Training-free AV modality weighting is already established. Generation/QA differs from temporal event thresholds; their scalar-selection protocol must not be described as calibration-free. |
+| [Geometry-based Schrödinger Bridges for Trustworthy Multimodal Fusion](https://arxiv.org/html/2605.31193v1), Xiong et al. | 2026, ICML; [publisher record](https://proceedings.mlr.press/v306/xiong26n.html), reviewed arXiv v1 | Latent transport correction scores estimate reliability separately from classifier confidence | Yes: velocity networks and evidential decision branches optimized with separate gradient paths | Direct prior art on confident errors and quality-dependent fusion; no frozen-score AVEP threshold/streaming evaluation. |
+| [Generate, Analyze, and Refine: Training-Free Sound Source Localization via MLLM Meta-Reasoning](https://arxiv.org/html/2604.06824v1), Park and Kim | 2026, CVPR; reviewed arXiv v1 | Audio confidence and AV consistency gate box refinement through prompted role/anchor reasoning | No additional network training; threshold choices examined | Close precedent for training-free confidence/consistency gating. Spatial sound-source boxes differ from modality-specific temporal AVEP and state feedback. |
+| [Adaptive Modality Reliability Diagnosis and Restoration for Robust Multimodal Intent Recognition](https://arxiv.org/abs/2608.03475), Kumar et al., PRIME | 2026, arXiv, 4 August; venue unverified | Reliability diagnosis, feature restoration and precision-weighted fusion | Yes: corruption-supervised uncertainty and restoration modules | Multiple proposed reliability signals are established ingredients; this trained intent model does not supply a training-free causal AVEP method. Abstract reviewed only. |
+
+Our interpretation: a negligible aggregate permutation gap cannot establish
+bitwise prediction invariance, because gains and losses can cancel. Our own
+saved-output audits explicitly count changed decisions. We have not run the
+permutation diagnostic and do not claim to reproduce it. A native quality
+proxy, its relationship to correctness, its effect on decisions and its
+effect on event metrics remain separate questions.
+
+SCoPE's [current arXiv record](https://arxiv.org/abs/2608.07923) still lists v1
+of 8 August as its sole version and no verified proceedings venue. The prior
+full-method comparison remains applicable; its published performance figures
+are not a matched-population baseline for this repository.
+
+These papers further restrict possible contribution claims. Neither dynamic
+weighting, consistency-gated updates nor a negative quality-fusion finding is
+novel by itself. The remaining candidate contribution is the supported AVEP
+reproduction, feedback intervention and raw-prefix evaluation evidence, with
+its task and data limits. No new experiment arm or setting revision follows.

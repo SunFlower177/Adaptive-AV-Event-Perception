@@ -1,0 +1,83 @@
+{
+  "access_notes": [
+    "CVF direct web opens returned 403; indexed official entries and versioned arXiv method text used.",
+    "PMLR direct web open cache miss; official indexed ICML entry and versioned arXiv text used.",
+    "ISCA index title verified; per-paper web click failed."
+  ],
+  "recorded_utc": "2026-09-30T07:12:45.087794+00:00",
+  "scope": "Public primary HTML/abstract metadata; no environment changes, no benchmark inference. See literature review for inspected sections.",
+  "sources": [
+    {
+      "bytes": 397651,
+      "id": "gar26-v1",
+      "path": ".cache/literature/refresh-20260930/gar26-v1.html",
+      "sha256": "17b6bd7221ccabdbdaf301a148834604d6e8383a370fdf00325b3922806799de",
+      "status": "downloaded",
+      "url": "https://arxiv.org/html/2604.06824v1"
+    },
+    {
+      "bytes": 42310,
+      "id": "gmf26-abstract",
+      "path": ".cache/literature/refresh-20260930/gmf26-abstract.html",
+      "sha256": "9a78f49a633e9c1b6e82a2a3873a9204969acdc35b63b0b421b7e80388bacc79",
+      "status": "downloaded",
+      "url": "https://arxiv.org/abs/2605.31193"
+    },
+    {
+      "bytes": 446627,
+      "id": "gmf26-v1",
+      "path": ".cache/literature/refresh-20260930/gmf26-v1.html",
+      "sha256": "c61ad588faf223a3b7c774d9ebda11a676c42b5d9b5f43af9ed3aa2d0c7ae5a6",
+      "status": "downloaded",
+      "url": "https://arxiv.org/html/2605.31193v1"
+    },
+    {
+      "bytes": 1324901,
+      "id": "isca26-index",
+      "path": ".cache/literature/refresh-20260930/isca26-index.html",
+      "sha256": "3b7d53b798ccee9211bf358754874ad465279a8ec913da6308d6ac98d7bad722",
+      "status": "downloaded",
+      "url": "https://www.isca-archive.org/interspeech_2026/index.html"
+    },
+    {
+      "bytes": 42371,
+      "id": "mad26-abstract",
+      "path": ".cache/literature/refresh-20260930/mad26-abstract.html",
+      "sha256": "e62816d41496121502612a8b53a4d7a0d58424b58ec7a1adb8d66ea79772d04b",
+      "status": "downloaded",
+      "url": "https://arxiv.org/abs/2601.21181"
+    },
+    {
+      "bytes": 316941,
+      "id": "mad26-v2",
+      "path": ".cache/literature/refresh-20260930/mad26-v2.html",
+      "sha256": "29fcdf9af8d86b7f5fa6f025c1532bdd345921ef7c3a1763b833d9f4ab6dc967",
+      "status": "downloaded",
+      "url": "https://arxiv.org/html/2601.21181v2"
+    },
+    {
+      "bytes": 159136,
+      "id": "moon26-v1",
+      "path": ".cache/literature/refresh-20260930/moon26-v1.html",
+      "sha256": "d33a1e1ae6c332a7824cd56d2a29dc3977d7ee87ae72885b1b75b343f334691d",
+      "status": "downloaded",
+      "url": "https://arxiv.org/html/2606.26473v1"
+    },
+    {
+      "bytes": 43697,
+      "id": "prime26-abstract",
+      "path": ".cache/literature/refresh-20260930/prime26-abstract.html",
+      "sha256": "ab5c2ebe40a9ed875bbca23e147ae33e61b5dc3baa47436f517f068052dfbfd7",
+      "status": "downloaded",
+      "url": "https://arxiv.org/abs/2608.03475"
+    },
+    {
+      "bytes": 41462,
+      "id": "scope26-abstract",
+      "path": ".cache/literature/refresh-20260930/scope26-abstract.html",
+      "sha256": "efb5af80ca72cf440ebaddccbd805bc162921371df3daa5ea806d70bddd4b1e5",
+      "status": "downloaded",
+      "url": "https://arxiv.org/abs/2608.07923"
+    }
+  ]
+}
