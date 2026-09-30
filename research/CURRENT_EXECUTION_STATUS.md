@@ -93,7 +93,12 @@ report canonical versus historical metrics with the AVE modality-label caveat.
 The prior 103-record global integrity snapshot is preserved in
 results/processed/integrity/artifact-integrity-before-ave-20260930.json.
 After AVE review, run the recorded LanguageBind GPU compatibility task, then its
-declared representative baseline/final-candidate confirmation; keep its timebox.
+declared two-arm A0-segment/A1 representative confirmation; keep its timebox.
+The subset preflight passes 339 clips / 2 trials / 3 cells without inference.
+Scope was chosen after CLIP+CLAP review and before LanguageBind accuracy;
+A1 remains unproven. Protocol and exact command:
+configs/languagebind_confirmation_protocol_20260930.json.
+Evidence: results/processed/languagebind-two-arm-readiness-20260930.json.
 Do not repeat a completed cell/run or tune on AVE. If interrupted, preserve
 completed cells and caches and use strict --resume-from after recovery.
 The goal remains ACTIVE and incomplete; remaining P0 work is listed below.

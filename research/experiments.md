@@ -1765,3 +1765,18 @@ test tuning. Log: results/logs/ave-frozen-transfer-20260930.log.
 Canonical 402 and frozen source-disjoint 394 reports will use the same completed
 predictions. Exact post-run commands are in CURRENT_EXECUTION_STATUS.md.
 Other encoder workloads remain idle. Deadline/P0 order is unchanged.
+
+## 30 September: narrow LanguageBind transfer scope recorded before accuracy
+
+LanguageBind will compare A0-segment and A1 on the existing 339-clip
+confirmation population, clean/noise 0 dB/severe blur at seed 13.
+The existing 11-arm capability preflight does not widen this scope.
+A1 is selected as the simplest remaining offline candidate after the
+known CLIP+CLAP results; its benefit remains unresolved, and no method
+is promoted. This is explicitly post-CLIP-evidence scope selection,
+not a fresh independent population replication or backbone tuning.
+Exact settings, hashes, primary interval and limitations are frozen in
+configs/languagebind_confirmation_protocol_20260930.json and explained
+in research/languagebind_confirmation_protocol_20260930.md.
+Run only after the active AVE block and review; GPU smoke first,
+approximately one-working-day compatibility timebox retained.

@@ -1,0 +1,39 @@
+{
+  "accuracy_run_started": false,
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.evaluate_matrix",
+    "--component-freeze",
+    "configs/frozen/components.json",
+    "--dataset",
+    "LLP",
+    "--split",
+    "confirmation",
+    "--population",
+    "configs/llp_confirmation_annotation_valid.json",
+    "--condition-scope",
+    "representative",
+    "--backbone",
+    "language_bind",
+    "--groups",
+    "A0-segment",
+    "A1",
+    "--check-only"
+  ],
+  "exit_code": 0,
+  "gpu_compatibility_pending": true,
+  "log": "results/logs/languagebind-two-arm-preflight-20260930.log",
+  "log_sha256": "afa1a54c85823cd9950636bc0161e85cd4f8c40817179da1e6f94ea120f4d143",
+  "protocol": "configs/languagebind_confirmation_protocol_20260930.json",
+  "protocol_sha256": "b73ca8c646e199685f6081c4dd50852ef00271ce9b533e033f1cd3981cf8c18d",
+  "recorded_utc": "2026-09-30T06:53:11.315145+00:00",
+  "result": {
+    "cells": 3,
+    "clips": 339,
+    "encoder_inference": false,
+    "reused_cells": 0,
+    "trials": 2,
+    "valid": true
+  }
+}

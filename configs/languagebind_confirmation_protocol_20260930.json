@@ -1,0 +1,163 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.evaluate_matrix",
+    "--component-freeze",
+    "configs/frozen/components.json",
+    "--dataset",
+    "LLP",
+    "--split",
+    "confirmation",
+    "--population",
+    "configs/llp_confirmation_annotation_valid.json",
+    "--condition-scope",
+    "representative",
+    "--backbone",
+    "language_bind",
+    "--groups",
+    "A0-segment",
+    "A1"
+  ],
+  "compatibility_command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.languagebind_smoke",
+    "--device",
+    "cuda"
+  ],
+  "conditions": [
+    {
+      "cell_id": "clean-seed13",
+      "corruption": {
+        "label_protocol": "clean_source_recovery",
+        "name": "clean",
+        "realization_seed": 13
+      },
+      "family": "clean"
+    },
+    {
+      "cell_id": "noise_0db-seed13",
+      "corruption": {
+        "label_protocol": "clean_source_recovery",
+        "name": "noise_0db",
+        "noise_db": 0,
+        "realization_seed": 13
+      },
+      "family": "noise"
+    },
+    {
+      "cell_id": "blur_severe-seed13",
+      "corruption": {
+        "blur_sigma": 4.0,
+        "label_protocol": "clean_source_recovery",
+        "name": "blur_severe",
+        "realization_seed": 13
+      },
+      "family": "blur"
+    }
+  ],
+  "execution": {
+    "cache_policy": "Reuse only identities matching LanguageBind checkpoints, preprocessing, media and corruption. CLIP+CLAP feature arrays are not equivalent; all historical caches preserved.",
+    "compatibility_timebox": "Approximately one working day without clear progress; preserve failure and continue remaining P0",
+    "no_download_or_install_required": true,
+    "resume": "Strict evaluate_matrix --resume-from after preserved manifest recovery; never rerun completed cells",
+    "review_gate": "All six trial-cell results complete, terminal/source/output/cache identities verified before quality review",
+    "start_after": "Complete AVE transfer and integrity/whole-block review; no competing encoder worker"
+  },
+  "groups": [
+    "A0-segment",
+    "A1"
+  ],
+  "input_sha256": {
+    "configs/frozen/components.json": "e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997",
+    "configs/languagebind-checkpoints.lock.json": "5ead8d658f4772792be79c14085221dd4a5101986bdc876806decad3384a3149",
+    "configs/llp_confirmation_annotation_valid.json": "e035dbc1f9991482b5c3d5ae05226c4a954441878bfa03bd4dd71982777f6eed",
+    "research/encoder_factory.py": "1781b1794b97ea78abf9110d8f16c388eb4294d3424c8a050f2ee569f4948620",
+    "research/evaluate_matrix.py": "827ba5326cb9062788aee0c4863acfa2059e0361c58c25940de002b738a40649",
+    "research/languagebind_features.py": "269682a24fb7c68b341b60bb318301013737478dcf2154ac6828304c508651a3",
+    "research/report_matrix.py": "93d4e023ea04c31783f953c7a9a6b580ec2f4384dffebba1c0da5aa0806411a6",
+    "research/simultaneous_statistics.py": "d413e2ee9a824ff26d7c7a7e1ee07d59841a4616a5014c5e69fda5c2a31d9bd7",
+    "research/statistics.py": "31f6c85c8c093bd34af48e19f886252391724fedc3e940ec9c51a75175b2c4e7"
+  },
+  "known_prior_evidence": "CLIP+CLAP confirmation and independent test reviewed; A1 primary improvement unresolved, A2/A3 specified test deficits. AVE running and quality unopened. A5 raw-stream advantage is a different causal setting, largely retained by static thresholds.",
+  "limits": [
+    "Candidate scope chosen using completed CLIP+CLAP evidence; not blind to that evidence.",
+    "Same confirmation sources as the earlier backbone, so this is not a new independent population replication.",
+    "CLIP+CLAP development scalars transfer unchanged; no LanguageBind development search, so this is not a backbone-optimized performance comparison.",
+    "Three conditions at seed 13 cannot establish full-grid or arbitrary-corruption robustness.",
+    "Full-vocabulary supplied labels, not verified unseen pretraining classes or online naming.",
+    "No causal LanguageBind claim."
+  ],
+  "n_clips": 339,
+  "population": "configs/llp_confirmation_annotation_valid.json",
+  "preregistered_before_languagebind_accuracy": true,
+  "purpose": "Representative cross-backbone transfer of frozen baseline versus simplest remaining offline candidate; no efficacy promotion",
+  "recorded_utc": "2026-09-30T06:52:18.128819+00:00",
+  "resolved_trials": [
+    {
+      "config": {
+        "alpha": 0.45,
+        "audio_window_seconds": 2.0,
+        "backbone": "language_bind",
+        "beta": 1.0,
+        "candidate_filter": "full_video",
+        "dataset": "LLP",
+        "delta": 0.1,
+        "eta": 0.2,
+        "filter_threshold": 0.5,
+        "fusion_rule": "fixed",
+        "gamma": 1.0,
+        "score_scope": "full_vocabulary",
+        "seed": 42,
+        "split": "confirmation",
+        "threshold_rule": "original",
+        "threshold_stage1": 0.65,
+        "threshold_stage2": 0.85,
+        "variant": "A0-segment",
+        "verification": "offline"
+      },
+      "development_trial": "A0-selected",
+      "group": "A0-segment",
+      "trial_id": "A0-segment"
+    },
+    {
+      "config": {
+        "alpha": 0.45,
+        "audio_window_seconds": 2.0,
+        "backbone": "language_bind",
+        "beta": 0.5,
+        "candidate_filter": "full_video",
+        "dataset": "LLP",
+        "delta": 0.1,
+        "eta": 0.2,
+        "filter_threshold": 0.5,
+        "fusion_rule": "reliability",
+        "gamma": 1.0,
+        "score_scope": "full_vocabulary",
+        "seed": 42,
+        "split": "confirmation",
+        "threshold_rule": "original",
+        "threshold_stage1": 0.65,
+        "threshold_stage2": 0.85,
+        "variant": "A1",
+        "verification": "offline"
+      },
+      "development_trial": "A1-b0.50",
+      "group": "A1",
+      "trial_id": "A1"
+    }
+  ],
+  "schema_version": 1,
+  "selection_rationale": "A0-segment is the matched normalized baseline. Select A1 as the simplest offline candidate under the existing scope policy; A2/A3 add complexity without supported independent-test gain. This two-arm transfer attempt does not nominate A1 as a successful final method.",
+  "statistics": {
+    "bootstrap_samples": 2000,
+    "bootstrap_seed": 42,
+    "primary_aggregation": "Equal weight clean, noise and blur families within each clip, then equal independent-source clips",
+    "primary_contrast": "A1 minus A0-segment",
+    "primary_interval": "Existing report_matrix centered paired-bootstrap interval for its one-column primary family; pointwise percentile intervals retained as secondary, never substituted based on favorability",
+    "primary_metric": "avg_type (original per-video Type@segment F1, percent)",
+    "resampling_unit": "clip/source; expected 339 unique sources, verified before report",
+    "secondary": "Clean and condition-specific Type@segment; audio, visual, joint and event metrics from the same saved predictions. No p-values or equivalence claims."
+  }
+}
