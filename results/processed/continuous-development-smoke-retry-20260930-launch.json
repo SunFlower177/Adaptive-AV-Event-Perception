@@ -1,0 +1,8 @@
+﻿{
+    "started_utc":  "2026-09-30T05:38:25.8753508Z",
+    "finished_utc":  "2026-09-30T05:38:40.0659623Z",
+    "exit_code":  0,
+    "log":  "results/logs/continuous-development-smoke-retry-20260930.log",
+    "log_sha256":  "22b9b111f45dec27e745d1b5d70faa17f924b5a0177394bb5403510f281af1e5",
+    "scope":  "Retry failed development smoke after reporting-only bool conversion; same frozen settings"
+}

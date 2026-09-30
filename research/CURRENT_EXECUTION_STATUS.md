@@ -37,8 +37,12 @@ All outputs are preserved; per-emission timings were not flushed and are unknown
 Evidence: results/processed/continuous-smoke-serialization-failure-20260930.json.
 The reporting-only bool conversion passes fifteen targeted tests and exact
 saved-output transition-value checks. Frozen predictive hashes are unchanged.
-Next: retry this failed one-stream smoke using the identical command below,
-a fresh log, and a new run ID; then review before confirmation.
+The retry continuous-smoke-20260930T053828347601 completed and passed full
+artifact/payload/timestamp checks. Its emission values exactly match the failed
+attempt. Review: results/processed/continuous-development-smoke-review-20260930.json.
+Actual confirmation preflight passes 32 groups / 320 clips. Next: launch
+configs/continuous_confirmation_queue_20260930.json with source/input hash guards
+and exclusive latency execution. No partial confirmation quality review.
 
 All 21 inherited cells (231 trial-cell results), 462 copied trial files,
 19,887 feature records and progress/metric index bytes match the interrupted
@@ -414,8 +418,7 @@ and full-test review gate. Readiness:
 results/processed/test-failure-readiness-20260930.json.
 The CPU analysis finished before any raw continuous latency workload.
 
-The next GPU task is the raw continuous development
-smoke, then the declared eight-run confirmation protocol:
+The raw continuous development smoke is complete. Its exact command was:
 
     .venv/Scripts/python.exe -m research.run_continuous --streams configs/streams_llp_development_annotation_valid.json --a4-config configs/frozen/a4_frozen.yaml --a5-config configs/frozen/a5_frozen.yaml --causal-freeze configs/frozen/causal.json --purpose smoke --limit-streams 1 --profile clean --order forward --realization-seed 13
 
@@ -424,8 +427,8 @@ Full confirmation uses
 configs/streams_llp_confirmation_annotation_valid.json, 32 groups / 320 clips:
 clean both orders at seed 13; staged_noise_blur both orders at seeds 13/37/73.
 No competing workload during live latency measurements. The first raw smoke
-failed only at diagnostic serialization; its retry is pending. Cached causal
-accuracy and the failed run do not establish live performance.
+failed only at diagnostic serialization; the retry completed. Cached causal
+accuracy and this development smoke do not establish final live performance.
 
 The [completion evidence map](completion_evidence.md) tracks all 17 goal
 criteria and the additional named P0 obligations. It is an interim inventory,
@@ -435,7 +438,8 @@ was found invalid or rerun.
 
 ## Remaining P0 work
 
-1. Raw continuous smoke and full declared latency/recovery protocol.
+1. Eight-run raw continuous confirmation and complete latency/recovery review;
+   run saved-prefix streaming controls afterward.
 2. AVE 402 clean/noise0/blur transfer; 394-clip source-disjoint sensitivity.
 3. Representative LanguageBind GPU compatibility/confirmation, timeboxed.
 4. Frozen 339-clip mechanism and required annotation-eligible ablations.

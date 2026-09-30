@@ -681,3 +681,30 @@ timings were never flushed and cannot be reconstructed. Do not claim a
 successful experiment or use it for latency. Retry one development smoke with
 the identical frozen settings after this reporting fix, under a new run/log ID.
 No completed experiment or feature cache is invalidated.
+
+## 30 September: raw smoke passed; continuous confirmation ready
+
+The retry continuous-smoke-20260930T053828347601 completed one 100-second
+development stream with ten clips, four model/reset outputs, 400 component
+timings, 100 replay-wall timings and ten source-open records. All terminal/child
+hashes and complete-payload checks passed; saved emissions exactly equal the
+failed attempt's emitted values. Timestamp checks are causal. No failed timing
+was reconstructed. This is integration evidence, not final latency/accuracy.
+Review: results/processed/continuous-development-smoke-review-20260930.json.
+
+The existing 32-group / 320-clip confirmation population passes actual
+--check-only preflight. The dated sequential queue spec instantiates the already
+declared eight runs: clean forward/reverse at seed 13; staged noise/blur
+forward/reverse at seeds 13, 37 and 73. It changes no frozen settings or scope.
+Config: configs/continuous_confirmation_queue_20260930.json.
+Verify the spec's source/input hashes and absence of competing workers, then:
+
+    .venv/Scripts/python.exe -m research.followup_queue --spec configs/continuous_confirmation_queue_20260930.json
+
+Keep exclusive inference/latency execution and do not inspect partial quality.
+After all eight complete, verify records/stream hashes and run
+research.report_continuous --runs with all eight recorded run IDs, without
+--allow-partial. Preserve paired group resampling, exact-input recovery gates,
+finite-horizon censoring, negative findings and the distinction between simulated
+backlog and measured camera/transport latency. Then run required CPU stream
+controls from saved raw-prefix observations. Other P0 priorities are unchanged.

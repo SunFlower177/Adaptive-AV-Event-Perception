@@ -1,0 +1,213 @@
+{
+  "exclusive_latency_workload": true,
+  "input_sha256": {
+    "configs/frozen/a4_frozen.yaml": "6ea0f0e97f2c2b26e22bc8a7043616c7fe5419882e47d010651fef7cefe590d6",
+    "configs/frozen/a5_frozen.yaml": "fbdf44eb7db923a0024637752c2d48b2277279b6a3464b33a711e35158756929",
+    "configs/frozen/causal.json": "f5863cf91aa193ca113db91e0c9a8fdb947ddcb357150ac37fa45c422d220ec8",
+    "configs/streams_llp_confirmation_annotation_valid.json": "37c8a1b50aa22944fc7c09492f80b714a331bb6972d59d08e7d81921f0e7d55f",
+    "results/processed/continuous-development-smoke-review-20260930.json": "24cc0befe34d0ead45747668d318fee7f9c8d4c1539db47de44d0524a104496b"
+  },
+  "launch_gate": "Explicitly verify source/input hashes and no active research worker before followup_queue; generic queue does not enforce metadata fields",
+  "max_wait_hours": 1,
+  "no_partial_quality_review": true,
+  "post_queue": "Validate every completed run/stream and call research.report_continuous --runs with all eight saved run IDs; do not use --allow-partial. Preserve transition censoring and exact-input-restored recovery. Then required CPU stream controls.",
+  "primary": "A5 minus A4 staged-profile original Type@segment F1, averaged across ten clip slices per group and across order/seed before paired group bootstrap",
+  "scope": "Previously declared eight-run P0 raw continuous confirmation, 32 disjoint 100-second groups / 320 clips; no new scalar or method selection",
+  "source_sha256": {
+    "backbones.py": "e8752b916716ab274e488e2c2bdc668c52a238220556055ed9bb989cc3f46a5f",
+    "data_transforms.py": "9ea58eaa04f1f0b40d1fd45f38bf43bcdbd02b2a16383ce85f7f48d5bc539596",
+    "eval_metrics.py": "3d0771097e3e0e5c81e1bc1104d2fb902dd693b448128e0d15491acf96f06035",
+    "research/causal_features.py": "4000f96af9237bb79b70a50832a05f09b723c7daaafe2f69b70041cf0d1ff557",
+    "research/continuous_resume.py": "f03ae5bc27f72ce00cb3c2dbea740cc6505ed9ef834d42ef30cf0b0eb7ebf1fa",
+    "research/corruptions.py": "836b97fc01450da0de510b6ad07f682a5eb6e86c0af9b1b977bbb7b5db5e200d",
+    "research/encoders.py": "bdb82dfa786950ca3d63248c2a5d9af7d161adf1c35f1a4ea8eef43c415405f6",
+    "research/engine.py": "4e42425dc484051662b7e0ba679e22b2e35cceb0b810fa730215e2db12cd706d",
+    "research/evaluate.py": "65810a921d844764eb767045cdf3801a6118e684276b5f3646af7eb18a8fa843",
+    "research/evaluate_ave.py": "791a7a202a884fa4c6400545f026097074f917cf4fee06739c0aa5aedea231ff",
+    "research/features.py": "9955119d696614fcc0b8d9015fe4da5e55fde1db489bda5181dd7cef5917abf4",
+    "research/run_continuous.py": "cc0d88facfb7c6999aa6dc3e953fda22e1296ce2f627895af24fdfd15cf3b373",
+    "research/stream_records.py": "9c2492b5c0ab7d4f3373d2cbd47b551e450e5851e1a8332decee3c3d7c4bbb1f",
+    "research/streaming.py": "a063f3298e322125ba8d91bb4787b3e953cc0284910611d0d002fedd65024a39",
+    "research/temporal.py": "f519b7b22fc91e05f73db7addde05438d7f5bbdf759bdc6ce6cdbb43bceff5e7",
+    "research/transition_metrics.py": "6a529ace99be4457174c688d38f5cbb868aea92bde3044984be51ea66e30ae59"
+  },
+  "stages": [
+    {
+      "args": [
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "clean",
+        "--order",
+        "forward",
+        "--realization-seed",
+        "13"
+      ],
+      "expectation": "completed_run",
+      "module": "research.run_continuous"
+    },
+    {
+      "args": [
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "clean",
+        "--order",
+        "reverse",
+        "--realization-seed",
+        "13"
+      ],
+      "expectation": "completed_run",
+      "module": "research.run_continuous"
+    },
+    {
+      "args": [
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "forward",
+        "--realization-seed",
+        "13"
+      ],
+      "expectation": "completed_run",
+      "module": "research.run_continuous"
+    },
+    {
+      "args": [
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "reverse",
+        "--realization-seed",
+        "13"
+      ],
+      "expectation": "completed_run",
+      "module": "research.run_continuous"
+    },
+    {
+      "args": [
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "forward",
+        "--realization-seed",
+        "37"
+      ],
+      "expectation": "completed_run",
+      "module": "research.run_continuous"
+    },
+    {
+      "args": [
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "reverse",
+        "--realization-seed",
+        "37"
+      ],
+      "expectation": "completed_run",
+      "module": "research.run_continuous"
+    },
+    {
+      "args": [
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "forward",
+        "--realization-seed",
+        "73"
+      ],
+      "expectation": "completed_run",
+      "module": "research.run_continuous"
+    },
+    {
+      "args": [
+        "--streams",
+        "configs/streams_llp_confirmation_annotation_valid.json",
+        "--a4-config",
+        "configs/frozen/a4_frozen.yaml",
+        "--a5-config",
+        "configs/frozen/a5_frozen.yaml",
+        "--causal-freeze",
+        "configs/frozen/causal.json",
+        "--purpose",
+        "evaluation",
+        "--profile",
+        "staged_noise_blur",
+        "--order",
+        "reverse",
+        "--realization-seed",
+        "73"
+      ],
+      "expectation": "completed_run",
+      "module": "research.run_continuous"
+    }
+  ],
+  "wait_for_run": "continuous-smoke-20260930T053828347601"
+}
