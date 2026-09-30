@@ -1,0 +1,20 @@
+{
+  "arms": 8,
+  "cells": 5,
+  "clips": 339,
+  "copy_identical_parent_arms": [
+    "anchor",
+    "without_outer_threshold_clip",
+    "matched_static_threshold"
+  ],
+  "next": "Continue live worker; after complete terminal/cache/child/copied-arm gate, report_ablations and plot_ablations, then review. Historical baseline next.",
+  "protocol_parent_semantic_sources_unchanged": true,
+  "quality_values_inspected": false,
+  "recorded_utc": "2026-09-30T10:24:13.362389+00:00",
+  "run_id": "ablations-a2-20260930T102233573699",
+  "source_archive_sha256": "b4979efb3306b8f8974d2c989a6cf670ed86fa33e348b9d8caa1adfb4952de5e",
+  "source_commit": "8763666ac7b41ebd768ad6af712fdaf4d13b1f62",
+  "status": "running",
+  "tool_session": 71601,
+  "worker_pid": 18008
+}

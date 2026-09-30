@@ -1,0 +1,22 @@
+{
+  "command": [
+    "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+    "-m",
+    "research.ablation_matrix",
+    "--parent-run",
+    "matrix-llp-confirmation-20260928T024627560649",
+    "--group",
+    "A2",
+    "--protocol",
+    "configs/ablation_annotation_valid_protocol.json"
+  ],
+  "log": "results/logs/a2-ablation-confirmation-20260930.log",
+  "mechanism_review_sha256": "7b4e0a1c58ab25ce33ac4fb528e038d26c3981c24e3c8cb9cc5d3f170f1a177f",
+  "preflight_sha256": "5c9348068b33934e113e0c066f671035dfdbef84984025cbaf589c36266e53bd",
+  "protocol_sha256": "88e558a99beb7148d9cee9b3ffb160eac3383f136e3c07d0e53f403649bb6a44",
+  "scope": "339sources/five frozen cells/eight A2 arms;copy three identical parent arms,reuse segment caches,new intervals only as needed. No tuning, no additional A3 arm;review after complete gate.",
+  "source_commit": "8763666ac7b41ebd768ad6af712fdaf4d13b1f62",
+  "started_utc": "2026-09-30T10:22:19.298776+00:00",
+  "status": "running",
+  "worker_pid": 15572
+}

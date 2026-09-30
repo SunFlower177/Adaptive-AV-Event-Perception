@@ -2435,3 +2435,19 @@ Full interpretation/figures are in final_report.md and thesis_experiments.md.
 The next P0 encoder task is the registered A2 ablation, then historical
 A0-release/A0-fixed test reproduction and final reporting/archive. No extra
 A3, wider LanguageBind, OV-AVEBench or calibration experiment is triggered.
+
+
+## 30 September: registered A2 ablation started
+
+After completed mechanism review and commit 8763666,
+ablations-a2-20260930T102233573699 started in session 71601 (encoder PID 18008).
+Startup checks confirm 339 clips, five cells, eight arms and unchanged source/
+protocol/parent identities. Anchor, inactive outer-clip removal and matched
+static threshold copy identical parent results. Existing segment caches are
+reused; altered event proposals may require new verifier intervals.
+
+No partial ablation quality is inspected and no conditional A3 expansion is
+triggered. Continue this worker through all five cells, then check every
+artifact and copied-arm identity before reporting/plotting and whole-block
+review. Historical A0-release/A0-fixed test reproduction follows.
+Receipt and exact command are in CURRENT_EXECUTION_STATUS.md.

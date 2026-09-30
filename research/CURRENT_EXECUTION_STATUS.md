@@ -156,7 +156,17 @@ suffix-F1 intervals include 0. No incremental adaptation benefit or equivalence
 is established. Fixed clean candidates/no verifier and pointwise inference
 limit conclusions. The main task findings are unchanged; no new tuning.
 
-NEXT EXCLUSIVE ENCODER TASK (preflight already passed):
+CURRENT LIVE ENCODER: ablations-a2-20260930T102233573699.
+Tool session 71601, actual encoder PID 18008, launcher PID 15572.
+Launched after complete mechanism review and commit 8763666. Startup source,
+parent/protocol identities and 339-clip/five-cell/eight-arm scope pass.
+Three arms are declared exact parent copies; no partial quality is reviewed.
+Continue this worker; do not launch a duplicate.
+Receipt: results/processed/a2-ablation-confirmation-20260930-launch.json.
+Startup: results/processed/a2-ablation-startup-review-20260930.json.
+Log: results/logs/a2-ablation-confirmation-20260930.log.
+
+Exact running command:
 
     .venv/Scripts/python.exe -m research.ablation_matrix --parent-run matrix-llp-confirmation-20260928T024627560649 --group A2 --protocol configs/ablation_annotation_valid_protocol.json
 
@@ -605,7 +615,7 @@ job. Evidence: results/processed/ablation-cache-coverage-probe-20260930.json.
 ## Remaining P0 work
 
 1. LanguageBind is complete and reviewed; no rerun or expansion.
-2. Mechanism complete; execute required annotation-eligible A2 ablations.
+2. Mechanism complete; finish active required A2 ablation, full gate/report/figure review.
 3. Historical A0-release/A0-fixed test reproduction and discrepancy report.
    Use configs/a0_release_test.yaml and configs/llp_test_annotation_valid.json
    with research.run_baseline --purpose evaluation; derive fixed audio via
