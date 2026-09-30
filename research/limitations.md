@@ -119,3 +119,16 @@ Bounded array state does not bound growing experiment output files.
 
 See results/tables/streaming-evidence-20260930.md and
 results/processed/streaming-review-20260930.json for full provenance and limits.
+
+
+### LanguageBind audit exposure
+
+During compatibility-failure recovery, a schema-inspection command inadvertently
+displayed the two completed clean aggregate rows before the three-condition
+quality gate. Both the scalar/method protocol and saved-output diagnostic rules
+predated this exposure; they remained unchanged. No corrupted-condition result
+or failure case was inspected and no efficacy decision or tuning followed.
+The complete-block review must disclose this deviation rather than claim fully
+withheld partial quality. The failed clean producer, strict resume and exact
+GPU-sharing equivalence checks are recorded in
+[the recovery audit](../results/processed/languagebind-sharing-failure-review-20260930.json).

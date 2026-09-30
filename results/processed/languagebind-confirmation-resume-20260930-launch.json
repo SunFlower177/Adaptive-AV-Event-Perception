@@ -1,0 +1,37 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.languagebind_matrix",
+    "--component-freeze",
+    "configs/frozen/components.json",
+    "--dataset",
+    "LLP",
+    "--split",
+    "confirmation",
+    "--population",
+    "configs/llp_confirmation_annotation_valid.json",
+    "--condition-scope",
+    "representative",
+    "--backbone",
+    "language_bind",
+    "--groups",
+    "A0-segment",
+    "A1",
+    "--resume-from",
+    "matrix-llp-confirmation-20260930T074548528123"
+  ],
+  "engineering_amendment_sha256": "5fc207dcc22343c034f3215544c4468851bdfda8097d990553767f82fd23db92",
+  "log": "results/logs/languagebind-confirmation-resume-20260930.log",
+  "protocol_sha256": "b73ca8c646e199685f6081c4dd50852ef00271ce9b533e033f1cd3981cf8c18d",
+  "quality_gate_deviation": "Two clean aggregate rows inadvertently exposed during failed-parent schema audit; documented in failure review. No decision/tuning follows; full review after all conditions verified.",
+  "scope": "Reuse completed clean cell; finish noise0dB and severe blur for 339 sources/A0-segment/A1. All methods/scalars/conditions/reporting frozen.",
+  "started_utc": "2026-09-30T08:23:36.942068+00:00",
+  "status": "running",
+  "verified_gate_sha256": {
+    "results/processed/languagebind-resume-preflight-20260930.json": "611085e69e5bf552eb4ee700c2f0f14818721f5dbc6559b61152b74e2baf863b",
+    "results/processed/languagebind-sharing-failure-review-20260930.json": "097a63a4e8820dcf00dd1d97793b22caf2a1bdaa51754cb21b8e82cbe7e7e35d",
+    "results/processed/languagebind-sharing-gpu-smoke-review-20260930.json": "1b69e00dc99a28b9eab1304174c273eec5a6c56a3522e58cd2c06027e22fc18c"
+  },
+  "worker_pid": 22412
+}

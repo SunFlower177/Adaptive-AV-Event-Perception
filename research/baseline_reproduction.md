@@ -601,3 +601,33 @@ An initial wrapper preflight aborted before launching a model because its broad
 command-string worker guard matched embedded launcher text. Exact adjacent
 Python module arguments replaced that guard; no experiment was duplicated.
 The declared two-arm, 339-clip, three-condition LanguageBind evaluation is next.
+
+
+## 30 September: LanguageBind sharing recovery verified
+
+The original matrix-llp-confirmation-20260930T074548528123 failed at the
+first corrupted condition with the predicted missing audio_transform. Its
+339-clip clean cell and failed terminal record remain preserved. Integrity
+verified four trial files, two encoded files and 5,772 distinct caches
+(339 segment / 5,433 interval). Interval digests are recorded now; the
+original writer did not record them.
+
+The declared synthetic GPU sharing smoke completed with exact fresh/shared
+image/video arrays, finite outputs and exact checkpoint loading. Strict resume
+preflight passes unchanged. Successor matrix-llp-confirmation-20260930T082344905904
+is running in session 39201; its four copied clean files, progress and feature
+records match the parent byte-for-byte. No completed experiment was rerun.
+Only noise0dB and severe blur remain; keep one encoder workload.
+
+Audit deviation: schema inspection inadvertently displayed both clean aggregate
+metric rows before the complete-block gate. The original scientific protocol,
+scalars and failure-analysis rules were already frozen. Record this exposure;
+no tuning, efficacy decision, scope change or new comparison follows.
+No corrupted-cell quality has been viewed. Full review awaits terminal integrity.
+
+Evidence: results/processed/languagebind-sharing-failure-review-20260930.json,
+languagebind-sharing-gpu-smoke-review-20260930.json,
+languagebind-resume-preflight-20260930.json and
+languagebind-resume-copy-review-20260930.json. These names after the first
+share the same results/processed directory. Exact continuation/report commands
+are in CURRENT_EXECUTION_STATUS.md. Failed and completed artifacts are retained.

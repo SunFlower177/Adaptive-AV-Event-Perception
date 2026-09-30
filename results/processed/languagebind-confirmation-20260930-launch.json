@@ -19,10 +19,13 @@
     "A0-segment",
     "A1"
   ],
+  "exit_code": 1,
+  "finished_utc": "2026-09-30T08:19:01.161894+00:00",
   "log": "results/logs/languagebind-confirmation-20260930.log",
+  "log_sha256": "9d9ede09e4b0c8b05140e5f832aa4db537d58ca946a36be3fb46a31de800e695",
   "protocol_sha256": "b73ca8c646e199685f6081c4dd50852ef00271ce9b533e033f1cd3981cf8c18d",
   "quality_review_gate": "All three cells complete with artifact integrity before quality review",
   "scope": "339 LLP confirmation clips, A0-segment/A1, clean/noise0dB/severe-blur seed13; no LanguageBind tuning",
   "started_utc": "2026-09-30T07:45:43.233997+00:00",
-  "status": "running"
+  "status": "failed"
 }

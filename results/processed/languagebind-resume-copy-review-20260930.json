@@ -1,0 +1,17 @@
+{
+  "copied_clean_cell_byte_identical": true,
+  "copied_segment_records": 339,
+  "copied_trial_files": 4,
+  "feature_records_sha256": "e317f388179b58f8c32a08b0ecab9890f60931058025e2388de62ce59383959d",
+  "parent_run": "matrix-llp-confirmation-20260930T074548528123",
+  "parent_run_sha256": "21512e4b0de010dbf534ce9b4cf60685357c02fcd778f94da781d707d5e92175",
+  "progress_sha256": "b29e7193b585c022c0e187a51dbb2af2dec67b08e6a4fab59114cb1cadf927c8",
+  "quality_exposure": "Only two clean aggregate rows inadvertently shown in prior schema audit; preserved protocol unchanged. No further quality inspection.",
+  "recorded_utc": "2026-09-30T08:24:16.645894+00:00",
+  "run_id": "matrix-llp-confirmation-20260930T082344905904",
+  "source_archive_sha256": "7eb4193f1243a8b5804dc80a4e4150a9f86c62458e8c79312c2feb263e8c48ff",
+  "source_archive_verified": true,
+  "status": "running",
+  "tool_session": 39201,
+  "worker_pid": 15996
+}

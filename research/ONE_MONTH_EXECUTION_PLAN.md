@@ -7,7 +7,7 @@ identities, guarded continuation and the latest eligible populations. Historical
 entries below preserve the sequence of decisions and may contain earlier counts.
 
 
-Status: active execution; complete 339-clip confirmation reviewed, with no A1/A2/A3 superiority established and a cached causal A5 deficit. Frozen 947-clip test replication is running; see CURRENT_EXECUTION_STATUS.md.
+Status: active execution. Frozen LLP confirmation/test, raw continuous streaming and AVE transfer are complete and reviewed. No offline A1/A2/A3 superiority is established; raw A5 gains are largely retained by a static-threshold control. Representative LanguageBind confirmation is running from a verified clean-cell resume; see CURRENT_EXECUTION_STATUS.md.
 
 The accepted thread plan defines the science. `goal_objective.md` is the
 deadline-specific scope and takes precedence on priorities, budget and stopping
@@ -19,9 +19,9 @@ rules. The project does not count baseline corrections as research contributions
 | --- | --- | --- | --- |
 | 30 Sep | Versioned source, isolated environment, dataset manifest, smoke tests, 100-clip pilot | Commit, environment lock, manifests, test/pilot logs and measured compute estimate | Versioned source/environment/manifests and smokes complete; 100-clip AVE and LLP hardware pilots complete; LLP frozen at 166 development, 340 confirmation and 950 test; AVE 402 |
 | 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | A1/A2/A3 and controls smoke-tested; 54-trial clean/robust baseline searches complete and frozen; 73-setting component robustness complete; component and causal scalars frozen |
-| 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | 100-clip real-burst mechanism and 339-clip confirmation complete; frozen 947-clip test running; frozen held-out mechanism pending |
-| 21 Oct | Strict A4/A5, suffix invariance, streaming and AVE transfer | Raw-observation causality tests, latency/memory logs, transfer results | Raw A4/A5 suffix checks pass; transfer quality and continuous streams pending |
-| 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | Pending |
+| 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | 100-clip real-burst pilot and full 339-clip confirmation/947-clip test complete; frozen held-out mechanism pending |
+| 21 Oct | Strict A4/A5, suffix invariance, streaming and AVE transfer | Raw-observation causality tests, latency/memory logs, transfer results | Frozen raw A4/A5 streams, latency/recovery, six controls and 192 prefix pairs complete; AVE transfer reviewed |
+| 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | LLP/AVE/stream failure analysis complete; offline A2 ablations and LanguageBind confirmation/review pending |
 | 31 Oct | Frozen reproducible repository, final report, thesis sections, figures/tables | Requirement-by-requirement completion audit and rerun commands | Pending |
 
 ## P0 scientific core
@@ -903,3 +903,33 @@ pass for 339 sources, two methods and three cells. Retain the complete-block
 quality gate, one encoder workload and unchanged scalars. Log:
 results/logs/languagebind-confirmation-20260930.log. Recovery instructions and
 the exact post-run report command are in CURRENT_EXECUTION_STATUS.md.
+
+
+## 30 September: LanguageBind sharing recovery verified
+
+The original matrix-llp-confirmation-20260930T074548528123 failed at the
+first corrupted condition with the predicted missing audio_transform. Its
+339-clip clean cell and failed terminal record remain preserved. Integrity
+verified four trial files, two encoded files and 5,772 distinct caches
+(339 segment / 5,433 interval). Interval digests are recorded now; the
+original writer did not record them.
+
+The declared synthetic GPU sharing smoke completed with exact fresh/shared
+image/video arrays, finite outputs and exact checkpoint loading. Strict resume
+preflight passes unchanged. Successor matrix-llp-confirmation-20260930T082344905904
+is running in session 39201; its four copied clean files, progress and feature
+records match the parent byte-for-byte. No completed experiment was rerun.
+Only noise0dB and severe blur remain; keep one encoder workload.
+
+Audit deviation: schema inspection inadvertently displayed both clean aggregate
+metric rows before the complete-block gate. The original scientific protocol,
+scalars and failure-analysis rules were already frozen. Record this exposure;
+no tuning, efficacy decision, scope change or new comparison follows.
+No corrupted-cell quality has been viewed. Full review awaits terminal integrity.
+
+Evidence: results/processed/languagebind-sharing-failure-review-20260930.json,
+languagebind-sharing-gpu-smoke-review-20260930.json,
+languagebind-resume-preflight-20260930.json and
+languagebind-resume-copy-review-20260930.json. These names after the first
+share the same results/processed directory. Exact continuation/report commands
+are in CURRENT_EXECUTION_STATUS.md. Failed and completed artifacts are retained.

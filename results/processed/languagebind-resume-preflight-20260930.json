@@ -1,0 +1,45 @@
+{
+  "command": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.languagebind_matrix",
+    "--component-freeze",
+    "configs/frozen/components.json",
+    "--dataset",
+    "LLP",
+    "--split",
+    "confirmation",
+    "--population",
+    "configs/llp_confirmation_annotation_valid.json",
+    "--condition-scope",
+    "representative",
+    "--backbone",
+    "language_bind",
+    "--groups",
+    "A0-segment",
+    "A1",
+    "--resume-from",
+    "matrix-llp-confirmation-20260930T074548528123",
+    "--check-only"
+  ],
+  "exit_code": 0,
+  "log": "results/logs/languagebind-resume-preflight-20260930.log",
+  "log_sha256": "186c4d8c97e8ea62f72db863402341a1e22b1895dfa5f8377374cfbd4fadad5e",
+  "recorded_utc": "2026-09-30T08:23:04.091104+00:00",
+  "summaries": [
+    {
+      "compatibility": "shared LanguageBind audio preprocessor",
+      "frozen_predictive_sources_changed": false,
+      "preprocessing": "unchanged data_transforms.AudioTransform",
+      "strict_resume_checks_changed": false
+    },
+    {
+      "cells": 3,
+      "clips": 339,
+      "encoder_inference": false,
+      "reused_cells": 1,
+      "trials": 2,
+      "valid": true
+    }
+  ]
+}

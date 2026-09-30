@@ -1,0 +1,14 @@
+{
+  "command": [
+    "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+    "-m",
+    "research.languagebind_sharing_smoke"
+  ],
+  "exit_code": 0,
+  "finished_utc": "2026-09-30T08:22:07.802450+00:00",
+  "log": "results/logs/languagebind-sharing-gpu-smoke-20260930.log",
+  "log_sha256": "f3cc14d87c7920d5009ba3ffee9b40b15cae1305bb2480d80f193814f2898260",
+  "parent_failure_review_sha256": "097a63a4e8820dcf00dd1d97793b22caf2a1bdaa51754cb21b8e82cbe7e7e35d",
+  "started_utc": "2026-09-30T08:21:53.944759+00:00",
+  "status": "completed"
+}

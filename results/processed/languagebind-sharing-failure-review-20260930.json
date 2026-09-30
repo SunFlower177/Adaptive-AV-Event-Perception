@@ -1,0 +1,36 @@
+{
+  "cache_catalog": "results/processed/languagebind-failed-clean-cache-catalog-20260930.json",
+  "cache_catalog_sha256": "b01269a9d6d021e8e1c06a1807bf3605c968c015c1d34cdff9d56b9741174eee",
+  "clips": 339,
+  "completed_cells": [
+    "clean-seed13"
+  ],
+  "distinct_cache_files_verified": 5772,
+  "encoded_files_verified": 2,
+  "exception": "AttributeError: 'CorruptedLanguageBindFeatures' object has no attribute 'audio_transform'",
+  "feature_records_sha256": "e317f388179b58f8c32a08b0ecab9890f60931058025e2388de62ce59383959d",
+  "frozen_sources_unchanged": true,
+  "interval_hash_limit": "Intervals have current finite payload/identity/metadata checks and current digests; original writer digests absent.",
+  "interval_references_verified": 5433,
+  "launch_receipt_sha256": "72291313ad1ee64286f4e1cbed4ac5557501faf0fc08adfbbaabab30b64bd278",
+  "next_gate": "Run declared GPU shared-receiver equality smoke, then strict check-only and resume unchanged remaining two cells.",
+  "no_encoder_worker": true,
+  "observed_shell_exit_code": 1,
+  "progress_sha256": "b29e7193b585c022c0e187a51dbb2af2dec67b08e6a4fab59114cb1cadf927c8",
+  "protocol_inputs_unchanged": true,
+  "quality_gate_deviation": {
+    "decision": "Record exposure; preserve pre-existing frozen methods, scalars, conditions, reporting and diagnostic selection. No tuning, efficacy decision or additional experiment follows. Full review remains after complete three-cell integrity gate.",
+    "event": "Schema-inspection tool output inadvertently printed both clean cell aggregate metric rows before all three conditions completed.",
+    "scope": "Two clean aggregate rows; no corrupted-condition quality or case outputs inspected."
+  },
+  "recorded_utc": "2026-09-30T08:21:26.706584+00:00",
+  "run_id": "matrix-llp-confirmation-20260930T074548528123",
+  "run_sha256": "21512e4b0de010dbf534ce9b4cf60685357c02fcd778f94da781d707d5e92175",
+  "segment_cache_records_verified": 339,
+  "source_archive_sha256": "6ecf485f7962fc85e446d0643288753f68fe2f2bc25f9d0b8c718b244de15271",
+  "source_archive_verified": true,
+  "status": "failed_preserved",
+  "terminal_manifest_verified": true,
+  "trial_files_verified": 4,
+  "trial_results": 2
+}

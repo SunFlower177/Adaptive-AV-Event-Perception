@@ -1,0 +1,67 @@
+{
+  "all_checkpoint_loads_exact": true,
+  "branches": {
+    "image": {
+      "audio_features": [
+        1,
+        768
+      ],
+      "audio_scores": [
+        1,
+        3
+      ],
+      "visual_features": [
+        1,
+        768
+      ],
+      "visual_scores": [
+        1,
+        3
+      ]
+    },
+    "video": {
+      "audio_features": [
+        1,
+        768
+      ],
+      "audio_scores": [
+        1,
+        3
+      ],
+      "visual_features": [
+        1,
+        768
+      ],
+      "visual_scores": [
+        1,
+        3
+      ]
+    }
+  },
+  "launch_receipt_sha256": "eba64bcea67d0b97c3839df9a1636ff0ef1cc0321ea84ca0aceb32f22b9a654c",
+  "log_sha256": "f3cc14d87c7920d5009ba3ffee9b40b15cae1305bb2480d80f193814f2898260",
+  "manifest_verified": true,
+  "metrics": {
+    "bitwise_equal_outputs": true,
+    "finite_outputs": true,
+    "fresh_instance_processor_preserved": true,
+    "not_quality_evaluation": true,
+    "recipient_feature_spec_unchanged": true
+  },
+  "observed_exit_code": 0,
+  "output_sha256": {
+    "config.json": "532028884d6f5ec05cefd46b4153ae3cb6ed20686c3b321ffdcf05bc15187c0a",
+    "diagnostics.json": "24d3bf2ac948e37d4d5b782d6e4d37cccc9c41064877e27fb46f995c3128b979",
+    "metrics.json": "68b358ec3a850e377de149ed76414125f833f5f012386b19071261b5332ddb17",
+    "population.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "predictions.json": "365cb3721ca4982cbb6c3aa42fe84224ad3797b9019df5f85722d0548244d60a",
+    "stderr.log": "780db32a08b75842649ac5c6a1faaa0b478a0cf59a60827631637577a1a3a851",
+    "stdout.log": "185e24ebaa95ca618239c0d3ed5b917d5c5be700992f7eff497ce209cb6815e0"
+  },
+  "recorded_utc": "2026-09-30T08:22:36.811764+00:00",
+  "run_id": "languagebind-sharing-smoke-20260930T082158669019",
+  "run_sha256": "76e116245acbdf292f4aa2fd4be387af43a0adcf823f6b8d78db4d4c22899cbb",
+  "scope": "Seeded synthetic fresh/shared equality; no task accuracy or deployment latency claim",
+  "source_archive_verified": true,
+  "status": "completed"
+}

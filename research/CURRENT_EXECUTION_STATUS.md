@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T08:04:22.284504+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T08:25:33.342535+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -93,67 +93,69 @@ Review: results/processed/languagebind-gpu-smoke-review-20260930.json.
 Synthetic compatibility is not task quality; no downloads or installations.
 The initial guard-only abort and correction are recorded in the launch receipt.
 
-LanguageBind task confirmation is RUNNING in tool session 52485:
-matrix-llp-confirmation-20260930T074548528123, worker PID 10592,
-launcher PID 276, wrapper PID 2624. First clean clip logged; 339 unique sources,
-two methods, three cells. Protocol trials/cells/population and input/source
-hashes pass. No task quality has been reviewed.
-Log: results/logs/languagebind-confirmation-20260930.log.
-Launch receipt: results/processed/languagebind-confirmation-20260930-launch.json.
-Startup audit: results/processed/languagebind-confirmation-progress-20260930-start.json.
-Continue this worker; do not launch the command a second time.
+LanguageBind confirmation was safely resumed after an observed compatibility
+failure. The original run matrix-llp-confirmation-20260930T074548528123
+failed with missing audio_transform after the complete 339-clip clean cell.
+Session 52485 exited 1; its failure, logs, source snapshot and manifest remain
+preserved. Four trial files, two encoded files, 339 original segment digests
+and 5,433 interval references (5,772 distinct caches) pass.
+Intervals have current identity/finite-payload checks, not original writer hashes.
+Review: results/processed/languagebind-sharing-failure-review-20260930.json.
+
+Protocol deviation: a schema-inspection output inadvertently exposed the two
+clean aggregate metric rows before the three-cell quality gate. This is recorded
+explicitly; no efficacy decision, tuning, scope or reporting change follows.
+The original two-arm protocol and seven-stage diagnostic rules predate exposure.
+Do not claim that no partial quality was seen. No corrupted-cell quality has
+been inspected; complete-block review is still required.
+
+The real-GPU sharing smoke languagebind-sharing-smoke-20260930T082158669019
+completed with exit 0 (session 90877 closed). Fresh/shared image and video
+arrays are bitwise equal and finite, checkpoint loading is exact, fresh
+instance processing and recipient feature identities are unchanged.
+Review: results/processed/languagebind-sharing-gpu-smoke-review-20260930.json.
+Strict resume preflight passes 339 clips / two methods / three cells / one
+reused cell. Original predictive sources and resume checks remain unchanged.
+Evidence: results/processed/languagebind-resume-preflight-20260930.json.
+
+CURRENT LIVE RUN: matrix-llp-confirmation-20260930T082344905904,
+tool session 39201, actual encoder PID 15996, venv launcher PID 22412.
+The first noise0dB clip has logged. Continue this worker; do not launch a
+second encoder or duplicate its command.
+Log: results/logs/languagebind-confirmation-resume-20260930.log.
+Receipt: results/processed/languagebind-confirmation-resume-20260930-launch.json.
+All four inherited trial files, progress/metric index and 339 feature records
+are byte-identical to the failed parent:
+results/processed/languagebind-resume-copy-review-20260930.json.
+The failed parent's two encoded files stay there; they are not claimed as
+newly encoded successor files.
 
 Exact launched command:
 
-    .venv/Scripts/python.exe -m research.evaluate_matrix --component-freeze configs/frozen/components.json --dataset LLP --split confirmation --population configs/llp_confirmation_annotation_valid.json --condition-scope representative --backbone language_bind --groups A0-segment A1
+    .venv/Scripts/python.exe -m research.languagebind_matrix --component-freeze configs/frozen/components.json --dataset LLP --split confirmation --population configs/llp_confirmation_annotation_valid.json --condition-scope representative --backbone language_bind --groups A0-segment A1 --resume-from matrix-llp-confirmation-20260930T074548528123
 
-A prospective condition-sharing bug was confirmed on CPU while clean runs:
-the matrix shares LanguageBind model/text tensors but omits audio_transform.
-The fresh clean receiver is unaffected; later reused receivers are expected to
-raise AttributeError. No actual terminal failure has yet been observed.
-Keep the current atomic clean cell running; do not launch another encoder.
-Five CPU regression tests pass with actual preprocessing and a stub network.
+Engineering amendment: configs/languagebind_sharing_compatibility_20260930.json.
+Do not rerun either GPU compatibility smoke or the completed clean cell.
 
-The explicit compatibility launcher and real-GPU sharing smoke are prepared.
-All original protocol input hashes, feature keys and strict resume sources
-remain unchanged. Engineering amendment (read before recovery):
-configs/languagebind_sharing_compatibility_20260930.json.
+After this successor completes, verify terminal/manifest/source/child/cache
+identities, inherited bytes and receipt/log. Only then run:
 
-After an ACTUAL terminal failure, first preserve/verify completed cells and the
-manifest, and confirm the exception. Then, with no encoder worker running:
+    .venv/Scripts/python.exe -m research.report_matrix --run-id matrix-llp-confirmation-20260930T082344905904
+    .venv/Scripts/python.exe -m research.report_primary_evidence --reports results/processed/evaluation/matrix-llp-confirmation-20260930T082344905904.json --output-name primary-evidence-languagebind-20260930
 
-    .venv/Scripts/python.exe -m research.languagebind_sharing_smoke
+Bind the unchanged seven-stage saved-output protocol in
+configs/languagebind_failure_audit_20260930.json to this complete run, execute,
+verify reconstruction and inspect figures. Readiness:
+results/processed/languagebind-reporting-readiness-20260930.json.
+The centered one-column bootstrap interval remains primary; do not replace it
+with a favorable secondary interval. Method subset selection after CLIP+CLAP
+and repeated confirmation-source limitations must remain explicit.
 
-This GPU check is currently UNRUN. Require exact fresh/shared arrays, then
-run the amendment's strict_resume_check_command (--check-only). Resume through
-research.languagebind_matrix with the same arguments and --resume-from
-matrix-llp-confirmation-20260930T074548528123, only after those gates pass.
-Do not weaken source checks, modify the original protocol, or re-encode clean.
-If terminal behavior differs from this expectation, inspect it before acting.
-The original source implementation is not patched while its worker runs.
+Then run the already preflighted frozen mechanism protocol; no encoder overlap.
+Expired process handles require manifest/process inspection and strict resume,
+never a fresh full rerun. Deadline and P0 priorities are unchanged.
+A1 remains unproven. No completed AVE or LLP experiment is rerun.
 
-When the complete matrix finishes, verify terminal/manifest/child/cache identities
-and the final launch receipt, then generate its existing report:
-
-    .venv/Scripts/python.exe -m research.report_matrix --run-id matrix-llp-confirmation-20260930T074548528123
-
-Review the declared A1-minus-A0 primary family mean and all secondary results,
-with selection-after-CLIP evidence disclosed. The one-column centered bootstrap
-interval is primary; do not choose the more favorable secondary interval.
-Generate the seven-stage saved-prediction diagnostics from
-configs/languagebind_failure_audit_20260930.json, rebinding only its completed
-run placeholder after the terminal gate. The formatter supports this declared
-two-arm contrast and discloses selection scope; five focused tests pass.
-Readiness: results/processed/languagebind-reporting-readiness-20260930.json.
-Actual diagnostic/report execution is pending; no partial quality was viewed.
-Preserve negative findings and keep all settings fixed. Then run the already preflighted frozen mechanism
-protocol; no encoder overlap. Expired process handles require manifest/process
-inspection and strict resume, never a fresh full rerun.
-
-Use configs/languagebind_confirmation_protocol_20260930.json and verify its
-input hashes. One encoder workload; the complete three-cell quality gate applies.
-Scope was chosen after CLIP+CLAP review and before LanguageBind accuracy.
-A1 remains unproven. No rerun of completed AVE or LLP cells.
 A manuscript/source audit reconciles completed-task wording and separates task
 support, structural properties, repeated-source inference and pending evidence.
 Frozen A2/A3/A5 thresholds lie inside the outer safety clip, so its removal is
@@ -571,7 +573,7 @@ job. Evidence: results/processed/ablation-cache-coverage-probe-20260930.json.
 
 ## Remaining P0 work
 
-1. Representative LanguageBind GPU compatibility/confirmation, timeboxed.
+1. Finish active representative LanguageBind confirmation, full integrity/report/failure review; compatibility and clean reuse gates passed.
 2. Frozen 339-clip mechanism and required annotation-eligible ablations.
 3. Historical A0-release/A0-fixed test reproduction and discrepancy report.
 4. Final statistics, remaining transfer failure cases, hypothesis assessment, thesis/report,
