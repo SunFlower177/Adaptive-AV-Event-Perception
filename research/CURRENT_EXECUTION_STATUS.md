@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T05:33:14.416174+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T05:56:15.215900+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -49,8 +49,27 @@ Resume preflight: 32 groups / 320 clips / seven copied streams.
 No partial quality review or completed-stream re-encoding occurred.
 Bounded atomic-write retry and recovery tests pass; full suite:146 tests.
 Review: results/processed/continuous-checkpoint-recovery-review-20260930.json.
-Next: launch configs/continuous_confirmation_resume_queue_20260930.json with
-source/input guards and exclusive latency execution. Do not restart the old queue.
+The guarded successor queue is running in tool session 44393:
+results/processed/queues/queue-20260930T054840150733.json.
+Verified at 2026-09-30T05:56:15.215900+00:00: 4/8 stages complete.
+Queue worker PID 4408 (launcher 3296).
+Current run continuous-evaluation-20260930T055506255083, worker PID 4444,
+profile staged_noise_blur, order forward,
+realization seed 37.
+The resumed first run completed; its initial seven streams were copied.
+Do not poll the earlier first-run PID 5924 as a live worker.
+Log: results/logs/continuous-confirmation-resume-queue-20260930.log;
+stage logs: results/logs/queue-20260930T054840150733-N.log.
+Inspect existing journal/worker state before any launch; never start either
+queue again blindly. Keep other experiments idle during latency measurement.
+No partial confirmation quality has been reviewed.
+After eight successful stages, verify terminal outputs and copied-stream/timing
+identity, then run research.report_continuous --runs with all eight stage run IDs
+(without --allow-partial), review/QA the complete report, and commit evidence.
+Then run the required six stream controls on saved prefix observations using
+research.stream_ablations with configs/ablation_annotation_valid_protocol.json,
+followed by research.report_stream_ablations for the eight resulting runs.
+Continue other P0 tasks below. The goal remains ACTIVE and incomplete.
 
 All 21 inherited cells (231 trial-cell results), 462 copied trial files,
 19,887 feature records and progress/metric index bytes match the interrupted
