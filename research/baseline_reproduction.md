@@ -737,3 +737,27 @@ This proves fresh package reconstruction on this host; source relocation,
 archive restoration and cross-hardware GPU/timing replication are separate.
 The isolated verification environment is excluded from the final archive,
 whose environment will be recreated from the pinned lock.
+
+
+## 30 September: frozen mechanism complete and reviewed
+
+mechanism-confirmation-20260930T094714994684 completed with exit 0.
+All 339 trajectory files and 1,017 feature records pass; 339 clean records match
+the parent. All 6,330 effect rows reconcile with saved arrays; two PNGs checked
+and two PDFs saved. Global integrity: 109 terminal records/12,147 child files,
+zero errors/unmanifested runs; 66 legacy hash limitations remain.
+
+Original binary-history injections cause persistent threshold displacement
+and small average suffix-F1 losses under this controlled protocol. Bounded
+state reduces raw-burst drift. Its binary-history immunity is structural;
+static has no such state either. All four static-minus-bounded conditional
+suffix-F1 intervals include zero with positive static point estimates. No
+incremental adaptation benefit, equivalence or full-detector promotion follows.
+Candidate-conditional diagnostic accuracy and pointwise uncertainty must remain
+separate from the main task. Frozen scalars and protocol are unchanged.
+
+Review: results/processed/frozen-mechanism-review-20260930.json.
+Full interpretation/figures are in final_report.md and thesis_experiments.md.
+The next P0 encoder task is the registered A2 ablation, then historical
+A0-release/A0-fixed test reproduction and final reporting/archive. No extra
+A3, wider LanguageBind, OV-AVEBench or calibration experiment is triggered.

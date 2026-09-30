@@ -1,0 +1,277 @@
+{
+  "artifacts_sha256": {
+    "results/figures/mechanism/mechanism-confirmation-20260930T094714994684-accuracy.pdf": "80122b8fe22a5f5075d37d23284abb9cad223780b228ee06e5519a14dfad2d9c",
+    "results/figures/mechanism/mechanism-confirmation-20260930T094714994684-accuracy.png": "0c3610aa28bb161e810c8eeae9a8c9e4359d741ac04582b7e8cf671fba88ac1c",
+    "results/figures/mechanism/mechanism-confirmation-20260930T094714994684-state.pdf": "3afa6bcd71bbe18c7a5be18b6ecf385cd245a16a61a6710282c6d89f45ad1986",
+    "results/figures/mechanism/mechanism-confirmation-20260930T094714994684-state.png": "1c2d53315d619f11f30c8c01e550bb53dcbb22bf246bc2201895308015e75148",
+    "results/processed/mechanism/mechanism-confirmation-20260930T094714994684-cache-catalog.json": "b97f1969a19d43e273364fdcd4aaa1df499355175a37400317094d065801c4af",
+    "results/processed/mechanism/mechanism-confirmation-20260930T094714994684-figures.json": "969bdf753cd96ac8ccd13ed10c550810afc5919a54561d439ee28f6ec2769ddf",
+    "results/processed/mechanism/mechanism-confirmation-20260930T094714994684-integrity.json": "823d6ea704f0d3df70ddac30ea40b12aadc11e903636478bc8e63fad6b70e763",
+    "results/processed/mechanism/mechanism-confirmation-20260930T094714994684-summary.json": "484e6d8084043bb97af3478b8b4a8c757aa72f89e4b7defef73a7ac0cde9c836",
+    "results/tables/mechanism-confirmation-20260930T094714994684-paired.csv": "787cd676f304c7ef63ecf71e2a25e7dee38b862e6431f7bd9ddf5a00b92d37cb",
+    "results/tables/mechanism-confirmation-20260930T094714994684-per-clip.csv": "0048f7b336a3601976d409da31b882c5e8a48758487e89affd5afd9eda67fe51",
+    "results/tables/mechanism-confirmation-20260930T094714994684-summary.csv": "452c3bf755f4738cc85c078b65cbdc6dcf6c9720ef784725713d832901ddf430"
+  },
+  "counts": [
+    {
+      "censored_clips": 7,
+      "changed_clips": 8,
+      "clips": 339,
+      "condition": "blur_severe",
+      "future_changed_bins": 8,
+      "future_fn_delta": 0,
+      "future_fp_delta": -4,
+      "rule": "bounded"
+    },
+    {
+      "censored_clips": 337,
+      "changed_clips": 119,
+      "clips": 339,
+      "condition": "blur_severe",
+      "future_changed_bins": 162,
+      "future_fn_delta": 2,
+      "future_fp_delta": -152,
+      "rule": "oracle_clean_history"
+    },
+    {
+      "censored_clips": 337,
+      "changed_clips": 165,
+      "clips": 339,
+      "condition": "blur_severe",
+      "future_changed_bins": 286,
+      "future_fn_delta": -2,
+      "future_fp_delta": -14,
+      "rule": "original"
+    },
+    {
+      "censored_clips": 337,
+      "changed_clips": 149,
+      "clips": 339,
+      "condition": "blur_severe",
+      "future_changed_bins": 249,
+      "future_fn_delta": 0,
+      "future_fp_delta": -33,
+      "rule": "safeguarded_bbse"
+    },
+    {
+      "censored_clips": 0,
+      "changed_clips": 0,
+      "clips": 339,
+      "condition": "blur_severe",
+      "future_changed_bins": 0,
+      "future_fn_delta": 0,
+      "future_fp_delta": 0,
+      "rule": "static"
+    },
+    {
+      "censored_clips": 0,
+      "changed_clips": 0,
+      "clips": 249,
+      "condition": "false_negative_history",
+      "future_changed_bins": 0,
+      "future_fn_delta": 0,
+      "future_fp_delta": 0,
+      "rule": "bounded"
+    },
+    {
+      "censored_clips": 0,
+      "changed_clips": 0,
+      "clips": 249,
+      "condition": "false_negative_history",
+      "future_changed_bins": 0,
+      "future_fn_delta": 0,
+      "future_fp_delta": 0,
+      "rule": "oracle_clean_history"
+    },
+    {
+      "censored_clips": 249,
+      "changed_clips": 95,
+      "clips": 249,
+      "condition": "false_negative_history",
+      "future_changed_bins": 138,
+      "future_fn_delta": -4,
+      "future_fp_delta": 126,
+      "rule": "original"
+    },
+    {
+      "censored_clips": 248,
+      "changed_clips": 85,
+      "clips": 249,
+      "condition": "false_negative_history",
+      "future_changed_bins": 113,
+      "future_fn_delta": -2,
+      "future_fp_delta": 103,
+      "rule": "safeguarded_bbse"
+    },
+    {
+      "censored_clips": 0,
+      "changed_clips": 0,
+      "clips": 249,
+      "condition": "false_negative_history",
+      "future_changed_bins": 0,
+      "future_fn_delta": 0,
+      "future_fp_delta": 0,
+      "rule": "static"
+    },
+    {
+      "censored_clips": 0,
+      "changed_clips": 0,
+      "clips": 339,
+      "condition": "false_positive_history",
+      "future_changed_bins": 0,
+      "future_fn_delta": 0,
+      "future_fp_delta": 0,
+      "rule": "bounded"
+    },
+    {
+      "censored_clips": 0,
+      "changed_clips": 0,
+      "clips": 339,
+      "condition": "false_positive_history",
+      "future_changed_bins": 0,
+      "future_fn_delta": 0,
+      "future_fp_delta": 0,
+      "rule": "oracle_clean_history"
+    },
+    {
+      "censored_clips": 339,
+      "changed_clips": 168,
+      "clips": 339,
+      "condition": "false_positive_history",
+      "future_changed_bins": 268,
+      "future_fn_delta": -5,
+      "future_fp_delta": 99,
+      "rule": "original"
+    },
+    {
+      "censored_clips": 337,
+      "changed_clips": 149,
+      "clips": 339,
+      "condition": "false_positive_history",
+      "future_changed_bins": 223,
+      "future_fn_delta": -5,
+      "future_fp_delta": 76,
+      "rule": "safeguarded_bbse"
+    },
+    {
+      "censored_clips": 0,
+      "changed_clips": 0,
+      "clips": 339,
+      "condition": "false_positive_history",
+      "future_changed_bins": 0,
+      "future_fn_delta": 0,
+      "future_fp_delta": 0,
+      "rule": "static"
+    },
+    {
+      "censored_clips": 5,
+      "changed_clips": 4,
+      "clips": 339,
+      "condition": "noise_0db",
+      "future_changed_bins": 4,
+      "future_fn_delta": 0,
+      "future_fp_delta": 0,
+      "rule": "bounded"
+    },
+    {
+      "censored_clips": 219,
+      "changed_clips": 25,
+      "clips": 339,
+      "condition": "noise_0db",
+      "future_changed_bins": 29,
+      "future_fn_delta": 0,
+      "future_fp_delta": 1,
+      "rule": "oracle_clean_history"
+    },
+    {
+      "censored_clips": 287,
+      "changed_clips": 90,
+      "clips": 339,
+      "condition": "noise_0db",
+      "future_changed_bins": 134,
+      "future_fn_delta": 0,
+      "future_fp_delta": 14,
+      "rule": "original"
+    },
+    {
+      "censored_clips": 283,
+      "changed_clips": 71,
+      "clips": 339,
+      "condition": "noise_0db",
+      "future_changed_bins": 103,
+      "future_fn_delta": 1,
+      "future_fp_delta": 14,
+      "rule": "safeguarded_bbse"
+    },
+    {
+      "censored_clips": 0,
+      "changed_clips": 0,
+      "clips": 339,
+      "condition": "noise_0db",
+      "future_changed_bins": 0,
+      "future_fn_delta": 0,
+      "future_fp_delta": 0,
+      "rule": "static"
+    }
+  ],
+  "decisions": [
+    "Original binary-history intervention causes persistent threshold displacement and a small average suffix-F1 loss in this controlled diagnostic.",
+    "Bounded state has lower raw-burst residual drift, but binary-history immunity is structural because the intervention has no target.",
+    "Static-minus-bounded suffix-accuracy intervals include zero in every condition, with positive static point estimates. No incremental adaptation benefit or equivalence established.",
+    "Clean-history oracle replaces counts/confusion/n but retains its own threshold, so raw-burst residual drift is not a broken full-state reset.",
+    "Do not overturn complete-detector negative/unresolved results or launch an extra A3 ablation. Proceed with predeclared A2 ablation."
+  ],
+  "injection_already_equal_to_forced_label": [
+    {
+      "clips": 0,
+      "condition": "false_negative_history",
+      "rule": "original",
+      "scope": "Output-label no-op; any confidence weighting is a separate issue"
+    },
+    {
+      "clips": 0,
+      "condition": "false_negative_history",
+      "rule": "safeguarded_bbse",
+      "scope": "Output-label no-op; any confidence weighting is a separate issue"
+    },
+    {
+      "clips": 0,
+      "condition": "false_positive_history",
+      "rule": "original",
+      "scope": "Output-label no-op; any confidence weighting is a separate issue"
+    },
+    {
+      "clips": 0,
+      "condition": "false_positive_history",
+      "rule": "safeguarded_bbse",
+      "scope": "Output-label no-op; any confidence weighting is a separate issue"
+    }
+  ],
+  "limits": [
+    "Fixed candidates selected from clean global inputs, no verifier, candidate-conditional F1/recall.",
+    "339 unique confirmation sources reused from prior protocols;249 eligible FN interventions and90 exclusions.",
+    "All intervals pointwise;2000 paired-video resamples seed42;one raw realization per clip;no multiplicity claim.",
+    "Restored raw suffix must contain at least3 observed bins; recovery is earliest equality/tolerance sustained to observed end and may have fewer than3 post-recovery bins. It differs from the continuous protocol.",
+    "Finite-horizon censoring is not assigned an observed recovery time, and recovered outputs need not be correct."
+  ],
+  "logs_sha256": {
+    "results\\logs\\frozen-mechanism-confirmation-20260930.log": "00313552fe6de71a5fa97584858df9f9684cc788f37dd64acbe042d59fb4ebb2",
+    "results\\logs\\frozen-mechanism-figures-20260930.log": "306ad8bdef125fde1a7f7c0593deb0e7cec45f9dc4d54a1ad29783a87d591ca4",
+    "results\\logs\\frozen-mechanism-integrity-20260930.log": "920a4ac8a4445cd9be07239cea6d340dcbfe57a6c6862a09c581558f02fe7b44",
+    "results\\logs\\frozen-mechanism-report-20260930.log": "ddd886a70d3cf4414b6284aa006f3acdc7aef4e5220c84a1378c7358263bebba"
+  },
+  "pdfs_saved": [
+    "results/figures/mechanism/mechanism-confirmation-20260930T094714994684-state.pdf",
+    "results/figures/mechanism/mechanism-confirmation-20260930T094714994684-accuracy.pdf"
+  ],
+  "pngs_visually_checked": [
+    "results/figures/mechanism/mechanism-confirmation-20260930T094714994684-state.png",
+    "results/figures/mechanism/mechanism-confirmation-20260930T094714994684-accuracy.png"
+  ],
+  "recorded_utc": "2026-09-30T10:16:44.159696+00:00",
+  "run_id": "mechanism-confirmation-20260930T094714994684",
+  "status": "reviewed",
+  "summary_means_reconciled": true,
+  "unchanged_report_and_plot_sources": true,
+  "value_records_reconciled_from_saved_trajectories": 6330
+}

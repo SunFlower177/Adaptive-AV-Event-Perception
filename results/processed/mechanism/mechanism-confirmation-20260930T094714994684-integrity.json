@@ -1,0 +1,22 @@
+{
+  "aggregate_effect_rows_equal_child_outputs": true,
+  "all_source_population_protocol_scalars_unchanged": true,
+  "audit_source_sha256": "71eaa9b153943b64146c7ca8e2e846a088602e32e86cc179f72ce2b137a2c944",
+  "cache_catalog": "results/processed/mechanism/mechanism-confirmation-20260930T094714994684-cache-catalog.json",
+  "cache_catalog_sha256": "b97f1969a19d43e273364fdcd4aaa1df499355175a37400317094d065801c4af",
+  "child_files_verified": 339,
+  "clean_feature_records_identical_to_parent": 339,
+  "clips": 339,
+  "distinct_cache_files": 1017,
+  "feature_records_original_hash_and_payload_verified": 1017,
+  "global_integrity_sha256": "e363ab5c39dd22dc8a9802ec820292bf3b91458dea5a2ab6c1682ff168643733",
+  "protocol_sha256": "7637749fa5b7ef2c3a939b7d1ba3d962d6313171d65bba1bb731a482f4eae348",
+  "quality_values_displayed": false,
+  "recorded_utc": "2026-09-30T10:12:23.235940+00:00",
+  "run_id": "mechanism-confirmation-20260930T094714994684",
+  "run_sha256": "9c9367f304620c073e4f0efd1d3f11d888441a0ca2923dde28db36984435098b",
+  "scope": "Controlled joint threshold trajectories with fixed candidates from clean global inputs and no verifier; not deployment task performance.",
+  "source_archive_sha256": "689ae7c50a9241e3ceea25e45745067a76631ac402b87dcb420e5ecb532a50f9",
+  "status": "passed",
+  "unique_sources": 339
+}

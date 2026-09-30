@@ -8,13 +8,16 @@
     "--protocol",
     "configs/mechanism_confirmation_annotation_valid_protocol.json"
   ],
+  "exit_code": 0,
+  "finished_utc": "2026-09-30T10:09:38.531825+00:00",
   "languagebind_review_sha256": "7cf68f5ff6cab2157f5778f064fa8bf2701a88743724f7360011008684253a65",
   "log": "results/logs/frozen-mechanism-confirmation-20260930.log",
+  "log_sha256": "00313552fe6de71a5fa97584858df9f9684cc788f37dd64acbe042d59fb4ebb2",
   "preflight_sha256": "5c9348068b33934e113e0c066f671035dfdbef84984025cbaf589c36266e53bd",
   "protocol_sha256": "7637749fa5b7ef2c3a939b7d1ba3d962d6313171d65bba1bb731a482f4eae348",
   "scope": "Frozen339sources; five threshold rules; FP/FN history and two raw bursts; full review after terminal gate; no scalar change",
   "source_commit": "67c74b64dd70c2861c7022ff38268773f2fab4c0",
   "started_utc": "2026-09-30T09:47:08.488419+00:00",
-  "status": "running",
+  "status": "completed",
   "worker_pid": 3280
 }

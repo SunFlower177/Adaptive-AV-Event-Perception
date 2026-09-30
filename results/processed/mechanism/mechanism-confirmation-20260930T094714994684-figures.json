@@ -1,0 +1,484 @@
+{
+  "generator_sha256": "81af8799c6840c8ded8db3a9fd431985476c8ac8e65d21b6319f634d25cc9c1e",
+  "limits": [
+    "Pointwise paired video bootstrap intervals; single fixed corruption realization",
+    "Clean accuracy/recall are candidate-conditional and condition-specific eligible populations",
+    "Static/bounded immunity to binary-history injection is structural, not empirical robustness",
+    "Zero drift alone does not establish useful adaptation; compare static suffix accuracy",
+    "Censored recovery is not assigned a finite observed recovery time"
+  ],
+  "new_inference": false,
+  "new_intervals": false,
+  "outputs": [
+    {
+      "path": "results/figures/mechanism/mechanism-confirmation-20260930T094714994684-state.png",
+      "sha256": "1c2d53315d619f11f30c8c01e550bb53dcbb22bf246bc2201895308015e75148"
+    },
+    {
+      "path": "results/figures/mechanism/mechanism-confirmation-20260930T094714994684-state.pdf",
+      "sha256": "3afa6bcd71bbe18c7a5be18b6ecf385cd245a16a61a6710282c6d89f45ad1986"
+    },
+    {
+      "path": "results/figures/mechanism/mechanism-confirmation-20260930T094714994684-accuracy.png",
+      "sha256": "0c3610aa28bb161e810c8eeae9a8c9e4359d741ac04582b7e8cf671fba88ac1c"
+    },
+    {
+      "path": "results/figures/mechanism/mechanism-confirmation-20260930T094714994684-accuracy.pdf",
+      "sha256": "80122b8fe22a5f5075d37d23284abb9cad223780b228ee06e5519a14dfad2d9c"
+    }
+  ],
+  "panels": [
+    {
+      "condition": "false_positive_history",
+      "figure": "state",
+      "metric": "future_decision_changes",
+      "n_clips": 339,
+      "rules": [
+        "original",
+        "safeguarded_bbse",
+        "oracle_clean_history",
+        "bounded",
+        "static"
+      ],
+      "unscaled_values": [
+        0.7905604719764012,
+        0.6578171091445427,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "false_positive_history",
+      "figure": "state",
+      "metric": "threshold_displacement_auc",
+      "n_clips": 339,
+      "rules": [
+        "original",
+        "safeguarded_bbse",
+        "oracle_clean_history",
+        "bounded",
+        "static"
+      ],
+      "unscaled_values": [
+        0.2006885764114701,
+        0.17530726277861905,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "false_positive_history",
+      "figure": "state",
+      "metric": "recovery_censored",
+      "n_clips": 339,
+      "rules": [
+        "original",
+        "safeguarded_bbse",
+        "oracle_clean_history",
+        "bounded",
+        "static"
+      ],
+      "unscaled_values": [
+        1.0,
+        0.9941002949852508,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "false_negative_history",
+      "figure": "state",
+      "metric": "future_decision_changes",
+      "n_clips": 249,
+      "rules": [
+        "original",
+        "safeguarded_bbse",
+        "oracle_clean_history",
+        "bounded",
+        "static"
+      ],
+      "unscaled_values": [
+        0.5542168674698795,
+        0.4538152610441767,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "false_negative_history",
+      "figure": "state",
+      "metric": "threshold_displacement_auc",
+      "n_clips": 249,
+      "rules": [
+        "original",
+        "safeguarded_bbse",
+        "oracle_clean_history",
+        "bounded",
+        "static"
+      ],
+      "unscaled_values": [
+        0.15436764901300937,
+        0.11868729678196242,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "false_negative_history",
+      "figure": "state",
+      "metric": "recovery_censored",
+      "n_clips": 249,
+      "rules": [
+        "original",
+        "safeguarded_bbse",
+        "oracle_clean_history",
+        "bounded",
+        "static"
+      ],
+      "unscaled_values": [
+        1.0,
+        0.9959839357429718,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "condition": "noise_0db",
+      "figure": "state",
+      "metric": "future_decision_changes",
+      "n_clips": 339,
+      "rules": [
+        "original",
+        "safeguarded_bbse",
+        "oracle_clean_history",
+        "bounded",
+        "static"
+      ],
+      "unscaled_values": [
+        0.3952802359882006,
+        0.30383480825958703,
+        0.0855457227138643,
+        0.011799410029498525,
+        0.0
+      ]
+    },
+    {
+      "condition": "noise_0db",
+      "figure": "state",
+      "metric": "threshold_displacement_auc",
+      "n_clips": 339,
+      "rules": [
+        "original",
+        "safeguarded_bbse",
+        "oracle_clean_history",
+        "bounded",
+        "static"
+      ],
+      "unscaled_values": [
+        0.039290141804482814,
+        0.03429127180901594,
+        0.007642226741901745,
+        0.003758044016243113,
+        0.0
+      ]
+    },
+    {
+      "condition": "noise_0db",
+      "figure": "state",
+      "metric": "recovery_censored",
+      "n_clips": 339,
+      "rules": [
+        "original",
+        "safeguarded_bbse",
+        "oracle_clean_history",
+        "bounded",
+        "static"
+      ],
+      "unscaled_values": [
+        0.8466076696165191,
+        0.8348082595870207,
+        0.6460176991150443,
+        0.014749262536873156,
+        0.0
+      ]
+    },
+    {
+      "condition": "blur_severe",
+      "figure": "state",
+      "metric": "future_decision_changes",
+      "n_clips": 339,
+      "rules": [
+        "original",
+        "safeguarded_bbse",
+        "oracle_clean_history",
+        "bounded",
+        "static"
+      ],
+      "unscaled_values": [
+        0.8436578171091446,
+        0.7345132743362832,
+        0.4778761061946903,
+        0.02359882005899705,
+        0.0
+      ]
+    },
+    {
+      "condition": "blur_severe",
+      "figure": "state",
+      "metric": "threshold_displacement_auc",
+      "n_clips": 339,
+      "rules": [
+        "original",
+        "safeguarded_bbse",
+        "oracle_clean_history",
+        "bounded",
+        "static"
+      ],
+      "unscaled_values": [
+        0.08781905215259733,
+        0.07420917294295563,
+        0.0476092301585924,
+        0.01092677962904897,
+        0.0
+      ]
+    },
+    {
+      "condition": "blur_severe",
+      "figure": "state",
+      "metric": "recovery_censored",
+      "n_clips": 339,
+      "rules": [
+        "original",
+        "safeguarded_bbse",
+        "oracle_clean_history",
+        "bounded",
+        "static"
+      ],
+      "unscaled_values": [
+        0.9941002949852508,
+        0.9941002949852508,
+        0.9941002949852508,
+        0.02064896755162242,
+        0.0
+      ]
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "bounded",
+      "ci95_high": 4.193074259393873,
+      "ci95_low": 3.286298427620191,
+      "condition": "false_positive_history",
+      "figure": "accuracy",
+      "mean_difference": 3.740174146692945,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 339,
+      "reference": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "static",
+      "ci95_high": 0.06549169902093892,
+      "ci95_low": -0.02659121645515166,
+      "condition": "false_positive_history",
+      "figure": "accuracy",
+      "mean_difference": 0.022031443653609616,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 339,
+      "reference": "bounded",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "safeguarded_bbse",
+      "ci95_high": 0.5612080399121014,
+      "ci95_low": 0.4085295820642333,
+      "condition": "false_positive_history",
+      "figure": "accuracy",
+      "mean_difference": 0.4855635552191688,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 339,
+      "reference": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "oracle_clean_history",
+      "ci95_high": 0.24907266717458126,
+      "ci95_low": 0.02184197387578536,
+      "condition": "false_positive_history",
+      "figure": "accuracy",
+      "mean_difference": 0.13477059413536785,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 339,
+      "reference": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "bounded",
+      "ci95_high": 5.525039455218255,
+      "ci95_low": 4.364481416172716,
+      "condition": "false_negative_history",
+      "figure": "accuracy",
+      "mean_difference": 4.956319353115027,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 249,
+      "reference": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "static",
+      "ci95_high": 0.09353490148400398,
+      "ci95_low": -0.02888653619267969,
+      "condition": "false_negative_history",
+      "figure": "accuracy",
+      "mean_difference": 0.03627685881758762,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 249,
+      "reference": "bounded",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "safeguarded_bbse",
+      "ci95_high": 0.6884463076139339,
+      "ci95_low": 0.46646045525134233,
+      "condition": "false_negative_history",
+      "figure": "accuracy",
+      "mean_difference": 0.5761180357661203,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 249,
+      "reference": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "oracle_clean_history",
+      "ci95_high": 0.3744451289121437,
+      "ci95_low": 0.1939413877741856,
+      "condition": "false_negative_history",
+      "figure": "accuracy",
+      "mean_difference": 0.2839626483369781,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 249,
+      "reference": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "bounded",
+      "ci95_high": 4.634518916367643,
+      "ci95_low": 3.3852229460099688,
+      "condition": "noise_0db",
+      "figure": "accuracy",
+      "mean_difference": 3.999523431057195,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 339,
+      "reference": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "static",
+      "ci95_high": 0.07862008306616967,
+      "ci95_low": -0.017300942859311358,
+      "condition": "noise_0db",
+      "figure": "accuracy",
+      "mean_difference": 0.029802272296706362,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 339,
+      "reference": "bounded",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "safeguarded_bbse",
+      "ci95_high": 0.7486425735564158,
+      "ci95_low": 0.4863282569567992,
+      "condition": "noise_0db",
+      "figure": "accuracy",
+      "mean_difference": 0.6142839636146392,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 339,
+      "reference": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "oracle_clean_history",
+      "ci95_high": 0.15101481943989165,
+      "ci95_low": -0.04422069346984455,
+      "condition": "noise_0db",
+      "figure": "accuracy",
+      "mean_difference": 0.05017383660220913,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 339,
+      "reference": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "bounded",
+      "ci95_high": 4.474722656837538,
+      "ci95_low": 3.3057111639172057,
+      "condition": "blur_severe",
+      "figure": "accuracy",
+      "mean_difference": 3.8809581119979386,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 339,
+      "reference": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "static",
+      "ci95_high": 0.0685748362830613,
+      "ci95_low": -0.020487849779761876,
+      "condition": "blur_severe",
+      "figure": "accuracy",
+      "mean_difference": 0.024167266905254847,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 339,
+      "reference": "bounded",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "safeguarded_bbse",
+      "ci95_high": 0.7418891481844725,
+      "ci95_low": 0.48121458241856946,
+      "condition": "blur_severe",
+      "figure": "accuracy",
+      "mean_difference": 0.6063511188066444,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 339,
+      "reference": "original",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "oracle_clean_history",
+      "ci95_high": 0.4683878698476338,
+      "ci95_low": 0.13296187162173148,
+      "condition": "blur_severe",
+      "figure": "accuracy",
+      "mean_difference": 0.300051690302416,
+      "metric": "suffix_damaged_f1",
+      "n_pairs": 339,
+      "reference": "original",
+      "seed": 42
+    }
+  ],
+  "run_id": "mechanism-confirmation-20260930T094714994684",
+  "run_sha256": "9c9367f304620c073e4f0efd1d3f11d888441a0ca2923dde28db36984435098b",
+  "source_report": "results/processed/mechanism/mechanism-confirmation-20260930T094714994684-summary.json",
+  "source_report_sha256": "484e6d8084043bb97af3478b8b4a8c757aa72f89e4b7defef73a7ac0cde9c836"
+}

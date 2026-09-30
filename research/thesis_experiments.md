@@ -1,7 +1,7 @@
 # Experiments - thesis draft, updated 30 September 2026
 
 **Status.** LLP, raw streaming, AVE and LanguageBind task results are reviewed below.
-Frozen mechanism, required offline ablations and final synthesis
+Required offline ablations and final synthesis
 remain pending. Generate all numerical result tables from manifests
 and per-video metrics; do not insert selected favorable values manually.
 
@@ -14,7 +14,7 @@ representative LanguageBind comparison; the partial clean-row audit exposure is 
 | Research question | Current evidence | Defensible interpretation and open obligation |
 | --- | --- | --- |
 | Does A1 improve matched offline detection? | Its LLP confirmation/test, representative AVE and LanguageBind primary intervals include zero. On LLP test the uncalibrated squared-score proxy improves while the primary detection effect remains unresolved. | No established offline benefit and no equivalence claim. Score quality does not substitute for the complete detector outcome. The completed cross-backbone confirmation does not establish improvement; scalars remain unchanged. |
-| Does A2 provide useful adaptation? | Boundedness and conditional contraction follow from its recurrence. LLP test is worse than original and safeguarded feedback on the primary criterion; its static-threshold contrast is unresolved. AVE is unresolved. | A stability property is not a task-accuracy result. The frozen history/burst mechanism study and registered one-factor ablations are still required; preserve the matched static control and censoring. |
+| Does A2 provide useful adaptation? | Boundedness and conditional contraction follow from its recurrence. LLP test is worse than original and safeguarded feedback on the primary criterion; its static-threshold contrast is unresolved. AVE is unresolved. | A stability property is not a task-accuracy result. The frozen history/burst study supports reduced state sensitivity but does not establish incremental accuracy over static. Registered one-factor ablations remain required; preserve censoring. |
 | Does A3 justify combining the components? | The frozen LLP test contrast against development-selected A1 is negative. AVE does not establish improvement. | The selected combined configuration is not supported. This is a deployable-configuration comparison, not a pure fusion-factor effect, because A3's selected state scalars differ from A2's. The conditional extra A3 ablation is not triggered. |
 | Can causal prediction work on the declared streams? | Raw suffix tests and all 192 frozen prefix pairs pass within their tested scope. The raw continuous setting supports A5 over A4, whereas isolated-clip causal replay favors A4. | Support depends on the deployment setting. Rolling activation uses a supplied vocabulary; no new label names are discovered. Synthetic concatenations and prerecorded timing do not establish natural long-video or camera performance. |
 | Is bounded adaptation needed for the continuous gain? | A5's static-threshold control retains most of the gain; its pointwise contrast with A5 includes zero. Removing dynamic fusion has a small adverse staged contrast. | Prefer the simpler explanation unless stronger evidence emerges. Neither equivalence to static nor universal value of dynamic fusion follows. More joint events are missed under A5 despite fewer false positives. |
@@ -835,3 +835,84 @@ historical test reproduction remain required.
 [artifact integrity](../results/processed/languagebind-confirmation-integrity-20260930.json)
 index the source data. Five PNGs were checked and five PDFs saved. A margin-only
 figure correction preserved the original render/source and all numerical rows.
+
+
+## Frozen confirmation mechanism: state sensitivity and static control
+
+Run mechanism-confirmation-20260930T094714994684 completed 339 unique confirmation clips with frozen A2 scalars
+(alpha .45, anchor .65, eta .5, delta .1). Five rules use the same candidates
+selected from clean global inputs and no event verifier. This is a controlled
+joint threshold diagnostic, not deployment accuracy. Clean arrays are reused.
+False-positive history interventions are eligible in all 339 clips; false-negative
+interventions in 249, with 90 declared exclusions. The error is injected after
+the current emission; only subsequent outputs count. Neither original nor
+safeguarded history injection is a label-level no-op in this measured sample.
+
+| Intervention | Original future changed bins / clip | Bounded | Original threshold-displacement sum | Bounded |
+| --- | ---: | ---: | ---: | ---: |
+| FP history | 0.79056 | 0.00000 | 0.200689 | 0.000000 |
+| FN history | 0.55422 | 0.00000 | 0.154368 | 0.000000 |
+| Noise burst, 0 dB | 0.39528 | 0.01180 | 0.039290 | 0.003758 |
+| Severe blur burst | 0.84366 | 0.02360 | 0.087819 | 0.010927 |
+
+The original rule has persistent history sensitivity: all 339 FP-history and
+all 249 FN-history observations remain unrecovered at the observed end under
+the declared decision/threshold criterion. Mean subsequent conditional F1 changes
+are -0.13477 pp and -0.28396 pp respectively. The matched bounded-minus-original
+change intervals exclude zero pointwise for both history interventions.
+Bounded and static rules have no adaptive binary-history variable to perturb,
+so their zero response is structural; it is not an empirical robustness victory.
+
+Raw noise and blur are active in zero-based bins [2,4). All current and previous
+exogenous inputs match clean from bin 6 for noise (339 clips), and bin 5 for
+blur (338 clips; one already matches from bin 4). The matched suffix has at
+least three observed bins. Recovery then means equality of decisions and
+maximum threshold distance <=.001 sustained to the observed end; it need not
+contain three post-recovery bins. This differs from the raw continuous recovery
+criterion and must not be conflated with it. Recovery is right-censored and
+does not imply correct predictions. Noise/blur censor counts are 287/337 for
+original, 5/7 for bounded, and 0/0 for static (all denominators 339).
+
+The oracle-clean-history rule replaces counts, confusion sum and sample count
+but keeps its own threshold. It removes pure history-injection effects, yet
+raw-burst residual drift remains. That is a partial-state oracle by design,
+not a failed full-state reset. Safeguarded BBSE reduces displacement, with
+less separation in the short-horizon recovery outcome.
+
+| Condition | Static minus bounded suffix F1 (pp) | Pointwise 95% interval |
+| --- | ---: | ---: |
+| FP history | +0.02203 | [-0.02659, +0.06549] |
+| FN history | +0.03628 | [-0.02889, +0.09353] |
+| Noise burst, 0 dB | +0.02980 | [-0.01730, +0.07862] |
+| Severe blur burst | +0.02417 | [-0.02049, +0.06857] |
+
+Every static-minus-bounded point estimate is positive and every interval includes
+zero. Thus useful incremental adaptation is not established; neither is
+equivalence to static. On the 339-clip clean conditional comparison, bounded
+F1 is 27.83632%, static 27.84937%, and original 24.76086%. Their recalls on
+the 285 clips with a target are 95.18870%, 95.04835%, and 96.38659%.
+The higher absolute suffix F1 of bounded versus original mostly accompanies
+its different clean operating point; raw-burst change-in-F1 contrasts with
+original remain unresolved. Do not equate a drift reduction with an identified
+full-detector accuracy benefit or a dominant natural failure mechanism.
+
+Intervals use 2,000 paired-video resamples, seed 42, and are pointwise with no
+global multiplicity claim. There is one raw realization per clip; the main
+three-seed matrix supplies broader realization evidence. The same confirmation
+sources appear in other protocols and are not independent replications.
+
+The full gate verified 339 child files and 1,017 original cache identities/
+finite payloads, with 339 clean records identical to the parent. All 6,330 effect
+rows reconcile with saved trajectories, summary means reconcile, and both PNGs
+were visually checked with two PDFs saved. Global integrity passed 109 terminal
+records / 12,147 child files, with no errors or unmanifested runs; 66 legacy
+output-hash limitations remain. No scientific protocol or scalar changed.
+
+[Full review](../results/processed/frozen-mechanism-review-20260930.json),
+[summary and paired results](../results/processed/mechanism/mechanism-confirmation-20260930T094714994684-summary.json),
+[state figure](../results/figures/mechanism/mechanism-confirmation-20260930T094714994684-state.png) and
+[conditional-accuracy figure](../results/figures/mechanism/mechanism-confirmation-20260930T094714994684-accuracy.png).
+
+The complete-detector negative/unresolved conclusions remain unchanged.
+Proceed with the predeclared A2 ablations; no additional A3 experiment or
+held-out scalar revision is triggered.

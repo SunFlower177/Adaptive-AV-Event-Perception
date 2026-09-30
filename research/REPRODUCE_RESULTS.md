@@ -3,13 +3,15 @@
 This is the current handoff guide, updated 30 September 2026. The historical
 [reproducibility log](reproducibility.md) preserves earlier commands and
 failures; its old populations and queued continuations are not current
-instructions. The project is still incomplete: frozen mechanism is running;
+instructions. The project is still incomplete: the frozen mechanism study is reviewed;
 offline A2 ablations, historical test reproduction and final archive
 restoration remain pending. See [current status](CURRENT_EXECUTION_STATUS.md).
 
 The [machine-readable index](../results/processed/reproduction-index-20260930.json)
-records exact completed run identities, source archives, configurations,
-historical commands, queue stages and lock hashes. Historical commands record
+records completed run identities through LanguageBind, source archives,
+configurations, historical commands, queue stages and lock hashes. The subsequent
+[mechanism review](../results/processed/frozen-mechanism-review-20260930.json)
+indexes that completed study; the final index will combine all P0 blocks. Historical commands record
 what happened, including strict resumes. Do not execute completed experiments
 again in this workspace. The inference examples below are for a separate
 restored workspace when an independent replication is intended.
@@ -154,6 +156,7 @@ changes and the historical A0-release path are separate engineering comparisons.
 | LLP causal test | matrix-causal-test-20260930T050419445614 |
 | AVE transfer | matrix-ave-test-20260930T063934423413 |
 | LanguageBind transfer | matrix-llp-confirmation-20260930T082344905904 |
+| Frozen mechanism | mechanism-confirmation-20260930T094714994684 |
 | Raw continuous streams and six controls | results/processed/streaming-review-20260930.json |
 
 To regenerate reports from complete saved outputs in a separate analysis copy:
@@ -246,10 +249,10 @@ resident memory and bounded state with their distinct measured scopes.
 
 ## Outstanding rows before final handoff
 
-The active mechanism run is
+The frozen mechanism study is complete:
 mechanism-confirmation-20260930T094714994684, governed by
-configs/mechanism_confirmation_annotation_valid_protocol.json. Wait for its
-complete gate, report and figures; do not inspect partial effects or rerun it.
+configs/mechanism_confirmation_annotation_valid_protocol.json. Its complete
+artifact/trajectory review and both figures are indexed above; do not rerun it.
 The registered A2 ablation and historical A0 test reproduction have prepared
 commands in CURRENT_EXECUTION_STATUS.md but no completed results yet.
 

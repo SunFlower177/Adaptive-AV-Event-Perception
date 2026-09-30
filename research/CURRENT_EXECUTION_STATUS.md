@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T09:46:00.304726+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T10:20:45.855348+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -142,24 +142,34 @@ and all rows; frozen scientific/evaluation settings are unchanged.
 Engineering reader corrections concern existing clean/wrapper metadata only;
 failed log preserved. Do not rerun completed LanguageBind work or GPU smokes.
 
-CURRENT LIVE ENCODER: mechanism-confirmation-20260930T094714994684.
-Tool session 60390; actual encoder PID 2904; launcher PID 3280.
-Started from committed LanguageBind review 67c74b6. Frozen 339-clip protocol,
-parent and source archive/source identities pass; initial clip files are
-durable and hash-verified. No partial mechanism quality has been inspected.
-Startup: results/processed/frozen-mechanism-startup-review-20260930.json.
-Receipt: results/processed/frozen-mechanism-confirmation-20260930-launch.json.
-Log: results/logs/frozen-mechanism-confirmation-20260930.log.
+Frozen mechanism is COMPLETE and reviewed:
+mechanism-confirmation-20260930T094714994684. Session 60390 exited 0; PID 2904
+is stopped. All 339 child trajectories/1,017 feature records pass; 339 clean
+records identical to parent. All 6,330 metric rows reconcile; two PNGs/PDFs.
+Global integrity: 109 terminal / 12,147 child files, zero errors/unmanifested
+runs; 66 legacy limitations. Report and plot commands exited 0.
+Review: results/processed/frozen-mechanism-review-20260930.json.
 
-Continue this worker, do not duplicate it. Exact running command:
+Wrong history causes persistent state changes and small average conditional
+F1 losses. Bounded state is less sensitive, while all static-minus-bounded
+suffix-F1 intervals include 0. No incremental adaptation benefit or equivalence
+is established. Fixed clean candidates/no verifier and pointwise inference
+limit conclusions. The main task findings are unchanged; no new tuning.
 
-    .venv/Scripts/python.exe -m research.frozen_mechanism --parent-run matrix-llp-confirmation-20260928T024627560649 --protocol configs/mechanism_confirmation_annotation_valid_protocol.json
+NEXT EXCLUSIVE ENCODER TASK (preflight already passed):
 
-After complete integrity, run research.report_frozen_mechanism --run-id
-<completed-run-id>, then research.plot_frozen_mechanism --report
-results/processed/mechanism/<completed-run-id>-summary.json and review.
-Expired handles require manifest/process inspection and strict resume, never
-a fresh full rerun. Deadline and P0 priorities are unchanged.
+    .venv/Scripts/python.exe -m research.ablation_matrix --parent-run matrix-llp-confirmation-20260928T024627560649 --group A2 --protocol configs/ablation_annotation_valid_protocol.json
+
+This uses 339 clips/five cells/eight arms. Three identical arms copy completed
+parent outputs; segment caches are reused. The cache probe established that
+some changed verifier intervals require encoding. Do not duplicate this task
+if a live ablation producer already exists. After terminal integrity:
+
+    .venv/Scripts/python.exe -m research.report_ablations --run-id <completed-ablation>
+    .venv/Scripts/python.exe -m research.plot_ablations --report results/processed/ablations/<completed-ablation>.json
+
+Then review all factors/figures, followed by historical baseline reproduction.
+No completed experiment is rerun; keep the existing resume/provenance guards.
 
 A manuscript/source audit reconciles completed-task wording and separates task
 support, structural properties, repeated-source inference and pending evidence.
@@ -173,10 +183,8 @@ Evidence: results/processed/literature-review-20260930.json.
 Check versions again only if final manuscript freeze is later; no new experiment
 or method revision follows this literature review.
 The frozen mechanism figure exporter is prepared and passes import/CLI checking.
-After that still-pending experiment/report, run research.plot_frozen_mechanism
-with --report results/processed/mechanism/<completed-run-id>-summary.json,
-then inspect both PNGs/PDFs. It adds no inference or statistical comparisons.
-Actual rendering remains pending; the earlier 100-clip plot has a different scope.
+Both frozen mechanism PNGs/PDFs are now generated and reviewed, with no new
+inference or statistical comparisons. The earlier 100-clip plot has a different scope.
 The offline A2 ablation figure exporter is also prepared:
 research.plot_ablations --report results/processed/ablations/<completed-run-id>.json.
 It preserves stored pointwise intervals and the reduced three-family scope;
@@ -186,7 +194,7 @@ Two source-indexed method schematics are generated, visually reviewed and linked
 from thesis_method.md. Review: results/processed/method-schematics-review-20260930.json.
 They add no empirical evidence or method change.
 Latest full repository regression: 156 passed / 16 dependency warnings / 20.60s
-in a fresh .tools/reproduction-check environment. All101 package versions,
+in a fresh .tools/reproduction-check environment. All 101 package versions,
 CLIP VCS/tokenizer and thirteen CPU imports match the original environment.
 CUDA hidden; no encoder weights. Initial import-cache deviation and correction
 are explicit; no scientific source or installed experiment package changed.
@@ -597,7 +605,7 @@ job. Evidence: results/processed/ablation-cache-coverage-probe-20260930.json.
 ## Remaining P0 work
 
 1. LanguageBind is complete and reviewed; no rerun or expansion.
-2. Finish active frozen 339-clip mechanism and review; then required annotation-eligible A2 ablations.
+2. Mechanism complete; execute required annotation-eligible A2 ablations.
 3. Historical A0-release/A0-fixed test reproduction and discrepancy report.
    Use configs/a0_release_test.yaml and configs/llp_test_annotation_valid.json
    with research.run_baseline --purpose evaluation; derive fixed audio via

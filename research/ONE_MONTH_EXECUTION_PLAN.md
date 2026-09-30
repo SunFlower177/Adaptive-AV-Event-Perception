@@ -7,7 +7,7 @@ identities, guarded continuation and the latest eligible populations. Historical
 entries below preserve the sequence of decisions and may contain earlier counts.
 
 
-Status: active execution. Frozen LLP confirmation/test, raw continuous streaming and AVE transfer are complete and reviewed. No offline A1/A2/A3 superiority is established; raw A5 gains are largely retained by a static-threshold control. Representative LanguageBind confirmation is complete and reviewed; its A1 primary effect remains unresolved. Frozen mechanism and offline A2 ablations are next; see CURRENT_EXECUTION_STATUS.md.
+Status: active execution. Frozen LLP confirmation/test, raw continuous streaming and AVE transfer are complete and reviewed. No offline A1/A2/A3 superiority is established; raw A5 gains are largely retained by a static-threshold control. Representative LanguageBind confirmation is complete and reviewed; its A1 primary effect remains unresolved. Frozen mechanism is complete; offline A2 ablations are next; see CURRENT_EXECUTION_STATUS.md.
 
 The accepted thread plan defines the science. `goal_objective.md` is the
 deadline-specific scope and takes precedence on priorities, budget and stopping
@@ -19,7 +19,7 @@ rules. The project does not count baseline corrections as research contributions
 | --- | --- | --- | --- |
 | 30 Sep | Versioned source, isolated environment, dataset manifest, smoke tests, 100-clip pilot | Commit, environment lock, manifests, test/pilot logs and measured compute estimate | Versioned source/environment/manifests and smokes complete; 100-clip AVE and LLP hardware pilots complete; LLP frozen at 166 development, 340 confirmation and 950 test; AVE 402 |
 | 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | A1/A2/A3 and controls smoke-tested; 54-trial clean/robust baseline searches complete and frozen; 73-setting component robustness complete; component and causal scalars frozen |
-| 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | 100-clip real-burst pilot and full 339-clip confirmation/947-clip test complete; frozen held-out mechanism pending |
+| 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | 100-clip real-burst pilot and full 339-clip confirmation/947-clip test complete; frozen 339-clip mechanism complete and reviewed |
 | 21 Oct | Strict A4/A5, suffix invariance, streaming and AVE transfer | Raw-observation causality tests, latency/memory logs, transfer results | Frozen raw A4/A5 streams, latency/recovery, six controls and 192 prefix pairs complete; AVE transfer reviewed |
 | 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | LLP/AVE/stream/LanguageBind failure analysis complete; representative LanguageBind reviewed; offline A2 ablations pending |
 | 31 Oct | Frozen reproducible repository, final report, thesis sections, figures/tables | Requirement-by-requirement completion audit and rerun commands | Pending |
@@ -1010,3 +1010,27 @@ results/processed/frozen-mechanism-confirmation-20260930-launch.json.
 Let it finish, verify terminal/children/cache identities, generate the frozen
 report/figures and assess structural versus task effects. Then run registered
 A2 ablations. This launch is not completion or evidence for an improvement.
+
+
+## 30 September: frozen mechanism complete and reviewed
+
+mechanism-confirmation-20260930T094714994684 completed with exit 0.
+All 339 trajectory files and 1,017 feature records pass; 339 clean records match
+the parent. All 6,330 effect rows reconcile with saved arrays; two PNGs checked
+and two PDFs saved. Global integrity: 109 terminal records/12,147 child files,
+zero errors/unmanifested runs; 66 legacy hash limitations remain.
+
+Original binary-history injections cause persistent threshold displacement
+and small average suffix-F1 losses under this controlled protocol. Bounded
+state reduces raw-burst drift. Its binary-history immunity is structural;
+static has no such state either. All four static-minus-bounded conditional
+suffix-F1 intervals include zero with positive static point estimates. No
+incremental adaptation benefit, equivalence or full-detector promotion follows.
+Candidate-conditional diagnostic accuracy and pointwise uncertainty must remain
+separate from the main task. Frozen scalars and protocol are unchanged.
+
+Review: results/processed/frozen-mechanism-review-20260930.json.
+Full interpretation/figures are in final_report.md and thesis_experiments.md.
+The next P0 encoder task is the registered A2 ablation, then historical
+A0-release/A0-fixed test reproduction and final reporting/archive. No extra
+A3, wider LanguageBind, OV-AVEBench or calibration experiment is triggered.
