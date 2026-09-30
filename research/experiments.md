@@ -1796,3 +1796,19 @@ selected-class decisions pass. Four PNGs were visually inspected and four PDFs
 saved. [Failure analysis](failure_analysis.md) gives the exact cases and
 selection rule; [review](../results/processed/continuous-failure-review-20260930.json)
 indexes artifacts. No encoder/detector rerun or setting change occurred.
+
+### Frozen mechanism figure preparation (30 September; experiment pending)
+
+The saved-summary exporter is ready: research.plot_frozen_mechanism. After the
+registered 339-clip experiment and report_frozen_mechanism complete, run:
+
+    .venv/Scripts/python.exe -m research.plot_frozen_mechanism --report results/processed/mechanism/<completed-run-id>-summary.json
+
+It exports state sensitivity, observed-horizon recovery censoring and the
+already computed paired suffix-F1 control intervals. No extra inference,
+parameter selection or confidence intervals are introduced. Static-minus-bounded
+is oriented explicitly so a positive value favors the simpler control. Candidate
+conditioning, eligibility differences and structural immunity to history
+injection appear on the figures. Import/CLI validation passed; actual source-data
+execution and visual inspection remain pending. The 100-clip development plot
+is not a substitute for this frozen confirmation result.

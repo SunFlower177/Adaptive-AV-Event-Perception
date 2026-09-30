@@ -127,6 +127,11 @@ five relevant additions, nine primary HTML assets, revised novelty qualification
 Evidence: results/processed/literature-review-20260930.json.
 Check versions again only if final manuscript freeze is later; no new experiment
 or method revision follows this literature review.
+The frozen mechanism figure exporter is prepared and passes import/CLI checking.
+After that still-pending experiment/report, run research.plot_frozen_mechanism
+with --report results/processed/mechanism/<completed-run-id>-summary.json,
+then inspect both PNGs/PDFs. It adds no inference or statistical comparisons.
+Actual rendering remains pending; the earlier 100-clip plot has a different scope.
 The goal remains ACTIVE and incomplete; remaining P0 work is listed below.
 
 All 21 inherited cells (231 trial-cell results), 462 copied trial files,

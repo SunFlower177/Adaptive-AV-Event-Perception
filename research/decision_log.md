@@ -2166,3 +2166,13 @@ The [novelty matrix](novelty_matrix.md) now limits both algorithmic and negative
 finding claims accordingly. An unchanged aggregate score is distinguished from
 unchanged decisions. No permutation experiment, method revision, additional
 benchmark or superiority claim is introduced by this review.
+
+### 30 September: distinguish state stability from useful adaptation
+
+Prepare the frozen mechanism figures while the last AVE cell continues, without
+starting a second encoder. Display unchanged existing summaries and paired
+intervals, including censoring and the matched static accuracy control. Binary
+history interventions cannot affect a method with no such state; that structural
+zero is not empirical evidence of improved robustness. Oracle-clean-history
+restores counts/confusions, not the entire threshold state. No mechanism
+experiment or new statistical comparison was run during this preparation.
