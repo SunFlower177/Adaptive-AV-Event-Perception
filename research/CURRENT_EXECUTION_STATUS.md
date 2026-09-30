@@ -92,6 +92,12 @@ The sensitivity is 394 source-disjoint clips. Save logs, inspect figures and
 report canonical versus historical metrics with the AVE modality-label caveat.
 The prior 103-record global integrity snapshot is preserved in
 results/processed/integrity/artifact-integrity-before-ave-20260930.json.
+Continuous failure illustrations are also complete from the fixed staged-forward
+seed-13 run: two selected clips, four inspected PNGs/four PDFs; all 640 A4/A5
+clip metrics reconstruct exactly. Review:
+results/processed/continuous-failure-review-20260930.json.
+This saved-output analysis did not launch another encoder or alter settings.
+
 After AVE review, run the recorded LanguageBind GPU compatibility task, then its
 declared two-arm A0-segment/A1 representative confirmation; keep its timebox.
 The subset preflight passes 339 clips / 2 trials / 3 cells without inference.

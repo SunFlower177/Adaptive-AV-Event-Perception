@@ -694,3 +694,45 @@ No encoder training, scalar revision, optional experiment or positive-method
 publication claim follows this block. AVE transfer, representative LanguageBind,
 the frozen mechanism experiment, required offline ablations, historical
 baseline reproduction and final reporting/archive remain P0.
+
+## 30 September: saved continuous-stream failure illustrations
+
+The fixed staged-noise/blur, forward-order, seed-13 run supplies two illustrative
+clips. Select the largest positive and negative original joint-head segment-F1
+changes with nonempty joint targets, breaking ties by clip ID. Selection follows
+the complete aggregate review and is descriptive. It does not estimate
+prevalence or introduce another confirmatory test. All 32 source-stream files
+pass hashes, and all 640 A4/A5 clip-model metric records reconstruct exactly
+from saved decisions.
+
+- **Loss:** AV-l8lEdUvI_30_40 in confirmation-003, stream seconds [60,70).
+  A4 detects four rooster target bins; A5 detects none, with no false-positive
+  change. Original joint F1 changes from 57.14286 to 0. Both candidate masks are
+  active at source bins 3?9. A4's rooster threshold is about 0.76415; A5's is
+  about 0.8501?0.8503. Saved fused scores cross only the A4 threshold in bins
+  6?9. This illustrates a recall cost of retaining a higher threshold.
+- **Gain:** 0A-Y2CvbVMs_30_40 in confirmation-004, stream seconds [40,50).
+  Both models retain the ten accordion true-positive bins. A5 removes thirteen
+  false-positive class-bins: ten dog, one singing and two infant-cry bins.
+  Original joint F1 changes from 25 to 100. The dog category remains active
+  for both models throughout the clip. A4's threshold has fallen to 0.45215;
+  A5 stays about 0.8501?0.8502. Dog scores around 0.51?0.59 therefore produce
+  persistent A4 false positives. This is consistent with accumulated-state
+  carryover; it does not isolate a wrong-pseudo-label causal intervention.
+
+The full 100-second context plots show labels, immutable decisions, scores,
+thresholds and candidate masks. The displayed context category maximizes
+changed bins within the selected clip, with label-name tie breaking. Selected
+class decisions reconstruct exactly from saved scores/thresholds/masks. Clean
+raw input resumes at second 90; the audio buffer can delay equality of encoder
+inputs. No settings or predictions were regenerated.
+
+[Source-indexed examples](../results/processed/failures/continuous-evaluation-20260930T055142375113-illustrations.json)
+and [integrity/render review](../results/processed/continuous-failure-review-20260930.json)
+identify four PNGs and four PDFs. The figures support the aggregate
+false-positive/missed-event tradeoff already reported; neither selected example
+establishes that bounded adaptation is necessary.
+
+Reproduce these derived illustrations without inference:
+
+    .venv/Scripts/python.exe -m research.illustrate_continuous_failures --continuous-report results/processed/streaming/continuous-60adc240d77fdfeb.json

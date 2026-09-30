@@ -602,3 +602,19 @@ No encoder training, scalar revision, optional experiment or positive-method
 publication claim follows this block. AVE transfer, representative LanguageBind,
 the frozen mechanism experiment, required offline ablations, historical
 baseline reproduction and final reporting/archive remain P0.
+
+## 30 September: continuous failure examples complete
+
+Saved-output illustrations now complement the aggregate streaming results.
+The fixed staged-forward seed-13 case rule selects a rooster recall loss
+(four true-positive bins lost; joint F1 57.14286 to 0) and an accordion-clip
+precision gain (thirteen false-positive bins removed, all target bins retained;
+joint F1 25 to 100). Candidate masks match in the displayed rooster/dog
+classes, while their thresholds differ. These are selected illustrations,
+not prevalence estimates or isolated evidence of the error-feedback mechanism.
+
+All 640 A4/A5 clip metrics reconstruct exactly; the 32 source-stream hashes and
+selected-class decisions pass. Four PNGs were visually inspected and four PDFs
+saved. [Failure analysis](failure_analysis.md) gives the exact cases and
+selection rule; [review](../results/processed/continuous-failure-review-20260930.json)
+indexes artifacts. No encoder/detector rerun or setting change occurred.

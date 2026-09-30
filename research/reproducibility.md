@@ -926,3 +926,11 @@ No AVE test tuning. Then representative LanguageBind GPU smoke/confirmation,
 frozen mechanism, required offline A2 ablations, historical baseline and final
 statistics/failure/report/archive work remain. No conditional extra A3 ablation
 or P1/P2 expansion is triggered. Deadline remains 31 October 2026.
+
+## Continuous failure illustrations
+
+    .venv/Scripts/python.exe -m research.illustrate_continuous_failures --continuous-report results/processed/streaming/continuous-60adc240d77fdfeb.json
+
+Saved emissions only; verifies parent and child identities and reconstructs all
+640 representative-run A4/A5 clip metrics. Deterministic extreme signed joint-F1
+selection is illustrative, not inferential. See continuous-failure-review-20260930.json.

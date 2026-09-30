@@ -1,0 +1,35 @@
+{
+  "artifact_sha256": {
+    "results/figures/failures/continuous-evaluation-20260930T055142375113-illustrations/decline-AV-l8lEdUvI_30_40-context.pdf": "73201252f6c5c25a9cb83952f8499bf8b80cd92904b7f50ac06c70533104b2f7",
+    "results/figures/failures/continuous-evaluation-20260930T055142375113-illustrations/decline-AV-l8lEdUvI_30_40-context.png": "a07a75f0d3390860dbf7177759907c5f587de14abf7752402b6afdc7716254fd",
+    "results/figures/failures/continuous-evaluation-20260930T055142375113-illustrations/decline-AV-l8lEdUvI_30_40.pdf": "95fa19058fa330f6fa1fea98868544d4ea39a7fff485afd57530e81198c27201",
+    "results/figures/failures/continuous-evaluation-20260930T055142375113-illustrations/decline-AV-l8lEdUvI_30_40.png": "1c065f6f484f905f239b02351c257d0838a3d1209ff1a3612745101ee98f94b7",
+    "results/figures/failures/continuous-evaluation-20260930T055142375113-illustrations/improvement-0A-Y2CvbVMs_30_40-context.pdf": "857e309688a1c47264bd0b9d6d31522116199a364421f19800e098ced779bbda",
+    "results/figures/failures/continuous-evaluation-20260930T055142375113-illustrations/improvement-0A-Y2CvbVMs_30_40-context.png": "8f362d94dbf120201c24bc8acf2570c2e7c3c1c015c302a1ceb47f2dbdcbf8eb",
+    "results/figures/failures/continuous-evaluation-20260930T055142375113-illustrations/improvement-0A-Y2CvbVMs_30_40.pdf": "b0eec93f2cac7b1cebc91f6cdb6969ca4a1b45f30a9ef96e08e5864fce54d0b0",
+    "results/figures/failures/continuous-evaluation-20260930T055142375113-illustrations/improvement-0A-Y2CvbVMs_30_40.png": "c2f6ea2bc4c9179c2262c3fcc5f0a0952fd40f6269eace557082ab463a85f835",
+    "results/processed/failures/continuous-evaluation-20260930T055142375113-illustrations.json": "a86174c5c9d09b68b81c23d718e3b84c3460fd8d3730196ed1b1ab687f028e8f"
+  },
+  "exact_reconstructed_clip_model_metrics": 640,
+  "exit_code": 0,
+  "interpretation": "Examples support the observed precision/recall tradeoff, not prevalence or an isolated causal explanation.",
+  "log_sha256": {
+    "results/logs/continuous-failure-illustrations-20260930.log": "2fe3a298b3652c6b34737eefd5258ee2a7b3b62a0a1d42997f440a5d8e55d29c",
+    "results/logs/continuous-failure-illustrations-final-export-20260930.log": "2103a600fdb3b6d2b45007acd8a97157e18dbe68856807e2af4d7b6a3cb9a896"
+  },
+  "new_encoder_or_detector_inference": false,
+  "parent_run": "continuous-evaluation-20260930T055142375113",
+  "predictive_sources_changed": false,
+  "recorded_utc": "2026-09-30T07:02:33.474404+00:00",
+  "report": "results/processed/failures/continuous-evaluation-20260930T055142375113-illustrations.json",
+  "selected_class_decisions_exact": true,
+  "selection_scope": "After complete aggregate review: largest signed gain/loss in original joint F1 among nonempty joint targets, staged forward seed 13, clip-ID ties; context class maximizes changed bins then label-name tie",
+  "source_sha256": {
+    "eval_metrics.py": "3d0771097e3e0e5c81e1bc1104d2fb902dd693b448128e0d15491acf96f06035",
+    "research/compare_saved_predictions.py": "cca041ec1d220e5cbbdc220571d635b4a66bdad1b940129f53c5876234f087ab",
+    "research/evaluate.py": "65810a921d844764eb767045cdf3801a6118e684276b5f3646af7eb18a8fa843",
+    "research/illustrate_continuous_failures.py": "e13efa14bbfe1cd89cb46f629dd18b6d2a310d599098cdeede9e4601a01f4ad4"
+  },
+  "verified_child_files": 32,
+  "visual_qa": "All four PNG figures viewed; both context plots rechecked after layout tightening. Titles, class labels, shared color codes, candidate masks, source-bin axes and stream-stage boundaries are readable. Four corresponding PDFs saved."
+}

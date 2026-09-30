@@ -824,3 +824,13 @@ No AVE test tuning. Then representative LanguageBind GPU smoke/confirmation,
 frozen mechanism, required offline A2 ablations, historical baseline and final
 statistics/failure/report/archive work remain. No conditional extra A3 ablation
 or P1/P2 expansion is triggered. Deadline remains 31 October 2026.
+
+## 30 September: transfer preparation and remaining streaming illustrations
+
+Continuous failure illustrations are complete from saved records (no inference);
+all 640 representative-run A4/A5 clip metrics reconstruct exactly. Four PNGs
+and four PDFs accompany the aggregate tradeoff, with descriptive selection.
+AVE remains the current encoder task; its completed cells are preserved.
+The next LanguageBind scope is frozen to A0-segment/A1, 339 confirmation clips,
+three conditions, after GPU compatibility. A1 remains an unresolved candidate.
+No P1/P2 expansion or deadline change.
