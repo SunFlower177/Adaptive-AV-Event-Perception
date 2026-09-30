@@ -1,0 +1,31 @@
+{
+  "cli_import_check": "python -m research.plot_ablations --help: exit 0",
+  "command_after_report": [
+    ".venv/Scripts/python.exe",
+    "-m",
+    "research.plot_ablations",
+    "--report",
+    "results/processed/ablations/{completed_ablation_run_id}.json"
+  ],
+  "declared_cell_identities_verified": [
+    "clean-seed13",
+    "noise_0db-seed13",
+    "noise_0db-seed37",
+    "noise_0db-seed73",
+    "blur_severe-seed13"
+  ],
+  "limits": [
+    "Five cells represent three equally weighted families, not the eight-family primary endpoint",
+    "Pointwise 2000-sample seed42 paired-video intervals; no joint multiplicity coverage",
+    "Outer clamp arm is exactly copied and analytically inactive",
+    "Positive differences favor removal/control; no ablation winner is promoted"
+  ],
+  "new_experiment": false,
+  "new_statistical_comparison": false,
+  "outputs_planned": "Two PNG/PDF figures with existing paired Type@segment and six per-head original metric intervals; source-indexed figure JSON.",
+  "protocol_sha256": "88e558a99beb7148d9cee9b3ffb160eac3383f136e3c07d0e53f403649bb6a44",
+  "recorded_utc": "2026-09-30T08:29:08.219913+00:00",
+  "source": "research/plot_ablations.py",
+  "source_sha256": "c2819514f01288077c6508040e99ac118bf53d64d2d939d1cd47be3ae77e150a",
+  "status": "prepared; actual-data rendering and visual QA pending completed ablation"
+}

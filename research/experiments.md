@@ -1969,3 +1969,22 @@ languagebind-resume-preflight-20260930.json and
 languagebind-resume-copy-review-20260930.json. These names after the first
 share the same results/processed directory. Exact continuation/report commands
 are in CURRENT_EXECUTION_STATUS.md. Failed and completed artifacts are retained.
+
+
+### Frozen offline ablation figure export
+
+The existing paired ablation report has a figure exporter:
+
+    python -m research.plot_ablations --report results/processed/ablations/ABLATION_RUN.json
+
+It displays existing Type@segment intervals for clean/noise/blur and their
+equal-family mean, plus six original per-head segment/event metric intervals.
+No encoder or new statistical comparison is introduced. Positive differences
+favor the removed-factor/static control; pointwise intervals are descriptive,
+and the analytically inactive outer clip is identified as a copied arm.
+The reduced three-family mean is distinct from the main eight-family endpoint.
+
+Import/CLI and declared cell-family checks pass. The ablation experiment,
+actual-data export and visual QA remain pending. Source/protocol identities
+and exact next command:
+results/processed/ablation-figure-readiness-20260930.json.

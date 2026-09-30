@@ -172,6 +172,11 @@ After that still-pending experiment/report, run research.plot_frozen_mechanism
 with --report results/processed/mechanism/<completed-run-id>-summary.json,
 then inspect both PNGs/PDFs. It adds no inference or statistical comparisons.
 Actual rendering remains pending; the earlier 100-clip plot has a different scope.
+The offline A2 ablation figure exporter is also prepared:
+research.plot_ablations --report results/processed/ablations/<completed-run-id>.json.
+It preserves stored pointwise intervals and the reduced three-family scope;
+actual-data rendering awaits the ablation. Readiness:
+results/processed/ablation-figure-readiness-20260930.json.
 The goal remains ACTIVE and incomplete; remaining P0 work is listed below.
 
 All 21 inherited cells (231 trial-cell results), 462 copied trial files,
