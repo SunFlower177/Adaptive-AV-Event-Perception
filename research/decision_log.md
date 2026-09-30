@@ -2176,3 +2176,13 @@ history interventions cannot affect a method with no such state; that structural
 zero is not empirical evidence of improved robustness. Oracle-clean-history
 restores counts/confusions, not the entire threshold state. No mechanism
 experiment or new statistical comparison was run during this preparation.
+
+### 30 September: no AVE efficacy promotion
+
+Complete transfer and its source-disjoint sensitivity both leave all five
+primary contrasts unresolved, with negative point estimates. Retain the
+null/negative evidence and frozen settings; no equivalence claim or extra
+A3 ablation. Canonical joint metrics remain primary, historical first-event
+metrics are separately named. Complete metric reconstruction and all seven
+figure checks pass. The receipt BOM was an audit-reader issue, not a failed
+experiment. Continue the already declared narrow LanguageBind attempt.

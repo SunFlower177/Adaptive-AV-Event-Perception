@@ -1,0 +1,10 @@
+reference,candidate,cell_id,n_clips,changed_clips,changed_bins,gained_correct,lost_correct,changed_wrong_to_wrong,mean_accuracy_difference_pp
+A0-segment,A1,clean-seed13,402,10,29,4,12,13,-0.19900497512437812
+A0-segment,A1,noise_0db-seed13,402,18,64,11,30,23,-0.472636815920398
+A0-segment,A1,blur_severe-seed13,402,17,56,14,16,26,-0.04975124378109455
+control_static_threshold,A2,clean-seed13,402,6,12,8,3,1,0.12437810945273632
+control_static_threshold,A2,noise_0db-seed13,402,6,14,4,10,0,-0.1492537313432836
+control_static_threshold,A2,blur_severe-seed13,402,10,37,7,7,23,0.0
+A1,A3,clean-seed13,402,36,103,35,40,28,-0.12437810945273628
+A1,A3,noise_0db-seed13,402,46,157,62,27,68,0.8706467661691543
+A1,A3,blur_severe-seed13,402,63,251,26,101,124,-1.8656716417910448

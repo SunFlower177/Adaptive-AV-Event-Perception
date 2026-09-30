@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T07:16:04.213950+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T07:40:36.435480+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -70,58 +70,34 @@ W4 sensitivity is favorable but W8 remains frozen. More events are missed under
 A5 despite fewer false positives. No offline finding is overturned.
 Full 146-test suite passed; the new prefix audit additionally passes six focused
 tests. Main predictive/evaluation source hashes and scalar freezes are unchanged.
-AVE transfer is running in tool session 14300, worker PID 22288
-(launcher 21996): matrix-ave-test-20260930T063934423413.
-Verified population: 402 clips / 402 unique sources, 11 frozen groups, 3 conditions.
-Log: results/logs/ave-frozen-transfer-20260930.log.
-Launch guards verified all frozen transfer inputs and no competing research
-worker. No AVE quality has been opened; review after all three cells complete.
-Clean and noise cells are complete and independently hash-checked: 22 trial
-results, 44 trial child files, 4 encoded files and 804 segment caches. The prior
-clean progress/feature-record bytes reconstruct identically; all frozen
-predictive sources and the source archive pass. Latest audit:
-results/processed/ave-progress-integrity-20260930-cell2.json.
-The worker remains live on blur (last logged 41/402 before this audit);
-no quality was reviewed. Preserve both completed cells.
-The final shell receipt will be
-results/processed/ave-frozen-transfer-20260930-launch.json.
-Exact launched command:
+AVE transfer is COMPLETE and reviewed. Tool session 14300 exited 0; no old
+AVE worker remains. Run: matrix-ave-test-20260930T063934423413.
+402 clips / 402 sources / eleven groups / three cells / 33 trial results.
+All 66 trial files, six encoded files, 1,206 original segment-cache hashes and
+36,519 interval references pass. Previously completed cells are unchanged.
+Global integrity: 104 terminal records / 11,786 child files; no errors or
+unmanifested runs; 66 legacy limitations. The receipt-BOM audit-reader failure
+and recovery are recorded; no experiment rerun occurred.
+Integrity: results/processed/ave-transfer-integrity-20260930.json.
+Review: results/processed/ave-review-20260930.json.
+Primary table: results/tables/primary-evidence-ave-20260930.md.
+Seven PNGs checked / seven PDFs saved; all 39,798 canonical head metrics
+reconstruct. Every primary AVE interval includes zero with negative estimates;
+the 394-clip source-disjoint sensitivity agrees. No tuning or method promotion.
+Continuous failure illustrations and their four PNGs/PDFs are also complete.
 
-    .venv/Scripts/python.exe -m research.evaluate_matrix --component-freeze configs/frozen/components.json --dataset AVE --split test --population configs/ave_test_available.json --condition-scope representative
+Exact NEXT encoder task (still pending at this record):
 
-When it completes, verify terminal/child/cache identities before quality review,
-then generate both reports without another encoder run:
+    .venv/Scripts/python.exe -m research.languagebind_smoke --device cuda
 
-    .venv/Scripts/python.exe -m research.report_matrix --run-id matrix-ave-test-20260930T063934423413
-    .venv/Scripts/python.exe -m research.report_matrix --run-id matrix-ave-test-20260930T063934423413 --population-filter configs/ave_test_disjoint_llp.json
+After finite-output/exact-load compatibility review, execute:
 
-Then run the already declared saved-decoding diagnostics:
+    .venv/Scripts/python.exe -m research.evaluate_matrix --component-freeze configs/frozen/components.json --dataset LLP --split confirmation --population configs/llp_confirmation_annotation_valid.json --condition-scope representative --backbone language_bind --groups A0-segment A1
 
-    .venv/Scripts/python.exe -m research.illustrate_ave_transfer --run-id matrix-ave-test-20260930T063934423413
-
-Its pre-quality descriptive protocol is configs/ave_failure_protocol_20260930.json
-(commit c7de1ad). It has passed import/CLI validation; actual analysis is pending
-the completed AVE gate. Verify exact metric reconstruction and inspect all PNGs.
-
-The sensitivity is 394 source-disjoint clips. Save logs, inspect figures and
-report canonical versus historical metrics with the AVE modality-label caveat.
-The prior 103-record global integrity snapshot is preserved in
-results/processed/integrity/artifact-integrity-before-ave-20260930.json.
-Continuous failure illustrations are also complete from the fixed staged-forward
-seed-13 run: two selected clips, four inspected PNGs/four PDFs; all 640 A4/A5
-clip metrics reconstruct exactly. Review:
-results/processed/continuous-failure-review-20260930.json.
-This saved-output analysis did not launch another encoder or alter settings.
-
-After AVE review, run the recorded LanguageBind GPU compatibility task, then its
-declared two-arm A0-segment/A1 representative confirmation; keep its timebox.
-The subset preflight passes 339 clips / 2 trials / 3 cells without inference.
-Scope was chosen after CLIP+CLAP review and before LanguageBind accuracy;
-A1 remains unproven. Protocol and exact command:
-configs/languagebind_confirmation_protocol_20260930.json.
-Evidence: results/processed/languagebind-two-arm-readiness-20260930.json.
-Do not repeat a completed cell/run or tune on AVE. If interrupted, preserve
-completed cells and caches and use strict --resume-from after recovery.
+Use configs/languagebind_confirmation_protocol_20260930.json and verify its
+input hashes. One encoder workload; the complete three-cell quality gate applies.
+Scope was chosen after CLIP+CLAP review and before LanguageBind accuracy.
+A1 remains unproven. No rerun of completed AVE or LLP cells.
 The targeted 30 September literature refresh is complete and committed (10859d5):
 five relevant additions, nine primary HTML assets, revised novelty qualifications.
 Evidence: results/processed/literature-review-20260930.json.
@@ -528,11 +504,10 @@ was found invalid or rerun.
 
 ## Remaining P0 work
 
-1. AVE 402 clean/noise0/blur transfer; 394-clip source-disjoint sensitivity.
-2. Representative LanguageBind GPU compatibility/confirmation, timeboxed.
-3. Frozen 339-clip mechanism and required annotation-eligible ablations.
-4. Historical A0-release/A0-fixed test reproduction and discrepancy report.
-5. Final statistics, remaining continuous/transfer failure cases, hypothesis assessment, thesis/report,
+1. Representative LanguageBind GPU compatibility/confirmation, timeboxed.
+2. Frozen 339-clip mechanism and required annotation-eligible ablations.
+3. Historical A0-release/A0-fixed test reproduction and discrepancy report.
+4. Final statistics, remaining transfer failure cases, hypothesis assessment, thesis/report,
    exact-byte archive and requirement-by-requirement completion audit.
 
 No OV-AVEBench, learned calibration or expanded grid before P0 completion.

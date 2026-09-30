@@ -736,3 +736,30 @@ establishes that bounded adaptation is necessary.
 Reproduce these derived illustrations without inference:
 
     .venv/Scripts/python.exe -m research.illustrate_continuous_failures --continuous-report results/processed/streaming/continuous-60adc240d77fdfeb.json
+
+## AVE canonical decoding: complete transfer review, 30 September
+
+All 39,798 head-level canonical accuracy/segment-F1/event-F1 records reconstruct
+from the saved decoded sequences and canonical targets. Clean A1 versus
+A0-segment changes 29 bins in ten clips: four gained correct, twelve lost
+correct and thirteen wrong-to-wrong. Across noise/blur the corresponding
+gain/loss counts are 11/30 and 14/16. Clean A2 versus static changes twelve
+bins in six clips: eight gained correct, three lost correct and one
+wrong-to-wrong. Noise gives four gains/ten losses; blur gives seven/seven.
+These complete counts accompany the selected examples.
+
+The pre-quality descriptive selection yields four clean illustrations:
+7DLmBTAGLmI (A1, -40 pp) adds four premature race-car predictions;
+ehtav23phEw (A1, +30 pp) recovers three missed church-bell bins;
+-JFnkRrPLBM (A2, -10 pp) fills one correctly rejected background gap with
+a chainsaw prediction; -5QrBL6MzLg (A2, +70 pp) recovers seven missed
+train-horn bins. All are nonempty joint targets. Selection matches the exact
+integer gain-minus-loss ordering with clip-ID tie breaks. The large selected
+A2 gain does not override its unresolved complete primary comparison.
+
+The combined A3-versus-A1 clean/noise/blur changes are also retained: gained
+correct/lost correct = 35/40, 62/27, 26/101. No selected illustration is treated
+as prevalence, an intervention, or proof of an internal causal mechanism.
+Audio/video heads share AVE's joint targets. Canonical versus historical metric
+differences combine annotation and decoding conventions. Source and figure
+hashes are indexed in results/processed/ave-review-20260930.json.

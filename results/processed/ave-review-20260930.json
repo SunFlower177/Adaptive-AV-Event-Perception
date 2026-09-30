@@ -1,0 +1,250 @@
+{
+  "artifact_sha256": {
+    "results/figures/failures/matrix-ave-test-20260930T063934423413-canonical/A1-decline-7DLmBTAGLmI.pdf": "613aeb0f87596b6269cce81789cb380464807e0f3f21bc46b0ddd4b013d2132d",
+    "results/figures/failures/matrix-ave-test-20260930T063934423413-canonical/A1-decline-7DLmBTAGLmI.png": "e1db17304a7b975b66d45eb5f35f5032a8afd9107c2a7a8e19014421fadeb888",
+    "results/figures/failures/matrix-ave-test-20260930T063934423413-canonical/A1-improvement-ehtav23phEw.pdf": "aebc762c7207737406deddd105e1258c3a4df3cdb53c0b0422414649365d90dc",
+    "results/figures/failures/matrix-ave-test-20260930T063934423413-canonical/A1-improvement-ehtav23phEw.png": "d25ccf582668a8cb34fc5cfee8dd79171e90b92e2e9eedb58c145d0a49886b70",
+    "results/figures/failures/matrix-ave-test-20260930T063934423413-canonical/A2-decline--JFnkRrPLBM.pdf": "51137ef2bce40f3df49aa479146ccb1e664a0983ef92c84baa019e02a4ebf025",
+    "results/figures/failures/matrix-ave-test-20260930T063934423413-canonical/A2-decline--JFnkRrPLBM.png": "6fabf94f5a77539707a471eeec46eecc716fb3bc3e11f389035e15ec6c1979b2",
+    "results/figures/failures/matrix-ave-test-20260930T063934423413-canonical/A2-improvement--5QrBL6MzLg.pdf": "28d2037c305a18df01ba7fa20c0de4c1fe484b369d23fef8449bbe4e4bd458a4",
+    "results/figures/failures/matrix-ave-test-20260930T063934423413-canonical/A2-improvement--5QrBL6MzLg.png": "06441f28cc90eee2c02d77995ff674735d196ab2e468f3296a81167c369d3920",
+    "results/figures/matrix-ave-test-20260930T063934423413-conditions.pdf": "1c379d3a910b8c3603b10f6b6678972f5a89d3ef7bca5120c656df938a994901",
+    "results/figures/matrix-ave-test-20260930T063934423413-conditions.png": "44e09e23fb1aeebf10c461a56a011734fb253a9d1fd7ea3cafe1a99cb4d59f57",
+    "results/figures/matrix-ave-test-20260930T063934423413-subset-d5362006c0b7-conditions.pdf": "cfdc46ac895f9c7348e022abd3a2687b5cb4d1a4a56a8ed9c6198d5e5e20ad4b",
+    "results/figures/matrix-ave-test-20260930T063934423413-subset-d5362006c0b7-conditions.png": "5fc98bb10df1a335b640a33dc039bfd2c5277fe6c8a2c908e068bdb5c16b0c84",
+    "results/figures/primary-evidence-matrix-ave-test-20260930T063934423413.pdf": "c17a90b83fe2c9387d81b9773b94c1679ccd59502f8d5abaeb42b9e0112e6dd3",
+    "results/figures/primary-evidence-matrix-ave-test-20260930T063934423413.png": "ad9139da464a4100d3f0d2a0f8384b0124561ec495e4729788638777073cb3cb",
+    "results/processed/evaluation/matrix-ave-test-20260930T063934423413-subset-d5362006c0b7.json": "420cd54506a94dc69f6af6f121c369dbf9269dffdadb9750b39a54465c9ab36d",
+    "results/processed/evaluation/matrix-ave-test-20260930T063934423413.json": "06024134890d41159936cda8ca52fc55c9a1dab16734c33352b6047b3ec698ab",
+    "results/processed/failures/matrix-ave-test-20260930T063934423413-canonical-diagnostics.json": "81a63f5e75fb4ceea0132c50d6b9d5bacfbbe55afafc4f2c374ba54225665e0e",
+    "results/processed/primary-evidence-ave-20260930.json": "a5ae9832e1190a1a870b499c8c681481455d3ab2e19020e6fa0a4a89b7bde03e",
+    "results/tables/matrix-ave-test-20260930T063934423413-canonical-diagnostics-changes.csv": "6875df7db324cf5052c3bac6f5c15aa64497b241e998df01e13445a94a330010",
+    "results/tables/matrix-ave-test-20260930T063934423413-canonical-diagnostics-historical.csv": "d42f7371b204a3659023aa60ae5fd855b717a40696a27a9ce47f0030aba28428",
+    "results/tables/matrix-ave-test-20260930T063934423413-paired.csv": "1bd0e9fa64f2426fd1aaee10f9fc1584cb91afe2e06fd834bf11d88242b127b4",
+    "results/tables/matrix-ave-test-20260930T063934423413-scores.csv": "0e8159828df0863938630b3fe8c6ef5ad612e496a1c2d955d844609f9406df8d",
+    "results/tables/matrix-ave-test-20260930T063934423413-simultaneous.csv": "d0809c3fab268175e38f71b55ff9b2fe200cef63ea8584362ab55d6f393fdfe3",
+    "results/tables/matrix-ave-test-20260930T063934423413-subset-d5362006c0b7-paired.csv": "dc98c395d032dc7ad450db5207281d0d6d66f0d8b29d6111e38edafea0ef2fdc",
+    "results/tables/matrix-ave-test-20260930T063934423413-subset-d5362006c0b7-scores.csv": "9fbbe27e64145bb87ea69e7fc286b436f0b2364988dbd211abb0dd94c9ae8b74",
+    "results/tables/matrix-ave-test-20260930T063934423413-subset-d5362006c0b7-simultaneous.csv": "fe9a4dd997997448573605cdffdb3d09e9e425aa6f9fdd55618c8bc978f81355",
+    "results/tables/primary-evidence-ave-20260930.csv": "e3149a49110b64ee443bf0062633fe3138db903c728401b50a6893252bf5b97c",
+    "results/tables/primary-evidence-ave-20260930.md": "0e0530ce1eb88196d1ded899d7bd97547d5179be7000e5a167908fd869d89d69"
+  },
+  "decision": "No primary AVE contrast establishes improvement or a resolved deficit; negative point estimates and unresolved intervals retained. No equivalence or method promotion. Scalars unchanged; proceed to predeclared LanguageBind GPU compatibility and two-arm confirmation.",
+  "diagnostic_change_counts_reconcile": true,
+  "integrity_gate": "results/processed/ave-transfer-integrity-20260930.json",
+  "integrity_gate_sha256": "e4500ae348ecfe7787ab99048164dc3b12c12b901078193a091978a1f2a9d487",
+  "limits": [
+    "Representative clean/noise0dB/severe-blur seed13 only; not the complete robustness matrix",
+    "Equal-condition-family averages within clip; 2000 paired video bootstrap samples, seed42; simultaneous primary family of five",
+    "AVE audio/video heads use joint-event targets, not complete unimodal labels",
+    "Eight source overlaps excluded in declared 394-clip sensitivity; no development overlap",
+    "Canonical versus historical differences combine target and decoder conventions",
+    "Selected extreme examples describe outcomes, not their population prevalence or an isolated internal mechanism",
+    "Original hashes absent for interval cache files; current review catalog does not retroactively add them"
+  ],
+  "logs": {
+    "results/logs/ave-canonical-diagnostics-20260930.log": {
+      "known_exit_code": 0,
+      "sha256": "a7e27c148d59c16a9c9ac5e4b89a52d9bd37db117ed28b9045213aca62ec33a5"
+    },
+    "results/logs/ave-disjoint-report-20260930.log": {
+      "known_exit_code": 0,
+      "sha256": "e53a2925a01fa04861003043f0b93f9122134c65f2a29e5cf86574bac6a214de"
+    },
+    "results/logs/ave-frozen-transfer-20260930.log": {
+      "known_exit_code": 0,
+      "sha256": "b74ac10cd223538b3f3438ad3b301a8f8121db47f5ebaf6239f38e8fdc8323f2"
+    },
+    "results/logs/ave-full-report-20260930.log": {
+      "known_exit_code": 0,
+      "sha256": "7ec49bcf72fb3c4f8da6f268e38636a99c6a5ad222af0e817e44d565dba4680d"
+    },
+    "results/logs/ave-primary-evidence-20260930.log": {
+      "known_exit_code": 0,
+      "sha256": "8c2f464ed78fa5084ff5a959bb54347cd3b6934378ae2795033a1b6e73b2ed01"
+    },
+    "results/logs/ave-terminal-global-integrity-20260930.log": {
+      "known_exit_code": 0,
+      "sha256": "3b86729748085333d61df664e051b9b6aab1e44921d48f3047ac05bea2f79991"
+    }
+  },
+  "metric_head_records_reconstructed": 39798,
+  "n_clips": 402,
+  "pdf_files_saved": 7,
+  "pngs_visually_reviewed": [
+    "results/figures/failures/matrix-ave-test-20260930T063934423413-canonical/A1-decline-7DLmBTAGLmI.png",
+    "results/figures/failures/matrix-ave-test-20260930T063934423413-canonical/A1-improvement-ehtav23phEw.png",
+    "results/figures/failures/matrix-ave-test-20260930T063934423413-canonical/A2-decline--JFnkRrPLBM.png",
+    "results/figures/failures/matrix-ave-test-20260930T063934423413-canonical/A2-improvement--5QrBL6MzLg.png",
+    "results/figures/matrix-ave-test-20260930T063934423413-conditions.png",
+    "results/figures/matrix-ave-test-20260930T063934423413-subset-d5362006c0b7-conditions.png",
+    "results/figures/primary-evidence-matrix-ave-test-20260930T063934423413.png"
+  ],
+  "primary_metric": "combined_canonical_accuracy",
+  "primary_simultaneous_contrasts": [
+    {
+      "candidate": "A1",
+      "degenerate_empirical_variance": false,
+      "mean_difference": -0.24046434494195687,
+      "reference": "A0-segment",
+      "simultaneous_high": 0.2160135818178033,
+      "simultaneous_low": -0.6969422717017171,
+      "standard_error": 0.18016131716523806
+    },
+    {
+      "candidate": "A2",
+      "degenerate_empirical_variance": false,
+      "mean_difference": -0.5721393034825869,
+      "reference": "A0-segment",
+      "simultaneous_high": 0.19071310116086215,
+      "simultaneous_low": -1.334991708126036,
+      "standard_error": 0.30108026251960357
+    },
+    {
+      "candidate": "A2",
+      "degenerate_empirical_variance": false,
+      "mean_difference": -0.008291873963515734,
+      "reference": "control_static_threshold",
+      "simultaneous_high": 0.27781922815864313,
+      "simultaneous_low": -0.29440297608567456,
+      "standard_error": 0.11292145795486472
+    },
+    {
+      "candidate": "A2",
+      "degenerate_empirical_variance": false,
+      "mean_difference": -0.3648424543946931,
+      "reference": "control_safeguarded_bbse",
+      "simultaneous_high": 0.3268317623853839,
+      "simultaneous_low": -1.0565166711747702,
+      "standard_error": 0.27298787222611015
+    },
+    {
+      "candidate": "A3",
+      "degenerate_empirical_variance": false,
+      "mean_difference": -0.37313432835820914,
+      "reference": "A1",
+      "simultaneous_high": 0.33334446917406724,
+      "simultaneous_low": -1.0796131258904855,
+      "standard_error": 0.2788308990452341
+    }
+  ],
+  "recorded_utc": "2026-09-30T07:38:38.587366+00:00",
+  "run_id": "matrix-ave-test-20260930T063934423413",
+  "run_sha256": "12e3cc8ca146546c0da3982953029495860170527e8f75ebb9d733948a1b1360",
+  "selected_examples": [
+    {
+      "candidate": "A1",
+      "candidate_minus_reference_accuracy": -40.0,
+      "cell_id": "clean-seed13",
+      "changed_bins": 4,
+      "changed_wrong_to_wrong": 0,
+      "clip_id": "7DLmBTAGLmI",
+      "direction": "decline",
+      "gained_correct": 0,
+      "lost_correct": 4,
+      "reference": "A0-segment",
+      "source_id": "7DLmBTAGLmI"
+    },
+    {
+      "candidate": "A1",
+      "candidate_minus_reference_accuracy": 30.000000000000004,
+      "cell_id": "clean-seed13",
+      "changed_bins": 3,
+      "changed_wrong_to_wrong": 0,
+      "clip_id": "ehtav23phEw",
+      "direction": "improvement",
+      "gained_correct": 3,
+      "lost_correct": 0,
+      "reference": "A0-segment",
+      "source_id": "ehtav23phEw"
+    },
+    {
+      "candidate": "A2",
+      "candidate_minus_reference_accuracy": -10.000000000000004,
+      "cell_id": "clean-seed13",
+      "changed_bins": 1,
+      "changed_wrong_to_wrong": 0,
+      "clip_id": "-JFnkRrPLBM",
+      "direction": "decline",
+      "gained_correct": 0,
+      "lost_correct": 1,
+      "reference": "control_static_threshold",
+      "source_id": "-JFnkRrPLBM"
+    },
+    {
+      "candidate": "A2",
+      "candidate_minus_reference_accuracy": 70.0,
+      "cell_id": "clean-seed13",
+      "changed_bins": 7,
+      "changed_wrong_to_wrong": 0,
+      "clip_id": "-5QrBL6MzLg",
+      "direction": "improvement",
+      "gained_correct": 7,
+      "lost_correct": 0,
+      "reference": "control_static_threshold",
+      "source_id": "-5QrBL6MzLg"
+    }
+  ],
+  "selected_examples_match_exact_integer_tie_break": true,
+  "source_disjoint_clips": 394,
+  "source_disjoint_simultaneous_contrasts": [
+    {
+      "candidate": "A1",
+      "degenerate_empirical_variance": false,
+      "mean_difference": -0.24534686971235192,
+      "reference": "A0-segment",
+      "simultaneous_high": 0.21884029270754435,
+      "simultaneous_low": -0.7095340321322482,
+      "standard_error": 0.18381577792922293
+    },
+    {
+      "candidate": "A2",
+      "degenerate_empirical_variance": false,
+      "mean_difference": -0.5414551607445007,
+      "reference": "A0-segment",
+      "simultaneous_high": 0.22733780136604365,
+      "simultaneous_low": -1.310248122855045,
+      "standard_error": 0.30443814012466996
+    },
+    {
+      "candidate": "A2",
+      "degenerate_empirical_variance": false,
+      "mean_difference": -0.008460236886632805,
+      "reference": "control_static_threshold",
+      "simultaneous_high": 0.28249594106054987,
+      "simultaneous_low": -0.29941641483381554,
+      "standard_error": 0.11521718074636356
+    },
+    {
+      "candidate": "A2",
+      "degenerate_empirical_variance": false,
+      "mean_difference": -0.32994923857868014,
+      "reference": "control_safeguarded_bbse",
+      "simultaneous_high": 0.3655727548875271,
+      "simultaneous_low": -1.0254712320448873,
+      "standard_error": 0.27542320565131356
+    },
+    {
+      "candidate": "A3",
+      "degenerate_empirical_variance": false,
+      "mean_difference": -0.33840947546531325,
+      "reference": "A1",
+      "simultaneous_high": 0.3723411543599919,
+      "simultaneous_low": -1.0491601052906183,
+      "standard_error": 0.2814536689337442
+    }
+  ],
+  "source_sha256": {
+    "configs/ave_canonical_test.json": "61b0567293b179dc2622f9a83e81d43e6200263991b5c4c33c5cb0df1b7f9722",
+    "configs/ave_failure_protocol_20260930.json": "67ba84db78298a3b79f6f2d5915396382b59a91dd5262825fe43a2aa238d3533",
+    "configs/ave_test_available.json": "c27fca921e348bd0a64b1b797adfc97f65bafb7352554dfb300f9bc85191284a",
+    "configs/ave_test_disjoint_llp.json": "d5362006c0b7108993f2152a46be72c8fc1166d0a4b40e4cffbf6356e9b19e2d",
+    "configs/frozen/components.json": "e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997",
+    "research/evaluate_ave.py": "791a7a202a884fa4c6400545f026097074f917cf4fee06739c0aa5aedea231ff",
+    "research/illustrate_ave_transfer.py": "a54f42ea544f71d387a6317da907eac384dd8539f3a32fc1914a132b3c158742",
+    "research/report_matrix.py": "93d4e023ea04c31783f953c7a9a6b580ec2f4384dffebba1c0da5aa0806411a6",
+    "research/report_primary_evidence.py": "fb50af8280cd36144f59a19da62f91bda8512d87f898f96659c2ca543c78c7c6"
+  },
+  "trial_cells": 33,
+  "whole_block_reviewed": true
+}

@@ -1,0 +1,43 @@
+{
+  "audit_recovery": {
+    "exception": "json.decoder.JSONDecodeError: Unexpected UTF-8 BOM (decode using utf-8-sig)",
+    "failed_step": "Read final PowerShell launch receipt after all cache checks and durable cache-catalog write",
+    "first_audit_exit_code": 1,
+    "resolution": "Read receipt with utf-8-sig; exit code and log digest verified. Prior terminal/index/source checks repeated; completed cache pass reused from durable catalog. No experiment or inference rerun."
+  },
+  "cache_catalog": "results/processed/ave-transfer-cache-catalog-20260930.json",
+  "cache_catalog_sha256": "415f9e36599aa2fa78702042917131cc188ffe43445dc571e48fd3babfe9c841",
+  "clips": 402,
+  "completed_cells": 3,
+  "distinct_cache_files_verified": 37725,
+  "encoded_files_verified": 6,
+  "frozen_sources_unchanged": true,
+  "global_integrity_sha256": "b0a38fb55c46d8dfbfda808f1ec7c3ddec0eb52bf906d9a092cd4d78f15bbb0e",
+  "interval_references_verified": 36519,
+  "launch_receipt_sha256": "491c1da65d3f66355a708d85f9f6e6cbad66ee22bbb794844fb424a6becca7f3",
+  "prior_cell_audit_sha256": "b7a1321d0074fe0a85bf5a4608590b35ae8801b2f7bd9011d9561b2da926f318",
+  "prior_two_cells_byte_identical": true,
+  "quality_reviewed": false,
+  "recorded_utc": "2026-09-30T07:34:38.786534+00:00",
+  "run_id": "matrix-ave-test-20260930T063934423413",
+  "run_sha256": "12e3cc8ca146546c0da3982953029495860170527e8f75ebb9d733948a1b1360",
+  "scope": "Complete-block integrity gate before quality review. Segment original hashes verified. Interval current finite payloads, identity paths and metadata checked; no original writer digest existed.",
+  "segment_cache_records_verified": 1206,
+  "shell_exit_code_observed": 0,
+  "source_archive_verified": true,
+  "status": "completed",
+  "terminal_manifest_verified": true,
+  "terminal_outputs_verified": {
+    "config.json": "8aafbc628d164cd2a2eb38bf446d01ddd5d02f535c4c47e4ef08266861deaae1",
+    "diagnostics.json": "29b14db246691b806c2d88e8686ddfa9e815b47f5fcbe7b029d42bf1ac6c1bf7",
+    "encoded_cells.json": "3e7e917afc25f6a0c467e61c5640f051d0057c9a9897c79fe33d6fb64505111e",
+    "metrics.json": "f3c3eca7315c58f868af0915b98fcce80abaf3f9802e0a5747a19c7d520fa887",
+    "population.json": "e0ad95f6db218873be1d48dcc058afc12d28439a15b080de70f3efa0a4e81c5e",
+    "predictions.json": "bdae6401f8b6ad7194f67a960a112d88bed81e8484bdab174377ef5b1647bfc3",
+    "stderr.log": "123c1156142ad4f96b73d6121f8157b3d1c22d394fb0054716e8ce373b324a59",
+    "stdout.log": "b65113713b5393cc6af820d595b143dc1b7ba7938ef6318e7622495a2a67a5a2"
+  },
+  "trial_files_verified": 66,
+  "trial_results": 33,
+  "unique_sources": 402
+}

@@ -1,0 +1,8 @@
+﻿{
+    "started_utc":  "2026-09-30T06:39:26.7548507Z",
+    "finished_utc":  "2026-09-30T07:29:58.5764998Z",
+    "exit_code":  0,
+    "log":  "results/logs/ave-frozen-transfer-20260930.log",
+    "log_sha256":  "b74ac10cd223538b3f3438ad3b301a8f8121db47f5ebaf6239f38e8fdc8323f2",
+    "scope":  "402 AVE test clips; 11 frozen groups; clean/noise0dB/severe blur seed13; no test tuning"
+}

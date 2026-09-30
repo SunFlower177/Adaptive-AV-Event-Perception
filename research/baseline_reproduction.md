@@ -542,3 +542,47 @@ No AVE test tuning. Then representative LanguageBind GPU smoke/confirmation,
 frozen mechanism, required offline A2 ablations, historical baseline and final
 statistics/failure/report/archive work remain. No conditional extra A3 ablation
 or P1/P2 expansion is triggered. Deadline remains 31 October 2026.
+
+## 30 September: AVE complete; LanguageBind is next
+
+AVE run matrix-ave-test-20260930T063934423413 completed with exit 0:
+402 clips, eleven frozen groups, three conditions, 33 trial-cell results.
+All 66 trial files, six encoded files and 1,206 original segment-cache hashes
+pass; 36,519 interval references have finite payloads and matching saved metadata.
+The interval writer did not record original digests; their current 37,725-file
+combined catalog preserves that limitation. Both previously completed cells
+are byte-identical. Global integrity passes 104 terminal records / 11,786 child
+files, no errors or unmanifested runs; 66 legacy hash limitations remain.
+
+The first read-only audit completed and persisted every cache check before
+failing on the UTF-8 BOM in the PowerShell launch receipt. Reading that receipt
+with utf-8-sig verifies its exit code and log hash. The failure and recovery are
+recorded in results/processed/ave-transfer-integrity-20260930.json; neither
+inference nor completed experiment results were rerun.
+
+Full and source-disjoint reports, canonical diagnostics and the primary evidence
+export completed with exit 0. Seven PNGs were inspected; seven PDFs were saved.
+All 39,798 head metrics reconstruct exactly. All five primary effects are
+negative point estimates with intervals including zero; the 394-clip
+source-disjoint sensitivity agrees. No improvement/equivalence claim, method
+promotion, test tuning or extra A3 ablation follows. Review:
+results/processed/ave-review-20260930.json.
+
+Reproduce only the saved-output exports when needed:
+
+    .venv/Scripts/python.exe -m research.report_matrix --run-id matrix-ave-test-20260930T063934423413
+    .venv/Scripts/python.exe -m research.report_matrix --run-id matrix-ave-test-20260930T063934423413 --population-filter configs/ave_test_disjoint_llp.json
+    .venv/Scripts/python.exe -m research.illustrate_ave_transfer --run-id matrix-ave-test-20260930T063934423413
+    .venv/Scripts/python.exe -m research.report_primary_evidence --reports results/processed/evaluation/matrix-ave-test-20260930T063934423413.json --output-name primary-evidence-ave-20260930
+
+The next encoder command is:
+
+    .venv/Scripts/python.exe -m research.languagebind_smoke --device cuda
+
+After successful finite outputs/exact checkpoint loading, execute the existing
+two-arm LanguageBind protocol (339 clips, three conditions, frozen scalars).
+Its scope was chosen before LanguageBind accuracy, after CLIP+CLAP evidence.
+The GPU smoke is still pending at this record. Keep one encoder workload and
+the one-working-day compatibility timebox. Then frozen mechanism, offline
+A2 ablations, historical baseline, final report/archive remain. October 31
+and P0/P1/P2 priorities are unchanged.

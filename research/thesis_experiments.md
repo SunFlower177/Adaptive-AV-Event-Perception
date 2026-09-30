@@ -1,7 +1,8 @@
-# Experiments — thesis draft, 25 September 2026
+# Experiments - thesis draft, updated 30 September 2026
 
-**Status.** This is the protocol and reporting structure. Final task results
-and claims are pending. Generate all numerical result tables from manifests
+**Status.** LLP, raw streaming and AVE task results are reviewed below.
+LanguageBind, frozen mechanism, required offline ablations and final synthesis
+remain pending. Generate all numerical result tables from manifests
 and per-video metrics; do not insert selected favorable values manually.
 
 ## Research questions
@@ -682,3 +683,52 @@ selected-class decisions pass. Four PNGs were visually inspected and four PDFs
 saved. [Failure analysis](failure_analysis.md) gives the exact cases and
 selection rule; [review](../results/processed/continuous-failure-review-20260930.json)
 indexes artifacts. No encoder/detector rerun or setting change occurred.
+
+## Frozen AVE transfer results (30 September)
+
+The complete 402-clip representative AVE transfer is reviewed. Run
+matrix-ave-test-20260930T063934423413 contains eleven groups across clean,
+environmental noise at 0 dB and severe Gaussian blur (seed 13), with all LLP
+development scalars transferred unchanged. The declared 394-clip source-disjoint
+sensitivity uses saved predictions, excluding eight overlapping source IDs.
+No AVE outcome selected a setting.
+
+The primary endpoint is canonical joint segment accuracy, equally averaged
+over the three condition families within each video. Approximate simultaneous
+95% paired-video intervals cover the five declared contrasts (2,000 bootstrap
+samples, seed 42). Effects in percentage points are:
+
+| Candidate minus reference | Family mean effect [simultaneous 95% interval] |
+| --- | ---: |
+| A1 minus A0-segment | -0.2405 [-0.6969, +0.2160] |
+| A2 minus A0-segment | -0.5721 [-1.3350, +0.1907] |
+| A2 minus static threshold | -0.0083 [-0.2944, +0.2778] |
+| A2 minus safeguarded BBSE | -0.3648 [-1.0565, +0.3268] |
+| A3 minus A1 | -0.3731 [-1.0796, +0.3333] |
+
+Every point estimate is negative and every interval includes zero. The
+394-clip sensitivity preserves those signs and unresolved intervals. This
+does not establish improvement, equivalence, or a resolved primary deficit.
+The favorable raw continuous A5 contrast concerns a different deployment
+setting and does not change this transfer conclusion.
+
+Clean canonical joint accuracy is 69.3532 / 69.1542 / 69.2786 / 69.0299%
+for A0-segment / A1 / A2 / A3. Their three-family means are
+64.4610 / 64.2206 / 63.8889 / 63.8474%. Complete audio, visual and joint
+segment/event metrics are retained in the generated tables. AVE annotates
+joint events: its audio/video-head scores are not full unimodal evaluations.
+These three conditions do not establish full-matrix robustness or genuinely
+unseen-category generalization.
+
+For clean A0-segment, canonical accuracy is 69.3532%, versus 68.7811% under
+the historical first-event convention. Twenty-three clips have different
+accuracies, with maximum absolute difference 100 pp. This discrepancy combines
+target and decoding changes; it is not an isolated normalization or annotation
+effect and is not exact published-number reproduction.
+
+[Generated primary evidence](../results/tables/primary-evidence-ave-20260930.md),
+[complete review](../results/processed/ave-review-20260930.json) and
+[canonical diagnostics](../results/processed/failures/matrix-ave-test-20260930T063934423413-canonical-diagnostics.json)
+link the claims to saved reports. All 39,798 head-level metric records reconstruct
+exactly; seven PNGs were visually checked and seven corresponding PDFs saved.
+No method is promoted and no conditional extra A3 ablation is triggered.
