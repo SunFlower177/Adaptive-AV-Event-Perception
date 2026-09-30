@@ -1,0 +1,60 @@
+{
+  "figures": [
+    {
+      "format": "png",
+      "path": "results/figures/primary-evidence-matrix-llp-confirmation-20260930T082344905904.png",
+      "sha256": "5073bd9da80e0080bfd1a73cfdd2a252ea1d9e550a8695f8d724699997186cc8",
+      "source_run": "matrix-llp-confirmation-20260930T082344905904"
+    },
+    {
+      "format": "pdf",
+      "path": "results/figures/primary-evidence-matrix-llp-confirmation-20260930T082344905904.pdf",
+      "sha256": "f7371e33a573a9dc7f53a550e3bceca1c6837328a288a6729b03afc4d777968a",
+      "source_run": "matrix-llp-confirmation-20260930T082344905904"
+    }
+  ],
+  "generated_utc": "2026-09-30T09:41:43.737827+00:00",
+  "generator_sha256": "005d92c7da8c38d38dc0f0843ed82694daf2237f0f7340c4b1f22e9be9c5b0b8",
+  "interpretation": "Explicit completed sources only; no pooling across splits, no automatic method promotion",
+  "limits": [
+    "Development estimates exclude selection uncertainty",
+    "Offline held-out primary intervals are simultaneous only within each declared contrast family",
+    "Clean tradeoff intervals are pointwise; absence of resolved harm is not proof of noninferiority",
+    "Representative conditions do not establish full-matrix robustness",
+    "Cached causal prefix comparisons do not measure live latency",
+    "Support also requires mechanism, static-control, transfer and streaming evidence as applicable",
+    "Missing experiments are absent, not assigned zero or inferred from available runs"
+  ],
+  "rows": [
+    {
+      "backbone": "language_bind",
+      "candidate": "A1",
+      "ci95_high_pp": 0.16104165448642688,
+      "ci95_low_pp": -0.0936675065692299,
+      "clean_ci95_high_pp": 0.01989979866086062,
+      "clean_ci95_low_pp": -0.02305585270187035,
+      "clean_effect_pp": -0.003421684837614008,
+      "condition_scope": "representative",
+      "dataset": "LLP",
+      "effect_pp": 0.0336870739585985,
+      "interval_kind": "approximate simultaneous 95%; one declared LanguageBind transfer contrast",
+      "interval_sign": "unresolved",
+      "metric": "avg_type",
+      "n_clips": 339,
+      "reference": "A0-segment",
+      "selection_scope": "A0-segment/A1 group scope chosen after CLIP+CLAP results and before LanguageBind accuracy; all scalars transferred unchanged, same confirmation sources",
+      "setting": "offline",
+      "source_run": "matrix-llp-confirmation-20260930T082344905904",
+      "split": "confirmation",
+      "support_decision": "not adjudicated by this table"
+    }
+  ],
+  "sources": [
+    {
+      "path": "results/processed/evaluation/matrix-llp-confirmation-20260930T082344905904.json",
+      "sha256": "e6228dca77db2517098547b72d6c7033c2afa1414d6a09709b9892f3946ceae5",
+      "source_run": "matrix-llp-confirmation-20260930T082344905904",
+      "source_run_sha256": "8f390c92964225fbbcaf4e4f9e7cd97c77789b335290a8962c83cb44b735f262"
+    }
+  ]
+}

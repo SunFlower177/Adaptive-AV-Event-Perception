@@ -1,0 +1,2 @@
+reference,candidate,mean_difference,standard_error,simultaneous_low,simultaneous_high,degenerate_empirical_variance
+A0-segment,A1,0.0336870739585985,0.06402894027439128,-0.0936675065692299,0.16104165448642688,False

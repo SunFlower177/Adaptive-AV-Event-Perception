@@ -179,7 +179,7 @@ def render_figures(identities, rows):
                          " (n=" + str(first["n_clips"]) + ")\n" + first["setting"].capitalize() +
                          "; " + first["condition_scope"] + " condition scope", fontsize=12, y=.98)
             fig.text(.02, .025, textwrap.fill(note, width=130), fontsize=9, va="bottom")
-            fig.subplots_adjust(left=.195 if len(values) > 1 else .105, right=.985,
+            fig.subplots_adjust(left=.195, right=.985,
                                 bottom=.23 if len(values) > 1 else .25,
                                 top=.77 if len(values) > 1 else .70, wspace=.08)
             for extension in ("png", "pdf"):

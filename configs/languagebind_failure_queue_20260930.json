@@ -1,0 +1,98 @@
+{
+  "integrity_gate_sha256": "cf26b1ac19cf536cca2c30d9e31a7791e45e880935172d9e0ad74875a0ac8370",
+  "max_wait_hours": 1,
+  "stages": [
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-confirmation-20260930T082344905904",
+        "--reference",
+        "A0-segment",
+        "--candidate",
+        "A1",
+        "--plot-cell",
+        "clean-seed13",
+        "--plot-per-direction",
+        "1"
+      ],
+      "expectation": "command_success",
+      "module": "research.compare_saved_predictions"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-confirmation-20260930T082344905904",
+        "--trial-id",
+        "A0-segment",
+        "--cell-id",
+        "clean-seed13",
+        "--plot-cases",
+        "1"
+      ],
+      "expectation": "command_success",
+      "module": "research.diagnose_run"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-confirmation-20260930T082344905904",
+        "--trial-id",
+        "A1",
+        "--cell-id",
+        "clean-seed13",
+        "--plot-cases",
+        "0"
+      ],
+      "expectation": "command_success",
+      "module": "research.diagnose_run"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-confirmation-20260930T082344905904",
+        "--trial-id",
+        "A0-segment",
+        "--cell-id",
+        "clean-seed13"
+      ],
+      "expectation": "command_success",
+      "module": "research.audit_detection_stages"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-confirmation-20260930T082344905904",
+        "--trial-id",
+        "A1",
+        "--cell-id",
+        "clean-seed13"
+      ],
+      "expectation": "command_success",
+      "module": "research.audit_detection_stages"
+    },
+    {
+      "args": [
+        "--run-id",
+        "matrix-llp-confirmation-20260930T082344905904",
+        "--trials",
+        "A0-segment",
+        "A1",
+        "--cell",
+        "clean-seed13"
+      ],
+      "expectation": "command_success",
+      "module": "research.audit_verification_modes"
+    },
+    {
+      "args": [
+        "--comparison-report",
+        "results/processed/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment.json"
+      ],
+      "expectation": "command_success",
+      "module": "research.trace_verification"
+    }
+  ],
+  "template": "configs/languagebind_failure_audit_20260930.json",
+  "template_sha256": "6983fcba21836e6ca7fd11db6eb928bd6d1a2f8c10496c0c6737da6cdf4da368",
+  "wait_for_run": "matrix-llp-confirmation-20260930T082344905904"
+}

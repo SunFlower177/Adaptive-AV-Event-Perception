@@ -1,12 +1,12 @@
 # Research report - IN PROGRESS
 
 Updated 30 September 2026 after independent LLP test, raw streaming,
-required stream controls and AVE transfer review. This is not a completed thesis. Offline A1
+required stream controls, AVE and representative LanguageBind transfer review. This is not a completed thesis. Offline A1
 remains unresolved, A2/A3 show specified deficits, and cached A5 trails A4.
 On synthetic continuous streams A5 improves over A4, but fixed thresholds
 retain most of that gain and A5 misses more events. The incremental bounded
 adaptation benefit is unresolved. No universal method promotion follows.
-AVE does not establish a primary transfer improvement. LanguageBind, frozen
+AVE and LanguageBind do not establish a primary transfer improvement. Frozen
 mechanism, required offline ablations, historical reproduction and final
 reporting/archive remain pending.
 
@@ -160,14 +160,15 @@ intermediate counts, determine the task comparison.
 
 The [thesis evidence-and-scope assessment](thesis_experiments.md#evidence-and-scope-at-this-draft)
 separates current task evidence, structural properties, deployment differences
-and still-required studies. No partial LanguageBind quality is included.
+and still-required studies. LanguageBind now contributes complete reviewed evidence;
+the earlier partial clean-row audit exposure is explicitly disclosed.
 
 
 The 339-clip offline/cached-causal confirmation and 947-clip independent test
 blocks are complete and preserved. Raw streaming confirmation, its six required
 controls, latency/recovery review and frozen-prefix audit are also complete.
 AVE transfer and its saved-output failure review are complete. Remaining P0
-work is representative LanguageBind, the frozen mechanism study, required
+work is the frozen mechanism study, required
 offline ablations, historical A0-release/A0-fixed test
 reproduction, representative remaining failure cases and final reporting/archive.
 The [completion evidence map](completion_evidence.md) tracks all obligations.
@@ -255,7 +256,7 @@ family-mean effects alongside clean tradeoffs, retain the reported interval
 types, and label development selection uncertainty. The current exports include
 completed development and confirmation reports and were visually checked.
 The independent test and AVE transfer have separate dated evidence tables
-and reviewed figures below. LanguageBind accuracy remains pending.
+and reviewed figures below. The completed LanguageBind extension is reported below.
 
 ## Held-out confirmation completed on 28 September
 
@@ -687,3 +688,55 @@ effect and is not exact published-number reproduction.
 link the claims to saved reports. All 39,798 head-level metric records reconstruct
 exactly; seven PNGs were visually checked and seven corresponding PDFs saved.
 No method is promoted and no conditional extra A3 ablation is triggered.
+
+
+## Representative LanguageBind confirmation
+
+With unchanged LLP development scalars, A0-segment and A1 were evaluated on
+339 unique confirmation sources under clean inputs, environmental noise at
+0 dB and severe Gaussian blur (seed 13). All three conditions completed before
+the full review. The recovered clean cell was copied byte-for-byte; it was not
+re-encoded. The earlier accidental clean-aggregate exposure and compatibility
+repair are disclosed in the recovery and final reviews.
+
+| Condition / equal-family mean | A0-segment Type@segment F1 (%) | A1 (%) |
+| --- | ---: | ---: |
+| Clean | 51.20395 | 51.20053 |
+| Noise at 0 dB | 49.55306 | 49.40961 |
+| Severe Gaussian blur | 46.57622 | 46.82416 |
+| Equal three-family mean | 49.11108 | 49.14476 |
+
+The declared primary A1-minus-A0 contrast is +0.03369 pp with centered
+one-column bootstrap 95% interval [-0.09367,+0.16104] (2,000 paired-source
+resamples, seed 42). Clean is -0.00342 pp [-0.02306,+0.01990], pointwise.
+This does not establish improvement or equivalence. The favorable blur point
+estimate does not replace the primary endpoint. Audio and visual decisions
+are identical between arms; only the joint head changes. Thus original
+three-head Type F1 also reflects two unchanged heads, as specified in advance.
+
+Joint decisions change in 40 bins / 11 clips for clean, 36 / 10 for noise,
+and 80 / 19 for blur. Gained/lost true-positive bins are respectively 1/0,
+3/11 and 27/0; added/removed false-positive bins are 21/18, 15/7 and 25/28.
+These descriptive counts use a different aggregation from original macro F1.
+All 2,034 clean head-output records reconstruct exactly from saved arrays.
+
+The largest eligible clean decline, BXVhuHTAels_100_110, adds two premature
+acoustic-guitar false positives (joint original segment F1 -4.7619 pp).
+Both longer proposals pass the unchanged verifier. The improvement example,
+5JFecNRvbog_150_160, recovers one lawn-mower bin (+8.3333 pp); both methods
+use the all-rejected best-score fallback, with different proposal endpoints.
+These selected extremes do not estimate prevalence or isolate a causal effect.
+
+The method subset was declared after CLIP+CLAP evidence but before LanguageBind
+accuracy; no scalar was selected from this backbone. Sources are the same
+confirmation population, not a new independent sample. Three representative
+conditions do not establish full-grid robustness, streaming LanguageBind,
+new-name discovery or unseen-pretraining generalization. No A1 promotion or
+additional A3 ablation follows. Frozen mechanism, offline A2 ablations and
+historical test reproduction remain required.
+
+[Primary table](../results/tables/primary-evidence-languagebind-20260930.md),
+[full review](../results/processed/languagebind-review-20260930.json) and
+[artifact integrity](../results/processed/languagebind-confirmation-integrity-20260930.json)
+index the source data. Five PNGs were checked and five PDFs saved. A margin-only
+figure correction preserved the original render/source and all numerical rows.

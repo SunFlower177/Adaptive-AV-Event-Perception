@@ -7,7 +7,7 @@ identities, guarded continuation and the latest eligible populations. Historical
 entries below preserve the sequence of decisions and may contain earlier counts.
 
 
-Status: active execution. Frozen LLP confirmation/test, raw continuous streaming and AVE transfer are complete and reviewed. No offline A1/A2/A3 superiority is established; raw A5 gains are largely retained by a static-threshold control. Representative LanguageBind confirmation is running from a verified clean-cell resume; see CURRENT_EXECUTION_STATUS.md.
+Status: active execution. Frozen LLP confirmation/test, raw continuous streaming and AVE transfer are complete and reviewed. No offline A1/A2/A3 superiority is established; raw A5 gains are largely retained by a static-threshold control. Representative LanguageBind confirmation is complete and reviewed; its A1 primary effect remains unresolved. Frozen mechanism and offline A2 ablations are next; see CURRENT_EXECUTION_STATUS.md.
 
 The accepted thread plan defines the science. `goal_objective.md` is the
 deadline-specific scope and takes precedence on priorities, budget and stopping
@@ -21,7 +21,7 @@ rules. The project does not count baseline corrections as research contributions
 | 7 Oct | Matched A0-segment and independent A1/A2/A3, regression tests, small validation search | Configs, predictions, tests, frozen development settings | A1/A2/A3 and controls smoke-tested; 54-trial clean/robust baseline searches complete and frozen; 73-setting component robustness complete; component and causal scalars frozen |
 | 14 Oct | LLP clean/core robustness and error-propagation experiment | Completed run artifacts and paired comparisons | 100-clip real-burst pilot and full 339-clip confirmation/947-clip test complete; frozen held-out mechanism pending |
 | 21 Oct | Strict A4/A5, suffix invariance, streaming and AVE transfer | Raw-observation causality tests, latency/memory logs, transfer results | Frozen raw A4/A5 streams, latency/recovery, six controls and 192 prefix pairs complete; AVE transfer reviewed |
-| 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | LLP/AVE/stream failure analysis complete; offline A2 ablations and LanguageBind confirmation/review pending |
+| 27 Oct | Required controls/ablations, LanguageBind confirmation attempt, failure analysis | Tables with video bootstrap CIs; retained failures | LLP/AVE/stream/LanguageBind failure analysis complete; representative LanguageBind reviewed; offline A2 ablations pending |
 | 31 Oct | Frozen reproducible repository, final report, thesis sections, figures/tables | Requirement-by-requirement completion audit and rerun commands | Pending |
 
 ## P0 scientific core
@@ -952,3 +952,44 @@ continued into an actually shared corrupted receiver. Keep the current blur
 worker running, then perform the terminal complete-matrix gate and unchanged
 report/failure protocol. Integrity:
 results/processed/languagebind-cell2-integrity-20260930.json.
+
+
+## 30 September: LanguageBind confirmation complete and reviewed
+
+The strict-resume successor matrix-llp-confirmation-20260930T082344905904
+finished all three conditions / six trial results on 339 unique sources,
+with exit 0. Its original failed clean producer, clean outputs and caches
+remain preserved; no completed cell was rerun. Terminal/source/protocol,
+12 trial files, four successor encoded files, 1,017 original segment digests,
+16,867 interval references and 17,884 distinct cache files pass. All 11,799
+caches from the two-cell checkpoint and its output/index bytes are unchanged.
+Global integrity: 108 terminal records / 11,808 child files, zero errors or
+unmanifested runs. The 66 legacy output-hash limitations remain.
+
+The primary equal-three-family original Type@segment contrast A1 minus
+A0-segment is +0.0336871 pp [-0.0936675, +0.1610417] under the declared
+centered one-column 95% bootstrap interval (2,000 resamples, seed 42).
+Clean difference is -0.0034217 pp [-0.0230559, +0.0198998], pointwise.
+No established accuracy gain, equivalence, new scalar choice or method
+promotion follows. The main CLIP+CLAP conclusions remain unchanged.
+
+The fixed seven-stage CPU diagnostic queue completed with exit 0; all
+2,034 clean head-output records reconstruct exactly. Five PNGs were visually
+checked and five PDFs saved. A clipped single-row comparison label was fixed
+by a margin-only change; original render/source/report are retained and
+statistical rows and source-report hashes are unchanged. The audit reader's
+clean-spec and post-save metadata-wrapper assumptions were corrected against
+the existing writer; failed log retained, no experiment output changed.
+
+The earlier accidental exposure of two clean aggregate rows remains disclosed.
+Methods/scalars/conditions and diagnostic selection predated it and were not
+changed. Group scope was chosen after CLIP+CLAP evidence but before LanguageBind
+accuracy; the same confirmation sources are reused. Representative conditions,
+supplied vocabulary and missing original interval-writer hashes limit claims.
+
+Evidence: [full integrity](../results/processed/languagebind-confirmation-integrity-20260930.json),
+[complete review](../results/processed/languagebind-review-20260930.json),
+[primary table](../results/tables/primary-evidence-languagebind-20260930.md).
+The frozen 339-clip mechanism experiment is next, followed by required A2
+ablations, historical baseline test reproduction and final reporting/archive.
+No expanded LanguageBind, OV-AVEBench or calibration work is triggered.

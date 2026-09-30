@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T09:01:03.423396+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T09:46:00.304726+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -106,8 +106,8 @@ Protocol deviation: a schema-inspection output inadvertently exposed the two
 clean aggregate metric rows before the three-cell quality gate. This is recorded
 explicitly; no efficacy decision, tuning, scope or reporting change follows.
 The original two-arm protocol and seven-stage diagnostic rules predate exposure.
-Do not claim that no partial quality was seen. No corrupted-cell quality has
-been inspected; complete-block review is still required.
+Do not claim that no partial quality was seen. No corrupted-cell quality was inspected before the final integrity gate.
+The complete-block review is now finished.
 
 The real-GPU sharing smoke languagebind-sharing-smoke-20260930T082158669019
 completed with exit 0 (session 90877 closed). Fresh/shared image and video
@@ -118,52 +118,39 @@ Strict resume preflight passes 339 clips / two methods / three cells / one
 reused cell. Original predictive sources and resume checks remain unchanged.
 Evidence: results/processed/languagebind-resume-preflight-20260930.json.
 
-CURRENT LIVE RUN: matrix-llp-confirmation-20260930T082344905904,
-tool session 39201, actual encoder PID 15996, venv launcher PID 22412.
-Clean and noise0dB are now complete (2/3 cells); severe blur has logged its
-first eleven clips and the same encoder process is live. Continue this worker;
-do not launch a second encoder or duplicate its command.
-The cell-2 checkpoint verifies eight trial files, two successor encoded files,
-678 segment records and 11,121 interval references / 11,799 distinct caches.
-All 5,772 previously audited clean caches and inherited clean output/index
-bytes remain unchanged; 6,027 new noise caches pass finite payload/identity
-checks. The failed parent's two clean encoded files remain preserved there.
-Audit: results/processed/languagebind-cell2-integrity-20260930.json.
-This audit displayed no quality values. The earlier two-clean-row exposure
-remains disclosed; no corrupted-condition quality has been inspected.
-Log: results/logs/languagebind-confirmation-resume-20260930.log.
-Receipt: results/processed/languagebind-confirmation-resume-20260930-launch.json.
-All four inherited trial files, progress/metric index and 339 feature records
-are byte-identical to the failed parent:
-results/processed/languagebind-resume-copy-review-20260930.json.
-The failed parent's two encoded files stay there; they are not claimed as
-newly encoded successor files.
+LanguageBind successor matrix-llp-confirmation-20260930T082344905904 is
+COMPLETE and fully reviewed. Session 39201 exited 0; its old PIDs are stopped.
+The full gate verified 339 sources / three cells / six trials, 12 trial files,
+four successor encoded files, 1,017 original segment hashes, 16,867 interval
+references and 17,884 distinct caches. Both inherited clean and completed
+noise outputs/index bytes and all 11,799 prior cache files are unchanged.
+The failed parent's two clean encoded files remain preserved in its directory.
+Global integrity: 108 terminal records / 11,808 child files, no errors or
+unmanifested runs, 66 legacy limitations.
+Integrity: results/processed/languagebind-confirmation-integrity-20260930.json.
+Review: results/processed/languagebind-review-20260930.json.
 
-Exact launched command:
+Reports and seven CPU diagnostic stages completed (session 34701 exited 0).
+Queue: results/processed/queues/queue-20260930T093930293631.json.
+All 2,034 clean head outputs reconstruct. Five PNGs visually checked / five PDFs.
+Primary A1-minus-A0 family effect +0.0336871 pp [-0.0936675,+0.1610417];
+clean -0.0034217 pp [-0.0230559,+0.0198998]. No established benefit or equivalence.
+The centered one-column primary interval is retained. Group scope chosen after
+CLIP+CLAP and repeated confirmation-source limits remain explicit.
+A margin-only primary figure repair preserves original render/report/source
+and all rows; frozen scientific/evaluation settings are unchanged.
+Engineering reader corrections concern existing clean/wrapper metadata only;
+failed log preserved. Do not rerun completed LanguageBind work or GPU smokes.
 
-    .venv/Scripts/python.exe -m research.languagebind_matrix --component-freeze configs/frozen/components.json --dataset LLP --split confirmation --population configs/llp_confirmation_annotation_valid.json --condition-scope representative --backbone language_bind --groups A0-segment A1 --resume-from matrix-llp-confirmation-20260930T074548528123
+NEXT ENCODER TASK (already preflighted; exclusive GPU):
 
-Engineering amendment: configs/languagebind_sharing_compatibility_20260930.json.
-Do not rerun either GPU compatibility smoke or the completed clean cell.
+    .venv/Scripts/python.exe -m research.frozen_mechanism --parent-run matrix-llp-confirmation-20260928T024627560649 --protocol configs/mechanism_confirmation_annotation_valid_protocol.json
 
-After this successor completes, verify terminal/manifest/source/child/cache
-identities, inherited bytes and receipt/log. Only then run:
-
-    .venv/Scripts/python.exe -m research.report_matrix --run-id matrix-llp-confirmation-20260930T082344905904
-    .venv/Scripts/python.exe -m research.report_primary_evidence --reports results/processed/evaluation/matrix-llp-confirmation-20260930T082344905904.json --output-name primary-evidence-languagebind-20260930
-
-Bind the unchanged seven-stage saved-output protocol in
-configs/languagebind_failure_audit_20260930.json to this complete run, execute,
-verify reconstruction and inspect figures. Readiness:
-results/processed/languagebind-reporting-readiness-20260930.json.
-The centered one-column bootstrap interval remains primary; do not replace it
-with a favorable secondary interval. Method subset selection after CLIP+CLAP
-and repeated confirmation-source limitations must remain explicit.
-
-Then run the already preflighted frozen mechanism protocol; no encoder overlap.
-Expired process handles require manifest/process inspection and strict resume,
-never a fresh full rerun. Deadline and P0 priorities are unchanged.
-A1 remains unproven. No completed AVE or LLP experiment is rerun.
+After complete integrity, run research.report_frozen_mechanism --run-id
+<completed-run-id>, then research.plot_frozen_mechanism --report
+results/processed/mechanism/<completed-run-id>-summary.json and review.
+Expired handles require manifest/process inspection and strict resume, never
+a fresh full rerun. Deadline and P0 priorities are unchanged.
 
 A manuscript/source audit reconciles completed-task wording and separates task
 support, structural properties, repeated-source inference and pending evidence.
@@ -594,8 +581,8 @@ job. Evidence: results/processed/ablation-cache-coverage-probe-20260930.json.
 
 ## Remaining P0 work
 
-1. Finish active representative LanguageBind confirmation, full integrity/report/failure review; compatibility and clean reuse gates passed.
-2. Frozen 339-clip mechanism and required annotation-eligible ablations.
+1. LanguageBind is complete and reviewed; no rerun or expansion.
+2. Execute frozen 339-clip mechanism and required annotation-eligible A2 ablations.
 3. Historical A0-release/A0-fixed test reproduction and discrepancy report.
    Use configs/a0_release_test.yaml and configs/llp_test_annotation_valid.json
    with research.run_baseline --purpose evaluation; derive fixed audio via

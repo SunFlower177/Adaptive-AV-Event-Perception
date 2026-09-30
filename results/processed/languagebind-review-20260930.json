@@ -1,0 +1,251 @@
+{
+  "artifacts_sha256": {
+    "results/figures/failures/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A0-segment/BYEYNxKvij4_70_80.pdf": "580ff0b64cb8d99226bd3344e1dc4354defe0cdf8256f2e2e2e661cb53958cf4",
+    "results/figures/failures/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A0-segment/BYEYNxKvij4_70_80.png": "f7a65fe833a736b89751a7fdc86f6064f3f6173213f47dfdb69433ed69e11d19",
+    "results/figures/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment/clean-seed13-decline-BXVhuHTAels_100_110.pdf": "bb14d005bf432b6a4979099582ca25681ca271852ccf10ac6fb06a13902f3ad8",
+    "results/figures/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment/clean-seed13-decline-BXVhuHTAels_100_110.png": "8a7cdac3e755863d87623c44c5087e638194a5b4759a1830c4e872b7ddb56c9e",
+    "results/figures/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment/clean-seed13-improvement-5JFecNRvbog_150_160.pdf": "64795c8a46f6f5e7379f390343b96339483cc11b3b2874cef29a35f472621f40",
+    "results/figures/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment/clean-seed13-improvement-5JFecNRvbog_150_160.png": "7b6e0dc3a5c4b744cdbde9d0bfd36bf3e70458439fc2e51edc4edfd9fe329a3e",
+    "results/figures/matrix-llp-confirmation-20260930T082344905904-conditions.pdf": "a017c5c84c60bc980d2577482a520ff5bf44f8df9a2de8c7fd6ba5e07de3b80b",
+    "results/figures/matrix-llp-confirmation-20260930T082344905904-conditions.png": "cf70ce5098245e6cb284556c4629faf29dccdf14652978b5b77e3598ee18f730",
+    "results/figures/primary-evidence-matrix-llp-confirmation-20260930T082344905904.pdf": "f7371e33a573a9dc7f53a550e3bceca1c6837328a288a6729b03afc4d777968a",
+    "results/figures/primary-evidence-matrix-llp-confirmation-20260930T082344905904.png": "5073bd9da80e0080bfd1a73cfdd2a252ea1d9e550a8695f8d724699997186cc8",
+    "results/processed/evaluation/matrix-llp-confirmation-20260930T082344905904.json": "e6228dca77db2517098547b72d6c7033c2afa1414d6a09709b9892f3946ceae5",
+    "results/processed/failures/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A0-segment-stages.json": "0bd8ef00b09ea63fadc5f6d679250311f0a46236393ded1a166cf95c949e9575",
+    "results/processed/failures/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A0-segment.json": "9b508a93d1f5d6ed8d0e306580ae8d67947208147e4e2970a1f8e996bff56c5a",
+    "results/processed/failures/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A1-stages.json": "ffb48e40a3ad3199c04098720d01a667c5c36678d7129896c58540a61a82c8cc",
+    "results/processed/failures/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A1.json": "5fa4a2b5f3fdf50877db92569eef2a7dd4263129f2454573530380be9132e233",
+    "results/processed/failures/matrix-llp-confirmation-20260930T082344905904-clean-seed13-verification-modes.json": "0f23e672e9c86fcaf2a9c3a59674b80a637adcd0dd989c2352273975fd501989",
+    "results/processed/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment-verification-traces.json": "f36dec2ca0ef84c6649fb29466bb57dbdfa7b2af0deb04cea5b5a394a89d31ff",
+    "results/processed/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment.json": "3b768e6d261b65a965d60c546823c193dc1cbaab2097ce703e88b17b1f3c04fa",
+    "results/processed/languagebind-primary-render-fix-20260930.json": "433d62e11b3f02e12bb6be18d579c7f879c613593fc811b3115daed7bcda5a88",
+    "results/processed/primary-evidence-languagebind-20260930.json": "0b1d469080db4366b50ba7da9d733540fa3180496134a5ed83f721a439e27c57",
+    "results/processed/queues/queue-20260930T093930293631.json": "f0ddc32ffe898701f030198a5870d754e6de714e50ee7cf511afe565f3c7ba24",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A0-segment-diagnostic-duration.csv": "70e9cd00952f54aba860c2954edc864184733ec9c7ee86bb5d7b921f2c56225a",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A0-segment-diagnostic-per_class.csv": "ca555c0c876a7dedaa20ce14b3667c6760396132220afa6b485e35c3bdbc2f11",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A0-segment-diagnostic-per_clip.csv": "ba02146ebe345905e7db41dae0ae2111ca0e38f528a88f0c32eff3ce26637685",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A0-segment-stages.csv": "c46645fcd1d9c6e21381c23d6dd838a2390e5326a2ea881e776c233c8bbb74e9",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A1-diagnostic-duration.csv": "2ddbd7046ff1a0bbcc5d48b280f6fce67df5165ebcb67805377deff38dda9123",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A1-diagnostic-per_class.csv": "7aec6d3df23359932b58cc5d77f0a802d8d0bf0d83de9c4f2ff1d50ac4e4fd4a",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A1-diagnostic-per_clip.csv": "4e29fc7b4a59261b6ac54938eb587718c2b5c9a2050259f12f565600cf902ef5",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A1-stages.csv": "2b8c1130ea0c6ba58c63101914f4d0703c1170f523671a6603ad1ff94d7288d4",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-clean-seed13-verification-modes-per-clip.csv": "3f62cd5d2182a4354cbb367fb0fcd9f34e84f8d28bca54bed2a5a582f2bede4e",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-clean-seed13-verification-modes-summary.csv": "e3ff08111812493e3f6b74b8768cf794305c7f4ad78ed3aefa53b604eaeeb805",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment-per-clip.csv": "2a3566472d1b74b79be5ee0d1571089b734ca2d7bd05f6b8e3f5af631e64ffaa",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment-summary.csv": "2a93a2dc67862dedd72c7c8a5e97451f349317d5b1db7b22dfe4bb5984e4d5e9",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-paired.csv": "54ab7caf0b778414aefac61dbbdcfdd697ee37ceda3717976a94c2d73c8cd9b6",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-scores.csv": "be7f99988e8c004c7f41e379c8918d343cf30975d13790befd60cb8b24a092ca",
+    "results/tables/matrix-llp-confirmation-20260930T082344905904-simultaneous.csv": "c5a5de95b3362afa875740ca7a89c3f87cf1fc056d1548c54a3a33064c52f0ae",
+    "results/tables/primary-evidence-languagebind-20260930.csv": "428b573df984e7e2755a81a057a4d7853212a9fa62f701426ff286ee4f92b3ed",
+    "results/tables/primary-evidence-languagebind-20260930.md": "539cc25ab8b3a44da451c29cc96d2d14d1ced0043c55566630fc72dfc4884a56"
+  },
+  "audit_reader_corrections": "Clean spec has no corruption key; corrupted metadata adds two wrapper keys after NPZ save. Reader corrected; no experiment output change. Failed log preserved.",
+  "current_sources_sha256": {
+    "research/audit_detection_stages.py": "8556741fd7d603fc3f234594abe9d1ec9480c1be36244f69912e610e00e86f17",
+    "research/audit_verification_modes.py": "ad7cbae545e800df4f82935900c9a1fbb0f1acbaa55d1c68aeae9226a1791068",
+    "research/compare_saved_predictions.py": "cca041ec1d220e5cbbdc220571d635b4a66bdad1b940129f53c5876234f087ab",
+    "research/diagnose_run.py": "f9112d7e924a54859af1558ec176ef8955195b69af373ac41a8e5c275cb4e9fe",
+    "research/followup_queue.py": "3446b56a59c78299d4ae6ce8e73f93c22d79d701297b1d34fe43e29095194fb7",
+    "research/report_matrix.py": "93d4e023ea04c31783f953c7a9a6b580ec2f4384dffebba1c0da5aa0806411a6",
+    "research/report_primary_evidence.py": "005d92c7da8c38d38dc0f0843ed82694daf2237f0f7340c4b1f22e9be9c5b0b8",
+    "research/trace_verification.py": "3a6f07924e3c0f208acc5e0b02bad23d8c5673d16dffaf00d261e21013e49974"
+  },
+  "decision": "No supported A1 accuracy improvement or equivalence; no scalar/method revision, expanded LanguageBind grid or A3 trigger. Proceed with previously frozen mechanism and A2 ablation.",
+  "diagnostic_cache_hashes_verified": 5772,
+  "failure_queue_stages": 7,
+  "integrity_gate_sha256": "cf26b1ac19cf536cca2c30d9e31a7791e45e880935172d9e0ad74875a0ac8370",
+  "joint_change_summary": [
+    {
+      "added_fp": 21,
+      "cell_id": "clean-seed13",
+      "changed_bins": 40,
+      "changed_clips": 11,
+      "class_bins": 84750,
+      "gained_tp": 1,
+      "head": "combined",
+      "lost_tp": 0,
+      "mean_candidate_minus_reference_f1": -0.010265054512842087,
+      "n_clips": 339,
+      "removed_fp": 18,
+      "target_bins": 2695
+    },
+    {
+      "added_fp": 15,
+      "cell_id": "noise_0db-seed13",
+      "changed_bins": 36,
+      "changed_clips": 10,
+      "class_bins": 84750,
+      "gained_tp": 3,
+      "head": "combined",
+      "lost_tp": 11,
+      "mean_candidate_minus_reference_f1": -0.4303458879611652,
+      "n_clips": 339,
+      "removed_fp": 7,
+      "target_bins": 2695
+    },
+    {
+      "added_fp": 25,
+      "cell_id": "blur_severe-seed13",
+      "changed_bins": 80,
+      "changed_clips": 19,
+      "class_bins": 84750,
+      "gained_tp": 27,
+      "head": "combined",
+      "lost_tp": 0,
+      "mean_candidate_minus_reference_f1": 0.7437946081013929,
+      "n_clips": 339,
+      "removed_fp": 28,
+      "target_bins": 2695
+    }
+  ],
+  "limits": [
+    "339 confirmation sources reused across backbones, not an independent source population",
+    "Representative clean/noise0dB/severe blur seed13 only; supplied labels, no unseen-pretraining or streaming LanguageBind claim",
+    "Group scope chosen after CLIP+CLAP evidence, before LanguageBind accuracy; scalar freeze unchanged",
+    "Two clean aggregate rows inadvertently exposed at failed-parent schema audit; no subsequent tuning",
+    "Interval cache original writer hashes absent; current digests and reconstruction do not retroactively supply them",
+    "Selected failure cases are extremes, not prevalence estimates or isolated causal explanations"
+  ],
+  "logs_sha256": {
+    "results/logs/languagebind-failure-queue-20260930.log": "9cc44121ba64c3946e7430c13e1bd5728436f923eb830ee8f5c0cdaad8495297",
+    "results/logs/languagebind-matrix-report-20260930.log": "3fb5f3d424ad3ada59932f68e9638dc977cf0a7963a17b2b0c68bb4ec15484da",
+    "results/logs/languagebind-primary-evidence-20260930.log": "ecc6c66d3f9e143a4db5f0e721868eb27b5573c7ed131303c7f21fd7d0f9b3c5",
+    "results/logs/languagebind-primary-evidence-render-fix-20260930.log": "ecc6c66d3f9e143a4db5f0e721868eb27b5573c7ed131303c7f21fd7d0f9b3c5",
+    "results/logs/queue-20260930T093930293631-0.log": "5675e1fc3128fc916d6ee5f74a972b83fe7b74b69106b938912362dee3b32ccd",
+    "results/logs/queue-20260930T093930293631-1.log": "ffc565fc0a67d51a7603369aa70bd53c411ee740e563e7e11fbbb27f78faecc8",
+    "results/logs/queue-20260930T093930293631-2.log": "4e87a23482a0aaee9563aa1da8133f36177a1a98476b6b9a495064b34b82e3ad",
+    "results/logs/queue-20260930T093930293631-3.log": "d57d5a044c2eb482c1093f475dd351024bcce0367ec410c3a5e75676adacfe0b",
+    "results/logs/queue-20260930T093930293631-4.log": "7e93997f6ced2934285d8f2bc29c3c632c45c5564ea2f8889dd062b197370efa",
+    "results/logs/queue-20260930T093930293631-5.log": "fbb83821784b8f5f176da6d8a81fa64ea210334b3cbdacba8c8b3dc329c091e0",
+    "results/logs/queue-20260930T093930293631-6.log": "b12e0c0f72ccad26d363f70c382dff6df70a344da1bb72ccc0145ec7e880407d"
+  },
+  "pdfs_saved": [
+    "results/figures/matrix-llp-confirmation-20260930T082344905904-conditions.pdf",
+    "results/figures/primary-evidence-matrix-llp-confirmation-20260930T082344905904.pdf",
+    "results/figures/failures/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A0-segment/BYEYNxKvij4_70_80.pdf",
+    "results/figures/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment/clean-seed13-decline-BXVhuHTAels_100_110.pdf",
+    "results/figures/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment/clean-seed13-improvement-5JFecNRvbog_150_160.pdf"
+  ],
+  "pngs_visually_checked": [
+    "results/figures/matrix-llp-confirmation-20260930T082344905904-conditions.png",
+    "results/figures/primary-evidence-matrix-llp-confirmation-20260930T082344905904.png",
+    "results/figures/failures/matrix-llp-confirmation-20260930T082344905904-clean-seed13-A0-segment/BYEYNxKvij4_70_80.png",
+    "results/figures/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment/clean-seed13-decline-BXVhuHTAels_100_110.png",
+    "results/figures/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment/clean-seed13-improvement-5JFecNRvbog_150_160.png"
+  ],
+  "primary": {
+    "backbone": "language_bind",
+    "candidate": "A1",
+    "ci95_high_pp": 0.16104165448642688,
+    "ci95_low_pp": -0.0936675065692299,
+    "clean_ci95_high_pp": 0.01989979866086062,
+    "clean_ci95_low_pp": -0.02305585270187035,
+    "clean_effect_pp": -0.003421684837614008,
+    "condition_scope": "representative",
+    "dataset": "LLP",
+    "effect_pp": 0.0336870739585985,
+    "interval_kind": "approximate simultaneous 95%; one declared LanguageBind transfer contrast",
+    "interval_sign": "unresolved",
+    "metric": "avg_type",
+    "n_clips": 339,
+    "reference": "A0-segment",
+    "selection_scope": "A0-segment/A1 group scope chosen after CLIP+CLAP results and before LanguageBind accuracy; all scalars transferred unchanged, same confirmation sources",
+    "setting": "offline",
+    "source_run": "matrix-llp-confirmation-20260930T082344905904",
+    "split": "confirmation",
+    "support_decision": "not adjudicated by this table"
+  },
+  "recorded_utc": "2026-09-30T09:43:36.315127+00:00",
+  "render_correction": "Primary single-row figure clipped its label; original figures/report/source preserved; margin-only correction, identical rows/source reports, final PNG checked.",
+  "run_id": "matrix-llp-confirmation-20260930T082344905904",
+  "saved_clean_head_output_records_exactly_reconstructed": 2034,
+  "scores": [
+    {
+      "family": "clean",
+      "group": "A0-segment",
+      "mean": 51.203951419261735,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A0-segment",
+      "mean": 49.55305628109068,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A0-segment",
+      "mean": 46.576224397599255,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A0-segment",
+      "mean": 49.11107736598389,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A1",
+      "mean": 51.200529734424116,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A1",
+      "mean": 49.4096076517703,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A1",
+      "mean": 46.82415593363305,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A1",
+      "mean": 49.14476443994249,
+      "metric": "avg_type",
+      "n_clips": 339
+    }
+  ],
+  "selected_cases": [
+    {
+      "added_fp": 2,
+      "candidate_minus_reference_f1": -4.761904761904759,
+      "cell_id": "clean-seed13",
+      "changed_bins": 2,
+      "class_bins": 250,
+      "clip_id": "BXVhuHTAels_100_110",
+      "direction": "decline",
+      "gained_tp": 0,
+      "head": "combined",
+      "lost_tp": 0,
+      "removed_fp": 0,
+      "target_bins": 10
+    },
+    {
+      "added_fp": 0,
+      "candidate_minus_reference_f1": 8.333333333333343,
+      "cell_id": "clean-seed13",
+      "changed_bins": 1,
+      "class_bins": 250,
+      "clip_id": "5JFecNRvbog_150_160",
+      "direction": "improvement",
+      "gained_tp": 1,
+      "head": "combined",
+      "lost_tp": 0,
+      "removed_fp": 0,
+      "target_bins": 10
+    }
+  ],
+  "status": "reviewed"
+}

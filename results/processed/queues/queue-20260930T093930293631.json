@@ -1,0 +1,335 @@
+{
+  "finished_utc": "2026-09-30T09:39:51.945975+00:00",
+  "parent_run_sha256": "8f390c92964225fbbcaf4e4f9e7cd97c77789b335290a8962c83cb44b735f262",
+  "process_id": 5248,
+  "spec": {
+    "integrity_gate_sha256": "cf26b1ac19cf536cca2c30d9e31a7791e45e880935172d9e0ad74875a0ac8370",
+    "max_wait_hours": 1,
+    "stages": [
+      {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--reference",
+          "A0-segment",
+          "--candidate",
+          "A1",
+          "--plot-cell",
+          "clean-seed13",
+          "--plot-per-direction",
+          "1"
+        ],
+        "expectation": "command_success",
+        "module": "research.compare_saved_predictions"
+      },
+      {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trial-id",
+          "A0-segment",
+          "--cell-id",
+          "clean-seed13",
+          "--plot-cases",
+          "1"
+        ],
+        "expectation": "command_success",
+        "module": "research.diagnose_run"
+      },
+      {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trial-id",
+          "A1",
+          "--cell-id",
+          "clean-seed13",
+          "--plot-cases",
+          "0"
+        ],
+        "expectation": "command_success",
+        "module": "research.diagnose_run"
+      },
+      {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trial-id",
+          "A0-segment",
+          "--cell-id",
+          "clean-seed13"
+        ],
+        "expectation": "command_success",
+        "module": "research.audit_detection_stages"
+      },
+      {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trial-id",
+          "A1",
+          "--cell-id",
+          "clean-seed13"
+        ],
+        "expectation": "command_success",
+        "module": "research.audit_detection_stages"
+      },
+      {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trials",
+          "A0-segment",
+          "A1",
+          "--cell",
+          "clean-seed13"
+        ],
+        "expectation": "command_success",
+        "module": "research.audit_verification_modes"
+      },
+      {
+        "args": [
+          "--comparison-report",
+          "results/processed/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment.json"
+        ],
+        "expectation": "command_success",
+        "module": "research.trace_verification"
+      }
+    ],
+    "template": "configs/languagebind_failure_audit_20260930.json",
+    "template_sha256": "6983fcba21836e6ca7fd11db6eb928bd6d1a2f8c10496c0c6737da6cdf4da368",
+    "wait_for_run": "matrix-llp-confirmation-20260930T082344905904"
+  },
+  "spec_sha256": "1f9ae1d5aa1b11c02c3cc9e1b654bf5f8ee318b2d8107c0854d34b1aaab5e939",
+  "stages": [
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.compare_saved_predictions",
+        "--run-id",
+        "matrix-llp-confirmation-20260930T082344905904",
+        "--reference",
+        "A0-segment",
+        "--candidate",
+        "A1",
+        "--plot-cell",
+        "clean-seed13",
+        "--plot-per-direction",
+        "1"
+      ],
+      "log": "results/logs/queue-20260930T093930293631-0.log",
+      "log_sha256": "5675e1fc3128fc916d6ee5f74a972b83fe7b74b69106b938912362dee3b32ccd",
+      "process_id": 19320,
+      "returncode": 0,
+      "runtime_seconds": 1.5549810000011348,
+      "stage": {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--reference",
+          "A0-segment",
+          "--candidate",
+          "A1",
+          "--plot-cell",
+          "clean-seed13",
+          "--plot-per-direction",
+          "1"
+        ],
+        "expectation": "command_success",
+        "module": "research.compare_saved_predictions"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.diagnose_run",
+        "--run-id",
+        "matrix-llp-confirmation-20260930T082344905904",
+        "--trial-id",
+        "A0-segment",
+        "--cell-id",
+        "clean-seed13",
+        "--plot-cases",
+        "1"
+      ],
+      "log": "results/logs/queue-20260930T093930293631-1.log",
+      "log_sha256": "ffc565fc0a67d51a7603369aa70bd53c411ee740e563e7e11fbbb27f78faecc8",
+      "process_id": 16740,
+      "returncode": 0,
+      "runtime_seconds": 1.883097199999611,
+      "stage": {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trial-id",
+          "A0-segment",
+          "--cell-id",
+          "clean-seed13",
+          "--plot-cases",
+          "1"
+        ],
+        "expectation": "command_success",
+        "module": "research.diagnose_run"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.diagnose_run",
+        "--run-id",
+        "matrix-llp-confirmation-20260930T082344905904",
+        "--trial-id",
+        "A1",
+        "--cell-id",
+        "clean-seed13",
+        "--plot-cases",
+        "0"
+      ],
+      "log": "results/logs/queue-20260930T093930293631-2.log",
+      "log_sha256": "4e87a23482a0aaee9563aa1da8133f36177a1a98476b6b9a495064b34b82e3ad",
+      "process_id": 17444,
+      "returncode": 0,
+      "runtime_seconds": 1.3131285999988904,
+      "stage": {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trial-id",
+          "A1",
+          "--cell-id",
+          "clean-seed13",
+          "--plot-cases",
+          "0"
+        ],
+        "expectation": "command_success",
+        "module": "research.diagnose_run"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.audit_detection_stages",
+        "--run-id",
+        "matrix-llp-confirmation-20260930T082344905904",
+        "--trial-id",
+        "A0-segment",
+        "--cell-id",
+        "clean-seed13"
+      ],
+      "log": "results/logs/queue-20260930T093930293631-3.log",
+      "log_sha256": "d57d5a044c2eb482c1093f475dd351024bcce0367ec410c3a5e75676adacfe0b",
+      "process_id": 3008,
+      "returncode": 0,
+      "runtime_seconds": 3.3018336000022828,
+      "stage": {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trial-id",
+          "A0-segment",
+          "--cell-id",
+          "clean-seed13"
+        ],
+        "expectation": "command_success",
+        "module": "research.audit_detection_stages"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.audit_detection_stages",
+        "--run-id",
+        "matrix-llp-confirmation-20260930T082344905904",
+        "--trial-id",
+        "A1",
+        "--cell-id",
+        "clean-seed13"
+      ],
+      "log": "results/logs/queue-20260930T093930293631-4.log",
+      "log_sha256": "7e93997f6ced2934285d8f2bc29c3c632c45c5564ea2f8889dd062b197370efa",
+      "process_id": 2596,
+      "returncode": 0,
+      "runtime_seconds": 3.319902200004435,
+      "stage": {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trial-id",
+          "A1",
+          "--cell-id",
+          "clean-seed13"
+        ],
+        "expectation": "command_success",
+        "module": "research.audit_detection_stages"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.audit_verification_modes",
+        "--run-id",
+        "matrix-llp-confirmation-20260930T082344905904",
+        "--trials",
+        "A0-segment",
+        "A1",
+        "--cell",
+        "clean-seed13"
+      ],
+      "log": "results/logs/queue-20260930T093930293631-5.log",
+      "log_sha256": "fbb83821784b8f5f176da6d8a81fa64ea210334b3cbdacba8c8b3dc329c091e0",
+      "process_id": 5952,
+      "returncode": 0,
+      "runtime_seconds": 9.494537999999011,
+      "stage": {
+        "args": [
+          "--run-id",
+          "matrix-llp-confirmation-20260930T082344905904",
+          "--trials",
+          "A0-segment",
+          "A1",
+          "--cell",
+          "clean-seed13"
+        ],
+        "expectation": "command_success",
+        "module": "research.audit_verification_modes"
+      },
+      "status": "completed"
+    },
+    {
+      "command": [
+        "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+        "-m",
+        "research.trace_verification",
+        "--comparison-report",
+        "results/processed/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment.json"
+      ],
+      "log": "results/logs/queue-20260930T093930293631-6.log",
+      "log_sha256": "b12e0c0f72ccad26d363f70c382dff6df70a344da1bb72ccc0145ec7e880407d",
+      "process_id": 10632,
+      "returncode": 0,
+      "runtime_seconds": 0.700757300000987,
+      "stage": {
+        "args": [
+          "--comparison-report",
+          "results/processed/failures/matrix-llp-confirmation-20260930T082344905904-compare-A1-vs-A0-segment.json"
+        ],
+        "expectation": "command_success",
+        "module": "research.trace_verification"
+      },
+      "status": "completed"
+    }
+  ],
+  "started_utc": "2026-09-30T09:39:30.294628+00:00",
+  "status": "completed"
+}

@@ -1,0 +1,895 @@
+{
+  "backbone": "language_bind",
+  "component_freeze_sha256": "e3805d9846d77af3e06a61f5b581ab6d9ae3b7b3d2c536bf247f991a1a170997",
+  "condition_scope": "representative",
+  "dataset": "LLP",
+  "development_source_overlap": [],
+  "interpretation": "Pointwise paired intervals except the explicitly labeled simultaneous primary family; no p-values",
+  "n_clips": 339,
+  "no_result_based_selection": true,
+  "notes": [
+    "Realizations and conditions are averaged within video before resampling",
+    "Intervals condition on the declared noise assets, severity grid and realization seeds",
+    "Empty-event conventions follow each named metric implementation",
+    "Original per-video metrics are averaged per cell; dataset-pooled counts and metrics require separate saved-prediction diagnostics",
+    "Clean-only/representative conditions cannot establish full-matrix robustness",
+    "An AVE development-source overlap limits independence of transfer evidence"
+  ],
+  "paired_comparisons": [
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "clean",
+      "mean_difference": 0.0,
+      "metric": "F_event_a",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "family_mean",
+      "mean_difference": 0.0,
+      "metric": "F_event_a",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "clean",
+      "mean_difference": 0.0,
+      "metric": "F_event_av",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.606358570960341,
+      "ci95_low": -0.3933136676499508,
+      "family": "family_mean",
+      "mean_difference": 0.09832841691248774,
+      "metric": "F_event_av",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "clean",
+      "mean_difference": 0.0,
+      "metric": "F_event_v",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "family_mean",
+      "mean_difference": 0.0,
+      "metric": "F_event_v",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "clean",
+      "mean_difference": 0.0,
+      "metric": "F_seg_a",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "family_mean",
+      "mean_difference": 0.0,
+      "metric": "F_seg_a",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.059699395982581914,
+      "ci95_low": -0.06916755810561112,
+      "family": "clean",
+      "mean_difference": -0.010265054512842087,
+      "metric": "F_seg_av",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.48680950978730825,
+      "ci95_low": -0.2743647355929348,
+      "family": "family_mean",
+      "mean_difference": 0.10106122187579535,
+      "metric": "F_seg_av",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "clean",
+      "mean_difference": 0.0,
+      "metric": "F_seg_v",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "family_mean",
+      "mean_difference": 0.0,
+      "metric": "F_seg_v",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "clean",
+      "mean_difference": 0.0,
+      "metric": "avg_event",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "family_mean",
+      "mean_difference": 0.0,
+      "metric": "avg_event",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "clean",
+      "mean_difference": 0.0,
+      "metric": "avg_event_level",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "family_mean",
+      "mean_difference": 0.0,
+      "metric": "avg_event_level",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.01989979866086062,
+      "ci95_low": -0.02305585270187035,
+      "family": "clean",
+      "mean_difference": -0.003421684837614008,
+      "metric": "avg_type",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.05222794012384114,
+      "ci95_low": -0.4198935509194009,
+      "family": "noise",
+      "mean_difference": -0.14344862932038832,
+      "metric": "avg_type",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.5487059373490052,
+      "ci95_low": 0.010503376407997925,
+      "family": "blur",
+      "mean_difference": 0.24793153603379764,
+      "metric": "avg_type",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.16226983659576957,
+      "ci95_low": -0.09145491186431165,
+      "family": "family_mean",
+      "mean_difference": 0.0336870739585985,
+      "metric": "avg_type",
+      "n_pairs": 339,
+      "primary_contrast": true,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.0,
+      "ci95_low": 0.0,
+      "family": "clean",
+      "mean_difference": 0.0,
+      "metric": "avg_type_event",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A1",
+      "ci95_high": 0.20211952365344704,
+      "ci95_low": -0.13110455588331693,
+      "family": "family_mean",
+      "mean_difference": 0.032776138970829274,
+      "metric": "avg_type_event",
+      "n_pairs": 339,
+      "primary_contrast": false,
+      "reference": "A0-segment",
+      "seed": 42
+    }
+  ],
+  "parent_run": "matrix-llp-confirmation-20260930T082344905904",
+  "parent_run_sha256": "8f390c92964225fbbcaf4e4f9e7cd97c77789b335290a8962c83cb44b735f262",
+  "population_filter": null,
+  "primary_metric": "avg_type",
+  "scores": [
+    {
+      "family": "clean",
+      "group": "A0-segment",
+      "mean": 45.208128482464765,
+      "metric": "F_event_a",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A0-segment",
+      "mean": 41.97417708479655,
+      "metric": "F_event_a",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A0-segment",
+      "mean": 45.208128482464765,
+      "metric": "F_event_a",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A0-segment",
+      "mean": 44.13014468324203,
+      "metric": "F_event_a",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A0-segment",
+      "mean": 46.1979678793838,
+      "metric": "F_event_av",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A0-segment",
+      "mean": 44.96722386102916,
+      "metric": "F_event_av",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A0-segment",
+      "mean": 42.608980662078,
+      "metric": "F_event_av",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A0-segment",
+      "mean": 44.59139080083033,
+      "metric": "F_event_av",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A0-segment",
+      "mean": 49.03474270730908,
+      "metric": "F_event_v",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A0-segment",
+      "mean": 49.03474270730908,
+      "metric": "F_event_v",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A0-segment",
+      "mean": 39.94755817764667,
+      "metric": "F_event_v",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A0-segment",
+      "mean": 46.00568119742161,
+      "metric": "F_event_v",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A0-segment",
+      "mean": 48.21589297276987,
+      "metric": "F_seg_a",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A0-segment",
+      "mean": 45.16481973886057,
+      "metric": "F_seg_a",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A0-segment",
+      "mean": 48.21589297276987,
+      "metric": "F_seg_a",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A0-segment",
+      "mean": 47.19886856146677,
+      "metric": "F_seg_a",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A0-segment",
+      "mean": 53.226141179977816,
+      "metric": "F_seg_av",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A0-segment",
+      "mean": 51.32452899937396,
+      "metric": "F_seg_av",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A0-segment",
+      "mean": 48.89048236870551,
+      "metric": "F_seg_av",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A0-segment",
+      "mean": 51.14705084935243,
+      "metric": "F_seg_av",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A0-segment",
+      "mean": 52.16982010503751,
+      "metric": "F_seg_v",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A0-segment",
+      "mean": 52.16982010503751,
+      "metric": "F_seg_v",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A0-segment",
+      "mean": 42.622297851322394,
+      "metric": "F_seg_v",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A0-segment",
+      "mean": 48.98731268713247,
+      "metric": "F_seg_v",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A0-segment",
+      "mean": 43.10060773480587,
+      "metric": "avg_event",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A0-segment",
+      "mean": 42.10373478885851,
+      "metric": "avg_event",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A0-segment",
+      "mean": 39.25609965943702,
+      "metric": "avg_event",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A0-segment",
+      "mean": 41.4868140610338,
+      "metric": "avg_event",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A0-segment",
+      "mean": 39.48300323079084,
+      "metric": "avg_event_level",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A0-segment",
+      "mean": 38.11665964320832,
+      "metric": "avg_event_level",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A0-segment",
+      "mean": 35.93091258135505,
+      "metric": "avg_event_level",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A0-segment",
+      "mean": 37.84352515178473,
+      "metric": "avg_event_level",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A0-segment",
+      "mean": 51.203951419261735,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A0-segment",
+      "mean": 49.55305628109068,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A0-segment",
+      "mean": 46.576224397599255,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A0-segment",
+      "mean": 49.11107736598389,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A0-segment",
+      "mean": 46.81361302305255,
+      "metric": "avg_type_event",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A0-segment",
+      "mean": 45.3253812177116,
+      "metric": "avg_type_event",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A0-segment",
+      "mean": 42.588222440729815,
+      "metric": "avg_type_event",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A0-segment",
+      "mean": 44.90907222716466,
+      "metric": "avg_type_event",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A1",
+      "mean": 45.208128482464765,
+      "metric": "F_event_a",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A1",
+      "mean": 41.97417708479655,
+      "metric": "F_event_a",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A1",
+      "mean": 45.208128482464765,
+      "metric": "F_event_a",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A1",
+      "mean": 44.13014468324203,
+      "metric": "F_event_a",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A1",
+      "mean": 46.1979678793838,
+      "metric": "F_event_av",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A1",
+      "mean": 44.27892494264175,
+      "metric": "F_event_av",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A1",
+      "mean": 43.592264831202876,
+      "metric": "F_event_av",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A1",
+      "mean": 44.68971921774281,
+      "metric": "F_event_av",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A1",
+      "mean": 49.03474270730908,
+      "metric": "F_event_v",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A1",
+      "mean": 49.03474270730908,
+      "metric": "F_event_v",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A1",
+      "mean": 39.94755817764667,
+      "metric": "F_event_v",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A1",
+      "mean": 46.00568119742161,
+      "metric": "F_event_v",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A1",
+      "mean": 48.21589297276987,
+      "metric": "F_seg_a",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A1",
+      "mean": 45.16481973886057,
+      "metric": "F_seg_a",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A1",
+      "mean": 48.21589297276987,
+      "metric": "F_seg_a",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A1",
+      "mean": 47.19886856146677,
+      "metric": "F_seg_a",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A1",
+      "mean": 53.215876125464966,
+      "metric": "F_seg_av",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A1",
+      "mean": 50.894183111412794,
+      "metric": "F_seg_av",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A1",
+      "mean": 49.63427697680691,
+      "metric": "F_seg_av",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A1",
+      "mean": 51.24811207122823,
+      "metric": "F_seg_av",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A1",
+      "mean": 52.16982010503751,
+      "metric": "F_seg_v",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A1",
+      "mean": 52.16982010503751,
+      "metric": "F_seg_v",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A1",
+      "mean": 42.622297851322394,
+      "metric": "F_seg_v",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A1",
+      "mean": 48.98731268713247,
+      "metric": "F_seg_v",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A1",
+      "mean": 43.10060773480587,
+      "metric": "avg_event",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A1",
+      "mean": 42.10373478885851,
+      "metric": "avg_event",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A1",
+      "mean": 39.25609965943702,
+      "metric": "avg_event",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A1",
+      "mean": 41.4868140610338,
+      "metric": "avg_event",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A1",
+      "mean": 39.48300323079084,
+      "metric": "avg_event_level",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A1",
+      "mean": 38.11665964320832,
+      "metric": "avg_event_level",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A1",
+      "mean": 35.93091258135505,
+      "metric": "avg_event_level",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A1",
+      "mean": 37.84352515178473,
+      "metric": "avg_event_level",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A1",
+      "mean": 51.200529734424116,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A1",
+      "mean": 49.4096076517703,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A1",
+      "mean": 46.82415593363305,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A1",
+      "mean": 49.14476443994249,
+      "metric": "avg_type",
+      "n_clips": 339
+    },
+    {
+      "family": "clean",
+      "group": "A1",
+      "mean": 46.81361302305255,
+      "metric": "avg_type_event",
+      "n_clips": 339
+    },
+    {
+      "family": "noise",
+      "group": "A1",
+      "mean": 45.095948244915796,
+      "metric": "avg_type_event",
+      "n_clips": 339
+    },
+    {
+      "family": "blur",
+      "group": "A1",
+      "mean": 42.91598383043811,
+      "metric": "avg_type_event",
+      "n_clips": 339
+    },
+    {
+      "family": "family_mean",
+      "group": "A1",
+      "mean": 44.94184836613549,
+      "metric": "avg_type_event",
+      "n_clips": 339
+    }
+  ],
+  "simultaneous_primary_family_mean": {
+    "bootstrap_samples": 2000,
+    "contrasts": [
+      {
+        "candidate": "A1",
+        "degenerate_empirical_variance": false,
+        "mean_difference": 0.0336870739585985,
+        "reference": "A0-segment",
+        "simultaneous_high": 0.16104165448642688,
+        "simultaneous_low": -0.0936675065692299,
+        "standard_error": 0.06402894027439128
+      }
+    ],
+    "coverage": 0.95,
+    "critical_value": 1.989015904090553,
+    "limitation": "Approximate empirical-bootstrap coverage; constant columns cannot establish population certainty",
+    "method": "centered video bootstrap max absolute statistic; fixed empirical standard errors",
+    "n_contrasts": 1,
+    "n_pairs": 339,
+    "seed": 42
+  },
+  "source_population_size": 339,
+  "split": "confirmation"
+}

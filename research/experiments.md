@@ -2075,3 +2075,44 @@ Receipt: results/processed/full-suite-after-languagebind-recovery-20260930.json.
 Log: results/logs/full-suite-after-languagebind-recovery-20260930.log.
 Earlier focused/full logs remain preserved. Frozen scientific settings are
 unchanged. Further test repetition requires a relevant change or new failure.
+
+
+## 30 September: LanguageBind confirmation complete and reviewed
+
+The strict-resume successor matrix-llp-confirmation-20260930T082344905904
+finished all three conditions / six trial results on 339 unique sources,
+with exit 0. Its original failed clean producer, clean outputs and caches
+remain preserved; no completed cell was rerun. Terminal/source/protocol,
+12 trial files, four successor encoded files, 1,017 original segment digests,
+16,867 interval references and 17,884 distinct cache files pass. All 11,799
+caches from the two-cell checkpoint and its output/index bytes are unchanged.
+Global integrity: 108 terminal records / 11,808 child files, zero errors or
+unmanifested runs. The 66 legacy output-hash limitations remain.
+
+The primary equal-three-family original Type@segment contrast A1 minus
+A0-segment is +0.0336871 pp [-0.0936675, +0.1610417] under the declared
+centered one-column 95% bootstrap interval (2,000 resamples, seed 42).
+Clean difference is -0.0034217 pp [-0.0230559, +0.0198998], pointwise.
+No established accuracy gain, equivalence, new scalar choice or method
+promotion follows. The main CLIP+CLAP conclusions remain unchanged.
+
+The fixed seven-stage CPU diagnostic queue completed with exit 0; all
+2,034 clean head-output records reconstruct exactly. Five PNGs were visually
+checked and five PDFs saved. A clipped single-row comparison label was fixed
+by a margin-only change; original render/source/report are retained and
+statistical rows and source-report hashes are unchanged. The audit reader's
+clean-spec and post-save metadata-wrapper assumptions were corrected against
+the existing writer; failed log retained, no experiment output changed.
+
+The earlier accidental exposure of two clean aggregate rows remains disclosed.
+Methods/scalars/conditions and diagnostic selection predated it and were not
+changed. Group scope was chosen after CLIP+CLAP evidence but before LanguageBind
+accuracy; the same confirmation sources are reused. Representative conditions,
+supplied vocabulary and missing original interval-writer hashes limit claims.
+
+Evidence: [full integrity](../results/processed/languagebind-confirmation-integrity-20260930.json),
+[complete review](../results/processed/languagebind-review-20260930.json),
+[primary table](../results/tables/primary-evidence-languagebind-20260930.md).
+The frozen 339-clip mechanism experiment is next, followed by required A2
+ablations, historical baseline test reproduction and final reporting/archive.
+No expanded LanguageBind, OV-AVEBench or calibration work is triggered.

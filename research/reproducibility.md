@@ -1076,3 +1076,23 @@ Git history may be restored separately; do not perform a checkout over those
 files and assume source hashes survived line-ending normalization. The complete
 current rerun/handoff guide and restoration verification remain final P0 work.
 Evidence: results/processed/archive-coverage-review-20260930.json.
+
+
+## Completed LanguageBind reproduction and report gate
+
+Do not rerun completed matrix-llp-confirmation-20260930T082344905904.
+Its original failed clean producer and strict-resume command are archived.
+The complete saved-artifact gate is reproducible with:
+
+    .venv/Scripts/python.exe -m research.audit_languagebind_confirmation
+
+It verifies the original scientific protocol, exact population/media, output
+and source snapshots, first-two-cell bytes and cache identities. It does not
+run an encoder or display quality. Global check_integrity must precede it.
+The saved-output matrix/primary commands and resolved seven-stage diagnostic
+spec are configs/languagebind_failure_queue_20260930.json and the review index:
+results/processed/languagebind-review-20260930.json. They have already run;
+rerender only for an actual reporting change. The original primary exporter
+ran under its frozen hash; its later change is solely the single-row left
+margin. Original clipped render/source/report and exact numerical equality
+are preserved in results/processed/languagebind-primary-render-fix-20260930.json.

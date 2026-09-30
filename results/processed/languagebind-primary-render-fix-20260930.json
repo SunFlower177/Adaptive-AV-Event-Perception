@@ -1,0 +1,28 @@
+{
+  "audit_reader_corrections": "First gate reader expected corruption in clean spec; next expected post-save corruption/availability wrapper keys inside NPZ metadata. Reader adjusted to actual writer schema with explicit wrapper validation; preserved failed log; no data changes.",
+  "command": [
+    "D:\\PythonProgram\\AV2A-main\\.venv\\Scripts\\python.exe",
+    "-m",
+    "research.report_primary_evidence",
+    "--reports",
+    "results/processed/evaluation/matrix-llp-confirmation-20260930T082344905904.json",
+    "--output-name",
+    "primary-evidence-languagebind-20260930"
+  ],
+  "exit_code": 0,
+  "log_sha256": "ecc6c66d3f9e143a4db5f0e721868eb27b5573c7ed131303c7f21fd7d0f9b3c5",
+  "new_generator_sha256": "005d92c7da8c38d38dc0f0843ed82694daf2237f0f7340c4b1f22e9be9c5b0b8",
+  "no_statistics_or_inference_rerun": true,
+  "original_files_sha256": {
+    "research/report_primary_evidence.py": "cf00b51d1ef51b35a5234576f2fcbd04bed16a3d8be853de08828f7c3c6c7b36",
+    "results/figures/primary-evidence-matrix-llp-confirmation-20260930T082344905904.pdf": "df88746ffb8fc425d92ce207482569f9f7b01f8db83803118b483bf9626929c9",
+    "results/figures/primary-evidence-matrix-llp-confirmation-20260930T082344905904.png": "ae1012aa1d72e4906295d258be33abc25fb5b167e5fac26bbbec9894eebb704b",
+    "results/processed/primary-evidence-languagebind-20260930.json": "c604681589dc13ee4a60902e3c68427dd149599bdc548e40095c4ad12f6acd83",
+    "results/tables/primary-evidence-languagebind-20260930.csv": "428b573df984e7e2755a81a057a4d7853212a9fa62f701426ff286ee4f92b3ed",
+    "results/tables/primary-evidence-languagebind-20260930.md": "539cc25ab8b3a44da451c29cc96d2d14d1ced0043c55566630fc72dfc4884a56"
+  },
+  "preserved_originals": "results/processed/render-history/languagebind-primary-20260930",
+  "protocol_qualification": "Original frozen exporter was executed first; source hash differs only for this post-review margin correction. Original report/figure/source retained.",
+  "reason": "Single-contrast left margin clipped the long A1 minus A0-segment label; use the existing multi-contrast margin for all figures.",
+  "same_rows_and_source_reports": true
+}

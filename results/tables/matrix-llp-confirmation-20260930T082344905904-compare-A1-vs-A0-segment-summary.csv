@@ -1,0 +1,10 @@
+cell_id,head,n_clips,changed_clips,class_bins,target_bins,changed_bins,gained_tp,lost_tp,added_fp,removed_fp,mean_candidate_minus_reference_f1
+clean-seed13,audio,339,0,84750,4316,0,0,0,0,0,0.0
+clean-seed13,video,339,0,84750,3283,0,0,0,0,0,0.0
+clean-seed13,combined,339,11,84750,2695,40,1,0,21,18,-0.010265054512842087
+noise_0db-seed13,audio,339,0,84750,4316,0,0,0,0,0,0.0
+noise_0db-seed13,video,339,0,84750,3283,0,0,0,0,0,0.0
+noise_0db-seed13,combined,339,10,84750,2695,36,3,11,15,7,-0.4303458879611652
+blur_severe-seed13,audio,339,0,84750,4316,0,0,0,0,0,0.0
+blur_severe-seed13,video,339,0,84750,3283,0,0,0,0,0,0.0
+blur_severe-seed13,combined,339,19,84750,2695,80,27,0,25,28,0.7437946081013929

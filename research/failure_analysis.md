@@ -763,3 +763,55 @@ as prevalence, an intervention, or proof of an internal causal mechanism.
 Audio/video heads share AVE's joint targets. Canonical versus historical metric
 differences combine annotation and decoding conventions. Source and figure
 hashes are indexed in results/processed/ave-review-20260930.json.
+
+
+## Representative LanguageBind confirmation
+
+With unchanged LLP development scalars, A0-segment and A1 were evaluated on
+339 unique confirmation sources under clean inputs, environmental noise at
+0 dB and severe Gaussian blur (seed 13). All three conditions completed before
+the full review. The recovered clean cell was copied byte-for-byte; it was not
+re-encoded. The earlier accidental clean-aggregate exposure and compatibility
+repair are disclosed in the recovery and final reviews.
+
+| Condition / equal-family mean | A0-segment Type@segment F1 (%) | A1 (%) |
+| --- | ---: | ---: |
+| Clean | 51.20395 | 51.20053 |
+| Noise at 0 dB | 49.55306 | 49.40961 |
+| Severe Gaussian blur | 46.57622 | 46.82416 |
+| Equal three-family mean | 49.11108 | 49.14476 |
+
+The declared primary A1-minus-A0 contrast is +0.03369 pp with centered
+one-column bootstrap 95% interval [-0.09367,+0.16104] (2,000 paired-source
+resamples, seed 42). Clean is -0.00342 pp [-0.02306,+0.01990], pointwise.
+This does not establish improvement or equivalence. The favorable blur point
+estimate does not replace the primary endpoint. Audio and visual decisions
+are identical between arms; only the joint head changes. Thus original
+three-head Type F1 also reflects two unchanged heads, as specified in advance.
+
+Joint decisions change in 40 bins / 11 clips for clean, 36 / 10 for noise,
+and 80 / 19 for blur. Gained/lost true-positive bins are respectively 1/0,
+3/11 and 27/0; added/removed false-positive bins are 21/18, 15/7 and 25/28.
+These descriptive counts use a different aggregation from original macro F1.
+All 2,034 clean head-output records reconstruct exactly from saved arrays.
+
+The largest eligible clean decline, BXVhuHTAels_100_110, adds two premature
+acoustic-guitar false positives (joint original segment F1 -4.7619 pp).
+Both longer proposals pass the unchanged verifier. The improvement example,
+5JFecNRvbog_150_160, recovers one lawn-mower bin (+8.3333 pp); both methods
+use the all-rejected best-score fallback, with different proposal endpoints.
+These selected extremes do not estimate prevalence or isolate a causal effect.
+
+The method subset was declared after CLIP+CLAP evidence but before LanguageBind
+accuracy; no scalar was selected from this backbone. Sources are the same
+confirmation population, not a new independent sample. Three representative
+conditions do not establish full-grid robustness, streaming LanguageBind,
+new-name discovery or unseen-pretraining generalization. No A1 promotion or
+additional A3 ablation follows. Frozen mechanism, offline A2 ablations and
+historical test reproduction remain required.
+
+[Primary table](../results/tables/primary-evidence-languagebind-20260930.md),
+[full review](../results/processed/languagebind-review-20260930.json) and
+[artifact integrity](../results/processed/languagebind-confirmation-integrity-20260930.json)
+index the source data. Five PNGs were checked and five PDFs saved. A margin-only
+figure correction preserved the original render/source and all numerical rows.
