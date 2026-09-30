@@ -1,6 +1,6 @@
 # Current execution status: 30 September 2026
 
-Recorded 2026-09-30T05:56:15.215900+00:00. The goal is active and incomplete.
+Recorded 2026-09-30T06:32:40.533282+00:00. The goal is active and incomplete.
 The user's explicit resume supersedes the historical pause in the platform
 objective. Deadline: 31 October 2026. P0 first; no optional expansion.
 
@@ -49,21 +49,34 @@ Resume preflight: 32 groups / 320 clips / seven copied streams.
 No partial quality review or completed-stream re-encoding occurred.
 Bounded atomic-write retry and recovery tests pass; full suite:146 tests.
 Review: results/processed/continuous-checkpoint-recovery-review-20260930.json.
-The full eight-run raw continuous confirmation queue completed successfully:
-results/processed/queues/queue-20260930T054840150733.json.
-Tool session 44393 exited0; no live streaming encoder worker remains.
-Complete-block gate: results/processed/continuous-confirmation-integrity-20260930.json.
-All256 stream files /25,600 emissions pass; seven copied streams/timings are
-unchanged. Global integrity:95 terminal records /11,458 child files, no errors.
-Report: results/processed/streaming/continuous-60adc240d77fdfeb.json.
-A5 staged original Type@segment improves by10.58842pp [9.43079,11.96879],
-but attribution and preference over simpler controls remain unresolved.
-This synthetic continuous result does not reverse negative isolated-clip evidence.
-Next CPU-only block: configs/stream_ablation_queue_20260930.json, eight parents
-with six required controls each; all preflights passed. No new encoders needed.
-After eight successful stages, report all child IDs together with
-research.report_stream_ablations. Full continuous latency/recovery review is in
-progress. Continue other P0 tasks below; the goal remains ACTIVE and incomplete.
+All raw continuous confirmation and required stream-control runs are complete.
+Raw queue: results/processed/queues/queue-20260930T054840150733.json (8/8).
+Control queue: results/processed/queues/queue-20260930T060927431006.json (8/8).
+Tool sessions 44393, 41925 and both report sessions exited 0; do not poll old PIDs.
+All 256 raw stream files / 25,600 emissions pass. Seven recovered streams/timings
+and all 51,200 copied A4/A5 anchor records are unchanged. Global integrity:
+103 terminal records / 11,714 child files, no errors/unmanifested runs; 66 legacy
+original-output-hash limitations remain.
+Review: results/processed/streaming-review-20260930.json.
+Table: results/tables/streaming-evidence-20260930.md.
+Main report: results/processed/streaming/continuous-60adc240d77fdfeb.json.
+Controls: results/processed/ablations/stream-ablations-86bb05aff02e6f8b.json.
+All 192 frozen suffix pairs pass exact first 30-second invariance with changed
+later inputs. This finite check and prerecorded timing have explicit limits.
+A5 improves staged original Type@segment by 10.58842pp [9.43079,11.96879]
+against A4, but the fixed-threshold control retains most of the gain;
+incremental bounded adaptation is unresolved. Pointwise fusion benefit is small;
+W4 sensitivity is favorable but W8 remains frozen. More events are missed under
+A5 despite fewer false positives. No offline finding is overturned.
+Full 146-test suite passed; the new prefix audit additionally passes six focused
+tests. Main predictive/evaluation source hashes and scalar freezes are unchanged.
+Next encoder task (no worker launched yet): all 11 frozen groups on AVE 402,
+representative clean/noise 0 dB/severe blur, then 394-clip source-disjoint reporting:
+
+    .venv/Scripts/python.exe -m research.evaluate_matrix --component-freeze configs/frozen/components.json --dataset AVE --split test --population configs/ave_test_available.json --condition-scope representative
+
+Do not repeat any completed queue or tune on AVE. The goal remains ACTIVE and
+incomplete; remaining P0 work is listed below.
 
 All 21 inherited cells (231 trial-cell results), 462 copied trial files,
 19,887 feature records and progress/metric index bytes match the interrupted
@@ -459,13 +472,11 @@ was found invalid or rerun.
 
 ## Remaining P0 work
 
-1. Finish continuous latency/recovery review and required saved-prefix controls;
-   all eight raw confirmation runs are complete.
-2. AVE 402 clean/noise0/blur transfer; 394-clip source-disjoint sensitivity.
-3. Representative LanguageBind GPU compatibility/confirmation, timeboxed.
-4. Frozen 339-clip mechanism and required annotation-eligible ablations.
-5. Historical A0-release/A0-fixed test reproduction and discrepancy report.
-6. Final statistics, failure cases, hypothesis assessment, thesis/report,
+1. AVE 402 clean/noise0/blur transfer; 394-clip source-disjoint sensitivity.
+2. Representative LanguageBind GPU compatibility/confirmation, timeboxed.
+3. Frozen 339-clip mechanism and required annotation-eligible ablations.
+4. Historical A0-release/A0-fixed test reproduction and discrepancy report.
+5. Final statistics, remaining continuous/transfer failure cases, hypothesis assessment, thesis/report,
    exact-byte archive and requirement-by-requirement completion audit.
 
 No OV-AVEBench, learned calibration or expanded grid before P0 completion.

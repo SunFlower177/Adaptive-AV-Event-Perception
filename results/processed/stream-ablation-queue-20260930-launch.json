@@ -1,0 +1,8 @@
+﻿{
+    "started_utc":  "2026-09-30T06:09:27.3250099Z",
+    "finished_utc":  "2026-09-30T06:12:06.2013502Z",
+    "exit_code":  0,
+    "log":  "results/logs/stream-ablation-queue-20260930.log",
+    "log_sha256":  "35e102fab3de4182e8b065ca50ff398f57b831cff03060ce453c2aee7523b9a1",
+    "scope":  "Eight CPU saved-prefix replays; six fixed controls per parent; no encoder inference"
+}

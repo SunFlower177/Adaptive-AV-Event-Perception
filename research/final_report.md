@@ -1,10 +1,13 @@
 # Research report - IN PROGRESS
 
-Updated 30 September 2026 after complete independent test review. This is
-not a completed thesis or a positive-method claim. A1's primary benefit remains
-unresolved; A2/A3 show deficits against their specified comparators, and cached
-A5 underperforms A4. The fixed failure analysis is executing. Raw continuous
-streams, transfer, mechanism and required ablation studies remain pending.
+Updated 30 September 2026 after independent LLP test, raw streaming and
+required stream-control review. This is not a completed thesis. Offline A1
+remains unresolved, A2/A3 show specified deficits, and cached A5 trails A4.
+On synthetic continuous streams A5 improves over A4, but fixed thresholds
+retain most of that gain and A5 misses more events. The incremental bounded
+adaptation benefit is unresolved. No universal method promotion follows.
+Transfer, frozen mechanism, required offline ablations, historical reproduction
+and final reporting/archive remain pending.
 
 ## Reproduction and evidence status
 
@@ -16,8 +19,9 @@ works on the RTX 5070 Ti. The experiment environment remains pinned. Optional
 PDF readers were installed only into .tools/pdf-review for source inspection;
 they are absent from the experiment interpreter's normal import path.
 
-The latest full suite passed 128 tests with 16 dependency warnings in 13.26 seconds
-(results/logs/annotation-eligibility-tests-20260925.log). Raw A4/A5
+The latest full suite passed 146 tests with 16 dependency warnings in 15.68 seconds
+(results/logs/full-suite-after-continuous-recovery-20260930.log). The later
+saved-stream prefix audit additionally passes six focused tests. Raw A4/A5
 future-suffix checks passed at 2, 4 and 8 seconds, including changed future
 availability, with earlier outputs bitwise identical. Hardware pilots, corruption
 smokes and LanguageBind CPU inference are implementation evidence, not efficacy.
@@ -152,30 +156,22 @@ intermediate counts, determine the task comparison.
 
 ## Remaining P0 work and claims
 
-The 339-clip offline and cached causal confirmation matrices and their reports
-are complete; do not rerun them. The 947-clip offline/cached-causal test and
-its full report/integrity block and fixed CPU failure review are complete.
-Complete raw continuous integration and
-the eight-run confirmation protocol, latency/recovery, AVE transfer,
-representative LanguageBind, the frozen mechanism study, required ablations,
-and historical A0-release/A0-fixed test reproduction. Add those complete sources
-to final statistics and failure analyses without replacing the retained
-confirmation findings. The [completion evidence map](completion_evidence.md)
-tracks every numbered goal criterion and its remaining proof obligations.
+The 339-clip offline/cached-causal confirmation and 947-clip independent test
+blocks are complete and preserved. Raw streaming confirmation, its six required
+controls, latency/recovery review and frozen-prefix audit are also complete.
+Remaining P0 work is AVE transfer, representative LanguageBind, the frozen
+mechanism study, required offline ablations, historical A0-release/A0-fixed test
+reproduction, representative remaining failure cases and final reporting/archive.
+The [completion evidence map](completion_evidence.md) tracks all obligations.
 
-Update the final hypothesis audit from complete held-out comparisons; prefer the
-simplest supported method, including the existing baseline if the extensions fail.
-A1, A2, A3 and A5 are not currently supported research improvements. Streaming
-feasibility is unresolved beyond implementation checks. LLP/AVE supplied
-vocabularies do not establish unseen-pretraining-category generalization;
-synthetic 100-second sequences do not establish natural long-video performance.
-
-The deadline remains 31 October 2026. OV-AVEBench and other P2 additions remain
-deferred. Method/Experiments drafts and the provisional novelty audit make no
-first-of-kind or publication claim. Final handoff must preserve source/config
-bytes, raw run archives, caches and input identities; Git newline conversion
-means the commit alone is insufficient for historical byte-identity checks.
-See reproducibility.md for commands and goal_objective.md for all completion gates.
+No offline extension is promoted by the current primary evidence. A5 improves
+over A4 on the declared synthetic continuous streams, while its incremental
+bounded-adaptation benefit over static thresholds remains unresolved. Lower
+false positives come with more event misses. Preserve these distinctions and
+prefer the simplest supported explanation. Supplied LLP/AVE vocabularies do not
+establish unseen-pretraining-category generalization; synthetic 100-second
+sequences and prerecorded timing do not establish natural long-video or live
+camera performance.
 
 ## Paired failure trace update
 
@@ -489,3 +485,120 @@ Full-precision metrics/counts, duration summaries and selected-case links:
 Run definitions and all commands:
 [test failure protocol](test_failure_protocol_20260930.md).
 Next: the declared exclusive raw continuous smoke and latency/recovery block.
+
+## 30 September: frozen raw continuous confirmation and controls
+
+The complete predeclared protocol used 32 source-disjoint synthetic groups
+(320 clips), each lasting 100 seconds, with clean forward/reverse runs at seed 13
+and staged forward/reverse runs at seeds 13/37/73. The staged sequence was clean
+0-30s, noise 0 dB 30-60s, severe blur 60-90s, then clean 90-100s. A4 and A5 share
+raw causal observations and continuous state across clip splices; oracle-reset
+controls reset candidate/threshold state at known splices while preserving
+continuous audio context. These are artificial concatenations, not natural
+long-video or new category-name discovery results.
+
+All 256 stream files, 25,600 emissions and 102,400 component timing records pass
+the complete-block gate. Seven streams recovered from a Windows checkpoint
+replacement failure retain identical emission bytes and timing entries. No
+completed stream was re-encoded. The six fixed controls completed eight CPU-only
+replays and preserve all 51,200 A4/A5 anchor records and 25,600 prefix inputs.
+Global integrity now verifies 103 terminal records and 11,714 child files without
+errors; the 66 legacy original-output-hash limitations remain.
+
+The primary contrast is staged A5 minus A4 in original Type@segment F1,
+averaged over ten clip slices per stream and then over order/seed replicates.
+Paired bootstrap uses 32 stream groups, 2,000 draws and seed 42. Other comparisons
+below have pointwise diagnostic intervals.
+
+| Profile | Contrast | Type@segment change (pp) | 95% CI (pp) |
+| --- | --- | ---: | --- |
+| clean | A5 - A4 | +12.79663 | [+11.61604, +14.20812] |
+| clean | A4_oracle_reset - A4 | +16.05239 | [+14.83291, +17.41175] |
+| clean | A5_oracle_reset - A5 | +1.17447 | [+0.86358, +1.49023] |
+| staged_noise_blur | A5 - A4 | +10.58842 | [+9.43079, +11.96879] |
+| staged_noise_blur | A4_oracle_reset - A4 | +13.85155 | [+12.58374, +15.28728] |
+| staged_noise_blur | A5_oracle_reset - A5 | +0.86157 | [+0.60005, +1.11521] |
+
+A5 is supported against A4 in this frozen synthetic continuous setting. This
+does not reverse its negative isolated-clip results or establish that every
+proposed component is useful. Oracle resets substantially improve A4; because
+they reset candidate and threshold state together, they do not isolate the
+binary-history mechanism by themselves.
+
+The fixed component controls explain much of the gain:
+
+| Staged control contrast | Type@segment change (pp) | Pointwise 95% CI (pp) |
+| --- | ---: | --- |
+| A4-W16 - A4 | -0.58659 | [-0.89201, -0.26842] |
+| A4-W4 - A4 | +0.45878 | [+0.24451, +0.66971] |
+| A5-W16 - A5 | -1.43881 | [-1.77403, -1.11065] |
+| A5-W4 - A5 | +0.69359 | [+0.45764, +0.93496] |
+| A5-fixed-fusion - A5 | -0.18215 | [-0.30280, -0.06034] |
+| A5-static-threshold - A5 | -0.06719 | [-0.15156, +0.00002] |
+
+The static-threshold control retains most of A5's gain, and its interval
+includes zero; the upper endpoint is positive even though very close to zero.
+Do not round this into a resolved deficit, rerun the bootstrap to obtain a
+preferred significance label, or interpret it as equivalence/noninferiority.
+Dynamic fusion has a small favorable staged diagnostic, not a separately
+confirmed general benefit. W4 improves the memory sensitivity; W8 remains the
+frozen main setting. No held-out retuning or additional method revision follows.
+The simple static-threshold causal comparator should be central to interpretation;
+the evidence does not establish that adaptive bounded thresholds are necessary.
+
+Higher F1 does not mean better recall. Among staged joint-event records,
+the missed fraction rises from 35.675% under A4
+to 39.657% under A5, while negative-bin
+false positives fall from 3.987%
+to 1.069%.
+Conditional nonpreactive onset delays are
+1.465 and
+1.438 annotation bins,
+respectively. Those conditional delays exclude misses and preactive events.
+The event counts repeat streams across orders/seeds; they are descriptive,
+not independent observations or a new significance test.
+
+All 192 clean/staged pairs have exactly restored final input vectors starting
+at zero-based bin 91, leaving nine observed bins. Decision recovery requires at
+least three matching remaining bins; threshold recovery additionally requires
+every class within 0.001. Joint decisions recover in 150/192 A4 and 192/192 A5
+pairs; joint thresholds recover in 0/192 and 189/192. For A5, audio thresholds
+recover in 192/192 pairs but visual thresholds in only 60/192. These are finite,
+right-censored clean-counterfactual comparisons, not correctness guarantees
+or estimates of eventual recovery. No horizon was extended after inspecting
+the data.
+
+A further saved-counterfactual audit verifies exact equality of observations,
+predictions and saved state for all four frozen models through the first 30 s
+in all 192 pairs. Every later suffix changes observed inputs. This supplements
+the earlier default-scalar raw suffix tests with the actual frozen stream
+population; it remains a finite invariance check, not a proof for every suffix.
+Six focused tests cover the audit and existing stream record/report checks.
+
+Observed staged mean encoder-plus-model processing is
+23.310ms for A4 and
+23.219ms for A5. Median per-stream p95 costs
+are 35.091ms and
+34.882ms; these are not pooled p95 estimates.
+No measured per-emission cost exceeds one second. Preloaded-model first-use
+transients are included; initialization/source opening are separate. Add the
+one-second observation accumulation. Camera/transport delay was not measured.
+
+Maximum algorithm array payload is 377,896
+bytes for A4 and 362,296 for A5. Peak shared
+process RSS is 4,824,395,776 bytes; shared GPU allocation
+peaks at 1,070,638,592 bytes
+(1,199,570,944 reserved). These array bounds exclude
+Python/encoder overhead. RSS includes four models, buffers, accumulated records
+and prior postprocessing, so it is not isolated per-model memory. Bounded
+algorithm state does not imply bounded research logs or total process memory.
+
+The full automatically generated table, with clean controls, transition
+censoring and exact recovery counts, is
+[streaming evidence](../results/tables/streaming-evidence-20260930.md).
+Source identities, gates, output hashes, visual QA and limitations:
+[streaming review](../results/processed/streaming-review-20260930.json).
+No encoder training, scalar revision, optional experiment or positive-method
+publication claim follows this block. AVE transfer, representative LanguageBind,
+the frozen mechanism experiment, required offline ablations, historical
+baseline reproduction and final reporting/archive remain P0.

@@ -2059,3 +2059,47 @@ After eight successful stages, run research.report_stream_ablations --runs with
 the eight child IDs, without inspecting partial quality. Keep all settings
 fixed. These controls decide whether the complex A5 is needed or a simpler
 threshold/fusion rule explains the gain. Other P0 tasks and October 31 remain.
+
+## 30 September: streaming review complete; AVE transfer next
+
+All eight raw confirmation runs and eight required CPU control replays are
+complete and reviewed. Global integrity passes 103 terminal records / 11,714
+child files; copied stream/timing and 51,200 anchor-record identities pass.
+The 192 frozen clean/staged suffix comparisons preserve all earlier 30-second
+observations, predictions and saved state, with nonvacuous later input changes.
+The streaming figure was visually checked; complete generated tables and
+21 artifact hashes are indexed in results/processed/streaming-review-20260930.json.
+
+A5 improves the predeclared staged original Type@segment contrast against A4.
+Static thresholds retain most of that gain, with unresolved incremental bounded
+adaptation; the near-zero positive CI endpoint is retained. Dynamic fusion has
+a small favorable pointwise staged diagnostic. W4 helps in a sensitivity but
+W8 remains frozen. A5 lowers false positives while missing more events.
+No universal method promotion, equivalence claim, retuning or additional
+complex method revision follows. Prefer the simple static-threshold comparator
+as a central explanation/reference, without claiming it is proven optimal.
+
+Raw processing/recovery and their limitations are in the report and thesis
+Experiments. Current default-scalar causality evidence remains preserved; the
+new frozen-stream audit supplements it. Full 146-test suite passed before the
+new audit; six focused tests including that audit additionally pass. The
+queue allowlist change separately passes its existing regression test.
+
+Reproduce the new compact table without inference:
+
+    .venv/Scripts/python.exe -m research.report_streaming_evidence --continuous-report results/processed/streaming/continuous-60adc240d77fdfeb.json --ablation-report results/processed/ablations/stream-ablations-86bb05aff02e6f8b.json --output-name streaming-evidence-20260930
+
+Reproduce the new suffix audit from complete source files:
+
+    .venv/Scripts/python.exe -m research.audit_stream_causality --report results/processed/streaming/continuous-60adc240d77fdfeb.json
+
+The next encoder task is the already approved 402-clip AVE transfer, all 11 frozen
+groups on clean/noise 0 dB/severe blur at seed 13, followed by the 394-clip
+source-disjoint saved-prediction sensitivity:
+
+    .venv/Scripts/python.exe -m research.evaluate_matrix --component-freeze configs/frozen/components.json --dataset AVE --split test --population configs/ave_test_available.json --condition-scope representative
+
+No AVE test tuning. Then representative LanguageBind GPU smoke/confirmation,
+frozen mechanism, required offline A2 ablations, historical baseline and final
+statistics/failure/report/archive work remain. No conditional extra A3 ablation
+or P1/P2 expansion is triggered. Deadline remains 31 October 2026.

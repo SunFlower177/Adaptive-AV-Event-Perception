@@ -1,0 +1,484 @@
+{
+  "ablation_type_rows": [
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A4-W16",
+      "candidate_mean": 24.638281604168583,
+      "ci95_high": -0.35948256679437324,
+      "ci95_low": -1.1131242947187692,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": -0.7601136999434229,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "clean",
+      "reference": "A4",
+      "reference_mean": 25.398395304112007,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A4-W4",
+      "candidate_mean": 25.642705615306152,
+      "ci95_high": 0.506383682919401,
+      "ci95_low": -0.029725588288821502,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": 0.24431031119414492,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "clean",
+      "reference": "A4",
+      "reference_mean": 25.398395304112007,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5-W16",
+      "candidate_mean": 36.4471888697598,
+      "ci95_high": -1.3453586793960113,
+      "ci95_low": -2.1585510566890806,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": -1.7478360199117464,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "clean",
+      "reference": "A5",
+      "reference_mean": 38.19502488967155,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5-W4",
+      "candidate_mean": 39.093492086933296,
+      "ci95_high": 1.178140663236013,
+      "ci95_low": 0.6174472096464327,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": 0.8984671972617486,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "clean",
+      "reference": "A5",
+      "reference_mean": 38.19502488967155,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5-fixed-fusion",
+      "candidate_mean": 37.96706029203017,
+      "ci95_high": 0.05418548253250171,
+      "ci95_low": -0.5358236040350832,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": -0.22796459764137444,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "clean",
+      "reference": "A5",
+      "reference_mean": 38.19502488967155,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5-static-threshold",
+      "candidate_mean": 38.14440074382077,
+      "ci95_high": 0.03668563147739843,
+      "ci95_low": -0.15644639774768648,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": -0.050624145850781455,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "clean",
+      "reference": "A5",
+      "reference_mean": 38.19502488967155,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A4-W16",
+      "candidate_mean": 22.233318942117226,
+      "ci95_high": -0.2684198642052962,
+      "ci95_low": -0.8920118008143378,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": -0.5865856357856389,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "staged_noise_blur",
+      "reference": "A4",
+      "reference_mean": 22.819904577902864,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A4-W4",
+      "candidate_mean": 23.27868312765837,
+      "ci95_high": 0.6697072309565139,
+      "ci95_low": 0.24450745328268325,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": 0.458778549755503,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "staged_noise_blur",
+      "reference": "A4",
+      "reference_mean": 22.819904577902864,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5-W16",
+      "candidate_mean": 31.96952294977381,
+      "ci95_high": -1.1106511109176274,
+      "ci95_low": -1.774031112596683,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": -1.4388058793145029,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "staged_noise_blur",
+      "reference": "A5",
+      "reference_mean": 33.40832882908832,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5-W4",
+      "candidate_mean": 34.10191718292478,
+      "ci95_high": 0.9349574577776298,
+      "ci95_low": 0.4576372786763422,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": 0.6935883538364669,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "staged_noise_blur",
+      "reference": "A5",
+      "reference_mean": 33.40832882908832,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5-fixed-fusion",
+      "candidate_mean": 33.2261738953854,
+      "ci95_high": -0.06033711491409247,
+      "ci95_low": -0.3027952803805006,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": -0.18215493370292135,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "staged_noise_blur",
+      "reference": "A5",
+      "reference_mean": 33.40832882908832,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5-static-threshold",
+      "candidate_mean": 33.34113628881997,
+      "ci95_high": 2.226828872637285e-05,
+      "ci95_low": -0.1515574371684871,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": -0.06719254026834465,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "staged_noise_blur",
+      "reference": "A5",
+      "reference_mean": 33.40832882908832,
+      "scope": "mean_original_clip",
+      "seed": 42
+    }
+  ],
+  "generator_sha256": "782be9517134765c43c99ab73bc5c38bd7fbf14959311255f8dbc5e2056c97e5",
+  "joint_transition_rows": [
+    {
+      "conditional_nonpreactive_onset_delay_bins": 1.2396088019559903,
+      "detected_preactive_fraction_of_all_events": 0.21311475409836064,
+      "event_records": 854,
+      "head": "combined",
+      "missed_fraction": 0.27634660421545665,
+      "model": "A4",
+      "negative_bin_false_positive_rate": 0.03911241916121287,
+      "offset_censored": 82,
+      "offset_eligible": 525,
+      "profile": "clean"
+    },
+    {
+      "conditional_nonpreactive_onset_delay_bins": 1.1848552338530067,
+      "detected_preactive_fraction_of_all_events": 0.14285714285714285,
+      "event_records": 854,
+      "head": "combined",
+      "missed_fraction": 0.2997658079625293,
+      "model": "A5",
+      "negative_bin_false_positive_rate": 0.011139939846906505,
+      "offset_censored": 45,
+      "offset_eligible": 446,
+      "profile": "clean"
+    },
+    {
+      "conditional_nonpreactive_onset_delay_bins": 1.4645814167433302,
+      "detected_preactive_fraction_of_all_events": 0.1873536299765808,
+      "event_records": 2562,
+      "head": "combined",
+      "missed_fraction": 0.35675253708040594,
+      "model": "A4",
+      "negative_bin_false_positive_rate": 0.03986971132539037,
+      "offset_censored": 215,
+      "offset_eligible": 1367,
+      "profile": "staged_noise_blur"
+    },
+    {
+      "conditional_nonpreactive_onset_delay_bins": 1.4378238341968912,
+      "detected_preactive_fraction_of_all_events": 0.11982825917252146,
+      "event_records": 2562,
+      "head": "combined",
+      "missed_fraction": 0.39656518345042935,
+      "model": "A5",
+      "negative_bin_false_positive_rate": 0.010688146226232428,
+      "offset_censored": 112,
+      "offset_eligible": 1103,
+      "profile": "staged_noise_blur"
+    }
+  ],
+  "limits": [
+    "Only one predeclared primary continuous contrast; other intervals are pointwise diagnostics",
+    "Stream/order/seed repetitions are correlated; descriptive counts are not independent samples",
+    "Recovery means clean-counterfactual agreement, not correctness",
+    "Timing excludes camera/transport; memory RSS includes all four models and logging",
+    "No retuning, equivalence or noninferiority claim"
+  ],
+  "main_type_rows": [
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "candidate_mean": 38.19502488967155,
+      "ci95_high": 14.208117981175716,
+      "ci95_low": 11.616040000313404,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": 12.79662958555954,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "clean",
+      "reference": "A4",
+      "reference_mean": 25.398395304112007,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A4_oracle_reset",
+      "candidate_mean": 41.450782862629865,
+      "ci95_high": 17.41174930288118,
+      "ci95_low": 14.83291398540647,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": 16.052387558517857,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "clean",
+      "reference": "A4",
+      "reference_mean": 25.398395304112007,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5_oracle_reset",
+      "candidate_mean": 39.36949008005435,
+      "ci95_high": 1.4902302609484792,
+      "ci95_low": 0.8635842514718621,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": 1.1744651903827985,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "clean",
+      "reference": "A5",
+      "reference_mean": 38.19502488967155,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5",
+      "candidate_mean": 33.40832882908832,
+      "ci95_high": 11.968788243709474,
+      "ci95_low": 9.430794181079971,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": 10.588424251185447,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "staged_noise_blur",
+      "reference": "A4",
+      "reference_mean": 22.819904577902864,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A4_oracle_reset",
+      "candidate_mean": 36.67145844777423,
+      "ci95_high": 15.28728060184271,
+      "ci95_low": 12.583740437903783,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": 13.85155386987136,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "staged_noise_blur",
+      "reference": "A4",
+      "reference_mean": 22.819904577902864,
+      "scope": "mean_original_clip",
+      "seed": 42
+    },
+    {
+      "bootstrap_samples": 2000,
+      "candidate": "A5_oracle_reset",
+      "candidate_mean": 34.26990202843068,
+      "ci95_high": 1.115213106761521,
+      "ci95_low": 0.6000537187609305,
+      "cluster_unit": "complete stream group, with order/seed averaging before paired resampling",
+      "mean_difference": 0.861573199342359,
+      "metric": "avg_type",
+      "n_pairs": 32,
+      "profile": "staged_noise_blur",
+      "reference": "A5",
+      "reference_mean": 33.40832882908832,
+      "scope": "mean_original_clip",
+      "seed": 42
+    }
+  ],
+  "memory": {
+    "A4": {
+      "array_payload_max_bytes": 377896,
+      "array_payload_min_bytes": 377896
+    },
+    "A5": {
+      "array_payload_max_bytes": 362296,
+      "array_payload_min_bytes": 362296
+    },
+    "gpu_allocated_max_bytes": 1070638592,
+    "gpu_reserved_max_bytes": 1199570944,
+    "process_rss_max_bytes": 4824395776
+  },
+  "minimum_suffix_bins": [
+    3
+  ],
+  "new_confidence_intervals": false,
+  "recovery_counts": [
+    {
+      "decision_recovered": 139,
+      "head": "audio",
+      "model": "A4",
+      "sequences": 192,
+      "threshold_recovered": 0
+    },
+    {
+      "decision_recovered": 168,
+      "head": "video",
+      "model": "A4",
+      "sequences": 192,
+      "threshold_recovered": 0
+    },
+    {
+      "decision_recovered": 150,
+      "head": "combined",
+      "model": "A4",
+      "sequences": 192,
+      "threshold_recovered": 0
+    },
+    {
+      "decision_recovered": 192,
+      "head": "audio",
+      "model": "A5",
+      "sequences": 192,
+      "threshold_recovered": 192
+    },
+    {
+      "decision_recovered": 192,
+      "head": "video",
+      "model": "A5",
+      "sequences": 192,
+      "threshold_recovered": 60
+    },
+    {
+      "decision_recovered": 192,
+      "head": "combined",
+      "model": "A5",
+      "sequences": 192,
+      "threshold_recovered": 189
+    }
+  ],
+  "recovery_eligible_sequences": 192,
+  "recovery_excluded_groups": [],
+  "restored_start_and_horizon_pairs": [
+    [
+      91,
+      9
+    ]
+  ],
+  "source_sha256": {
+    "results/processed/ablations/stream-ablations-86bb05aff02e6f8b.json": "78a4b64ecae05d8df7312f4344ff8874da396af650118c41ced3da08a0e074e6",
+    "results/processed/streaming/continuous-60adc240d77fdfeb.json": "69db6e17ac66ec8a5c7ccadd0df29faa597ac09ceef7b93cc47435debd023c83"
+  },
+  "threshold_tolerance": [
+    0.001
+  ],
+  "timing_rows": [
+    {
+      "fraction_over_one_second": 0.0,
+      "max_stream_p95_ms": 44.91977000052429,
+      "mean_component_ms": 22.956295656213683,
+      "median_stream_p95_ms": 34.96096000180842,
+      "model": "A4",
+      "profile": "clean",
+      "stream_replicates": 64
+    },
+    {
+      "fraction_over_one_second": 0.0,
+      "max_stream_p95_ms": 44.72730999805207,
+      "mean_component_ms": 22.864431375004983,
+      "median_stream_p95_ms": 34.80352999886236,
+      "model": "A5",
+      "profile": "clean",
+      "stream_replicates": 64
+    },
+    {
+      "fraction_over_one_second": 0.0,
+      "max_stream_p95_ms": 46.87504500088834,
+      "mean_component_ms": 24.9047210312051,
+      "median_stream_p95_ms": 37.0539674993779,
+      "model": "four_model_replay",
+      "profile": "clean",
+      "stream_replicates": 64
+    },
+    {
+      "fraction_over_one_second": 0.0,
+      "max_stream_p95_ms": 47.259569999914675,
+      "mean_component_ms": 23.309682786441495,
+      "median_stream_p95_ms": 35.090832499736266,
+      "model": "A4",
+      "profile": "staged_noise_blur",
+      "stream_replicates": 192
+    },
+    {
+      "fraction_over_one_second": 0.0,
+      "max_stream_p95_ms": 47.1301850020609,
+      "mean_component_ms": 23.219401494763478,
+      "median_stream_p95_ms": 34.88191000042207,
+      "model": "A5",
+      "profile": "staged_noise_blur",
+      "stream_replicates": 192
+    },
+    {
+      "fraction_over_one_second": 0.0,
+      "max_stream_p95_ms": 49.208460002228094,
+      "mean_component_ms": 25.255621187502204,
+      "median_stream_p95_ms": 37.25695499788344,
+      "model": "four_model_replay",
+      "profile": "staged_noise_blur",
+      "stream_replicates": 192
+    }
+  ]
+}

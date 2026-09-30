@@ -97,3 +97,25 @@ uses 32 groups. Derived mechanism/ablation protocols retain all other rules.
 The failed run and its 340 segment/10,258 interval caches are preserved; the
 new run reuses compatible arrays. See annotation_eligibility-20260925.json and
 the latest decision-log entry for exact identities and commands.
+
+## 30 September: continuous-stream interpretation limits
+
+The positive A5-versus-A4 contrast is restricted to the declared 32 synthetic
+100-second stream groups. It does not reverse negative isolated-clip findings.
+A static-threshold A5 control retains almost all of the large streaming gain;
+its interval includes zero, which neither proves equivalence nor supports
+claiming bounded adaptation is necessary. The small dynamic-fusion diagnostic
+and W4 sensitivity are pointwise secondary results, not new parameter selection.
+A5's lower false-positive rate comes with more missed annotated joint events.
+
+Clean-counterfactual recovery is not correctness; nine restored-input bins
+yield censored horizons. A5 visual threshold recovery remains incomplete in
+most pairs despite decision recovery. The 192 frozen prefix comparisons are
+finite evidence, not an exhaustive causal guarantee. Prerecorded media and
+synthetic corruption preparation do not constitute live camera integration.
+Processing includes first-use transients but separates source opening and
+model initialization; total process RSS covers all four models and logging.
+Bounded array state does not bound growing experiment output files.
+
+See results/tables/streaming-evidence-20260930.md and
+results/processed/streaming-review-20260930.json for full provenance and limits.

@@ -1,0 +1,144 @@
+{
+  "complete_protocol": true,
+  "encoder_inference": false,
+  "global_integrity": {
+    "checked_child_files": 11714,
+    "errors": [],
+    "legacy_without_output_hashes": 66,
+    "path": "results/processed/artifact_integrity.json",
+    "sha256": "7e866ec0cf5d6dc10db631e928f956032e6dd68082bfb4148b7534f544ea7770",
+    "terminal_records": 103
+  },
+  "prior_integrity_sha256": "8fb74756e094d3c1b0d90d59e368eb2514d56de2886c233c1b43cbf5d19f4f20",
+  "prior_integrity_snapshot": "results/processed/integrity/artifact-integrity-before-stream-controls-20260930.json",
+  "quality_reviewed_at_gate": false,
+  "queue": "results/processed/queues/queue-20260930T060927431006.json",
+  "queue_sha256": "b0865c720971221a696733bd97072ea92d21bfb001c0599d319ebc59b1af3c41",
+  "receipt_sha256": "f3b54cc78cb2664e94a03dbd442a38bf99546880011911b08a5b1aca7e126e9f",
+  "recorded_utc": "2026-09-30T06:14:38.839029+00:00",
+  "runs": [
+    {
+      "new_controls": [
+        "A4-W16",
+        "A4-W4",
+        "A5-W16",
+        "A5-W4",
+        "A5-fixed-fusion",
+        "A5-static-threshold"
+      ],
+      "parent_run": "continuous-evaluation-20260930T054843355823",
+      "parent_run_sha256": "51cddfc1dc12678fa8ddd95bd1001265b9def519b1619588012c4d34031d062c",
+      "run_id": "stream-ablations-20260930T060927987106",
+      "run_sha256": "203c6042df06450ddca1684827fa6c2147bbf9166214a5493ae840bb479d5281",
+      "stream_files": 32
+    },
+    {
+      "new_controls": [
+        "A4-W16",
+        "A4-W4",
+        "A5-W16",
+        "A5-W4",
+        "A5-fixed-fusion",
+        "A5-static-threshold"
+      ],
+      "parent_run": "continuous-evaluation-20260930T055003951653",
+      "parent_run_sha256": "82e5c76e7400ef86e1712e9a5db2b63b9f594b921aa0148832a021dcf6565db7",
+      "run_id": "stream-ablations-20260930T060947839444",
+      "run_sha256": "ebaa296b36160bc726c0ad9d224441f5935bfd3ad46c1dd1bdc488a675bab8fa",
+      "stream_files": 32
+    },
+    {
+      "new_controls": [
+        "A4-W16",
+        "A4-W4",
+        "A5-W16",
+        "A5-W4",
+        "A5-fixed-fusion",
+        "A5-static-threshold"
+      ],
+      "parent_run": "continuous-evaluation-20260930T055142375113",
+      "parent_run_sha256": "d48513a5bdd7a3ef07abed7b0ffcb83d23ab15abc210593b608ccaea3b9c30d4",
+      "run_id": "stream-ablations-20260930T061007793037",
+      "run_sha256": "1cf9ca1a617c1a25ca9416ef3fbcb8218a7802aebf5f8ec2fa0fae13d8f814ba",
+      "stream_files": 32
+    },
+    {
+      "new_controls": [
+        "A4-W16",
+        "A4-W4",
+        "A5-W16",
+        "A5-W4",
+        "A5-fixed-fusion",
+        "A5-static-threshold"
+      ],
+      "parent_run": "continuous-evaluation-20260930T055324723376",
+      "parent_run_sha256": "c5af77c5a28024412a480ed385cadb6fb85e9050331b48883a62902ecfaad7ac",
+      "run_id": "stream-ablations-20260930T061027641316",
+      "run_sha256": "e53062a3da0b1c038c5ce7adb8dc57335d5b4f6a69843c87dcd42bf2438cd542",
+      "stream_files": 32
+    },
+    {
+      "new_controls": [
+        "A4-W16",
+        "A4-W4",
+        "A5-W16",
+        "A5-W4",
+        "A5-fixed-fusion",
+        "A5-static-threshold"
+      ],
+      "parent_run": "continuous-evaluation-20260930T055506255083",
+      "parent_run_sha256": "ca0aee9ea71f85010b075090bc67debe76a02032a53fb9fea52a9ed9f77ac488",
+      "run_id": "stream-ablations-20260930T061047439043",
+      "run_sha256": "3d0d5e2ea71b1174e48b67dba1164136bcedbba4d29d082bc346e31f8cb4357a",
+      "stream_files": 32
+    },
+    {
+      "new_controls": [
+        "A4-W16",
+        "A4-W4",
+        "A5-W16",
+        "A5-W4",
+        "A5-fixed-fusion",
+        "A5-static-threshold"
+      ],
+      "parent_run": "continuous-evaluation-20260930T055648804227",
+      "parent_run_sha256": "9a8ad804af50c16b73a89cc53987f5f480872b5e75b678145ba00ca061013375",
+      "run_id": "stream-ablations-20260930T061107237312",
+      "run_sha256": "00deb477b3b688693502ed1f1547fadbe8a12da3b23cc2b63354a549277c429b",
+      "stream_files": 32
+    },
+    {
+      "new_controls": [
+        "A4-W16",
+        "A4-W4",
+        "A5-W16",
+        "A5-W4",
+        "A5-fixed-fusion",
+        "A5-static-threshold"
+      ],
+      "parent_run": "continuous-evaluation-20260930T055831044547",
+      "parent_run_sha256": "be419d807a54bb2dc1b20e1fac597e10d7969efe07b528f513330972034c3076",
+      "run_id": "stream-ablations-20260930T061127127813",
+      "run_sha256": "7d95da8c967fef80f99665d6007a191564661f122c4c61f0e08f71193cda6fc7",
+      "stream_files": 32
+    },
+    {
+      "new_controls": [
+        "A4-W16",
+        "A4-W4",
+        "A5-W16",
+        "A5-W4",
+        "A5-fixed-fusion",
+        "A5-static-threshold"
+      ],
+      "parent_run": "continuous-evaluation-20260930T060013336998",
+      "parent_run_sha256": "0270a70738d4488b781a8c1576887f4b61fcd928c2baed4c5cfdd69ead9f4bc8",
+      "run_id": "stream-ablations-20260930T061146890722",
+      "run_sha256": "f944b28273761d83316a4ef8f14fd09f0e9954cc81110fc4cf39b7d9a605bb79",
+      "stream_files": 32
+    }
+  ],
+  "verified_child_streams": 256,
+  "verified_identical_anchor_records": 51200,
+  "verified_identical_prefix_observations": 25600
+}
