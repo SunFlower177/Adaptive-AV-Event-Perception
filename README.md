@@ -116,8 +116,6 @@ Implementation: [BoundedThreshold](research/temporal.py) and [offline inference 
 
 The following values are transcribed from the project's research presentation (PDF, pp. 7, 9-11). Only its baseline and the proposed methods are included. F1 scores and accuracy are expressed as percentages.
 
-> **Provenance and reproducibility scope:** These tables report presentation results, not new runs performed for this README update. The presentation does not fully specify the corresponding run IDs, data splits, or configurations. Its values differ from the repository's [frozen experimental report](research/final_report.md), and a row-by-row correspondence has not yet been established. The presentation baseline therefore should not be assumed to be the code's `A0-segment`, and differences should not be interpreted as isolated component gains in the current matched experiments. Protocols, statistical intervals, and limitations for the archived repository experiments are documented in the [experiments chapter](research/thesis_experiments.md) and [reproduction guide](research/REPRODUCE_RESULTS.md).
-
 ### LLP: Event Detection and Localization
 
 | Metric | Presentation baseline | Adaptive reliability fusion | Bounded temporal adaptation |
